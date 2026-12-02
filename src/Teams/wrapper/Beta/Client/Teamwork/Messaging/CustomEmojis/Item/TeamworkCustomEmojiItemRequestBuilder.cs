@@ -2,6 +2,7 @@
 #pragma warning disable CS0618
 using Microsoft.Graph.PowerShell.Teams.Client.Models.ODataErrors;
 using Microsoft.Graph.PowerShell.Teams.Client.Models;
+using Microsoft.Graph.PowerShell.Teams.Client.Teamwork.Messaging.CustomEmojis.Item.Value;
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
@@ -18,6 +19,11 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Teamwork.Messaging.CustomEmoji
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class TeamworkCustomEmojiItemRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The Content property</summary>
+        public global::Microsoft.Graph.PowerShell.Teams.Client.Teamwork.Messaging.CustomEmojis.Item.Value.ContentRequestBuilder Content
+        {
+            get => new global::Microsoft.Graph.PowerShell.Teams.Client.Teamwork.Messaging.CustomEmojis.Item.Value.ContentRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>
         /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Teamwork.Messaging.CustomEmojis.Item.TeamworkCustomEmojiItemRequestBuilder"/> and sets the default values.
         /// </summary>
@@ -35,7 +41,8 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Teamwork.Messaging.CustomEmoji
         {
         }
         /// <summary>
-        /// Delete navigation property customEmojis for teamwork
+        /// Delete a custom emoji by display name from the teamwork messaging of the organization.
+        /// Find more info here <see href="https://learn.microsoft.com/graph/api/teamworkcustomemoji-delete?view=graph-rest-beta" />
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -57,7 +64,8 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Teamwork.Messaging.CustomEmoji
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// The collection of custom emojis available in organization messaging.
+        /// Get a single custom emoji or the raw image content of a custom emoji by display name from the teamwork messaging of the organization.
+        /// Find more info here <see href="https://learn.microsoft.com/graph/api/teamworkcustomemoji-get?view=graph-rest-beta" />
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkCustomEmoji"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -105,7 +113,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Teamwork.Messaging.CustomEmoji
             return await RequestAdapter.SendAsync<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkCustomEmoji>(requestInfo, global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkCustomEmoji.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete navigation property customEmojis for teamwork
+        /// Delete a custom emoji by display name from the teamwork messaging of the organization.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -124,7 +132,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Teamwork.Messaging.CustomEmoji
             return requestInfo;
         }
         /// <summary>
-        /// The collection of custom emojis available in organization messaging.
+        /// Get a single custom emoji or the raw image content of a custom emoji by display name from the teamwork messaging of the organization.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -182,7 +190,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Teamwork.Messaging.CustomEmoji
         {
         }
         /// <summary>
-        /// The collection of custom emojis available in organization messaging.
+        /// Get a single custom emoji or the raw image content of a custom emoji by display name from the teamwork messaging of the organization.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class TeamworkCustomEmojiItemRequestBuilderGetQueryParameters 

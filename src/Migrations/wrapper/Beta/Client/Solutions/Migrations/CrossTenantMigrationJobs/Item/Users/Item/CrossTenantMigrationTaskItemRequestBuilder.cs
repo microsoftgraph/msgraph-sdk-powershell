@@ -20,7 +20,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
     public partial class CrossTenantMigrationTaskItemRequestBuilder : BaseRequestBuilder
     {
         /// <summary>The cancel property</summary>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
         public global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.Item.Cancel.CancelRequestBuilder Cancel
         {
             get => new global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.Item.Cancel.CancelRequestBuilder(PathParameters, RequestAdapter);
@@ -47,7 +46,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Models.ODataErrors.ODataError">When receiving a 4XX or 5XX status code</exception>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task DeleteAsync(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -65,14 +63,13 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Read the properties and relationships of crossTenantMigrationTask, which shows the details of the migration task for a single user of a crossTenantMigrationJob. The crossTenantMigrationTask contains the status details of migrations for the workloads specified in the crossTenantMigrationJob. 
+        /// Read the properties and relationships of a crossTenantMigrationTask object that provides details about the migration task for a single user in a crossTenantMigrationJob. The crossTenantMigrationTask contains the status details of migrations for the workloads specified in the crossTenantMigrationJob.
         /// Find more info here <see href="https://learn.microsoft.com/graph/api/crosstenantmigrationtask-get?view=graph-rest-beta" />
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Models.CrossTenantMigrationTask"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Models.ODataErrors.ODataError">When receiving a 4XX or 5XX status code</exception>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Microsoft.Graph.PowerShell.Migrations.Client.Models.CrossTenantMigrationTask?> GetAsync(Action<RequestConfiguration<global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.Item.CrossTenantMigrationTaskItemRequestBuilder.CrossTenantMigrationTaskItemRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -97,7 +94,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Models.ODataErrors.ODataError">When receiving a 4XX or 5XX status code</exception>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Microsoft.Graph.PowerShell.Migrations.Client.Models.CrossTenantMigrationTask?> PatchAsync(global::Microsoft.Graph.PowerShell.Migrations.Client.Models.CrossTenantMigrationTask body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -120,7 +116,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -136,11 +131,10 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
             return requestInfo;
         }
         /// <summary>
-        /// Read the properties and relationships of crossTenantMigrationTask, which shows the details of the migration task for a single user of a crossTenantMigrationJob. The crossTenantMigrationTask contains the status details of migrations for the workloads specified in the crossTenantMigrationJob. 
+        /// Read the properties and relationships of a crossTenantMigrationTask object that provides details about the migration task for a single user in a crossTenantMigrationJob. The crossTenantMigrationTask contains the status details of migrations for the workloads specified in the crossTenantMigrationJob.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.Item.CrossTenantMigrationTaskItemRequestBuilder.CrossTenantMigrationTaskItemRequestBuilderGetQueryParameters>>? requestConfiguration = default)
@@ -161,7 +155,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToPatchRequestInformation(global::Microsoft.Graph.PowerShell.Migrations.Client.Models.CrossTenantMigrationTask body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -183,7 +176,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.Item.CrossTenantMigrationTaskItemRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
         public global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.Item.CrossTenantMigrationTaskItemRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.Item.CrossTenantMigrationTaskItemRequestBuilder(rawUrl, RequestAdapter);
@@ -197,7 +189,7 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         {
         }
         /// <summary>
-        /// Read the properties and relationships of crossTenantMigrationTask, which shows the details of the migration task for a single user of a crossTenantMigrationJob. The crossTenantMigrationTask contains the status details of migrations for the workloads specified in the crossTenantMigrationJob. 
+        /// Read the properties and relationships of a crossTenantMigrationTask object that provides details about the migration task for a single user in a crossTenantMigrationJob. The crossTenantMigrationTask contains the status details of migrations for the workloads specified in the crossTenantMigrationJob.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CrossTenantMigrationTaskItemRequestBuilderGetQueryParameters 

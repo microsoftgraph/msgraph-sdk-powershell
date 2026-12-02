@@ -4852,7 +4852,7 @@ paths:
       x-ms-pageable:
         nextLinkName: '@odata.nextLink'
         operationName: listMore
-  '/networkAccess/reports/microsoft.graph.networkaccess.destinationReport(startDateTime={startDateTime},endDateTime={endDateTime},aiAgentId=''@aiAgentId'',aiAgentName=''@aiAgentName'',agentTypeId=''@agentTypeId'',agentVirtualId=''@agentVirtualId'')':
+  '/networkAccess/reports/microsoft.graph.networkaccess.destinationReport(startDateTime={startDateTime},endDateTime={endDateTime},aiAgentId=''@aiAgentId'',aiAgentName=''@aiAgentName'',agentTypeId=''@agentTypeId'',agentVirtualId=''@agentVirtualId'',deviceCategory=''@deviceCategory'')':
     get:
       tags:
         - networkAccess.reports
@@ -5158,7 +5158,7 @@ paths:
         5XX:
           $ref: '#/components/responses/error'
       x-ms-docs-operation-type: function
-  '/networkAccess/reports/microsoft.graph.networkaccess.getDiscoveredApplicationSegmentReport(startDateTime={startDateTime},endDateTime={endDateTime},userId=''@userId'',groupingId=''@groupingId'')':
+  '/networkAccess/reports/microsoft.graph.networkaccess.getDiscoveredApplicationSegmentReport(startDateTime={startDateTime},endDateTime={endDateTime},userId=''@userId'')':
     get:
       tags:
         - networkAccess.reports
@@ -7624,6 +7624,11 @@ components:
               type: string
               description: Home page or landing page of the application.
               nullable: true
+            idJag:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.idJagServicePrincipalConfiguration'
+                - type: object
+                  nullable: true
             info:
               anyOf:
                 - $ref: '#/components/schemas/microsoft.graph.informationalUrl'
@@ -7633,6 +7638,10 @@ components:
             isDisabled:
               type: boolean
               description: 'Specifies whether the service principal of the app in a tenant or across tenants for multi-tenant apps can obtain new access tokens or access protected resources. When set to true, existing tokens remain valid until they expire based on their configured lifetimes, and the app stays visible in the Enterprise apps list but users cannot sign in.true if the application is deactivated (disabled); otherwise false.'
+              nullable: true
+            isHardDeleteProtectionEnabled:
+              type: boolean
+              description: 'Indicates whether hard deletion protection is enabled for the service principal. When true, permanent deletion is blocked for seven days after soft deletion. The service principal can still be soft deleted and restored. Once enabled, protection can''t be disabled or set to null. Enable protection on an existing service principal by using Update servicePrincipal; enabling it during creation isn''t supported. Setting this property to true requires the Microsoft Entra Backup Administrator role. Nullable. Requires $select to retrieve. Supports $filter (eq).'
               nullable: true
             keyCredentials:
               type: array
@@ -8986,7 +8995,7 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.identityGovernanceUserSettings'
                 - type: object
                   nullable: true
-              description: 'The identity governance settings for the user, including the approver delegate configuration. Nullable. Returned only on $select. Supports $expand.'
+              description: 'The identity governance settings for the user, including the approver delegate configuration. You can get or update the user''s approver delegate through the approverDelegate property. Nullable. Returned only on $select. Supports $expand.'
             identityParentId:
               type: string
               description: 'The object ID of the parent identity for agent users. Always null for regular user accounts. For agentUser resources, this property references the object ID of the associated agent identity.'
@@ -9008,6 +9017,10 @@ components:
                 type: string
                 nullable: true
               description: A list for users to describe their interests. Requires $select to retrieve.
+            isHardDeleteProtectionEnabled:
+              type: boolean
+              description: 'Indicates whether hard deletion protection is enabled for the user (excluding on-premises synchronized users). When true, permanent deletion is blocked for seven days after soft deletion. The user can still be soft deleted and restored. Once enabled, protection can''t be disabled or set to null. Enable protection on an existing user by using Update user; enabling it during creation isn''t supported. Setting this property to true requires the Microsoft Entra Backup Administrator role. Nullable. Requires $select to retrieve. Supports $filter (eq).'
+              nullable: true
             isLicenseReconciliationNeeded:
               type: boolean
               description: Indicates whether the user is pending an exchange mailbox license assignment.  Read-only.  Supports $filter (eq where true only).
@@ -9438,6 +9451,13 @@ components:
               type: array
               items:
                 $ref: '#/components/schemas/microsoft.graph.site'
+              x-ms-navigationProperty: true
+            identityVerificationStatus:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.identityVerificationStatus'
+                - type: object
+                  nullable: true
+              description: The user's overall identity verification state and recent verification events. Retrieve through the get identity verification status operation.
               x-ms-navigationProperty: true
             inferenceClassification:
               anyOf:
@@ -10679,9 +10699,11 @@ components:
           '#microsoft.graph.agentCardManifest': '#/components/schemas/microsoft.graph.agentCardManifest'
           '#microsoft.graph.agentCollection': '#/components/schemas/microsoft.graph.agentCollection'
           '#microsoft.graph.agentCommunicationConfiguration': '#/components/schemas/microsoft.graph.agentCommunicationConfiguration'
+          '#microsoft.graph.agenticSecurityRoot': '#/components/schemas/microsoft.graph.agenticSecurityRoot'
           '#microsoft.graph.agentInstance': '#/components/schemas/microsoft.graph.agentInstance'
           '#microsoft.graph.agentRegistration': '#/components/schemas/microsoft.graph.agentRegistration'
           '#microsoft.graph.agentRiskDetection': '#/components/schemas/microsoft.graph.agentRiskDetection'
+          '#microsoft.graph.agentRun': '#/components/schemas/microsoft.graph.agentRun'
           '#microsoft.graph.agreement': '#/components/schemas/microsoft.graph.agreement'
           '#microsoft.graph.agreementAcceptance': '#/components/schemas/microsoft.graph.agreementAcceptance'
           '#microsoft.graph.agreementFileProperties': '#/components/schemas/microsoft.graph.agreementFileProperties'
@@ -10761,6 +10783,7 @@ components:
           '#microsoft.graph.onFraudProtectionLoadStartListener': '#/components/schemas/microsoft.graph.onFraudProtectionLoadStartListener'
           '#microsoft.graph.onInteractiveAuthFlowStartListener': '#/components/schemas/microsoft.graph.onInteractiveAuthFlowStartListener'
           '#microsoft.graph.onPasswordSubmitListener': '#/components/schemas/microsoft.graph.onPasswordSubmitListener'
+          '#microsoft.graph.onPasswordUpdateListener': '#/components/schemas/microsoft.graph.onPasswordUpdateListener'
           '#microsoft.graph.onPhoneMethodLoadStartListener': '#/components/schemas/microsoft.graph.onPhoneMethodLoadStartListener'
           '#microsoft.graph.onTokenIssuanceStartListener': '#/components/schemas/microsoft.graph.onTokenIssuanceStartListener'
           '#microsoft.graph.onUserCreateStartListener': '#/components/schemas/microsoft.graph.onUserCreateStartListener'
@@ -10970,10 +10993,12 @@ components:
           '#microsoft.graph.cloudPcBulkPowerOff': '#/components/schemas/microsoft.graph.cloudPcBulkPowerOff'
           '#microsoft.graph.cloudPcBulkPowerOn': '#/components/schemas/microsoft.graph.cloudPcBulkPowerOn'
           '#microsoft.graph.cloudPcBulkReinstallAgent': '#/components/schemas/microsoft.graph.cloudPcBulkReinstallAgent'
+          '#microsoft.graph.cloudPcBulkRelocate': '#/components/schemas/microsoft.graph.cloudPcBulkRelocate'
           '#microsoft.graph.cloudPcBulkReprovision': '#/components/schemas/microsoft.graph.cloudPcBulkReprovision'
           '#microsoft.graph.cloudPcBulkResize': '#/components/schemas/microsoft.graph.cloudPcBulkResize'
           '#microsoft.graph.cloudPcBulkRestart': '#/components/schemas/microsoft.graph.cloudPcBulkRestart'
           '#microsoft.graph.cloudPcBulkRestore': '#/components/schemas/microsoft.graph.cloudPcBulkRestore'
+          '#microsoft.graph.cloudPcBulkSetDeviceName': '#/components/schemas/microsoft.graph.cloudPcBulkSetDeviceName'
           '#microsoft.graph.cloudPcBulkSetReviewStatus': '#/components/schemas/microsoft.graph.cloudPcBulkSetReviewStatus'
           '#microsoft.graph.cloudPcBulkTroubleshoot': '#/components/schemas/microsoft.graph.cloudPcBulkTroubleshoot'
           '#microsoft.graph.cloudPcCloudApp': '#/components/schemas/microsoft.graph.cloudPcCloudApp'
@@ -11029,6 +11054,7 @@ components:
           '#microsoft.graph.companySubscription': '#/components/schemas/microsoft.graph.companySubscription'
           '#microsoft.graph.complianceManagementPartner': '#/components/schemas/microsoft.graph.complianceManagementPartner'
           '#microsoft.graph.conditionalAccessRoot': '#/components/schemas/microsoft.graph.conditionalAccessRoot'
+          '#microsoft.graph.conditionalAccessSettings': '#/components/schemas/microsoft.graph.conditionalAccessSettings'
           '#microsoft.graph.conditionalAccessTemplate': '#/components/schemas/microsoft.graph.conditionalAccessTemplate'
           '#microsoft.graph.configManagerCollection': '#/components/schemas/microsoft.graph.configManagerCollection'
           '#microsoft.graph.configurationBaseline': '#/components/schemas/microsoft.graph.configurationBaseline'
@@ -11044,6 +11070,7 @@ components:
           '#microsoft.graph.contactFolder': '#/components/schemas/microsoft.graph.contactFolder'
           '#microsoft.graph.contactMergeSuggestions': '#/components/schemas/microsoft.graph.contactMergeSuggestions'
           '#microsoft.graph.contentActivity': '#/components/schemas/microsoft.graph.contentActivity'
+          '#microsoft.graph.contentManagementRoot': '#/components/schemas/microsoft.graph.contentManagementRoot'
           '#microsoft.graph.contentModel': '#/components/schemas/microsoft.graph.contentModel'
           '#microsoft.graph.contentSharingSession': '#/components/schemas/microsoft.graph.contentSharingSession'
           '#microsoft.graph.contentType': '#/components/schemas/microsoft.graph.contentType'
@@ -11080,11 +11107,16 @@ components:
           '#microsoft.graph.correlatedIdentity': '#/components/schemas/microsoft.graph.correlatedIdentity'
           '#microsoft.graph.corsConfiguration_v2': '#/components/schemas/microsoft.graph.corsConfiguration_v2'
           '#microsoft.graph.costManagementAlertSetting': '#/components/schemas/microsoft.graph.costManagementAlertSetting'
+          '#microsoft.graph.costManagementFundingUsageRecord': '#/components/schemas/microsoft.graph.costManagementFundingUsageRecord'
           '#microsoft.graph.costManagementRoot': '#/components/schemas/microsoft.graph.costManagementRoot'
+          '#microsoft.graph.costManagementUsageReportRoot': '#/components/schemas/microsoft.graph.costManagementUsageReportRoot'
           '#microsoft.graph.costManagementUserBalance': '#/components/schemas/microsoft.graph.costManagementUserBalance'
+          '#microsoft.graph.costManagementUserUsageServiceDetail': '#/components/schemas/microsoft.graph.costManagementUserUsageServiceDetail'
+          '#microsoft.graph.costManagementUserUsageSessionDetail': '#/components/schemas/microsoft.graph.costManagementUserUsageSessionDetail'
           '#microsoft.graph.credentialUsageSummary': '#/components/schemas/microsoft.graph.credentialUsageSummary'
           '#microsoft.graph.credentialUserRegistrationCount': '#/components/schemas/microsoft.graph.credentialUserRegistrationCount'
           '#microsoft.graph.credentialUserRegistrationDetails': '#/components/schemas/microsoft.graph.credentialUserRegistrationDetails'
+          '#microsoft.graph.creditRequest': '#/components/schemas/microsoft.graph.creditRequest'
           '#microsoft.graph.crossTenantAccessPolicyConfigurationDefault': '#/components/schemas/microsoft.graph.crossTenantAccessPolicyConfigurationDefault'
           '#microsoft.graph.crossTenantMigrationJob': '#/components/schemas/microsoft.graph.crossTenantMigrationJob'
           '#microsoft.graph.crossTenantMigrationTask': '#/components/schemas/microsoft.graph.crossTenantMigrationTask'
@@ -11097,8 +11129,10 @@ components:
           '#microsoft.graph.onAttributeCollectionSubmitCustomExtension': '#/components/schemas/microsoft.graph.onAttributeCollectionSubmitCustomExtension'
           '#microsoft.graph.onOtpSendCustomExtension': '#/components/schemas/microsoft.graph.onOtpSendCustomExtension'
           '#microsoft.graph.onPasswordSubmitCustomExtension': '#/components/schemas/microsoft.graph.onPasswordSubmitCustomExtension'
+          '#microsoft.graph.onPasswordUpdateCustomExtension': '#/components/schemas/microsoft.graph.onPasswordUpdateCustomExtension'
           '#microsoft.graph.onTokenIssuanceStartCustomExtension': '#/components/schemas/microsoft.graph.onTokenIssuanceStartCustomExtension'
           '#microsoft.graph.onVerifiedIdClaimValidationCustomExtension': '#/components/schemas/microsoft.graph.onVerifiedIdClaimValidationCustomExtension'
+          '#microsoft.graph.roleManagementCustomCalloutExtension': '#/components/schemas/microsoft.graph.roleManagementCustomCalloutExtension'
           '#microsoft.graph.identityGovernance.customTaskExtension': '#/components/schemas/microsoft.graph.identityGovernance.customTaskExtension'
           '#microsoft.graph.customClaimsPolicy': '#/components/schemas/microsoft.graph.customClaimsPolicy'
           '#microsoft.graph.customDataProvidedResourceFile': '#/components/schemas/microsoft.graph.customDataProvidedResourceFile'
@@ -11484,6 +11518,7 @@ components:
           '#microsoft.graph.domainDnsTxtRecord': '#/components/schemas/microsoft.graph.domainDnsTxtRecord'
           '#microsoft.graph.domainDnsUnavailableRecord': '#/components/schemas/microsoft.graph.domainDnsUnavailableRecord'
           '#microsoft.graph.domainSecurityProfile': '#/components/schemas/microsoft.graph.domainSecurityProfile'
+          '#microsoft.graph.dynamicPermissionsManagementRoot': '#/components/schemas/microsoft.graph.dynamicPermissionsManagementRoot'
           '#microsoft.graph.eBookInstallSummary': '#/components/schemas/microsoft.graph.eBookInstallSummary'
           '#microsoft.graph.edge': '#/components/schemas/microsoft.graph.edge'
           '#microsoft.graph.educationAssignment': '#/components/schemas/microsoft.graph.educationAssignment'
@@ -11708,6 +11743,8 @@ components:
           '#microsoft.graph.identityBuiltInUserFlowAttribute': '#/components/schemas/microsoft.graph.identityBuiltInUserFlowAttribute'
           '#microsoft.graph.identityCustomUserFlowAttribute': '#/components/schemas/microsoft.graph.identityCustomUserFlowAttribute'
           '#microsoft.graph.identityUserFlowAttributeAssignment': '#/components/schemas/microsoft.graph.identityUserFlowAttributeAssignment'
+          '#microsoft.graph.identityVerificationEvent': '#/components/schemas/microsoft.graph.identityVerificationEvent'
+          '#microsoft.graph.identityVerificationStatus': '#/components/schemas/microsoft.graph.identityVerificationStatus'
           '#microsoft.graph.identityVerifiedIdRoot': '#/components/schemas/microsoft.graph.identityVerifiedIdRoot'
           '#microsoft.graph.impactedResource': '#/components/schemas/microsoft.graph.impactedResource'
           '#microsoft.graph.importedAppleDeviceIdentity': '#/components/schemas/microsoft.graph.importedAppleDeviceIdentity'
@@ -11732,6 +11769,10 @@ components:
           '#microsoft.graph.internetExplorerMode': '#/components/schemas/microsoft.graph.internetExplorerMode'
           '#microsoft.graph.intuneBrandingProfile': '#/components/schemas/microsoft.graph.intuneBrandingProfile'
           '#microsoft.graph.intuneBrandingProfileAssignment': '#/components/schemas/microsoft.graph.intuneBrandingProfileAssignment'
+          '#microsoft.graph.investigationInput': '#/components/schemas/microsoft.graph.investigationInput'
+          '#microsoft.graph.investigationMessage': '#/components/schemas/microsoft.graph.investigationMessage'
+          '#microsoft.graph.investigationOutput': '#/components/schemas/microsoft.graph.investigationOutput'
+          '#microsoft.graph.investigationSession': '#/components/schemas/microsoft.graph.investigationSession'
           '#microsoft.graph.invitation': '#/components/schemas/microsoft.graph.invitation'
           '#microsoft.graph.iosLobAppProvisioningConfiguration': '#/components/schemas/microsoft.graph.iosLobAppProvisioningConfiguration'
           '#microsoft.graph.iosLobAppProvisioningConfigurationAssignment': '#/components/schemas/microsoft.graph.iosLobAppProvisioningConfigurationAssignment'
@@ -12092,6 +12133,7 @@ components:
           '#microsoft.graph.plannerRosterMember': '#/components/schemas/microsoft.graph.plannerRosterMember'
           '#microsoft.graph.plannerTaskChatMessage': '#/components/schemas/microsoft.graph.plannerTaskChatMessage'
           '#microsoft.graph.plannerTaskConfiguration': '#/components/schemas/microsoft.graph.plannerTaskConfiguration'
+          '#microsoft.graph.playbookDefinition': '#/components/schemas/microsoft.graph.playbookDefinition'
           '#microsoft.graph.policyDeletableRoot': '#/components/schemas/microsoft.graph.policyDeletableRoot'
           '#microsoft.graph.policyFile': '#/components/schemas/microsoft.graph.policyFile'
           '#microsoft.graph.policyRoot': '#/components/schemas/microsoft.graph.policyRoot'
@@ -12215,6 +12257,10 @@ components:
           '#microsoft.graph.unifiedRoleEligibilityScheduleRequest': '#/components/schemas/microsoft.graph.unifiedRoleEligibilityScheduleRequest'
           '#microsoft.graph.userConsentRequest': '#/components/schemas/microsoft.graph.userConsentRequest'
           '#microsoft.graph.resourceOperation': '#/components/schemas/microsoft.graph.resourceOperation'
+          '#microsoft.graph.resourcePolicyConfiguration': '#/components/schemas/microsoft.graph.resourcePolicyConfiguration'
+          '#microsoft.graph.resourcePolicyDeletableRoot': '#/components/schemas/microsoft.graph.resourcePolicyDeletableRoot'
+          '#microsoft.graph.resourcePolicyEvaluationEvent': '#/components/schemas/microsoft.graph.resourcePolicyEvaluationEvent'
+          '#microsoft.graph.resourcePolicyRoot': '#/components/schemas/microsoft.graph.resourcePolicyRoot'
           '#microsoft.graph.restoreArtifactBase': '#/components/schemas/microsoft.graph.restoreArtifactBase'
           '#microsoft.graph.driveRestoreArtifact': '#/components/schemas/microsoft.graph.driveRestoreArtifact'
           '#microsoft.graph.mailboxRestoreArtifact': '#/components/schemas/microsoft.graph.mailboxRestoreArtifact'
@@ -12361,7 +12407,6 @@ components:
           '#microsoft.graph.teamTemplateDefinition': '#/components/schemas/microsoft.graph.teamTemplateDefinition'
           '#microsoft.graph.teamwork': '#/components/schemas/microsoft.graph.teamwork'
           '#microsoft.graph.teamworkBot': '#/components/schemas/microsoft.graph.teamworkBot'
-          '#microsoft.graph.teamworkCustomEmoji': '#/components/schemas/microsoft.graph.teamworkCustomEmoji'
           '#microsoft.graph.teamworkDevice': '#/components/schemas/microsoft.graph.teamworkDevice'
           '#microsoft.graph.teamworkDeviceActivity': '#/components/schemas/microsoft.graph.teamworkDeviceActivity'
           '#microsoft.graph.teamworkDeviceConfiguration': '#/components/schemas/microsoft.graph.teamworkDeviceConfiguration'
@@ -12369,11 +12414,13 @@ components:
           '#microsoft.graph.teamworkDeviceOperation': '#/components/schemas/microsoft.graph.teamworkDeviceOperation'
           '#microsoft.graph.teamworkHostedContent': '#/components/schemas/microsoft.graph.teamworkHostedContent'
           '#microsoft.graph.chatMessageHostedContent': '#/components/schemas/microsoft.graph.chatMessageHostedContent'
+          '#microsoft.graph.teamworkCustomEmoji': '#/components/schemas/microsoft.graph.teamworkCustomEmoji'
           '#microsoft.graph.teamworkMessaging': '#/components/schemas/microsoft.graph.teamworkMessaging'
           '#microsoft.graph.teamworkPeripheral': '#/components/schemas/microsoft.graph.teamworkPeripheral'
           '#microsoft.graph.teamworkSection': '#/components/schemas/microsoft.graph.teamworkSection'
           '#microsoft.graph.teamworkSectionItem': '#/components/schemas/microsoft.graph.teamworkSectionItem'
           '#microsoft.graph.teamworkTag': '#/components/schemas/microsoft.graph.teamworkTag'
+          '#microsoft.graph.teamworkChannelTag': '#/components/schemas/microsoft.graph.teamworkChannelTag'
           '#microsoft.graph.teamworkTagMember': '#/components/schemas/microsoft.graph.teamworkTagMember'
           '#microsoft.graph.template': '#/components/schemas/microsoft.graph.template'
           '#microsoft.graph.tenantActivitiesContainer': '#/components/schemas/microsoft.graph.tenantActivitiesContainer'
@@ -12436,6 +12483,7 @@ components:
           '#microsoft.graph.unifiedRoleManagementPolicyRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyRule'
           '#microsoft.graph.unifiedRoleManagementPolicyApprovalRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyApprovalRule'
           '#microsoft.graph.unifiedRoleManagementPolicyAuthenticationContextRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyAuthenticationContextRule'
+          '#microsoft.graph.unifiedRoleManagementPolicyCustomExtensionRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyCustomExtensionRule'
           '#microsoft.graph.unifiedRoleManagementPolicyEnablementRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyEnablementRule'
           '#microsoft.graph.unifiedRoleManagementPolicyExpirationRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyExpirationRule'
           '#microsoft.graph.unifiedRoleManagementPolicyNotificationRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyNotificationRule'
@@ -12997,6 +13045,7 @@ components:
           '#microsoft.graph.security.caseManagement.incidentRelation': '#/components/schemas/microsoft.graph.security.caseManagement.incidentRelation'
           '#microsoft.graph.security.caseManagement.recommendationRelation': '#/components/schemas/microsoft.graph.security.caseManagement.recommendationRelation'
           '#microsoft.graph.security.caseManagement.workspaceIndicatorRelation': '#/components/schemas/microsoft.graph.security.caseManagement.workspaceIndicatorRelation'
+          '#microsoft.graph.security.caseManagement.slaPolicyDefinition': '#/components/schemas/microsoft.graph.security.caseManagement.slaPolicyDefinition'
           '#microsoft.graph.security.caseManagement.task': '#/components/schemas/microsoft.graph.security.caseManagement.task'
           '#microsoft.graph.security.caseManagement.caseTypeConfiguration': '#/components/schemas/microsoft.graph.security.caseManagement.caseTypeConfiguration'
           '#microsoft.graph.security.caseManagement.customFieldDefinition': '#/components/schemas/microsoft.graph.security.caseManagement.customFieldDefinition'
@@ -13005,6 +13054,7 @@ components:
           '#microsoft.graph.security.caseManagement.optionsCustomFieldDefinition': '#/components/schemas/microsoft.graph.security.caseManagement.optionsCustomFieldDefinition'
           '#microsoft.graph.security.caseManagement.stringCustomFieldDefinition': '#/components/schemas/microsoft.graph.security.caseManagement.stringCustomFieldDefinition'
           '#microsoft.graph.security.caseManagement.statusDefinition': '#/components/schemas/microsoft.graph.security.caseManagement.statusDefinition'
+          '#microsoft.graph.security.contentManagement.contentManagementRepository': '#/components/schemas/microsoft.graph.security.contentManagement.contentManagementRepository'
           '#microsoft.graph.security.dlp.baseAuditRecord': '#/components/schemas/microsoft.graph.security.dlp.baseAuditRecord'
           '#microsoft.graph.security.dlp.complianceBaseAuditRecord': '#/components/schemas/microsoft.graph.security.dlp.complianceBaseAuditRecord'
           '#microsoft.graph.security.dlp.complianceDLPBaseAuditRecord': '#/components/schemas/microsoft.graph.security.dlp.complianceDLPBaseAuditRecord'
@@ -13028,6 +13078,9 @@ components:
           '#microsoft.graph.termStore.set': '#/components/schemas/microsoft.graph.termStore.set'
           '#microsoft.graph.termStore.store': '#/components/schemas/microsoft.graph.termStore.store'
           '#microsoft.graph.termStore.term': '#/components/schemas/microsoft.graph.termStore.term'
+          '#microsoft.graph.windowsUpdates.applicableCatalog': '#/components/schemas/microsoft.graph.windowsUpdates.applicableCatalog'
+          '#microsoft.graph.windowsUpdates.applicableCatalogSummary': '#/components/schemas/microsoft.graph.windowsUpdates.applicableCatalogSummary'
+          '#microsoft.graph.windowsUpdates.applicableDevice': '#/components/schemas/microsoft.graph.windowsUpdates.applicableDevice'
           '#microsoft.graph.windowsUpdates.catalog': '#/components/schemas/microsoft.graph.windowsUpdates.catalog'
           '#microsoft.graph.windowsUpdates.catalogEntry': '#/components/schemas/microsoft.graph.windowsUpdates.catalogEntry'
           '#microsoft.graph.windowsUpdates.softwareUpdateCatalogEntry': '#/components/schemas/microsoft.graph.windowsUpdates.softwareUpdateCatalogEntry'
@@ -13039,21 +13092,31 @@ components:
           '#microsoft.graph.windowsUpdates.contentApproval': '#/components/schemas/microsoft.graph.windowsUpdates.contentApproval'
           '#microsoft.graph.windowsUpdates.deployment': '#/components/schemas/microsoft.graph.windowsUpdates.deployment'
           '#microsoft.graph.windowsUpdates.deploymentAudience': '#/components/schemas/microsoft.graph.windowsUpdates.deploymentAudience'
+          '#microsoft.graph.windowsUpdates.deviceProfile': '#/components/schemas/microsoft.graph.windowsUpdates.deviceProfile'
+          '#microsoft.graph.windowsUpdates.driverUpdateDeviceStatus': '#/components/schemas/microsoft.graph.windowsUpdates.driverUpdateDeviceStatus'
+          '#microsoft.graph.windowsUpdates.driverUpdateReport': '#/components/schemas/microsoft.graph.windowsUpdates.driverUpdateReport'
           '#microsoft.graph.windowsUpdates.edition': '#/components/schemas/microsoft.graph.windowsUpdates.edition'
           '#microsoft.graph.windowsUpdates.knowledgeBaseArticle': '#/components/schemas/microsoft.graph.windowsUpdates.knowledgeBaseArticle'
           '#microsoft.graph.windowsUpdates.knownIssue': '#/components/schemas/microsoft.graph.windowsUpdates.knownIssue'
           '#microsoft.graph.windowsUpdates.policy': '#/components/schemas/microsoft.graph.windowsUpdates.policy'
+          '#microsoft.graph.windowsUpdates.driverUpdatePolicy': '#/components/schemas/microsoft.graph.windowsUpdates.driverUpdatePolicy'
+          '#microsoft.graph.windowsUpdates.featureUpdatePolicy': '#/components/schemas/microsoft.graph.windowsUpdates.featureUpdatePolicy'
           '#microsoft.graph.windowsUpdates.qualityUpdatePolicy': '#/components/schemas/microsoft.graph.windowsUpdates.qualityUpdatePolicy'
           '#microsoft.graph.windowsUpdates.policyApproval': '#/components/schemas/microsoft.graph.windowsUpdates.policyApproval'
+          '#microsoft.graph.windowsUpdates.policyAssignment': '#/components/schemas/microsoft.graph.windowsUpdates.policyAssignment'
           '#microsoft.graph.windowsUpdates.product': '#/components/schemas/microsoft.graph.windowsUpdates.product'
           '#microsoft.graph.windowsUpdates.productRevision': '#/components/schemas/microsoft.graph.windowsUpdates.productRevision'
           '#microsoft.graph.windowsUpdates.resourceConnection': '#/components/schemas/microsoft.graph.windowsUpdates.resourceConnection'
           '#microsoft.graph.windowsUpdates.operationalInsightsConnection': '#/components/schemas/microsoft.graph.windowsUpdates.operationalInsightsConnection'
           '#microsoft.graph.windowsUpdates.ring': '#/components/schemas/microsoft.graph.windowsUpdates.ring'
+          '#microsoft.graph.windowsUpdates.driverUpdateRing': '#/components/schemas/microsoft.graph.windowsUpdates.driverUpdateRing'
+          '#microsoft.graph.windowsUpdates.featureUpdateRing': '#/components/schemas/microsoft.graph.windowsUpdates.featureUpdateRing'
           '#microsoft.graph.windowsUpdates.qualityUpdateRing': '#/components/schemas/microsoft.graph.windowsUpdates.qualityUpdateRing'
+          '#microsoft.graph.windowsUpdates.tenantSetting': '#/components/schemas/microsoft.graph.windowsUpdates.tenantSetting'
           '#microsoft.graph.windowsUpdates.updatableAsset': '#/components/schemas/microsoft.graph.windowsUpdates.updatableAsset'
           '#microsoft.graph.windowsUpdates.azureADDevice': '#/components/schemas/microsoft.graph.windowsUpdates.azureADDevice'
           '#microsoft.graph.windowsUpdates.updatableAssetGroup': '#/components/schemas/microsoft.graph.windowsUpdates.updatableAssetGroup'
+          '#microsoft.graph.windowsUpdates.updateData': '#/components/schemas/microsoft.graph.windowsUpdates.updateData'
           '#microsoft.graph.windowsUpdates.updatePolicy': '#/components/schemas/microsoft.graph.windowsUpdates.updatePolicy'
     microsoft.graph.networkaccess.alertAction:
       title: alertAction
@@ -13540,6 +13603,23 @@ components:
         - '@odata.type'
       type: object
       properties:
+        '@odata.type':
+          type: string
+    microsoft.graph.idJagServicePrincipalConfiguration:
+      title: idJagServicePrincipalConfiguration
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        enabledClients:
+          type: array
+          items:
+            $ref: '#/components/schemas/microsoft.graph.idJagEnabledClient'
+          description: Required and non-null when ServicePrincipal ID-JAG configuration is supplied. Maps enabled Entra clients to their Resource Authorization Server client identifiers. This is the only supported ID-JAG child on agentIdentityBlueprintPrincipal and agentIdentity.
+        isEnabled:
+          type: boolean
+          description: Required and non-null when ID-JAG configuration is supplied on a base ServicePrincipal. Indicates whether ID-JAG issuance is enabled for this tenant-local resource. Not supported on agentIdentityBlueprintPrincipal or agentIdentity; returned as null and rejected on write.
+          nullable: true
         '@odata.type':
           type: string
     microsoft.graph.informationalUrl:
@@ -14915,7 +14995,7 @@ components:
             - $ref: '#/components/schemas/microsoft.graph.approverDelegate'
             - type: object
               nullable: true
-          description: 'The approver delegate configuration for the user, including the delegate identity and delegation schedule. Nullable.'
+          description: 'The user or group that approves Microsoft Entra entitlement management access package assignment requests and access reviews on behalf of the user, and the period during which the delegation is in effect. Nullable.'
         '@odata.type':
           type: string
     microsoft.graph.licenseAssignmentState:
@@ -17022,6 +17102,40 @@ components:
               type: string
               default: '#microsoft.graph.site'
       x-ms-discriminator-value: '#microsoft.graph.site'
+    microsoft.graph.identityVerificationStatus:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.entity'
+        - title: identityVerificationStatus
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            expiryDateTime:
+              pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+              type: string
+              description: 'The effective expiry of the user''s overall verified state, computed as the latest expiresDateTime across active verification events. null when no active event has an expiry. Read-only.'
+              format: date-time
+              nullable: true
+              readOnly: true
+            lastVerifiedDateTime:
+              pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+              type: string
+              description: The date and time of the most recent successful identity verification. null when state is unverified. Read-only.
+              format: date-time
+              nullable: true
+              readOnly: true
+            state:
+              $ref: '#/components/schemas/microsoft.graph.verificationState'
+            verificationEvents:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.identityVerificationEvent'
+              description: 'The user''s recent verification events, automatically included when the status is retrieved. Contains up to 10 events, ordered by recency. Older events are removed when the limit is reached.'
+              x-ms-navigationProperty: true
+            '@odata.type':
+              type: string
+          description: Per-user singleton tracking identity verification state and bounded event history.
+      x-ms-discriminator-value: '#microsoft.graph.identityVerificationStatus'
     microsoft.graph.inferenceClassification:
       allOf:
         - $ref: '#/components/schemas/microsoft.graph.entity'
@@ -17197,6 +17311,10 @@ components:
               type: boolean
               description: Indicates whether the user marked the group as favorite.
               nullable: true
+            isHardDeleteProtectionEnabled:
+              type: boolean
+              description: 'Indicates whether hard deletion protection is enabled for the group. Supported for cloud-only groups. When true, permanent deletion is blocked for seven days after soft deletion. The group can still be soft deleted and restored. Once enabled, protection can''t be disabled or set to null. Enable protection on an existing group by using Update group; enabling it during creation isn''t supported. Setting this property to true requires the Microsoft Entra Backup Administrator role. Nullable. Requires $select to retrieve. Supports $filter (eq).'
+              nullable: true
             isManagementRestricted:
               type: boolean
               description: 'Indicates whether the group is a member of a restricted management administrative unit. If not set, the default value is null and the default behavior is false. Read-only.  To manage a group member of a restricted management administrative unit, the administrator or calling app must be assigned a Microsoft Entra role at the scope of the restricted management administrative unit.'
@@ -17214,6 +17332,10 @@ components:
             mail:
               type: string
               description: 'The SMTP address for the group, for example, ''serviceadmins@contoso.com''. Returned by default. Read-only. Supports $filter (eq, ne, not, ge, le, in, startsWith, and eq on null values).'
+              nullable: true
+            mailboxId:
+              type: string
+              description: 'The identifier of the Exchange mailbox associated with a Microsoft 365 group. Treat this value as an opaque identifier and don''t parse or validate its format. If the group mailbox isn''t provisioned, this property returns 00000000-0000-0000-0000-000000000000. Requires $select to retrieve. Read-only.'
               nullable: true
             mailEnabled:
               type: boolean
@@ -19256,7 +19378,7 @@ components:
               type: array
               items:
                 $ref: '#/components/schemas/microsoft.graph.plan'
-              description: Read-only. Nullable. The collection of Planner Graph V4 plans associated with the user.
+              description: Read-only. Nullable. The collection of plans in the Planner Unified plans Graph API associated with the user.
               x-ms-navigationProperty: true
             recentPlans:
               type: array
@@ -19280,7 +19402,7 @@ components:
               type: array
               items:
                 $ref: '#/components/schemas/microsoft.graph.task'
-              description: Read-only. Nullable. The collection of Planner Graph V4 tasks assigned to the user.
+              description: Read-only. Nullable. The collection of tasks in the Planner Unified plans Graph API assigned to the user.
               x-ms-navigationProperty: true
             '@odata.type':
               type: string
@@ -20203,6 +20325,25 @@ components:
           nullable: true
         '@odata.type':
           type: string
+    microsoft.graph.idJagEnabledClient:
+      title: idJagEnabledClient
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        clientId:
+          pattern: '^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$'
+          type: string
+          description: Required and non-null in each enabled-client entry. The appId of the client application in Microsoft Entra.
+          format: uuid
+          nullable: true
+        resourceAuthorizationServerClientId:
+          type: string
+          description: Required and non-null in each enabled-client entry. The client identifier registered for this client at the Resource Authorization Server.
+          nullable: true
+        '@odata.type':
+          type: string
+      description: Maps an enabled Entra client application to its identifier at the Resource Authorization Server.
     microsoft.graph.passwordSingleSignOnField:
       title: passwordSingleSignOnField
       required:
@@ -20604,6 +20745,12 @@ components:
                   nullable: true
               description: The bulk upload operation for the job.
               x-ms-navigationProperty: true
+            objectConnections:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.objectConnection'
+              description: 'Connector data store linkage records contained by the job. During public preview, retrieve an individual connection using a known objectId, or delete it to clear its cached linkage. Collection listing isn''t supported and returns 400 Bad Request.'
+              x-ms-navigationProperty: true
             schema:
               anyOf:
                 - $ref: '#/components/schemas/microsoft.graph.synchronizationSchema'
@@ -20847,13 +20994,13 @@ components:
             - $ref: '#/components/schemas/microsoft.graph.userSet'
             - type: object
               nullable: true
-          description: The identity that receives the approval delegation. Only singleUser and groupMembers are currently supported.
+          description: The user or group that receives the approval delegation. Only the singleUser and groupMembers subtypes are supported.
         schedule:
           anyOf:
             - $ref: '#/components/schemas/microsoft.graph.requestSchedule'
             - type: object
               nullable: true
-          description: 'The schedule for the delegation, including start date and expiration pattern (duration, end date, or no expiration).'
+          description: 'The period during which the delegation is in effect, expressed as a start date and an expiration pattern. If you don''t specify a schedule, the delegation starts immediately and doesn''t expire.'
         '@odata.type':
           type: string
     microsoft.graph.printerShare:
@@ -21399,6 +21546,12 @@ components:
               description: 'The date and time the authentication method was last used by the user. Read-only. Optional. This optional value is null if the authentication method doesn''t populate it. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.'
               format: date-time
               nullable: true
+            provenance:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.credentialProvenance'
+                - type: object
+                  nullable: true
+              description: The provenance and trust classification of the authentication method. Supports administrative attestation. Returned for FIDO2 authentication methods; null for method types that don't support provenance.
             '@odata.type':
               type: string
           discriminator:
@@ -22223,6 +22376,7 @@ components:
           '#microsoft.graph.communicationsIdentitySet': '#/components/schemas/microsoft.graph.communicationsIdentitySet'
           '#microsoft.graph.customEmojiFromIdentitySet': '#/components/schemas/microsoft.graph.customEmojiFromIdentitySet'
           '#microsoft.graph.engagementIdentitySet': '#/components/schemas/microsoft.graph.engagementIdentitySet'
+          '#microsoft.graph.investigationIdentitySet': '#/components/schemas/microsoft.graph.investigationIdentitySet'
           '#microsoft.graph.sharePointIdentitySet': '#/components/schemas/microsoft.graph.sharePointIdentitySet'
     microsoft.graph.migrationMode:
       title: migrationMode
@@ -24825,6 +24979,47 @@ components:
             '@odata.type':
               type: string
       x-ms-discriminator-value: '#microsoft.graph.termStore.store'
+    microsoft.graph.verificationState:
+      title: verificationState
+      enum:
+        - unverified
+        - verified
+        - revoked
+        - suspended
+        - issued
+        - blocked
+        - unknownFutureValue
+      type: string
+    microsoft.graph.identityVerificationEvent:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.entity'
+        - title: identityVerificationEvent
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            lifecycle:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.verificationEventLifecycle'
+                - type: object
+                  nullable: true
+              description: The source and current lifecycle state of the event.
+            overrideDetails:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.verificationEventOverride'
+                - type: object
+                  nullable: true
+              description: The administrative or programmatic override applied to the event. null when no override was applied.
+            verification:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.verificationEventDetail'
+                - type: object
+                  nullable: true
+              description: 'The verification state, provider, credential identifiers, and timestamps.'
+            '@odata.type':
+              type: string
+          description: 'A single identity verification event with its verification, lifecycle, and optional override details.'
+      x-ms-discriminator-value: '#microsoft.graph.identityVerificationEvent'
     microsoft.graph.inferenceClassificationOverride:
       allOf:
         - $ref: '#/components/schemas/microsoft.graph.entity'
@@ -25261,7 +25456,7 @@ components:
               type: array
               items:
                 $ref: '#/components/schemas/microsoft.graph.plan'
-              description: Read-only. Nullable. The collection of Planner Graph V4 plans owned by the group.
+              description: Read-only. Nullable. The collection of plans in the Planner Unified plans Graph API owned by the group.
               x-ms-navigationProperty: true
             '@odata.type':
               type: string
@@ -25515,6 +25710,11 @@ components:
               description: Read-only. Timestamp at which the channel was created.
               format: date-time
               nullable: true
+            deletedDateTime:
+              pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+              type: string
+              format: date-time
+              nullable: true
             description:
               type: string
               description: Optional textual description for the channel.
@@ -25632,6 +25832,12 @@ components:
               items:
                 $ref: '#/components/schemas/microsoft.graph.teamsTab'
               description: A collection of all the tabs in the channel.
+              x-ms-navigationProperty: true
+            tags:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.teamworkChannelTag'
+              description: The tags owned by the channel.
               x-ms-navigationProperty: true
             '@odata.type':
               type: string
@@ -25821,7 +26027,7 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.teamworkTagType'
                 - type: object
                   nullable: true
-              description: The type of tag. Default is standard.
+              description: 'The type of tag. The possible values are: standard, unknownFutureValue. The default value is standard.'
             teamId:
               type: string
               description: ID of the team in which the tag is defined.
@@ -25834,7 +26040,10 @@ components:
               x-ms-navigationProperty: true
             '@odata.type':
               type: string
-      x-ms-discriminator-value: '#microsoft.graph.teamworkTag'
+          discriminator:
+            propertyName: '@odata.type'
+            mapping:
+              '#microsoft.graph.teamworkChannelTag': '#/components/schemas/microsoft.graph.teamworkChannelTag'
     microsoft.graph.teamsTemplate:
       allOf:
         - $ref: '#/components/schemas/microsoft.graph.entity'
@@ -29110,6 +29319,7 @@ components:
           '#microsoft.graph.accessReviewInactiveUsersQueryScope': '#/components/schemas/microsoft.graph.accessReviewInactiveUsersQueryScope'
           '#microsoft.graph.accessReviewResourceScope': '#/components/schemas/microsoft.graph.accessReviewResourceScope'
           '#microsoft.graph.accessReviewAccessPackageAssignmentPolicyScope': '#/components/schemas/microsoft.graph.accessReviewAccessPackageAssignmentPolicyScope'
+          '#microsoft.graph.accessReviewCatalogScope': '#/components/schemas/microsoft.graph.accessReviewCatalogScope'
           '#microsoft.graph.accessReviewReviewerScope': '#/components/schemas/microsoft.graph.accessReviewReviewerScope'
           '#microsoft.graph.principalResourceMembershipsScope': '#/components/schemas/microsoft.graph.principalResourceMembershipsScope'
     microsoft.graph.accessReviewReviewer:
@@ -29813,7 +30023,7 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.plannerArchivalInfo'
                 - type: object
                   nullable: true
-              description: 'Information about whether the entity is archived, and when it was archived.'
+              description: 'Service-populated information about whether the entity is archived, and when it was archived. Read-only.'
             calendar:
               anyOf:
                 - $ref: '#/components/schemas/microsoft.graph.planCalendar'
@@ -29853,7 +30063,7 @@ components:
               maximum: 2147483647
               minimum: -2147483648
               type: number
-              description: 'Duration of the plan, in days.'
+              description: 'Computed duration of the plan, in seconds. Read-only.'
               format: int32
               nullable: true
             extensions:
@@ -29864,7 +30074,7 @@ components:
               description: Custom extension field values set on the entity. Supports $select.
             hasChat:
               type: boolean
-              description: Indicates whether the plan has an associated chat.
+              description: Indicates whether the plan has an associated chat. Read-only.
               nullable: true
             lastModifiedBy:
               anyOf:
@@ -29899,7 +30109,7 @@ components:
               type: array
               items:
                 $ref: '#/components/schemas/microsoft.graph.planContextLink'
-              description: The collection of context links describing where the plan is surfaced. Read-only. Nullable.
+              description: Context links describing where the plan is surfaced. Can be supplied when creating a plan by using a deep insert. Nullable.
               x-ms-navigationProperty: true
             customFieldDefinitions:
               type: array
@@ -29929,7 +30139,7 @@ components:
               type: array
               items:
                 $ref: '#/components/schemas/microsoft.graph.contentLink'
-              description: The collection of content links attached to the plan. Read-only. Nullable.
+              description: Content links attached to the plan. Can be supplied when creating a plan by using a deep insert. Nullable.
               x-ms-navigationProperty: true
             tasks:
               type: array
@@ -29953,7 +30163,7 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.plannerArchivalInfo'
                 - type: object
                   nullable: true
-              description: 'Information about whether the entity is archived, and when it was archived.'
+              description: 'Service-populated information about whether the entity is archived, and when it was archived. Read-only.'
             bucketId:
               type: string
               description: ID of the bucket that the task belongs to.
@@ -29970,11 +30180,11 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.identitySet'
                 - type: object
                   nullable: true
-              description: Identity of the user who marked the task complete.
+              description: Identity of the user who marked the task complete. Read-only.
             completedDateTime:
               pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
               type: string
-              description: Date and time the task was completed.
+              description: Date and time the task was completed. Read-only.
               format: date-time
               nullable: true
             creationInfo:
@@ -30013,15 +30223,15 @@ components:
               description: IDs of the goals that the task is associated with.
             hasChat:
               type: boolean
-              description: Indicates whether the task has an associated chat.
+              description: Indicates whether the task has an associated chat. Read-only.
               nullable: true
             hasChildren:
               type: boolean
-              description: Indicates whether the task has subtasks.
+              description: Indicates whether the task has subtasks. Read-only.
               nullable: true
             isCritical:
               type: boolean
-              description: 'Indicates whether the task is on the critical path, as computed from its dependencies.'
+              description: 'Indicates whether the task is on the critical path, as computed from its dependencies. Read-only.'
               nullable: true
             lastModifiedBy:
               anyOf:
@@ -30095,7 +30305,7 @@ components:
               type: array
               items:
                 $ref: '#/components/schemas/microsoft.graph.checklistItemV4'
-              description: The collection of checklist items on the task. Read-only. Nullable.
+              description: Checklist items on the task. Can be supplied when creating a task by using a deep insert. Nullable.
               x-ms-navigationProperty: true
             customFieldValues:
               type: array
@@ -30107,7 +30317,7 @@ components:
               type: array
               items:
                 $ref: '#/components/schemas/microsoft.graph.contentLink'
-              description: The collection of content links attached to the task. Read-only. Nullable.
+              description: Content links attached to the task. Can be supplied when creating a task by using a deep insert. Nullable.
               x-ms-navigationProperty: true
             messages:
               type: array
@@ -30119,7 +30329,7 @@ components:
               type: array
               items:
                 $ref: '#/components/schemas/microsoft.graph.userAssignment'
-              description: The collection of user assignments on the task. Read-only. Nullable.
+              description: User assignments on the task. Can be supplied when creating a task by using a deep insert. Nullable.
               x-ms-navigationProperty: true
             '@odata.type':
               type: string
@@ -30937,6 +31147,7 @@ components:
           '#microsoft.graph.communicationsGuestIdentity': '#/components/schemas/microsoft.graph.communicationsGuestIdentity'
           '#microsoft.graph.communicationsPhoneIdentity': '#/components/schemas/microsoft.graph.communicationsPhoneIdentity'
           '#microsoft.graph.communicationsUserIdentity': '#/components/schemas/microsoft.graph.communicationsUserIdentity'
+          '#microsoft.graph.copilotPackageRequestPrincipal': '#/components/schemas/microsoft.graph.copilotPackageRequestPrincipal'
           '#microsoft.graph.emailIdentity': '#/components/schemas/microsoft.graph.emailIdentity'
           '#microsoft.graph.groupIdentity': '#/components/schemas/microsoft.graph.groupIdentity'
           '#microsoft.graph.initiator': '#/components/schemas/microsoft.graph.initiator'
@@ -31296,7 +31507,7 @@ components:
               type: array
               items:
                 $ref: '#/components/schemas/microsoft.graph.singleValueExtendedProperty'
-              description: The collection of single-value extended properties defined for the task list. Read-only. Nullable.
+              description: The collection of single-value extended properties defined for the task list. Nullable.
               x-ms-navigationProperty: true
             tasks:
               type: array
@@ -31546,6 +31757,7 @@ components:
           '#microsoft.graph.identityGovernance.allExcludingSpecificObjectsSubjectSet': '#/components/schemas/microsoft.graph.identityGovernance.allExcludingSpecificObjectsSubjectSet'
           '#microsoft.graph.identityGovernance.groupBasedSubjectSet': '#/components/schemas/microsoft.graph.identityGovernance.groupBasedSubjectSet'
           '#microsoft.graph.identityGovernance.ruleBasedSubjectSet': '#/components/schemas/microsoft.graph.identityGovernance.ruleBasedSubjectSet'
+          '#microsoft.graph.identityGovernance.selectedAgentBuilderPlatformsSubjectSet': '#/components/schemas/microsoft.graph.identityGovernance.selectedAgentBuilderPlatformsSubjectSet'
           '#microsoft.graph.identityGovernance.selectedObjectsSubjectSet': '#/components/schemas/microsoft.graph.identityGovernance.selectedObjectsSubjectSet'
     microsoft.graph.identityGovernance.lifecyclePolicyReport:
       allOf:
@@ -31586,6 +31798,13 @@ components:
             - '@odata.type'
           type: object
           properties:
+            gracePeriodInDays:
+              maximum: 2147483647
+              minimum: -2147483648
+              type: number
+              description: 'The optional grace period, in days, that starts when the rule violation is first detected. The allowed range is 0 through 30. If omitted or set to null, the gracePeriodInDays value of the containing lifecycle policy applies. A value of 0 means no additional grace period. If multiple rules remain violated, the earliest rule grace-period expiry starts the policy action sequence; the policy-level grace period isn''t added again.'
+              format: int32
+              nullable: true
             isEnabled:
               type: boolean
               description: Indicates whether the rule is enabled and evaluated as part of its policy.
@@ -31799,6 +32018,31 @@ components:
             '@odata.type':
               type: string
       x-ms-discriminator-value: '#microsoft.graph.bulkUpload'
+    microsoft.graph.objectConnection:
+      title: objectConnection
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        displayName:
+          type: string
+          description: Display name of the connected object. Nullable. Read-only.
+          nullable: true
+        objectId:
+          type: string
+          description: Identifier supplied in the request to look up the connection. Can be the source or target identifier for the object in the synchronization job. Key. Not nullable. Read-only.
+        objectTypeName:
+          type: string
+          description: 'Logical object type, such as User or Group. Not nullable. Read-only.'
+        sourceAnchor:
+          type: string
+          description: Anchor or join value in the source directory. Not nullable. Read-only.
+        targetAnchor:
+          type: string
+          description: Anchor or transformed identifier in the target space. Not nullable. Read-only.
+        '@odata.type':
+          type: string
+      description: Represents a connector data store linkage record for an object in a synchronization job.
     microsoft.graph.synchronizationSchema:
       allOf:
         - $ref: '#/components/schemas/microsoft.graph.entity'
@@ -32300,6 +32544,34 @@ components:
               type: string
               default: '#microsoft.graph.hardwareOathTokenAuthenticationMethodDevice'
       x-ms-discriminator-value: '#microsoft.graph.hardwareOathTokenAuthenticationMethodDevice'
+    microsoft.graph.credentialProvenance:
+      title: credentialProvenance
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        assertedBy:
+          anyOf:
+            - $ref: '#/components/schemas/microsoft.graph.provenanceAssertedBy'
+            - type: object
+              nullable: true
+          description: Identifies the actor that established the provenance. This property is computed by the service.
+          readOnly: true
+        assertions:
+          type: array
+          items:
+            $ref: '#/components/schemas/microsoft.graph.provenanceAssertion'
+          description: The assertions that support the credential's provenance classification.
+        chainStatus:
+          anyOf:
+            - $ref: '#/components/schemas/microsoft.graph.provenanceChainStatus'
+            - type: object
+              nullable: true
+          description: The current integrity status of the credential's chain of trust.
+        classification:
+          $ref: '#/components/schemas/microsoft.graph.provenanceClassification'
+        '@odata.type':
+          type: string
     microsoft.graph.microsoftAuthenticatorAuthenticationMethodClientAppName:
       title: microsoftAuthenticatorAuthenticationMethodClientAppName
       enum:
@@ -35607,6 +35879,94 @@ components:
             '@odata.type':
               type: string
       x-ms-discriminator-value: '#microsoft.graph.termStore.set'
+    microsoft.graph.verificationEventLifecycle:
+      title: verificationEventLifecycle
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        invalidatedDateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: 'The service-populated timestamp for an event in the invalidated lifecycle state. Otherwise, null. Read-only.'
+          format: date-time
+          nullable: true
+          readOnly: true
+        source:
+          $ref: '#/components/schemas/microsoft.graph.verificationLifecycleSource'
+        state:
+          $ref: '#/components/schemas/microsoft.graph.verificationEventLifecycleState'
+        '@odata.type':
+          type: string
+      description: 'Lifecycle tracking for a verification event, indicating who triggered it and its current state.'
+    microsoft.graph.verificationEventOverride:
+      title: verificationEventOverride
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        actorId:
+          type: string
+          description: The object ID of the actor who applied the override. Set by the service from the caller's identity. Read-only.
+          nullable: true
+          readOnly: true
+        actorType:
+          $ref: '#/components/schemas/microsoft.graph.verificationActorType'
+        overriddenDateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: The date and time when the override was applied. Set by the service. Read-only.
+          format: date-time
+          nullable: true
+          readOnly: true
+        reason:
+          type: string
+          description: 'The explanation for the override, such as In-person identity proofing confirmed by help desk. Maximum 500 characters.'
+          nullable: true
+        '@odata.type':
+          type: string
+      description: Details of an administrative or programmatic override applied to a verification event.
+    microsoft.graph.verificationEventDetail:
+      title: verificationEventDetail
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        expiresDateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: 'The date and time when this verification expires, in ISO 8601 format. Must be after verifiedDateTime. Compare this value with the current time to determine expiry. Immutable.'
+          format: date-time
+          nullable: true
+        externalCredentialId:
+          type: string
+          description: 'The unique credential reference in URN format, such as urn:pic:73b78a00-5b9e-4f8c-85dd-b60a08dc1123. Used for deduplication so repeated presentation of the same credential produces one event. Maximum 256 characters. Immutable.'
+          nullable: true
+        issuedDateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: 'The date and time when the provider issued the underlying credential, in ISO 8601 format. Must not be in the future. Distinct from verifiedDateTime. Immutable.'
+          format: date-time
+          nullable: true
+        source:
+          type: string
+          description: 'The verification provider or attestation authority, such as Contoso Identity Services. May be null when state is issued. Maximum 200 characters. Immutable.'
+          nullable: true
+        state:
+          $ref: '#/components/schemas/microsoft.graph.verificationState'
+        verifiedDateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: 'The date and time when identity verification was performed, in ISO 8601 format. Must not be in the future. May be null when state is issued. Immutable.'
+          format: date-time
+          nullable: true
+        verifiedIdProfileId:
+          type: string
+          description: 'The identifier of the verified identity profile in the provider''s system, in UUID format. Immutable.'
+          nullable: true
+        '@odata.type':
+          type: string
+      description: 'Verification details for an identity verification event, including the provider and temporal metadata.'
     microsoft.graph.bitlockerRecoveryKey:
       allOf:
         - $ref: '#/components/schemas/microsoft.graph.entity'
@@ -35704,6 +36064,7 @@ components:
         - manual
         - automatic
         - recommended
+        - unknownFutureValue
       type: string
     microsoft.graph.usageRightsIncluded:
       allOf:
@@ -36072,6 +36433,7 @@ components:
         - private
         - unknownFutureValue
         - shared
+        - unTyped
       type: string
     microsoft.graph.channelModerationSettings:
       title: channelModerationSettings
@@ -36152,7 +36514,7 @@ components:
               type: array
               items:
                 $ref: '#/components/schemas/microsoft.graph.plan'
-              description: 'Read-only. Nullable. The collection of Planner Graph V4 plans owned by the Teams channel. Currently, only shared channels are supported.'
+              description: 'Read-only. Nullable. The collection of plans in the Planner Unified plans Graph API owned by the Teams channel. Currently, only shared channels are supported.'
               x-ms-navigationProperty: true
             '@odata.type':
               type: string
@@ -36178,6 +36540,20 @@ components:
             '@odata.type':
               type: string
       x-ms-discriminator-value: '#microsoft.graph.sharedWithChannelTeamInfo'
+    microsoft.graph.teamworkChannelTag:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.teamworkTag'
+        - title: teamworkChannelTag
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            channelId:
+              type: string
+              description: The identifier of the channel that owns the tag. Read-only.
+            '@odata.type':
+              type: string
+      x-ms-discriminator-value: '#microsoft.graph.teamworkChannelTag'
     microsoft.graph.operationStatus:
       title: operationStatus
       enum:
@@ -36629,11 +37005,11 @@ components:
           properties:
             displayName:
               type: string
-              description: The member's display name.
+              description: 'The member''s display name. For channel-owned tags, the value can be null if the user can''t be resolved.'
               nullable: true
             tenantId:
               type: string
-              description: The ID of the tenant that the tag member is a part of.
+              description: 'The ID of the tenant that the tag member is a part of. For channel-owned tags, this is the request tenant, not a separately resolved home tenant.'
               nullable: true
             userId:
               type: string
@@ -39745,15 +40121,15 @@ components:
               nullable: true
             isCreation:
               type: boolean
-              description: Indicates whether this context link represents the original creation surface for the plan.
+              description: Indicates whether this context link represents the original creation surface for the plan. Service-populated. Read-only.
               nullable: true
             key:
               type: string
-              description: Identifier for the context the plan is surfaced in.
+              description: Client-specified identifier for the context the plan is surfaced in. Immutable after creation.
               nullable: true
             ownerAppId:
               type: string
-              description: Application ID of the app that owns the surface the plan is linked from.
+              description: Application ID of the app that owns the surface the plan is linked from. Service-populated. Read-only.
               nullable: true
             webUrl:
               type: string
@@ -39795,12 +40171,12 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.identitySet'
                 - type: object
                   nullable: true
-              description: 'Identity of the user who deleted the custom field definition, if it was deleted.'
+              description: 'Identity of the user who deleted the custom field definition, if it was deleted. Read-only.'
               readOnly: true
             deletedDateTime:
               pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
               type: string
-              description: 'Date and time the custom field definition was deleted, if applicable.'
+              description: 'Date and time the custom field definition was deleted, if applicable. Read-only.'
               format: date-time
               nullable: true
               readOnly: true
@@ -39833,7 +40209,7 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.customFieldValueType'
                 - type: object
                   nullable: true
-              description: 'Data type of the custom field''s values.. The possible values are: text, date, utcDateTime, number, decimal, flag, singleChoiceText, multipleChoiceText, unknownFutureValue.'
+              description: 'Data type of the custom field''s values. Immutable after creation. The possible values are: text, date, utcDateTime, number, decimal, flag, singleChoiceText, multipleChoiceText, unknownFutureValue. The values utcDateTime, decimal, and multipleChoiceText can occur on existing fields; they aren''t supported types for new field definitions.'
             choiceOptions:
               type: array
               items:
@@ -39886,10 +40262,10 @@ components:
               nullable: true
             sourceItemId:
               type: string
-              description: ID of the source item in the dependency.
+              description: ID of the source item in the dependency. Immutable after creation.
             targetItemId:
               type: string
-              description: ID of the target item in the dependency.
+              description: ID of the target item in the dependency. Immutable after creation.
             '@odata.type':
               type: string
       x-ms-discriminator-value: '#microsoft.graph.dependency'
@@ -39963,7 +40339,7 @@ components:
               description: Additional details or notes about the goal.
             planId:
               type: string
-              description: 'ID of the plan that contains the goal. Required, and immutable after creation.'
+              description: ID of the plan that contains the goal. Immutable after creation.
             priority:
               maximum: 2147483647
               minimum: -2147483648
@@ -40074,7 +40450,7 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.extensionFieldCollection'
                 - type: object
                   nullable: true
-              description: Custom extension field values set on the entity. Supports $select.
+              description: Custom extension field values set at creation. Can't be changed afterward. Supports $select.
             lastModifiedBy:
               anyOf:
                 - $ref: '#/components/schemas/microsoft.graph.identitySet'
@@ -40092,10 +40468,10 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.contentLinkType'
                 - type: object
                   nullable: true
-              description: 'Type of content the link points to. The possible values are: documentReference, webReference, unknownFutureValue.'
+              description: 'Type of content the link points to. Required at creation and immutable afterward. The possible values are: documentReference, webReference, unknownFutureValue.'
             webUrl:
               type: string
-              description: URL the link points to.
+              description: URL the link points to. Required at creation and immutable afterward.
               nullable: true
             '@odata.type':
               type: string
@@ -40131,16 +40507,16 @@ components:
           nullable: true
         isTimeSpecified:
           type: boolean
-          description: Indicates whether a specific time (not just a date) was provided.
+          description: Indicates whether a specific time (not just a date) was provided. Read-only.
         time:
           pattern: '^([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?$'
           type: string
-          description: The optional time-of-day component of the value.
+          description: The optional time-of-day component of the value. Read-only.
           format: time
           nullable: true
         timeZone:
           type: string
-          description: 'Time zone the time value is expressed in, if time is set.'
+          description: 'Time zone the time value is expressed in, if time is set. Read-only.'
           nullable: true
         '@odata.type':
           type: string
@@ -40344,11 +40720,11 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.identitySet'
                 - type: object
                   nullable: true
-              description: Identity of the user (or application) that made the assignment.
+              description: Identity of the user (or application) that made the assignment. Read-only.
             assignedDateTime:
               pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
               type: string
-              description: Date and time the assignment was made.
+              description: Date and time the assignment was made. Read-only.
               format: date-time
               nullable: true
             capabilities:
@@ -41653,7 +42029,7 @@ components:
             - $ref: '#/components/schemas/microsoft.graph.appManagementRestrictionState'
             - type: object
               nullable: true
-          description: 'Indicates whether the restriction is evaluated. The possible values are: enabled, disabled, unknownFutureValue. If enabled, the restriction is evaluated. If disabled, the restriction isn''t evaluated or enforced.'
+          description: 'Indicates whether the restriction is evaluated. The possible values are: enabled, disabled, audit, unknownFutureValue. If enabled, the restriction is evaluated and enforced. If disabled, the restriction isn''t evaluated or enforced. If audit, the restriction is evaluated but not enforced.'
         '@odata.type':
           type: string
     microsoft.graph.passwordCredentialConfiguration:
@@ -41691,7 +42067,7 @@ components:
             - $ref: '#/components/schemas/microsoft.graph.appManagementRestrictionState'
             - type: object
               nullable: true
-          description: 'Indicates whether the restriction is evaluated. The possible values are: enabled, disabled, unknownFutureValue. If enabled, the restriction is evaluated. If disabled, the restriction isn''t evaluated or enforced.'
+          description: 'Indicates whether the restriction is evaluated. The possible values are: enabled, disabled, audit, unknownFutureValue. If enabled, the restriction is evaluated and enforced. If disabled, the restriction isn''t evaluated or enforced. If audit, the restriction is evaluated but not enforced.'
         '@odata.type':
           type: string
     microsoft.graph.audiencesConfiguration:
@@ -42925,6 +43301,80 @@ components:
         - failedActivation
         - unknownFutureValue
       type: string
+    microsoft.graph.provenanceAssertedBy:
+      title: provenanceAssertedBy
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        actorId:
+          type: string
+          description: The identifier of the actor that established the provenance.
+          nullable: true
+        actorType:
+          $ref: '#/components/schemas/microsoft.graph.provenanceActorType'
+        '@odata.type':
+          type: string
+    microsoft.graph.provenanceAssertion:
+      title: provenanceAssertion
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        attestationReason:
+          type: string
+          description: The reason supplied for a manual attestation.
+          nullable: true
+        eventDateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: The date and time of the provenance event represented by this assertion.
+          format: date-time
+          nullable: true
+        provenanceType:
+          $ref: '#/components/schemas/microsoft.graph.provenanceAssertionType'
+        sourceCredentialId:
+          type: string
+          description: The identifier of the credential from which this credential was derived.
+          nullable: true
+        sourceCredentialType:
+          type: string
+          description: The type of credential from which this credential was derived.
+          nullable: true
+        verificationEventId:
+          type: string
+          description: The identifier of the identityVerificationEvent that supports this assertion.
+          nullable: true
+        '@odata.type':
+          type: string
+    microsoft.graph.provenanceChainStatus:
+      title: provenanceChainStatus
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        breakDetectedAtDateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: The date and time when the service detected that the chain of trust was broken.
+          format: date-time
+          nullable: true
+        breakReason:
+          $ref: '#/components/schemas/microsoft.graph.chainBreakReason'
+        breakSource:
+          $ref: '#/components/schemas/microsoft.graph.chainBreakSource'
+        state:
+          $ref: '#/components/schemas/microsoft.graph.chainState'
+        '@odata.type':
+          type: string
+    microsoft.graph.provenanceClassification:
+      title: provenanceClassification
+      enum:
+        - highAssurance
+        - mediumAssurance
+        - lowAssurance
+        - unknownFutureValue
+      type: string
     microsoft.graph.qrCodeImageDetails:
       title: qrCodeImageDetails
       required:
@@ -43283,6 +43733,7 @@ components:
             propertyName: '@odata.type'
             mapping:
               '#microsoft.graph.chatMessageHostedContent': '#/components/schemas/microsoft.graph.chatMessageHostedContent'
+              '#microsoft.graph.teamworkCustomEmoji': '#/components/schemas/microsoft.graph.teamworkCustomEmoji'
     microsoft.graph.cloudPcConnectivityEventResult:
       title: cloudPcConnectivityEventResult
       enum:
@@ -43331,7 +43782,7 @@ components:
           type: array
           items:
             $ref: '#/components/schemas/microsoft.graph.processContentMetadataBase'
-          description: 'A collection of content entries to be processed. Each entry contains the content itself and its metadata. Use conversation metadata for content like prompts and responses and file metadata for files. For the ContentActivity API only, use content activity metadata for DLP enforcement results or evaluation incomplete activity metadata when policy evaluation couldn''t be completed. The ContentActivity-specific types aren''t supported by the processContent or processContentAsync APIs. Required.'
+          description: 'The content entries to process. Use processConversationMetadata for prompts and responses and processFileMetadata for files. For the ContentActivity API only, use contentActivityMetadata for DLP enforcement results or evaluationIncompleteActivityMetadata when policy evaluation couldn''t be completed. The ContentActivity-specific types aren''t supported by the processContent or processContentAsync APIs. Required.'
         contextMetadata:
           anyOf:
             - $ref: '#/components/schemas/microsoft.graph.contextMetadata'
@@ -43352,7 +43803,7 @@ components:
             - $ref: '#/components/schemas/microsoft.graph.protectedApplicationMetadata'
             - type: object
               nullable: true
-          description: Metadata about the protected application making the request. Required.
+          description: 'Metadata about the protected application. For an agent request, applicationLocation must be a policyLocationAgent. Required for agent requests; otherwise optional.'
         '@odata.type':
           type: string
     microsoft.graph.deviceAndAppManagementAssignmentFilterType:
@@ -44535,6 +44986,32 @@ components:
             '@odata.type':
               type: string
       x-ms-discriminator-value: '#microsoft.graph.termStore.relation'
+    microsoft.graph.verificationLifecycleSource:
+      title: verificationLifecycleSource
+      enum:
+        - entra
+        - adminOverride
+        - apiOverride
+        - unknownFutureValue
+      type: string
+    microsoft.graph.verificationEventLifecycleState:
+      title: verificationEventLifecycleState
+      enum:
+        - active
+        - revoked
+        - suspended
+        - invalidated
+        - issued
+        - blocked
+        - unknownFutureValue
+      type: string
+    microsoft.graph.verificationActorType:
+      title: verificationActorType
+      enum:
+        - user
+        - application
+        - unknownFutureValue
+      type: string
     microsoft.graph.volumeType:
       title: volumeType
       enum:
@@ -46906,6 +47383,7 @@ components:
         - enabled
         - disabled
         - unknownFutureValue
+        - audit
       type: string
     microsoft.graph.appCredentialRestrictionType:
       title: appCredentialRestrictionType
@@ -48886,6 +49364,46 @@ components:
             '@odata.type':
               type: string
       x-ms-discriminator-value: '#microsoft.graph.printTaskDefinition'
+    microsoft.graph.provenanceActorType:
+      title: provenanceActorType
+      enum:
+        - system
+        - user
+        - application
+        - unknownFutureValue
+      type: string
+    microsoft.graph.provenanceAssertionType:
+      title: provenanceAssertionType
+      enum:
+        - identityVerification
+        - derivedFromCredential
+        - manualAttestation
+        - unknownFutureValue
+      type: string
+    microsoft.graph.chainBreakReason:
+      title: chainBreakReason
+      enum:
+        - none
+        - idvRevoked
+        - sourceCredentialRevoked
+        - unknownFutureValue
+      type: string
+    microsoft.graph.chainBreakSource:
+      title: chainBreakSource
+      enum:
+        - none
+        - identityProtection
+        - adminAction
+        - system
+        - unknownFutureValue
+      type: string
+    microsoft.graph.chainState:
+      title: chainState
+      enum:
+        - intact
+        - broken
+        - unknownFutureValue
+      type: string
     microsoft.graph.errorCorrectionLevel:
       title: errorCorrectionLevel
       enum:
@@ -48987,6 +49505,7 @@ components:
           type: array
           items:
             $ref: '#/components/schemas/microsoft.graph.interactionParticipant'
+          description: The other parties in an agent interaction. Specify the concrete participant type by using the @odata.type property. Required when evaluationScope.type is agent; otherwise optional.
         '@odata.type':
           type: string
     microsoft.graph.processContentMetadataBase:
@@ -49035,6 +49554,11 @@ components:
         name:
           type: string
           description: 'Required. A descriptive name for the content (for example, file name, web page title, ''Chat Message'').'
+        sensitivityLabels:
+          type: array
+          items:
+            $ref: '#/components/schemas/microsoft.graph.currentLabel'
+          description: Caller-supplied sensitivity labels describing the content.
         sequenceNumber:
           type: number
           description: 'A sequence number indicating the order in which content was generated or should be processed, required when correlationId is used.'
@@ -49124,7 +49648,7 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.policyLocation'
                 - type: object
                   nullable: true
-              description: 'The location of the application being protected. For Agent-to-Tool (A2T) scenarios, this represents the tool receiving the content. Required.'
+              description: 'The location that identifies the protected application. For agent evaluation, use policyLocationAgent. Optional.'
             '@odata.type':
               type: string
               default: '#microsoft.graph.protectedApplicationMetadata'
@@ -50646,6 +51170,7 @@ components:
       properties:
         value:
           type: string
+          description: The identifier of the participant. Required.
         '@odata.type':
           type: string
       discriminator:
@@ -50674,6 +51199,24 @@ components:
         - ai
         - unknownFutureValue
       type: string
+    microsoft.graph.currentLabel:
+      title: currentLabel
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        applicationMode:
+          anyOf:
+            - $ref: '#/components/schemas/microsoft.graph.applicationMode'
+            - type: object
+              nullable: true
+          description: 'The application mode associated with the sensitivity label. The possible values are: manual, automatic, recommended, unknownFutureValue.'
+        id:
+          type: string
+          description: The GUID that identifies the sensitivity label.
+          nullable: true
+        '@odata.type':
+          type: string
     microsoft.graph.customMetadataDictionary:
       allOf:
         - $ref: '#/components/schemas/microsoft.graph.Dictionary'

@@ -30,6 +30,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns
         public string? PhoneNumber { get; set; }
 
         [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CredentialProvenance? Provenance { get; set; }
+
+        [Parameter(Mandatory = false)]
         public Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationPhoneType? PhoneType { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -55,6 +58,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns
 
     if (this.IsParameterBound(nameof(PhoneNumber)))
         body.PhoneNumber = PhoneNumber;
+
+    if (this.IsParameterBound(nameof(Provenance)))
+        body.Provenance = Provenance;
 
     if (this.IsParameterBound(nameof(PhoneType)))
         body.PhoneType = PhoneType;

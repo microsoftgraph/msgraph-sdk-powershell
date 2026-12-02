@@ -15,6 +15,7 @@ using Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.Channels.Item.Rem
 using Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.Channels.Item.SharedWithTeams;
 using Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.Channels.Item.StartMigration;
 using Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.Channels.Item.Tabs;
+using Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.Channels.Item.Tags;
 using Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.Channels.Item.Unarchive;
 using Microsoft.Graph.PowerShell.Teams.Client.Models.ODataErrors;
 using Microsoft.Graph.PowerShell.Teams.Client.Models;
@@ -108,6 +109,11 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.Channels.Item
         public global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.Channels.Item.Tabs.TabsRequestBuilder Tabs
         {
             get => new global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.Channels.Item.Tabs.TabsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The tags property</summary>
+        public global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.Channels.Item.Tags.TagsRequestBuilder Tags
+        {
+            get => new global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.Channels.Item.Tags.TagsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The unarchive property</summary>
         public global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.Channels.Item.Unarchive.UnarchiveRequestBuilder Unarchive

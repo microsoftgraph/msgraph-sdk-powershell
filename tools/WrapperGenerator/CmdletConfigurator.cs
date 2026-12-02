@@ -33,6 +33,7 @@ public static partial class CmdletConfigurator
     {
         SuppressOperation,
         ReplaceNoun,
+        ReplaceNounPrefix,
         StripNounPrefix,
         ReplaceVerb,
         GroupVariants,
@@ -49,7 +50,7 @@ public static partial class CmdletConfigurator
     }
 
     internal sealed record Entry(OverrideKind Kind, HttpMethod? Method, string Pattern, PathMatch Match, string? Value, string Reason,
-        OperationVariantGroup? VariantGroup = null);
+        OperationVariantGroup? VariantGroup = null, string? NounPrefix = null);
 
     // One command's compatible parameter-set variants, not a public endpoint selector.
     internal static Entry GroupVariants(OperationVariantGroup group, string reason) =>
@@ -89,7 +90,6 @@ public static partial class CmdletConfigurator
         .. CalendarCmdletConfigurations,
         .. ChangeNotificationsCmdletConfigurations,
         .. CloudCommunicationsCmdletConfigurations,
-        .. ComplianceCmdletConfigurations,
         .. ConfigurationManagementCmdletConfigurations,
         .. CrossDeviceExperiencesCmdletConfigurations,
         .. DeviceManagementCmdletConfigurations,
@@ -217,6 +217,12 @@ public static partial class CmdletConfigurator
             {
                 case OverrideKind.ReplaceNoun:
                     return entry.Value!;
+                case OverrideKind.ReplaceNounPrefix:
+                    var prefix = entry.NounPrefix
+                        ?? throw new InvalidOperationException("ReplaceNounPrefix requires a source noun prefix.");
+                    if (noun.StartsWith(prefix, StringComparison.Ordinal))
+                        noun = entry.Value + noun[prefix.Length..];
+                    break;
                 case OverrideKind.StripNounPrefix when skipSolutionStrip:
                     break;
                 case OverrideKind.StripNounPrefix when noun.StartsWith(entry.Value!, StringComparison.Ordinal) && noun.Length > entry.Value!.Length:

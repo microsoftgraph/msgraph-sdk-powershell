@@ -44,6 +44,7 @@ using Microsoft.Graph.PowerShell.Reports.Client.Reports.GetMailboxUsageStorageWi
 using Microsoft.Graph.PowerShell.Reports.Client.Reports.GetMicrosoft365CopilotUsageUserDetailWithPeriodversionVersion;
 using Microsoft.Graph.PowerShell.Reports.Client.Reports.GetMicrosoft365CopilotUserCountSummaryWithPeriodversionVersion;
 using Microsoft.Graph.PowerShell.Reports.Client.Reports.GetMicrosoft365CopilotUserCountTrendWithPeriodversionVersion;
+using Microsoft.Graph.PowerShell.Reports.Client.Reports.GetMicrosoft365Emissions;
 using Microsoft.Graph.PowerShell.Reports.Client.Reports.GetOffice365ActivationCounts;
 using Microsoft.Graph.PowerShell.Reports.Client.Reports.GetOffice365ActivationsUserCounts;
 using Microsoft.Graph.PowerShell.Reports.Client.Reports.GetOffice365ActivationsUserDetail;
@@ -226,6 +227,11 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Reports
         public global::Microsoft.Graph.PowerShell.Reports.Client.Reports.GetCredentialUserRegistrationCount.GetCredentialUserRegistrationCountRequestBuilder GetCredentialUserRegistrationCount
         {
             get => new global::Microsoft.Graph.PowerShell.Reports.Client.Reports.GetCredentialUserRegistrationCount.GetCredentialUserRegistrationCountRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The getMicrosoft365Emissions property</summary>
+        public global::Microsoft.Graph.PowerShell.Reports.Client.Reports.GetMicrosoft365Emissions.GetMicrosoft365EmissionsRequestBuilder GetMicrosoft365Emissions
+        {
+            get => new global::Microsoft.Graph.PowerShell.Reports.Client.Reports.GetMicrosoft365Emissions.GetMicrosoft365EmissionsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The getOffice365ActivationCounts property</summary>
         public global::Microsoft.Graph.PowerShell.Reports.Client.Reports.GetOffice365ActivationCounts.GetOffice365ActivationCountsRequestBuilder GetOffice365ActivationCounts

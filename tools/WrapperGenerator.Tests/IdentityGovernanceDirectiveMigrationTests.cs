@@ -65,8 +65,8 @@ public sealed class IdentityGovernanceDirectiveMigrationTests
     }
 
     [Theory]
-    [InlineData("v1.0", 2670)]
-    [InlineData("beta", 3258)]
+    [InlineData("v1.0", 2708)]
+    [InlineData("beta", 3144)]
     public async Task EveryReviewedOperationHasExactCompatibleEvidenceAndItsReviewedOutcome(string profile, int operationCount)
     {
         var document = await Specs[profile].Value;
@@ -98,7 +98,7 @@ public sealed class IdentityGovernanceDirectiveMigrationTests
 
     [Theory]
     [InlineData("v1.0", 237, 237)]
-    [InlineData("beta", 1061, 808)]
+    [InlineData("beta", 1061, 802)]
     public async Task LiteralSelectorPreservesEveryOriginalMatchAndReviewedCurrentOperation(
         string profile, int originalCount, int currentCount)
     {
@@ -300,9 +300,6 @@ public sealed class IdentityGovernanceDirectiveMigrationTests
                 (HttpMethod.Get, EntitlementManagement + "/accessPackageResources"),
                 (HttpMethod.Get, EntitlementManagement + "/accessPackageResourceEnvironments"),
                 (HttpMethod.Get, "/privilegedRoleAssignments"),
-                (HttpMethod.Patch, "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}"),
-                (HttpMethod.Post, "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/updateRequest"),
-                (HttpMethod.Patch, "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}"),
             ]);
         }
         foreach (var (method, path) in neighbors)
@@ -423,8 +420,6 @@ public sealed class IdentityGovernanceDirectiveMigrationTests
     [InlineData("beta", "GET", "/privilegedRoles/{privilegedRole-id}/assignments/{privilegedRoleAssignment-id}", "Get", "MgPrivilegedRoleRoleAssignment")]
     [InlineData("v1.0", "GET", EntitlementManagement + "/accessPackages/{accessPackage-id}/catalog", "Get", "MgEntitlementManagementAccessPackageCatalog")]
     [InlineData("v1.0", "GET", EntitlementManagement + "/accessPackages/{accessPackage-id}/assignmentPolicies", "Get", "MgEntitlementManagementAccessPackageAssignmentPolicy")]
-    [InlineData("beta", "PATCH", "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}", "Update", "MgPrivilegedAccessRoleAssignmentRequest")]
-    [InlineData("beta", "PATCH", "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}", "Update", "MgPrivilegedAccessResourceRoleAssignmentRequest")]
     public async Task ReviewedRenamesAndLegacyVariantNeighborsEmitTheirExactCompatibleRoutes(
         string profile, string method, string path, string expectedVerb, string expectedNoun)
     {

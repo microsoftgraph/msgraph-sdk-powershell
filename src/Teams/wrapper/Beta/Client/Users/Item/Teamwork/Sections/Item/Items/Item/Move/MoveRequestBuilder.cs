@@ -35,7 +35,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Users.Item.Teamwork.Sections.I
         {
         }
         /// <summary>
-        /// Move an item from one user-defined section to another user-defined section in a user&apos;s teamwork. Each item can belong to only one section at a time. This action removes the item from its current section and adds it to the target section. Use this action instead of add when the item is already in a user-defined section.
+        /// Move an item from one user-defined section to another user-defined section in a user&apos;s teamwork. Each item can belong to only one section at a time. This action removes the item from its current section and adds it to the target section.
         /// Find more info here <see href="https://learn.microsoft.com/graph/api/teamworksectionitem-move?view=graph-rest-beta" />
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSectionItem"/></returns>
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Users.Item.Teamwork.Sections.I
             return await RequestAdapter.SendAsync<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSectionItem>(requestInfo, global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSectionItem.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Move an item from one user-defined section to another user-defined section in a user&apos;s teamwork. Each item can belong to only one section at a time. This action removes the item from its current section and adds it to the target section. Use this action instead of add when the item is already in a user-defined section.
+        /// Move an item from one user-defined section to another user-defined section in a user&apos;s teamwork. Each item can belong to only one section at a time. This action removes the item from its current section and adds it to the target section.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

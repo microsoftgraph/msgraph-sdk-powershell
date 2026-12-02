@@ -7261,6 +7261,184 @@ paths:
           $ref: '#/components/responses/error'
         5XX:
           $ref: '#/components/responses/error'
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_ListScript
+      parameters:
+        - $ref: '#/components/parameters/top'
+        - $ref: '#/components/parameters/skip'
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+        - $ref: '#/components/parameters/count'
+        - name: $orderby
+          in: query
+          description: Order items by property values
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          $ref: '#/components/responses/microsoft.graph.mobileAppContentScriptCollectionResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-pageable:
+        nextLinkName: '@odata.nextLink'
+        operationName: listMore
+      x-ms-docs-operation-type: operation
+    post:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Create new navigation property to scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_CreateScript
+      requestBody:
+        description: New navigation property
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Created navigation property.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_GetScript
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Update the navigation property scripts in deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_UpdateScript
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Delete navigation property scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_DeleteScript
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts/$count':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get the number of the resource
+      operationId: deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion.script_GetCount
+      parameters:
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+      responses:
+        2XX:
+          $ref: '#/components/responses/ODataCountResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
   '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/$count':
     get:
       tags:
@@ -8506,6 +8684,184 @@ paths:
         - deviceAppManagement.mobileApp
       summary: Get the number of the resource
       operationId: deviceAppManagement.mobileAppAsIosLobApp.contentVersion.file_GetCount
+      parameters:
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+      responses:
+        2XX:
+          $ref: '#/components/responses/ODataCountResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsIosLobApp.contentVersion_ListScript
+      parameters:
+        - $ref: '#/components/parameters/top'
+        - $ref: '#/components/parameters/skip'
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+        - $ref: '#/components/parameters/count'
+        - name: $orderby
+          in: query
+          description: Order items by property values
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          $ref: '#/components/responses/microsoft.graph.mobileAppContentScriptCollectionResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-pageable:
+        nextLinkName: '@odata.nextLink'
+        operationName: listMore
+      x-ms-docs-operation-type: operation
+    post:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Create new navigation property to scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsIosLobApp.contentVersion_CreateScript
+      requestBody:
+        description: New navigation property
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Created navigation property.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsIosLobApp.contentVersion_GetScript
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Update the navigation property scripts in deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsIosLobApp.contentVersion_UpdateScript
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Delete navigation property scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsIosLobApp.contentVersion_DeleteScript
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/$count':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get the number of the resource
+      operationId: deviceAppManagement.mobileAppAsIosLobApp.contentVersion.script_GetCount
       parameters:
         - $ref: '#/components/parameters/search'
         - $ref: '#/components/parameters/filter'
@@ -10071,6 +10427,184 @@ paths:
           $ref: '#/components/responses/error'
         5XX:
           $ref: '#/components/responses/error'
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_ListScript
+      parameters:
+        - $ref: '#/components/parameters/top'
+        - $ref: '#/components/parameters/skip'
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+        - $ref: '#/components/parameters/count'
+        - name: $orderby
+          in: query
+          description: Order items by property values
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          $ref: '#/components/responses/microsoft.graph.mobileAppContentScriptCollectionResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-pageable:
+        nextLinkName: '@odata.nextLink'
+        operationName: listMore
+      x-ms-docs-operation-type: operation
+    post:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Create new navigation property to scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_CreateScript
+      requestBody:
+        description: New navigation property
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Created navigation property.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_GetScript
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Update the navigation property scripts in deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_UpdateScript
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Delete navigation property scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_DeleteScript
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts/$count':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get the number of the resource
+      operationId: deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion.script_GetCount
+      parameters:
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+      responses:
+        2XX:
+          $ref: '#/components/responses/ODataCountResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
   '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/$count':
     get:
       tags:
@@ -10964,6 +11498,184 @@ paths:
         - deviceAppManagement.mobileApp
       summary: Get the number of the resource
       operationId: deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion.file_GetCount
+      parameters:
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+      responses:
+        2XX:
+          $ref: '#/components/responses/ODataCountResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_ListScript
+      parameters:
+        - $ref: '#/components/parameters/top'
+        - $ref: '#/components/parameters/skip'
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+        - $ref: '#/components/parameters/count'
+        - name: $orderby
+          in: query
+          description: Order items by property values
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          $ref: '#/components/responses/microsoft.graph.mobileAppContentScriptCollectionResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-pageable:
+        nextLinkName: '@odata.nextLink'
+        operationName: listMore
+      x-ms-docs-operation-type: operation
+    post:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Create new navigation property to scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_CreateScript
+      requestBody:
+        description: New navigation property
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Created navigation property.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_GetScript
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Update the navigation property scripts in deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_UpdateScript
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Delete navigation property scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_DeleteScript
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts/$count':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get the number of the resource
+      operationId: deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion.script_GetCount
       parameters:
         - $ref: '#/components/parameters/search'
         - $ref: '#/components/parameters/filter'
@@ -11877,6 +12589,184 @@ paths:
           $ref: '#/components/responses/error'
         5XX:
           $ref: '#/components/responses/error'
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_ListScript
+      parameters:
+        - $ref: '#/components/parameters/top'
+        - $ref: '#/components/parameters/skip'
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+        - $ref: '#/components/parameters/count'
+        - name: $orderby
+          in: query
+          description: Order items by property values
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          $ref: '#/components/responses/microsoft.graph.mobileAppContentScriptCollectionResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-pageable:
+        nextLinkName: '@odata.nextLink'
+        operationName: listMore
+      x-ms-docs-operation-type: operation
+    post:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Create new navigation property to scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_CreateScript
+      requestBody:
+        description: New navigation property
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Created navigation property.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_GetScript
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Update the navigation property scripts in deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_UpdateScript
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Delete navigation property scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_DeleteScript
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts/$count':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get the number of the resource
+      operationId: deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion.script_GetCount
+      parameters:
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+      responses:
+        2XX:
+          $ref: '#/components/responses/ODataCountResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
   '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/$count':
     get:
       tags:
@@ -12780,6 +13670,184 @@ paths:
           $ref: '#/components/responses/error'
         5XX:
           $ref: '#/components/responses/error'
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_ListScript
+      parameters:
+        - $ref: '#/components/parameters/top'
+        - $ref: '#/components/parameters/skip'
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+        - $ref: '#/components/parameters/count'
+        - name: $orderby
+          in: query
+          description: Order items by property values
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          $ref: '#/components/responses/microsoft.graph.mobileAppContentScriptCollectionResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-pageable:
+        nextLinkName: '@odata.nextLink'
+        operationName: listMore
+      x-ms-docs-operation-type: operation
+    post:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Create new navigation property to scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_CreateScript
+      requestBody:
+        description: New navigation property
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Created navigation property.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_GetScript
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Update the navigation property scripts in deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_UpdateScript
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Delete navigation property scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_DeleteScript
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/$count':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get the number of the resource
+      operationId: deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion.script_GetCount
+      parameters:
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+      responses:
+        2XX:
+          $ref: '#/components/responses/ODataCountResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
   '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/$count':
     get:
       tags:
@@ -13673,6 +14741,184 @@ paths:
         - deviceAppManagement.mobileApp
       summary: Get the number of the resource
       operationId: deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion.file_GetCount
+      parameters:
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+      responses:
+        2XX:
+          $ref: '#/components/responses/ODataCountResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_ListScript
+      parameters:
+        - $ref: '#/components/parameters/top'
+        - $ref: '#/components/parameters/skip'
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+        - $ref: '#/components/parameters/count'
+        - name: $orderby
+          in: query
+          description: Order items by property values
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          $ref: '#/components/responses/microsoft.graph.mobileAppContentScriptCollectionResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-pageable:
+        nextLinkName: '@odata.nextLink'
+        operationName: listMore
+      x-ms-docs-operation-type: operation
+    post:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Create new navigation property to scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_CreateScript
+      requestBody:
+        description: New navigation property
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Created navigation property.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_GetScript
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Update the navigation property scripts in deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_UpdateScript
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Delete navigation property scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_DeleteScript
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts/$count':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get the number of the resource
+      operationId: deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion.script_GetCount
       parameters:
         - $ref: '#/components/parameters/search'
         - $ref: '#/components/parameters/filter'
@@ -14912,6 +16158,184 @@ paths:
           $ref: '#/components/responses/error'
         5XX:
           $ref: '#/components/responses/error'
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_ListScript
+      parameters:
+        - $ref: '#/components/parameters/top'
+        - $ref: '#/components/parameters/skip'
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+        - $ref: '#/components/parameters/count'
+        - name: $orderby
+          in: query
+          description: Order items by property values
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          $ref: '#/components/responses/microsoft.graph.mobileAppContentScriptCollectionResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-pageable:
+        nextLinkName: '@odata.nextLink'
+        operationName: listMore
+      x-ms-docs-operation-type: operation
+    post:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Create new navigation property to scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_CreateScript
+      requestBody:
+        description: New navigation property
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Created navigation property.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_GetScript
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Update the navigation property scripts in deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_UpdateScript
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Delete navigation property scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_DeleteScript
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts/$count':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get the number of the resource
+      operationId: deviceAppManagement.mobileAppAsWin32LobApp.contentVersion.script_GetCount
+      parameters:
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+      responses:
+        2XX:
+          $ref: '#/components/responses/ODataCountResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
   '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/$count':
     get:
       tags:
@@ -15815,6 +17239,184 @@ paths:
           $ref: '#/components/responses/error'
         5XX:
           $ref: '#/components/responses/error'
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_ListScript
+      parameters:
+        - $ref: '#/components/parameters/top'
+        - $ref: '#/components/parameters/skip'
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+        - $ref: '#/components/parameters/count'
+        - name: $orderby
+          in: query
+          description: Order items by property values
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          $ref: '#/components/responses/microsoft.graph.mobileAppContentScriptCollectionResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-pageable:
+        nextLinkName: '@odata.nextLink'
+        operationName: listMore
+      x-ms-docs-operation-type: operation
+    post:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Create new navigation property to scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_CreateScript
+      requestBody:
+        description: New navigation property
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Created navigation property.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_GetScript
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Update the navigation property scripts in deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_UpdateScript
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Delete navigation property scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_DeleteScript
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts/$count':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get the number of the resource
+      operationId: deviceAppManagement.mobileAppAsWindowsAppX.contentVersion.script_GetCount
+      parameters:
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+      responses:
+        2XX:
+          $ref: '#/components/responses/ODataCountResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
   '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/$count':
     get:
       tags:
@@ -16708,6 +18310,184 @@ paths:
         - deviceAppManagement.mobileApp
       summary: Get the number of the resource
       operationId: deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion.file_GetCount
+      parameters:
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+      responses:
+        2XX:
+          $ref: '#/components/responses/ODataCountResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_ListScript
+      parameters:
+        - $ref: '#/components/parameters/top'
+        - $ref: '#/components/parameters/skip'
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+        - $ref: '#/components/parameters/count'
+        - name: $orderby
+          in: query
+          description: Order items by property values
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          $ref: '#/components/responses/microsoft.graph.mobileAppContentScriptCollectionResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-pageable:
+        nextLinkName: '@odata.nextLink'
+        operationName: listMore
+      x-ms-docs-operation-type: operation
+    post:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Create new navigation property to scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_CreateScript
+      requestBody:
+        description: New navigation property
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Created navigation property.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_GetScript
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Update the navigation property scripts in deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_UpdateScript
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Delete navigation property scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_DeleteScript
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts/$count':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get the number of the resource
+      operationId: deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion.script_GetCount
       parameters:
         - $ref: '#/components/parameters/search'
         - $ref: '#/components/parameters/filter'
@@ -17789,6 +19569,184 @@ paths:
         - deviceAppManagement.mobileApp
       summary: Get the number of the resource
       operationId: deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion.file_GetCount
+      parameters:
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+      responses:
+        2XX:
+          $ref: '#/components/responses/ODataCountResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_ListScript
+      parameters:
+        - $ref: '#/components/parameters/top'
+        - $ref: '#/components/parameters/skip'
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+        - $ref: '#/components/parameters/count'
+        - name: $orderby
+          in: query
+          description: Order items by property values
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          $ref: '#/components/responses/microsoft.graph.mobileAppContentScriptCollectionResponse'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-pageable:
+        nextLinkName: '@odata.nextLink'
+        operationName: listMore
+      x-ms-docs-operation-type: operation
+    post:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Create new navigation property to scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_CreateScript
+      requestBody:
+        description: New navigation property
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Created navigation property.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get scripts from deviceAppManagement
+      description: The list of scripts for this app content version.
+      operationId: deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_GetScript
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Update the navigation property scripts in deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_UpdateScript
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Delete navigation property scripts for deviceAppManagement
+      operationId: deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_DeleteScript
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts/$count':
+    get:
+      tags:
+        - deviceAppManagement.mobileApp
+      summary: Get the number of the resource
+      operationId: deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion.script_GetCount
       parameters:
         - $ref: '#/components/parameters/search'
         - $ref: '#/components/parameters/filter'
@@ -23999,6 +25957,12 @@ components:
                 $ref: '#/components/schemas/microsoft.graph.mobileAppContentFile'
               description: The list of files for this app content version.
               x-ms-navigationProperty: true
+            scripts:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
+              description: The list of scripts for this app content version.
+              x-ms-navigationProperty: true
             '@odata.type':
               type: string
           description: Contains content properties for a specific app version. Each mobileAppContent can have multiple mobileAppContentFile.
@@ -24116,6 +26080,33 @@ components:
         '@odata.type':
           type: string
       description: Contains properties for file encryption information for the content version of a line-of-business app.
+    microsoft.graph.mobileAppContentScript:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.entity'
+        - title: mobileAppContentScript
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            content:
+              type: string
+              description: The content of the script. This is a Base64-encoded representation of the script's original content. The original content (before Base64 encoding) has a maximum size limit of 100KB.
+              nullable: true
+            displayName:
+              type: string
+              description: The display name for the script.
+              nullable: true
+            state:
+              $ref: '#/components/schemas/microsoft.graph.mobileAppContentScriptState'
+            '@odata.type':
+              type: string
+          description: Contains properties for a script associated with amobileLobApp entity.
+          discriminator:
+            propertyName: '@odata.type'
+            mapping:
+              '#microsoft.graph.win32LobAppScript': '#/components/schemas/microsoft.graph.win32LobAppScript'
+              '#microsoft.graph.win32LobAppInstallPowerShellScript': '#/components/schemas/microsoft.graph.win32LobAppInstallPowerShellScript'
+              '#microsoft.graph.win32LobAppUninstallPowerShellScript': '#/components/schemas/microsoft.graph.win32LobAppUninstallPowerShellScript'
     microsoft.graph.androidStoreApp:
       allOf:
         - $ref: '#/components/schemas/microsoft.graph.mobileApp'
@@ -24509,6 +26500,18 @@ components:
             - '@odata.type'
           type: object
           properties:
+            activeInstallScript:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.mobileAppScriptReference'
+                - type: object
+                  nullable: true
+              description: 'Contains the unique identifier of the associated install script for this Win32 app to be used instead of the install command line by the managed device during app installation. When null, the install command line is used instead.'
+            activeUninstallScript:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.mobileAppScriptReference'
+                - type: object
+                  nullable: true
+              description: 'Contains the unique identifier of the associated uninstall script for this Win32 app to be used instead of the uninstall command line by the managed device during app uninstallation. When null, the uninstall command line is used instead.'
             allowedArchitectures:
               anyOf:
                 - $ref: '#/components/schemas/microsoft.graph.windowsArchitecture'
@@ -25749,6 +27752,7 @@ components:
           '#microsoft.graph.b2BSignInActivityMetricsBase': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsBase'
           '#microsoft.graph.b2BSignInActivityMetricsInitial': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsInitial'
           '#microsoft.graph.b2BSignInActivityMetricsRecent': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsRecent'
+          '#microsoft.graph.backupReport': '#/components/schemas/microsoft.graph.backupReport'
           '#microsoft.graph.backupRestoreRoot': '#/components/schemas/microsoft.graph.backupRestoreRoot'
           '#microsoft.graph.baseItem': '#/components/schemas/microsoft.graph.baseItem'
           '#microsoft.graph.baseSitePage': '#/components/schemas/microsoft.graph.baseSitePage'
@@ -25891,6 +27895,8 @@ components:
           '#microsoft.graph.copilotPackageDetail': '#/components/schemas/microsoft.graph.copilotPackageDetail'
           '#microsoft.graph.copilotReportRoot': '#/components/schemas/microsoft.graph.copilotReportRoot'
           '#microsoft.graph.crossTenantAccessPolicyConfigurationDefault': '#/components/schemas/microsoft.graph.crossTenantAccessPolicyConfigurationDefault'
+          '#microsoft.graph.crossTenantMigrationJob': '#/components/schemas/microsoft.graph.crossTenantMigrationJob'
+          '#microsoft.graph.crossTenantMigrationTask': '#/components/schemas/microsoft.graph.crossTenantMigrationTask'
           '#microsoft.graph.customCalloutExtension': '#/components/schemas/microsoft.graph.customCalloutExtension'
           '#microsoft.graph.accessPackageAssignmentRequestWorkflowExtension': '#/components/schemas/microsoft.graph.accessPackageAssignmentRequestWorkflowExtension'
           '#microsoft.graph.accessPackageAssignmentWorkflowExtension': '#/components/schemas/microsoft.graph.accessPackageAssignmentWorkflowExtension'
@@ -26042,6 +28048,8 @@ components:
           '#microsoft.graph.agentIdentityBlueprintPrincipal': '#/components/schemas/microsoft.graph.agentIdentityBlueprintPrincipal'
           '#microsoft.graph.user': '#/components/schemas/microsoft.graph.user'
           '#microsoft.graph.agentUser': '#/components/schemas/microsoft.graph.agentUser'
+          '#microsoft.graph.directoryRoleManagementDeletedItemContainer': '#/components/schemas/microsoft.graph.directoryRoleManagementDeletedItemContainer'
+          '#microsoft.graph.distributionListMember': '#/components/schemas/microsoft.graph.distributionListMember'
           '#microsoft.graph.domain': '#/components/schemas/microsoft.graph.domain'
           '#microsoft.graph.domainDnsRecord': '#/components/schemas/microsoft.graph.domainDnsRecord'
           '#microsoft.graph.domainDnsCnameRecord': '#/components/schemas/microsoft.graph.domainDnsCnameRecord'
@@ -26223,6 +28231,7 @@ components:
           '#microsoft.graph.meetingAttendanceReport': '#/components/schemas/microsoft.graph.meetingAttendanceReport'
           '#microsoft.graph.messageRule': '#/components/schemas/microsoft.graph.messageRule'
           '#microsoft.graph.messageTracingRoot': '#/components/schemas/microsoft.graph.messageTracingRoot'
+          '#microsoft.graph.migrationsRoot': '#/components/schemas/microsoft.graph.migrationsRoot'
           '#microsoft.graph.mobileApp': '#/components/schemas/microsoft.graph.mobileApp'
           '#microsoft.graph.androidStoreApp': '#/components/schemas/microsoft.graph.androidStoreApp'
           '#microsoft.graph.iosiPadOSWebClip': '#/components/schemas/microsoft.graph.iosiPadOSWebClip'
@@ -26254,6 +28263,10 @@ components:
           '#microsoft.graph.mobileAppCategory': '#/components/schemas/microsoft.graph.mobileAppCategory'
           '#microsoft.graph.mobileAppContent': '#/components/schemas/microsoft.graph.mobileAppContent'
           '#microsoft.graph.mobileAppContentFile': '#/components/schemas/microsoft.graph.mobileAppContentFile'
+          '#microsoft.graph.mobileAppContentScript': '#/components/schemas/microsoft.graph.mobileAppContentScript'
+          '#microsoft.graph.win32LobAppScript': '#/components/schemas/microsoft.graph.win32LobAppScript'
+          '#microsoft.graph.win32LobAppInstallPowerShellScript': '#/components/schemas/microsoft.graph.win32LobAppInstallPowerShellScript'
+          '#microsoft.graph.win32LobAppUninstallPowerShellScript': '#/components/schemas/microsoft.graph.win32LobAppUninstallPowerShellScript'
           '#microsoft.graph.mobileAppRelationship': '#/components/schemas/microsoft.graph.mobileAppRelationship'
           '#microsoft.graph.mobileAppTroubleshootingEvent': '#/components/schemas/microsoft.graph.mobileAppTroubleshootingEvent'
           '#microsoft.graph.mobileContainedApp': '#/components/schemas/microsoft.graph.mobileContainedApp'
@@ -26295,6 +28308,7 @@ components:
           '#microsoft.graph.outlookCategory': '#/components/schemas/microsoft.graph.outlookCategory'
           '#microsoft.graph.outlookItem': '#/components/schemas/microsoft.graph.outlookItem'
           '#microsoft.graph.contact': '#/components/schemas/microsoft.graph.contact'
+          '#microsoft.graph.distributionList': '#/components/schemas/microsoft.graph.distributionList'
           '#microsoft.graph.event': '#/components/schemas/microsoft.graph.event'
           '#microsoft.graph.mailboxItem': '#/components/schemas/microsoft.graph.mailboxItem'
           '#microsoft.graph.message': '#/components/schemas/microsoft.graph.message'
@@ -26468,6 +28482,7 @@ components:
           '#microsoft.graph.simulation': '#/components/schemas/microsoft.graph.simulation'
           '#microsoft.graph.simulationAutomation': '#/components/schemas/microsoft.graph.simulationAutomation'
           '#microsoft.graph.simulationAutomationRun': '#/components/schemas/microsoft.graph.simulationAutomationRun'
+          '#microsoft.graph.singleValueExtendedProperty': '#/components/schemas/microsoft.graph.singleValueExtendedProperty'
           '#microsoft.graph.singleValueLegacyExtendedProperty': '#/components/schemas/microsoft.graph.singleValueLegacyExtendedProperty'
           '#microsoft.graph.softwareUpdateStatusSummary': '#/components/schemas/microsoft.graph.softwareUpdateStatusSummary'
           '#microsoft.graph.speakerAssignmentSubmission': '#/components/schemas/microsoft.graph.speakerAssignmentSubmission'
@@ -26695,7 +28710,9 @@ components:
           '#microsoft.graph.identityGovernance.taskReport': '#/components/schemas/microsoft.graph.identityGovernance.taskReport'
           '#microsoft.graph.identityGovernance.userProcessingResult': '#/components/schemas/microsoft.graph.identityGovernance.userProcessingResult'
           '#microsoft.graph.identityGovernance.workflowTemplate': '#/components/schemas/microsoft.graph.identityGovernance.workflowTemplate'
+          '#microsoft.graph.partners.billing.azureAggregatedUsage': '#/components/schemas/microsoft.graph.partners.billing.azureAggregatedUsage'
           '#microsoft.graph.partners.billing.azureUsage': '#/components/schemas/microsoft.graph.partners.billing.azureUsage'
+          '#microsoft.graph.partners.billing.billedAggregatedUsage': '#/components/schemas/microsoft.graph.partners.billing.billedAggregatedUsage'
           '#microsoft.graph.partners.billing.billedReconciliation': '#/components/schemas/microsoft.graph.partners.billing.billedReconciliation'
           '#microsoft.graph.partners.billing.billedUsage': '#/components/schemas/microsoft.graph.partners.billing.billedUsage'
           '#microsoft.graph.partners.billing.billing': '#/components/schemas/microsoft.graph.partners.billing.billing'
@@ -26752,6 +28769,7 @@ components:
           '#microsoft.graph.security.dataSourceContainer': '#/components/schemas/microsoft.graph.security.dataSourceContainer'
           '#microsoft.graph.security.ediscoveryCustodian': '#/components/schemas/microsoft.graph.security.ediscoveryCustodian'
           '#microsoft.graph.security.ediscoveryNoncustodialDataSource': '#/components/schemas/microsoft.graph.security.ediscoveryNoncustodialDataSource'
+          '#microsoft.graph.security.detectionRule': '#/components/schemas/microsoft.graph.security.detectionRule'
           '#microsoft.graph.security.dispositionReviewStage': '#/components/schemas/microsoft.graph.security.dispositionReviewStage'
           '#microsoft.graph.security.ediscoveryCaseMember': '#/components/schemas/microsoft.graph.security.ediscoveryCaseMember'
           '#microsoft.graph.security.ediscoveryCaseSettings': '#/components/schemas/microsoft.graph.security.ediscoveryCaseSettings'
@@ -26780,6 +28798,7 @@ components:
           '#microsoft.graph.security.retentionEvent': '#/components/schemas/microsoft.graph.security.retentionEvent'
           '#microsoft.graph.security.retentionEventType': '#/components/schemas/microsoft.graph.security.retentionEventType'
           '#microsoft.graph.security.retentionLabel': '#/components/schemas/microsoft.graph.security.retentionLabel'
+          '#microsoft.graph.security.rulesRoot': '#/components/schemas/microsoft.graph.security.rulesRoot'
           '#microsoft.graph.security.search': '#/components/schemas/microsoft.graph.security.search'
           '#microsoft.graph.security.ediscoveryReviewSetQuery': '#/components/schemas/microsoft.graph.security.ediscoveryReviewSetQuery'
           '#microsoft.graph.security.ediscoverySearch': '#/components/schemas/microsoft.graph.security.ediscoverySearch'
@@ -27411,6 +29430,31 @@ components:
         - commitFileTimedOut
       type: string
       description: Contains properties for upload request states.
+    microsoft.graph.mobileAppContentScriptState:
+      title: mobileAppContentScriptState
+      enum:
+        - commitPending
+        - commitSuccess
+        - commitFailed
+        - unknownFutureValue
+      type: string
+      description: A list of possible script lifecycle states.
+      x-ms-enum:
+        name: mobileAppContentScriptState
+        modelAsString: false
+        values:
+          - value: commitPending
+            description: Indicates that the script content is in a pending state.
+            name: commitPending
+          - value: commitSuccess
+            description: Indicates that the script content is ready.
+            name: commitSuccess
+          - value: commitFailed
+            description: Indicates that the script is in an unusable state.
+            name: commitFailed
+          - value: unknownFutureValue
+            description: Evolvable enumeration sentinel value. Do not use.
+            name: unknownFutureValue
     microsoft.graph.iosDeviceType:
       title: iosDeviceType
       required:
@@ -27604,6 +29648,19 @@ components:
         - offline
         - online
       type: string
+    microsoft.graph.mobileAppScriptReference:
+      title: mobileAppScriptReference
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        targetId:
+          type: string
+          description: The identifier of an associated mobileAppContentScript entity.
+          nullable: true
+        '@odata.type':
+          type: string
+      description: A complex type that contains an identifier which is a reference an associated mobileAppContentScript entity.
     microsoft.graph.windowsArchitecture:
       title: windowsArchitecture
       enum:
@@ -28988,6 +31045,12 @@ components:
                 $ref: '#/components/schemas/microsoft.graph.directoryObject'
               description: The users and contacts that report to the user. (The users and contacts that have their manager property set to this user.) Read-only. Nullable. Supports $expand.
               x-ms-navigationProperty: true
+            distributionLists:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.distributionList'
+              description: The personal distribution lists in the user's mailbox. Read-only. Nullable.
+              x-ms-navigationProperty: true
             drive:
               anyOf:
                 - $ref: '#/components/schemas/microsoft.graph.drive'
@@ -30270,6 +32333,17 @@ components:
               type: array
               items:
                 $ref: '#/components/schemas/microsoft.graph.mobileAppContentFile'
+    microsoft.graph.mobileAppContentScriptCollectionResponse:
+      title: Collection of mobileAppContentScript
+      type: object
+      allOf:
+        - $ref: '#/components/schemas/BaseCollectionPaginationCountResponse'
+        - type: object
+          properties:
+            value:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.mobileAppContentScript'
     microsoft.graph.androidLobAppCollectionResponse:
       title: Collection of androidLobApp
       type: object
@@ -31787,6 +33861,10 @@ components:
               type: boolean
               description: Indicates whether this user calendar can be deleted from the user mailbox.
               nullable: true
+            isSharedWithMe:
+              type: boolean
+              description: true if someone shared this calendar with the user; false otherwise. This property is always false for a calendar owner. This property is set when sharing is initiated in an Outlook client and can be reset when sharing is canceled through the client or the corresponding calendarPermission resource. Read-only.
+              nullable: true
             isTallyingResponses:
               type: boolean
               description: Indicates whether this user calendar supports tracking of meeting responses. Only meeting invites sent from users' primary calendars support tracking of meeting responses.
@@ -32577,6 +34655,42 @@ components:
               type: string
               default: '#microsoft.graph.userDataSecurityAndGovernance'
       x-ms-discriminator-value: '#microsoft.graph.userDataSecurityAndGovernance'
+    microsoft.graph.distributionList:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.outlookItem'
+        - title: distributionList
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            displayName:
+              type: string
+              description: The display name of the distribution list.
+              nullable: true
+            notes:
+              type: string
+              description: Notes about the distribution list.
+              nullable: true
+            personId:
+              type: string
+              description: The unique identifier of the distribution list in the mailbox. Read-only.
+              nullable: true
+            members:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.distributionListMember'
+              description: The members of the distribution list. Not returned by default; use $expand=members to include. Read-only.
+              x-ms-navigationProperty: true
+            singleValueExtendedProperties:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.singleValueLegacyExtendedProperty'
+              description: The collection of single-value extended properties defined for the distribution list. Read-only.
+              x-ms-navigationProperty: true
+            '@odata.type':
+              type: string
+              default: '#microsoft.graph.distributionList'
+      x-ms-discriminator-value: '#microsoft.graph.distributionList'
     microsoft.graph.drive:
       allOf:
         - $ref: '#/components/schemas/microsoft.graph.baseItem'
@@ -34842,6 +36956,7 @@ components:
             propertyName: '@odata.type'
             mapping:
               '#microsoft.graph.contact': '#/components/schemas/microsoft.graph.contact'
+              '#microsoft.graph.distributionList': '#/components/schemas/microsoft.graph.distributionList'
               '#microsoft.graph.event': '#/components/schemas/microsoft.graph.event'
               '#microsoft.graph.mailboxItem': '#/components/schemas/microsoft.graph.mailboxItem'
               '#microsoft.graph.message': '#/components/schemas/microsoft.graph.message'
@@ -35602,6 +37717,34 @@ components:
             '@odata.type':
               type: string
       x-ms-discriminator-value: '#microsoft.graph.userProtectionScopeContainer'
+    microsoft.graph.distributionListMember:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.entity'
+        - title: distributionListMember
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            displayName:
+              type: string
+              description: The display name of the member. Read-only.
+              nullable: true
+            memberId:
+              type: string
+              description: 'A system-generated unique identifier. Nonempty for contact, privateDL, and mailbox members. Read-only.'
+              nullable: true
+            type:
+              $ref: '#/components/schemas/microsoft.graph.recipientType'
+            contact:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.contact'
+                - type: object
+                  nullable: true
+              description: The contact associated with the distribution list member. Read-only.
+              x-ms-navigationProperty: true
+            '@odata.type':
+              type: string
+      x-ms-discriminator-value: '#microsoft.graph.distributionListMember'
     microsoft.graph.baseItem:
       allOf:
         - $ref: '#/components/schemas/microsoft.graph.entity'
@@ -38729,6 +40872,7 @@ components:
           '#microsoft.graph.communicationsGuestIdentity': '#/components/schemas/microsoft.graph.communicationsGuestIdentity'
           '#microsoft.graph.communicationsPhoneIdentity': '#/components/schemas/microsoft.graph.communicationsPhoneIdentity'
           '#microsoft.graph.communicationsUserIdentity': '#/components/schemas/microsoft.graph.communicationsUserIdentity'
+          '#microsoft.graph.copilotPackageRequestPrincipal': '#/components/schemas/microsoft.graph.copilotPackageRequestPrincipal'
           '#microsoft.graph.emailIdentity': '#/components/schemas/microsoft.graph.emailIdentity'
           '#microsoft.graph.initiator': '#/components/schemas/microsoft.graph.initiator'
           '#microsoft.graph.provisionedIdentity': '#/components/schemas/microsoft.graph.provisionedIdentity'
@@ -38924,6 +41068,12 @@ components:
               items:
                 $ref: '#/components/schemas/microsoft.graph.extension'
               description: The collection of open extensions defined for the task list. Nullable.
+              x-ms-navigationProperty: true
+            singleValueExtendedProperties:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.singleValueExtendedProperty'
+              description: The collection of single-value extended properties defined for the task list. Nullable.
               x-ms-navigationProperty: true
             tasks:
               type: array
@@ -40055,6 +42205,11 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.labelActionSource'
                 - type: object
                   nullable: true
+            applicationMode:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.applicationMode'
+                - type: object
+                  nullable: true
             autoTooltip:
               type: string
               nullable: true
@@ -40126,6 +42281,15 @@ components:
             '@odata.type':
               type: string
       x-ms-discriminator-value: '#microsoft.graph.contentActivity'
+    microsoft.graph.recipientType:
+      title: recipientType
+      enum:
+        - contact
+        - oneOff
+        - mailbox
+        - privateDL
+        - unknownFutureValue
+      type: string
     microsoft.graph.itemReference:
       title: itemReference
       required:
@@ -43965,6 +46129,21 @@ components:
         - flaggedEmails
         - unknownFutureValue
       type: string
+    microsoft.graph.singleValueExtendedProperty:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.entity'
+        - title: singleValueExtendedProperty
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            value:
+              type: string
+              description: The value of the property.
+              nullable: true
+            '@odata.type':
+              type: string
+      x-ms-discriminator-value: '#microsoft.graph.singleValueExtendedProperty'
     microsoft.graph.todoTask:
       allOf:
         - $ref: '#/components/schemas/microsoft.graph.entity'
@@ -44073,6 +46252,12 @@ components:
               items:
                 $ref: '#/components/schemas/microsoft.graph.linkedResource'
               description: A collection of resources linked to the task.
+              x-ms-navigationProperty: true
+            singleValueExtendedProperties:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.singleValueExtendedProperty'
+              description: A collection of custom fields linked to the task.
               x-ms-navigationProperty: true
             '@odata.type':
               type: string
@@ -44862,6 +47047,14 @@ components:
         - automatic
         - recommended
         - none
+        - unknownFutureValue
+      type: string
+    microsoft.graph.applicationMode:
+      title: applicationMode
+      enum:
+        - manual
+        - automatic
+        - recommended
         - unknownFutureValue
       type: string
     microsoft.graph.usageRightsIncluded:
@@ -46201,6 +48394,11 @@ components:
               type: string
               description: Email address of the user associated with this attendance record.
               nullable: true
+            engagements:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.meetingEngagement'
+              description: The list of real-time participant interaction behaviors during a meeting.
             externalRegistrationInformation:
               anyOf:
                 - $ref: '#/components/schemas/microsoft.graph.virtualEventExternalRegistrationInformation'
@@ -47898,6 +50096,11 @@ components:
         name:
           type: string
           description: 'Required. A descriptive name for the content (for example, file name, web page title, ''Chat Message'').'
+        sensitivityLabels:
+          type: array
+          items:
+            $ref: '#/components/schemas/microsoft.graph.currentLabel'
+          description: Caller-supplied sensitivity labels describing the content.
         sequenceNumber:
           type: number
           description: 'A sequence number indicating the order in which content was generated or should be processed, required when correlationId is used.'
@@ -48433,6 +50636,30 @@ components:
           nullable: true
         '@odata.type':
           type: string
+    microsoft.graph.meetingEngagement:
+      title: meetingEngagement
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        dateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: 'The date and time when the engagement event occurred. The timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2026 is 2026-01-01T00:00:00Z.'
+          format: date-time
+          nullable: true
+        engagementSubType:
+          type: string
+          description: 'The specific engagement action within the engagement type. The possible values are: like, love, applause, laugh, surprised for reaction; raiseHand for hand; cameraOn, cameraOff for camera; and mute, unmute for microphone.'
+          nullable: true
+        engagementType:
+          anyOf:
+            - $ref: '#/components/schemas/microsoft.graph.meetingEngagementType'
+            - type: object
+              nullable: true
+          description: 'The category of the engagement event. The possible values are: reaction, hand, camera, microphone, unknownFutureValue.'
+        '@odata.type':
+          type: string
     microsoft.graph.virtualEventExternalRegistrationInformation:
       title: virtualEventExternalRegistrationInformation
       required:
@@ -48612,6 +50839,24 @@ components:
         - ai
         - unknownFutureValue
       type: string
+    microsoft.graph.currentLabel:
+      title: currentLabel
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        applicationMode:
+          anyOf:
+            - $ref: '#/components/schemas/microsoft.graph.applicationMode'
+            - type: object
+              nullable: true
+          description: 'The application mode associated with the sensitivity label. The possible values are: manual, automatic, recommended, unknownFutureValue.'
+        id:
+          type: string
+          description: The GUID that identifies the sensitivity label.
+          nullable: true
+        '@odata.type':
+          type: string
     microsoft.graph.operatingSystemSpecifications:
       title: operatingSystemSpecifications
       required:
@@ -48966,6 +51211,15 @@ components:
         - beige
         - charcoal
         - silver
+      type: string
+    microsoft.graph.meetingEngagementType:
+      title: meetingEngagementType
+      enum:
+        - reaction
+        - hand
+        - camera
+        - microphone
+        - unknownFutureValue
       type: string
     microsoft.graph.printTaskProcessingState:
       title: printTaskProcessingState
@@ -49557,6 +51811,12 @@ components:
         application/json:
           schema:
             $ref: '#/components/schemas/microsoft.graph.mobileAppContentFileCollectionResponse'
+    microsoft.graph.mobileAppContentScriptCollectionResponse:
+      description: Retrieved collection
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/microsoft.graph.mobileAppContentScriptCollectionResponse'
     microsoft.graph.androidLobAppCollectionResponse:
       description: Retrieved collection
       content:

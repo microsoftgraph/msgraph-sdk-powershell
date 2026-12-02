@@ -299,7 +299,7 @@ paths:
       tags:
         - admin.configurationManagement
       summary: Create configurationMonitor
-      description: Create a new configurationMonitor object that runs periodically in the background at a scheduled frequency.
+      description: 'Create a new configurationMonitor object that runs periodically in the background at a scheduled frequency to detect configuration drift in monitorOnly mode, or applies a desired-state baseline once in applyOnce mode.'
       externalDocs:
         description: Find more info here
         url: https://learn.microsoft.com/graph/api/configurationmanagement-post-configurationmonitors?view=graph-rest-beta
@@ -370,7 +370,7 @@ paths:
       tags:
         - admin.configurationManagement
       summary: Update configurationMonitor
-      description: 'Update the properties of a configurationMonitor object, including the monitor name, description, and baseline. You must provide the full monitor body when you call this API.'
+      description: 'Update the properties of a configurationMonitor, including its name, description, baseline, mode, status, or referenced version of the same template. When updating an inline baseline, provide the full monitor body as described in the request body section.'
       externalDocs:
         description: Find more info here
         url: https://learn.microsoft.com/graph/api/configurationmonitor-update?view=graph-rest-beta
@@ -423,7 +423,7 @@ paths:
       tags:
         - admin.configurationManagement
       summary: Get configurationBaseline
-      description: Read the properties and relationships of a configurationBaseline object that is attached to a specific monitor.
+      description: Get the configurationBaseline attached to a monitor or a configurationTemplateVersion.
       externalDocs:
         description: Find more info here
         url: https://learn.microsoft.com/graph/api/configurationbaseline-get?view=graph-rest-beta
@@ -830,7 +830,7 @@ components:
               maximum: 2147483647
               minimum: -2147483648
               type: number
-              description: 'Frequency at which the monitor runs. The default frequency is six hours. Regardless of when you create or update a monitor, it gets triggered within the next 6 hours. Currently, monitors are picked up at fixed times: 6 AM, 12 PM, 6 PM, and 12 AM (all in GMT). For example, if you create a monitor at 9 AM, it gets triggered around 12 PM. If you update a monitor at 4 PM, it gets triggered around 6 PM.'
+              description: 'Frequency at which a monitorOnly monitor runs. The default frequency is six hours. Regardless of when you create or update a monitorOnly monitor, it gets triggered within the next 6 hours. Currently, monitors are picked up at fixed times: 6 AM, 12 PM, 6 PM, and 12 AM (all in GMT). For example, if you create a monitor at 9 AM, it gets triggered around 12 PM. If you update a monitor at 4 PM, it gets triggered around 6 PM. This schedule doesn''t apply to applyOnce monitors.'
               format: int32
               readOnly: true
             parameters:
@@ -1003,9 +1003,11 @@ components:
           '#microsoft.graph.agentCardManifest': '#/components/schemas/microsoft.graph.agentCardManifest'
           '#microsoft.graph.agentCollection': '#/components/schemas/microsoft.graph.agentCollection'
           '#microsoft.graph.agentCommunicationConfiguration': '#/components/schemas/microsoft.graph.agentCommunicationConfiguration'
+          '#microsoft.graph.agenticSecurityRoot': '#/components/schemas/microsoft.graph.agenticSecurityRoot'
           '#microsoft.graph.agentInstance': '#/components/schemas/microsoft.graph.agentInstance'
           '#microsoft.graph.agentRegistration': '#/components/schemas/microsoft.graph.agentRegistration'
           '#microsoft.graph.agentRiskDetection': '#/components/schemas/microsoft.graph.agentRiskDetection'
+          '#microsoft.graph.agentRun': '#/components/schemas/microsoft.graph.agentRun'
           '#microsoft.graph.agreement': '#/components/schemas/microsoft.graph.agreement'
           '#microsoft.graph.agreementAcceptance': '#/components/schemas/microsoft.graph.agreementAcceptance'
           '#microsoft.graph.agreementFileProperties': '#/components/schemas/microsoft.graph.agreementFileProperties'
@@ -1085,6 +1087,7 @@ components:
           '#microsoft.graph.onFraudProtectionLoadStartListener': '#/components/schemas/microsoft.graph.onFraudProtectionLoadStartListener'
           '#microsoft.graph.onInteractiveAuthFlowStartListener': '#/components/schemas/microsoft.graph.onInteractiveAuthFlowStartListener'
           '#microsoft.graph.onPasswordSubmitListener': '#/components/schemas/microsoft.graph.onPasswordSubmitListener'
+          '#microsoft.graph.onPasswordUpdateListener': '#/components/schemas/microsoft.graph.onPasswordUpdateListener'
           '#microsoft.graph.onPhoneMethodLoadStartListener': '#/components/schemas/microsoft.graph.onPhoneMethodLoadStartListener'
           '#microsoft.graph.onTokenIssuanceStartListener': '#/components/schemas/microsoft.graph.onTokenIssuanceStartListener'
           '#microsoft.graph.onUserCreateStartListener': '#/components/schemas/microsoft.graph.onUserCreateStartListener'
@@ -1294,10 +1297,12 @@ components:
           '#microsoft.graph.cloudPcBulkPowerOff': '#/components/schemas/microsoft.graph.cloudPcBulkPowerOff'
           '#microsoft.graph.cloudPcBulkPowerOn': '#/components/schemas/microsoft.graph.cloudPcBulkPowerOn'
           '#microsoft.graph.cloudPcBulkReinstallAgent': '#/components/schemas/microsoft.graph.cloudPcBulkReinstallAgent'
+          '#microsoft.graph.cloudPcBulkRelocate': '#/components/schemas/microsoft.graph.cloudPcBulkRelocate'
           '#microsoft.graph.cloudPcBulkReprovision': '#/components/schemas/microsoft.graph.cloudPcBulkReprovision'
           '#microsoft.graph.cloudPcBulkResize': '#/components/schemas/microsoft.graph.cloudPcBulkResize'
           '#microsoft.graph.cloudPcBulkRestart': '#/components/schemas/microsoft.graph.cloudPcBulkRestart'
           '#microsoft.graph.cloudPcBulkRestore': '#/components/schemas/microsoft.graph.cloudPcBulkRestore'
+          '#microsoft.graph.cloudPcBulkSetDeviceName': '#/components/schemas/microsoft.graph.cloudPcBulkSetDeviceName'
           '#microsoft.graph.cloudPcBulkSetReviewStatus': '#/components/schemas/microsoft.graph.cloudPcBulkSetReviewStatus'
           '#microsoft.graph.cloudPcBulkTroubleshoot': '#/components/schemas/microsoft.graph.cloudPcBulkTroubleshoot'
           '#microsoft.graph.cloudPcCloudApp': '#/components/schemas/microsoft.graph.cloudPcCloudApp'
@@ -1353,6 +1358,7 @@ components:
           '#microsoft.graph.companySubscription': '#/components/schemas/microsoft.graph.companySubscription'
           '#microsoft.graph.complianceManagementPartner': '#/components/schemas/microsoft.graph.complianceManagementPartner'
           '#microsoft.graph.conditionalAccessRoot': '#/components/schemas/microsoft.graph.conditionalAccessRoot'
+          '#microsoft.graph.conditionalAccessSettings': '#/components/schemas/microsoft.graph.conditionalAccessSettings'
           '#microsoft.graph.conditionalAccessTemplate': '#/components/schemas/microsoft.graph.conditionalAccessTemplate'
           '#microsoft.graph.configManagerCollection': '#/components/schemas/microsoft.graph.configManagerCollection'
           '#microsoft.graph.configurationBaseline': '#/components/schemas/microsoft.graph.configurationBaseline'
@@ -1368,6 +1374,7 @@ components:
           '#microsoft.graph.contactFolder': '#/components/schemas/microsoft.graph.contactFolder'
           '#microsoft.graph.contactMergeSuggestions': '#/components/schemas/microsoft.graph.contactMergeSuggestions'
           '#microsoft.graph.contentActivity': '#/components/schemas/microsoft.graph.contentActivity'
+          '#microsoft.graph.contentManagementRoot': '#/components/schemas/microsoft.graph.contentManagementRoot'
           '#microsoft.graph.contentModel': '#/components/schemas/microsoft.graph.contentModel'
           '#microsoft.graph.contentSharingSession': '#/components/schemas/microsoft.graph.contentSharingSession'
           '#microsoft.graph.contentType': '#/components/schemas/microsoft.graph.contentType'
@@ -1404,11 +1411,16 @@ components:
           '#microsoft.graph.correlatedIdentity': '#/components/schemas/microsoft.graph.correlatedIdentity'
           '#microsoft.graph.corsConfiguration_v2': '#/components/schemas/microsoft.graph.corsConfiguration_v2'
           '#microsoft.graph.costManagementAlertSetting': '#/components/schemas/microsoft.graph.costManagementAlertSetting'
+          '#microsoft.graph.costManagementFundingUsageRecord': '#/components/schemas/microsoft.graph.costManagementFundingUsageRecord'
           '#microsoft.graph.costManagementRoot': '#/components/schemas/microsoft.graph.costManagementRoot'
+          '#microsoft.graph.costManagementUsageReportRoot': '#/components/schemas/microsoft.graph.costManagementUsageReportRoot'
           '#microsoft.graph.costManagementUserBalance': '#/components/schemas/microsoft.graph.costManagementUserBalance'
+          '#microsoft.graph.costManagementUserUsageServiceDetail': '#/components/schemas/microsoft.graph.costManagementUserUsageServiceDetail'
+          '#microsoft.graph.costManagementUserUsageSessionDetail': '#/components/schemas/microsoft.graph.costManagementUserUsageSessionDetail'
           '#microsoft.graph.credentialUsageSummary': '#/components/schemas/microsoft.graph.credentialUsageSummary'
           '#microsoft.graph.credentialUserRegistrationCount': '#/components/schemas/microsoft.graph.credentialUserRegistrationCount'
           '#microsoft.graph.credentialUserRegistrationDetails': '#/components/schemas/microsoft.graph.credentialUserRegistrationDetails'
+          '#microsoft.graph.creditRequest': '#/components/schemas/microsoft.graph.creditRequest'
           '#microsoft.graph.crossTenantAccessPolicyConfigurationDefault': '#/components/schemas/microsoft.graph.crossTenantAccessPolicyConfigurationDefault'
           '#microsoft.graph.crossTenantMigrationJob': '#/components/schemas/microsoft.graph.crossTenantMigrationJob'
           '#microsoft.graph.crossTenantMigrationTask': '#/components/schemas/microsoft.graph.crossTenantMigrationTask'
@@ -1421,8 +1433,10 @@ components:
           '#microsoft.graph.onAttributeCollectionSubmitCustomExtension': '#/components/schemas/microsoft.graph.onAttributeCollectionSubmitCustomExtension'
           '#microsoft.graph.onOtpSendCustomExtension': '#/components/schemas/microsoft.graph.onOtpSendCustomExtension'
           '#microsoft.graph.onPasswordSubmitCustomExtension': '#/components/schemas/microsoft.graph.onPasswordSubmitCustomExtension'
+          '#microsoft.graph.onPasswordUpdateCustomExtension': '#/components/schemas/microsoft.graph.onPasswordUpdateCustomExtension'
           '#microsoft.graph.onTokenIssuanceStartCustomExtension': '#/components/schemas/microsoft.graph.onTokenIssuanceStartCustomExtension'
           '#microsoft.graph.onVerifiedIdClaimValidationCustomExtension': '#/components/schemas/microsoft.graph.onVerifiedIdClaimValidationCustomExtension'
+          '#microsoft.graph.roleManagementCustomCalloutExtension': '#/components/schemas/microsoft.graph.roleManagementCustomCalloutExtension'
           '#microsoft.graph.identityGovernance.customTaskExtension': '#/components/schemas/microsoft.graph.identityGovernance.customTaskExtension'
           '#microsoft.graph.customClaimsPolicy': '#/components/schemas/microsoft.graph.customClaimsPolicy'
           '#microsoft.graph.customDataProvidedResourceFile': '#/components/schemas/microsoft.graph.customDataProvidedResourceFile'
@@ -1808,6 +1822,7 @@ components:
           '#microsoft.graph.domainDnsTxtRecord': '#/components/schemas/microsoft.graph.domainDnsTxtRecord'
           '#microsoft.graph.domainDnsUnavailableRecord': '#/components/schemas/microsoft.graph.domainDnsUnavailableRecord'
           '#microsoft.graph.domainSecurityProfile': '#/components/schemas/microsoft.graph.domainSecurityProfile'
+          '#microsoft.graph.dynamicPermissionsManagementRoot': '#/components/schemas/microsoft.graph.dynamicPermissionsManagementRoot'
           '#microsoft.graph.eBookInstallSummary': '#/components/schemas/microsoft.graph.eBookInstallSummary'
           '#microsoft.graph.edge': '#/components/schemas/microsoft.graph.edge'
           '#microsoft.graph.educationAssignment': '#/components/schemas/microsoft.graph.educationAssignment'
@@ -2032,6 +2047,8 @@ components:
           '#microsoft.graph.identityBuiltInUserFlowAttribute': '#/components/schemas/microsoft.graph.identityBuiltInUserFlowAttribute'
           '#microsoft.graph.identityCustomUserFlowAttribute': '#/components/schemas/microsoft.graph.identityCustomUserFlowAttribute'
           '#microsoft.graph.identityUserFlowAttributeAssignment': '#/components/schemas/microsoft.graph.identityUserFlowAttributeAssignment'
+          '#microsoft.graph.identityVerificationEvent': '#/components/schemas/microsoft.graph.identityVerificationEvent'
+          '#microsoft.graph.identityVerificationStatus': '#/components/schemas/microsoft.graph.identityVerificationStatus'
           '#microsoft.graph.identityVerifiedIdRoot': '#/components/schemas/microsoft.graph.identityVerifiedIdRoot'
           '#microsoft.graph.impactedResource': '#/components/schemas/microsoft.graph.impactedResource'
           '#microsoft.graph.importedAppleDeviceIdentity': '#/components/schemas/microsoft.graph.importedAppleDeviceIdentity'
@@ -2056,6 +2073,10 @@ components:
           '#microsoft.graph.internetExplorerMode': '#/components/schemas/microsoft.graph.internetExplorerMode'
           '#microsoft.graph.intuneBrandingProfile': '#/components/schemas/microsoft.graph.intuneBrandingProfile'
           '#microsoft.graph.intuneBrandingProfileAssignment': '#/components/schemas/microsoft.graph.intuneBrandingProfileAssignment'
+          '#microsoft.graph.investigationInput': '#/components/schemas/microsoft.graph.investigationInput'
+          '#microsoft.graph.investigationMessage': '#/components/schemas/microsoft.graph.investigationMessage'
+          '#microsoft.graph.investigationOutput': '#/components/schemas/microsoft.graph.investigationOutput'
+          '#microsoft.graph.investigationSession': '#/components/schemas/microsoft.graph.investigationSession'
           '#microsoft.graph.invitation': '#/components/schemas/microsoft.graph.invitation'
           '#microsoft.graph.iosLobAppProvisioningConfiguration': '#/components/schemas/microsoft.graph.iosLobAppProvisioningConfiguration'
           '#microsoft.graph.iosLobAppProvisioningConfigurationAssignment': '#/components/schemas/microsoft.graph.iosLobAppProvisioningConfigurationAssignment'
@@ -2416,6 +2437,7 @@ components:
           '#microsoft.graph.plannerRosterMember': '#/components/schemas/microsoft.graph.plannerRosterMember'
           '#microsoft.graph.plannerTaskChatMessage': '#/components/schemas/microsoft.graph.plannerTaskChatMessage'
           '#microsoft.graph.plannerTaskConfiguration': '#/components/schemas/microsoft.graph.plannerTaskConfiguration'
+          '#microsoft.graph.playbookDefinition': '#/components/schemas/microsoft.graph.playbookDefinition'
           '#microsoft.graph.policyDeletableRoot': '#/components/schemas/microsoft.graph.policyDeletableRoot'
           '#microsoft.graph.policyFile': '#/components/schemas/microsoft.graph.policyFile'
           '#microsoft.graph.policyRoot': '#/components/schemas/microsoft.graph.policyRoot'
@@ -2539,6 +2561,10 @@ components:
           '#microsoft.graph.unifiedRoleEligibilityScheduleRequest': '#/components/schemas/microsoft.graph.unifiedRoleEligibilityScheduleRequest'
           '#microsoft.graph.userConsentRequest': '#/components/schemas/microsoft.graph.userConsentRequest'
           '#microsoft.graph.resourceOperation': '#/components/schemas/microsoft.graph.resourceOperation'
+          '#microsoft.graph.resourcePolicyConfiguration': '#/components/schemas/microsoft.graph.resourcePolicyConfiguration'
+          '#microsoft.graph.resourcePolicyDeletableRoot': '#/components/schemas/microsoft.graph.resourcePolicyDeletableRoot'
+          '#microsoft.graph.resourcePolicyEvaluationEvent': '#/components/schemas/microsoft.graph.resourcePolicyEvaluationEvent'
+          '#microsoft.graph.resourcePolicyRoot': '#/components/schemas/microsoft.graph.resourcePolicyRoot'
           '#microsoft.graph.restoreArtifactBase': '#/components/schemas/microsoft.graph.restoreArtifactBase'
           '#microsoft.graph.driveRestoreArtifact': '#/components/schemas/microsoft.graph.driveRestoreArtifact'
           '#microsoft.graph.mailboxRestoreArtifact': '#/components/schemas/microsoft.graph.mailboxRestoreArtifact'
@@ -2685,7 +2711,6 @@ components:
           '#microsoft.graph.teamTemplateDefinition': '#/components/schemas/microsoft.graph.teamTemplateDefinition'
           '#microsoft.graph.teamwork': '#/components/schemas/microsoft.graph.teamwork'
           '#microsoft.graph.teamworkBot': '#/components/schemas/microsoft.graph.teamworkBot'
-          '#microsoft.graph.teamworkCustomEmoji': '#/components/schemas/microsoft.graph.teamworkCustomEmoji'
           '#microsoft.graph.teamworkDevice': '#/components/schemas/microsoft.graph.teamworkDevice'
           '#microsoft.graph.teamworkDeviceActivity': '#/components/schemas/microsoft.graph.teamworkDeviceActivity'
           '#microsoft.graph.teamworkDeviceConfiguration': '#/components/schemas/microsoft.graph.teamworkDeviceConfiguration'
@@ -2693,11 +2718,13 @@ components:
           '#microsoft.graph.teamworkDeviceOperation': '#/components/schemas/microsoft.graph.teamworkDeviceOperation'
           '#microsoft.graph.teamworkHostedContent': '#/components/schemas/microsoft.graph.teamworkHostedContent'
           '#microsoft.graph.chatMessageHostedContent': '#/components/schemas/microsoft.graph.chatMessageHostedContent'
+          '#microsoft.graph.teamworkCustomEmoji': '#/components/schemas/microsoft.graph.teamworkCustomEmoji'
           '#microsoft.graph.teamworkMessaging': '#/components/schemas/microsoft.graph.teamworkMessaging'
           '#microsoft.graph.teamworkPeripheral': '#/components/schemas/microsoft.graph.teamworkPeripheral'
           '#microsoft.graph.teamworkSection': '#/components/schemas/microsoft.graph.teamworkSection'
           '#microsoft.graph.teamworkSectionItem': '#/components/schemas/microsoft.graph.teamworkSectionItem'
           '#microsoft.graph.teamworkTag': '#/components/schemas/microsoft.graph.teamworkTag'
+          '#microsoft.graph.teamworkChannelTag': '#/components/schemas/microsoft.graph.teamworkChannelTag'
           '#microsoft.graph.teamworkTagMember': '#/components/schemas/microsoft.graph.teamworkTagMember'
           '#microsoft.graph.template': '#/components/schemas/microsoft.graph.template'
           '#microsoft.graph.tenantActivitiesContainer': '#/components/schemas/microsoft.graph.tenantActivitiesContainer'
@@ -2760,6 +2787,7 @@ components:
           '#microsoft.graph.unifiedRoleManagementPolicyRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyRule'
           '#microsoft.graph.unifiedRoleManagementPolicyApprovalRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyApprovalRule'
           '#microsoft.graph.unifiedRoleManagementPolicyAuthenticationContextRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyAuthenticationContextRule'
+          '#microsoft.graph.unifiedRoleManagementPolicyCustomExtensionRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyCustomExtensionRule'
           '#microsoft.graph.unifiedRoleManagementPolicyEnablementRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyEnablementRule'
           '#microsoft.graph.unifiedRoleManagementPolicyExpirationRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyExpirationRule'
           '#microsoft.graph.unifiedRoleManagementPolicyNotificationRule': '#/components/schemas/microsoft.graph.unifiedRoleManagementPolicyNotificationRule'
@@ -3321,6 +3349,7 @@ components:
           '#microsoft.graph.security.caseManagement.incidentRelation': '#/components/schemas/microsoft.graph.security.caseManagement.incidentRelation'
           '#microsoft.graph.security.caseManagement.recommendationRelation': '#/components/schemas/microsoft.graph.security.caseManagement.recommendationRelation'
           '#microsoft.graph.security.caseManagement.workspaceIndicatorRelation': '#/components/schemas/microsoft.graph.security.caseManagement.workspaceIndicatorRelation'
+          '#microsoft.graph.security.caseManagement.slaPolicyDefinition': '#/components/schemas/microsoft.graph.security.caseManagement.slaPolicyDefinition'
           '#microsoft.graph.security.caseManagement.task': '#/components/schemas/microsoft.graph.security.caseManagement.task'
           '#microsoft.graph.security.caseManagement.caseTypeConfiguration': '#/components/schemas/microsoft.graph.security.caseManagement.caseTypeConfiguration'
           '#microsoft.graph.security.caseManagement.customFieldDefinition': '#/components/schemas/microsoft.graph.security.caseManagement.customFieldDefinition'
@@ -3329,6 +3358,7 @@ components:
           '#microsoft.graph.security.caseManagement.optionsCustomFieldDefinition': '#/components/schemas/microsoft.graph.security.caseManagement.optionsCustomFieldDefinition'
           '#microsoft.graph.security.caseManagement.stringCustomFieldDefinition': '#/components/schemas/microsoft.graph.security.caseManagement.stringCustomFieldDefinition'
           '#microsoft.graph.security.caseManagement.statusDefinition': '#/components/schemas/microsoft.graph.security.caseManagement.statusDefinition'
+          '#microsoft.graph.security.contentManagement.contentManagementRepository': '#/components/schemas/microsoft.graph.security.contentManagement.contentManagementRepository'
           '#microsoft.graph.security.dlp.baseAuditRecord': '#/components/schemas/microsoft.graph.security.dlp.baseAuditRecord'
           '#microsoft.graph.security.dlp.complianceBaseAuditRecord': '#/components/schemas/microsoft.graph.security.dlp.complianceBaseAuditRecord'
           '#microsoft.graph.security.dlp.complianceDLPBaseAuditRecord': '#/components/schemas/microsoft.graph.security.dlp.complianceDLPBaseAuditRecord'
@@ -3352,6 +3382,9 @@ components:
           '#microsoft.graph.termStore.set': '#/components/schemas/microsoft.graph.termStore.set'
           '#microsoft.graph.termStore.store': '#/components/schemas/microsoft.graph.termStore.store'
           '#microsoft.graph.termStore.term': '#/components/schemas/microsoft.graph.termStore.term'
+          '#microsoft.graph.windowsUpdates.applicableCatalog': '#/components/schemas/microsoft.graph.windowsUpdates.applicableCatalog'
+          '#microsoft.graph.windowsUpdates.applicableCatalogSummary': '#/components/schemas/microsoft.graph.windowsUpdates.applicableCatalogSummary'
+          '#microsoft.graph.windowsUpdates.applicableDevice': '#/components/schemas/microsoft.graph.windowsUpdates.applicableDevice'
           '#microsoft.graph.windowsUpdates.catalog': '#/components/schemas/microsoft.graph.windowsUpdates.catalog'
           '#microsoft.graph.windowsUpdates.catalogEntry': '#/components/schemas/microsoft.graph.windowsUpdates.catalogEntry'
           '#microsoft.graph.windowsUpdates.softwareUpdateCatalogEntry': '#/components/schemas/microsoft.graph.windowsUpdates.softwareUpdateCatalogEntry'
@@ -3363,21 +3396,31 @@ components:
           '#microsoft.graph.windowsUpdates.contentApproval': '#/components/schemas/microsoft.graph.windowsUpdates.contentApproval'
           '#microsoft.graph.windowsUpdates.deployment': '#/components/schemas/microsoft.graph.windowsUpdates.deployment'
           '#microsoft.graph.windowsUpdates.deploymentAudience': '#/components/schemas/microsoft.graph.windowsUpdates.deploymentAudience'
+          '#microsoft.graph.windowsUpdates.deviceProfile': '#/components/schemas/microsoft.graph.windowsUpdates.deviceProfile'
+          '#microsoft.graph.windowsUpdates.driverUpdateDeviceStatus': '#/components/schemas/microsoft.graph.windowsUpdates.driverUpdateDeviceStatus'
+          '#microsoft.graph.windowsUpdates.driverUpdateReport': '#/components/schemas/microsoft.graph.windowsUpdates.driverUpdateReport'
           '#microsoft.graph.windowsUpdates.edition': '#/components/schemas/microsoft.graph.windowsUpdates.edition'
           '#microsoft.graph.windowsUpdates.knowledgeBaseArticle': '#/components/schemas/microsoft.graph.windowsUpdates.knowledgeBaseArticle'
           '#microsoft.graph.windowsUpdates.knownIssue': '#/components/schemas/microsoft.graph.windowsUpdates.knownIssue'
           '#microsoft.graph.windowsUpdates.policy': '#/components/schemas/microsoft.graph.windowsUpdates.policy'
+          '#microsoft.graph.windowsUpdates.driverUpdatePolicy': '#/components/schemas/microsoft.graph.windowsUpdates.driverUpdatePolicy'
+          '#microsoft.graph.windowsUpdates.featureUpdatePolicy': '#/components/schemas/microsoft.graph.windowsUpdates.featureUpdatePolicy'
           '#microsoft.graph.windowsUpdates.qualityUpdatePolicy': '#/components/schemas/microsoft.graph.windowsUpdates.qualityUpdatePolicy'
           '#microsoft.graph.windowsUpdates.policyApproval': '#/components/schemas/microsoft.graph.windowsUpdates.policyApproval'
+          '#microsoft.graph.windowsUpdates.policyAssignment': '#/components/schemas/microsoft.graph.windowsUpdates.policyAssignment'
           '#microsoft.graph.windowsUpdates.product': '#/components/schemas/microsoft.graph.windowsUpdates.product'
           '#microsoft.graph.windowsUpdates.productRevision': '#/components/schemas/microsoft.graph.windowsUpdates.productRevision'
           '#microsoft.graph.windowsUpdates.resourceConnection': '#/components/schemas/microsoft.graph.windowsUpdates.resourceConnection'
           '#microsoft.graph.windowsUpdates.operationalInsightsConnection': '#/components/schemas/microsoft.graph.windowsUpdates.operationalInsightsConnection'
           '#microsoft.graph.windowsUpdates.ring': '#/components/schemas/microsoft.graph.windowsUpdates.ring'
+          '#microsoft.graph.windowsUpdates.driverUpdateRing': '#/components/schemas/microsoft.graph.windowsUpdates.driverUpdateRing'
+          '#microsoft.graph.windowsUpdates.featureUpdateRing': '#/components/schemas/microsoft.graph.windowsUpdates.featureUpdateRing'
           '#microsoft.graph.windowsUpdates.qualityUpdateRing': '#/components/schemas/microsoft.graph.windowsUpdates.qualityUpdateRing'
+          '#microsoft.graph.windowsUpdates.tenantSetting': '#/components/schemas/microsoft.graph.windowsUpdates.tenantSetting'
           '#microsoft.graph.windowsUpdates.updatableAsset': '#/components/schemas/microsoft.graph.windowsUpdates.updatableAsset'
           '#microsoft.graph.windowsUpdates.azureADDevice': '#/components/schemas/microsoft.graph.windowsUpdates.azureADDevice'
           '#microsoft.graph.windowsUpdates.updatableAssetGroup': '#/components/schemas/microsoft.graph.windowsUpdates.updatableAssetGroup'
+          '#microsoft.graph.windowsUpdates.updateData': '#/components/schemas/microsoft.graph.windowsUpdates.updateData'
           '#microsoft.graph.windowsUpdates.updatePolicy': '#/components/schemas/microsoft.graph.windowsUpdates.updatePolicy'
     microsoft.graph.driftedProperty:
       title: driftedProperty
@@ -3496,6 +3539,7 @@ components:
           '#microsoft.graph.communicationsIdentitySet': '#/components/schemas/microsoft.graph.communicationsIdentitySet'
           '#microsoft.graph.customEmojiFromIdentitySet': '#/components/schemas/microsoft.graph.customEmojiFromIdentitySet'
           '#microsoft.graph.engagementIdentitySet': '#/components/schemas/microsoft.graph.engagementIdentitySet'
+          '#microsoft.graph.investigationIdentitySet': '#/components/schemas/microsoft.graph.investigationIdentitySet'
           '#microsoft.graph.sharePointIdentitySet': '#/components/schemas/microsoft.graph.sharePointIdentitySet'
     microsoft.graph.monitorMode:
       title: monitorMode
@@ -3688,6 +3732,7 @@ components:
           '#microsoft.graph.communicationsGuestIdentity': '#/components/schemas/microsoft.graph.communicationsGuestIdentity'
           '#microsoft.graph.communicationsPhoneIdentity': '#/components/schemas/microsoft.graph.communicationsPhoneIdentity'
           '#microsoft.graph.communicationsUserIdentity': '#/components/schemas/microsoft.graph.communicationsUserIdentity'
+          '#microsoft.graph.copilotPackageRequestPrincipal': '#/components/schemas/microsoft.graph.copilotPackageRequestPrincipal'
           '#microsoft.graph.emailIdentity': '#/components/schemas/microsoft.graph.emailIdentity'
           '#microsoft.graph.groupIdentity': '#/components/schemas/microsoft.graph.groupIdentity'
           '#microsoft.graph.initiator': '#/components/schemas/microsoft.graph.initiator'

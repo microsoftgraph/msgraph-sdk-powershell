@@ -45,6 +45,9 @@ namespace Microsoft.Graph.PowerShell.Calendar
         public Microsoft.Graph.PowerShell.Calendar.Client.Models.PhysicalAddress? Address { get; set; }
 
         [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.Calendar.Client.Models.StringDictionary? CustomProperties { get; set; }
+
+        [Parameter(Mandatory = false)]
         public Microsoft.Graph.PowerShell.Calendar.Client.Models.OutlookGeoCoordinates? GeoCoordinates { get; set; }
 
 
@@ -82,6 +85,9 @@ namespace Microsoft.Graph.PowerShell.Calendar
 
     if (this.IsParameterBound(nameof(Address)))
         body.Address = Address;
+
+    if (this.IsParameterBound(nameof(CustomProperties)))
+        body.CustomProperties = CustomProperties;
 
     if (this.IsParameterBound(nameof(GeoCoordinates)))
         body.GeoCoordinates = GeoCoordinates;

@@ -3,6 +3,7 @@
 using Microsoft.Graph.PowerShell.Security.Client.Models.ODataErrors;
 using Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement;
 using Microsoft.Graph.PowerShell.Security.Client.Security.CaseManagement.CaseTypeConfigurations.Item.CustomFields;
+using Microsoft.Graph.PowerShell.Security.Client.Security.CaseManagement.CaseTypeConfigurations.Item.SlaPolicies;
 using Microsoft.Graph.PowerShell.Security.Client.Security.CaseManagement.CaseTypeConfigurations.Item.Statuses;
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
@@ -24,6 +25,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Security.CaseManagement.Cas
         public global::Microsoft.Graph.PowerShell.Security.Client.Security.CaseManagement.CaseTypeConfigurations.Item.CustomFields.CustomFieldsRequestBuilder CustomFields
         {
             get => new global::Microsoft.Graph.PowerShell.Security.Client.Security.CaseManagement.CaseTypeConfigurations.Item.CustomFields.CustomFieldsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The slaPolicies property</summary>
+        public global::Microsoft.Graph.PowerShell.Security.Client.Security.CaseManagement.CaseTypeConfigurations.Item.SlaPolicies.SlaPoliciesRequestBuilder SlaPolicies
+        {
+            get => new global::Microsoft.Graph.PowerShell.Security.Client.Security.CaseManagement.CaseTypeConfigurations.Item.SlaPolicies.SlaPoliciesRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The statuses property</summary>
         public global::Microsoft.Graph.PowerShell.Security.Client.Security.CaseManagement.CaseTypeConfigurations.Item.Statuses.StatusesRequestBuilder Statuses

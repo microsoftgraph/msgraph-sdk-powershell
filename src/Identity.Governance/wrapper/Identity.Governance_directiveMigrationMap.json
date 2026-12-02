@@ -25,7 +25,8 @@
         "gitBlob": "625e577e80c542da82d1708a2a67d5efcca0ed1e"
       }
     ],
-    "selectorAudit": "One-time source review preserves the original operation selection and verified removals in audit artifacts. The ordinary ledger uses literal current compatible IDs only; no Legacy helper/schema."
+    "selectorAudit": "One-time source review preserves the original operation selection and verified removals in audit artifacts. The ordinary ledger uses literal current compatible IDs only; no Legacy helper/schema.",
+    "refreshReview": "The December 2026 refresh prunes expired privilegedAccess operations. Six directive-1 GETs and both directive-56 PATCH routes are recorded in openApiDocs_KiotaCompat/beta/deprecated-removals.json and no longer occur in the active evidence. Existing naming and suppression rules remain unchanged."
   },
   "mappings": [
     {
@@ -5239,36 +5240,6 @@
               "method": "PATCH",
               "path": "/identityGovernance/roleManagementAlerts",
               "operationId": "identityGovernance_UpdateRoleManagementAlert"
-            },
-            {
-              "method": "GET",
-              "path": "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/roleDefinition/resource",
-              "operationId": "privilegedAccess.roleAssignmentRequest.roleDefinition_GetResource"
-            },
-            {
-              "method": "GET",
-              "path": "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/roleDefinition/roleSetting",
-              "operationId": "privilegedAccess.roleAssignmentRequest.roleDefinition_GetRoleSetting"
-            },
-            {
-              "method": "GET",
-              "path": "/privilegedAccess/{privilegedAccess-id}/roleAssignments/{governanceRoleAssignment-id}/roleDefinition/resource",
-              "operationId": "privilegedAccess.roleAssignment.roleDefinition_GetResource"
-            },
-            {
-              "method": "GET",
-              "path": "/privilegedAccess/{privilegedAccess-id}/roleAssignments/{governanceRoleAssignment-id}/roleDefinition/roleSetting",
-              "operationId": "privilegedAccess.roleAssignment.roleDefinition_GetRoleSetting"
-            },
-            {
-              "method": "GET",
-              "path": "/privilegedAccess/{privilegedAccess-id}/roleSettings/{governanceRoleSetting-id}/roleDefinition/resource",
-              "operationId": "privilegedAccess.roleSetting.roleDefinition_GetResource"
-            },
-            {
-              "method": "GET",
-              "path": "/privilegedAccess/{privilegedAccess-id}/roleSettings/{governanceRoleSetting-id}/roleDefinition/roleSetting",
-              "operationId": "privilegedAccess.roleSetting.roleDefinition_GetRoleSetting"
             }
           ],
           "notes": "Ordinary literal current-spec evidence after the source-specific scope correction; no Legacy validation mode or final-operation translation schema."
@@ -6676,26 +6647,15 @@
       "classification": "CmdletSuppression",
       "sourceContains": "(.*)Privileged(Access|AccessResource)RoleAssignmentRequest$",
       "implementation": "StructuralNaming",
-      "notes": "Compatible beta has one PATCH per top-level/resource-nested request route and no second Update1 operation. Structural path naming separates the two subjects and updateRequest action; no numeric duplicate variants are generated. Preserve the unique PATCH routes rather than guessing that the only PATCH is the retired Update1 overload.",
+      "notes": "The former beta top-level/resource-nested request PATCH routes have expired and are pruned, as recorded in beta/deprecated-removals.json. Neither active profile has these Update1 operations. Structural naming remains unchanged for any matching input.",
       "profiles": {
         "v1.0": {
           "absenceExpected": true,
           "operations": []
         },
         "beta": {
-          "absenceExpected": false,
-          "operations": [
-            {
-              "method": "PATCH",
-              "path": "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}",
-              "operationId": "privilegedAccess.resource_UpdateRoleAssignmentRequest"
-            },
-            {
-              "method": "PATCH",
-              "path": "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}",
-              "operationId": "privilegedAccess_UpdateRoleAssignmentRequest"
-            }
-          ]
+          "absenceExpected": true,
+          "operations": []
         }
       }
     },

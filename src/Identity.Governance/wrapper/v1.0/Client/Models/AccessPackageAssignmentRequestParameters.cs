@@ -14,7 +14,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The bypassApproval property</summary>
+        /// <summary>When true, bypasses the approval requirement configured on the access package policy for this request.</summary>
         public bool? BypassApproval { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

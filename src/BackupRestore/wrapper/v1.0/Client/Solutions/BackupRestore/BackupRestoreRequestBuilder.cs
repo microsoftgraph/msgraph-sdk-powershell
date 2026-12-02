@@ -18,6 +18,7 @@ using Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestore.On
 using Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestore.OneDriveForBusinessRestoreSessions;
 using Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestore.ProtectionPolicies;
 using Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestore.ProtectionUnits;
+using Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestore.Reports;
 using Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestore.RestorePoints;
 using Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestore.RestoreSessions;
 using Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestore.ServiceApps;
@@ -122,6 +123,11 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestor
         public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestore.ProtectionUnits.ProtectionUnitsRequestBuilder ProtectionUnits
         {
             get => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestore.ProtectionUnits.ProtectionUnitsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The reports property</summary>
+        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestore.Reports.ReportsRequestBuilder Reports
+        {
+            get => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestore.Reports.ReportsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The restorePoints property</summary>
         public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestore.RestorePoints.RestorePointsRequestBuilder RestorePoints

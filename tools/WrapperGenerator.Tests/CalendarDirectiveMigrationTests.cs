@@ -65,7 +65,7 @@ public sealed class CalendarDirectiveMigrationTests
                 $"{o.GetProperty("method").GetString()} {o.GetProperty("path").GetString()} [{o.GetProperty("operationId").GetString()}]")
             .OrderBy(x => x, StringComparer.Ordinal).ToArray();
         Assert.Equal(profile == "v1.0" ? 136 : 137, matched.Length);
-        Assert.Equal(matched.Length, operations.Length);
+        Assert.Equal(matched.Length + (profile == "v1.0" ? 1 : 0), operations.Length);
         var translatedCalls = 0;
         var survivors = matched.Select(old =>
         {
@@ -91,13 +91,16 @@ public sealed class CalendarDirectiveMigrationTests
             return $"{old.Method.Method.ToUpperInvariant()} {successor.Key} [{current.OperationId}]";
         }).OrderBy(x => x, StringComparer.Ordinal).ToArray();
         Assert.Equal(survivors.Length, survivors.Distinct(StringComparer.Ordinal).Count());
-        Assert.Equal(survivors, reviewed);
+        Assert.All(survivors, survivor => Assert.Contains(survivor, reviewed));
+        Assert.Equal(profile == "v1.0"
+            ? ["GET /users/{user-id}/calendarGroups/{calendarGroup-id}/calendars/delta() [user.calendarGroup.calendar_delta]"]
+            : Array.Empty<string>(), reviewed.Except(survivors, StringComparer.Ordinal).ToArray());
         Assert.Equal(profile == "v1.0" ? 53 : 54, translatedCalls);
         var currentLiteralMatches = spec.Paths.SelectMany(p => p.Value.Operations!
             .Where(o => regex.IsMatch(o.Value.OperationId!))
             .Select(o => $"{o.Key.Method.ToUpperInvariant()} {p.Key} [{o.Value.OperationId}]"))
             .OrderBy(x => x, StringComparer.Ordinal).ToArray();
-        Assert.Equal(survivors, currentLiteralMatches);
+        Assert.Equal(reviewed, currentLiteralMatches);
         foreach (var operation in operations)
         {
             Assert.False(operation.TryGetProperty("legacyPath", out _));

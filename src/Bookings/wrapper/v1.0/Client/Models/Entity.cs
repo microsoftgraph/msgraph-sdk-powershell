@@ -49,6 +49,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
             return mappingValue switch
             {
                 "#microsoft.graph.attendanceRecord" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.AttendanceRecord(),
+                "#microsoft.graph.backupReport" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BackupReport(),
                 "#microsoft.graph.backupRestoreRoot" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BackupRestoreRoot(),
                 "#microsoft.graph.bookingAppointment" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingAppointment(),
                 "#microsoft.graph.bookingBusiness" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingBusiness(),
@@ -58,6 +59,8 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
                 "#microsoft.graph.bookingService" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingService(),
                 "#microsoft.graph.bookingStaffMemberBase" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingStaffMemberBase(),
                 "#microsoft.graph.browseSessionBase" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BrowseSessionBase(),
+                "#microsoft.graph.crossTenantMigrationJob" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationJob(),
+                "#microsoft.graph.crossTenantMigrationTask" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationTask(),
                 "#microsoft.graph.driveProtectionRule" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionRule(),
                 "#microsoft.graph.driveProtectionUnit" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionUnit(),
                 "#microsoft.graph.driveProtectionUnitsBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionUnitsBulkAdditionJob(),
@@ -76,6 +79,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
                 "#microsoft.graph.mailboxRestoreArtifact" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifact(),
                 "#microsoft.graph.mailboxRestoreArtifactsBulkAdditionRequest" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifactsBulkAdditionRequest(),
                 "#microsoft.graph.meetingAttendanceReport" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MeetingAttendanceReport(),
+                "#microsoft.graph.migrationsRoot" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MigrationsRoot(),
                 "#microsoft.graph.oneDriveForBusinessBrowseSession" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.OneDriveForBusinessBrowseSession(),
                 "#microsoft.graph.oneDriveForBusinessProtectionPolicy" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.OneDriveForBusinessProtectionPolicy(),
                 "#microsoft.graph.oneDriveForBusinessRestoreSession" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.OneDriveForBusinessRestoreSession(),

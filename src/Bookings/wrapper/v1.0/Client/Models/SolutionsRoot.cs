@@ -38,6 +38,14 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCurrency> BookingCurrencies { get; set; }
 #endif
+        /// <summary>The entry point for cross-tenant migration operations.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MigrationsRoot? Migrations { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MigrationsRoot Migrations { get; set; }
+#endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -82,6 +90,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
                 { "backupRestore", n => { BackupRestore = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BackupRestoreRoot>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BackupRestoreRoot.CreateFromDiscriminatorValue); } },
                 { "bookingBusinesses", n => { BookingBusinesses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingBusiness>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingBusiness.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "bookingCurrencies", n => { BookingCurrencies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCurrency>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCurrency.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "migrations", n => { Migrations = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MigrationsRoot>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MigrationsRoot.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "virtualEvents", n => { VirtualEvents = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventsRoot>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventsRoot.CreateFromDiscriminatorValue); } },
             };
@@ -96,6 +105,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BackupRestoreRoot>("backupRestore", BackupRestore);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingBusiness>("bookingBusinesses", BookingBusinesses);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCurrency>("bookingCurrencies", BookingCurrencies);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MigrationsRoot>("migrations", Migrations);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventsRoot>("virtualEvents", VirtualEvents);
             writer.WriteAdditionalData(AdditionalData);

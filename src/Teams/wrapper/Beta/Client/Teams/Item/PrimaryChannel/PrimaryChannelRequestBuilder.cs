@@ -17,6 +17,7 @@ using Microsoft.Graph.PowerShell.Teams.Client.Teams.Item.PrimaryChannel.RemoveEm
 using Microsoft.Graph.PowerShell.Teams.Client.Teams.Item.PrimaryChannel.SharedWithTeams;
 using Microsoft.Graph.PowerShell.Teams.Client.Teams.Item.PrimaryChannel.StartMigration;
 using Microsoft.Graph.PowerShell.Teams.Client.Teams.Item.PrimaryChannel.Tabs;
+using Microsoft.Graph.PowerShell.Teams.Client.Teams.Item.PrimaryChannel.Tags;
 using Microsoft.Graph.PowerShell.Teams.Client.Teams.Item.PrimaryChannel.Unarchive;
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
@@ -108,6 +109,11 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Teams.Item.PrimaryChannel
         public global::Microsoft.Graph.PowerShell.Teams.Client.Teams.Item.PrimaryChannel.Tabs.TabsRequestBuilder Tabs
         {
             get => new global::Microsoft.Graph.PowerShell.Teams.Client.Teams.Item.PrimaryChannel.Tabs.TabsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The tags property</summary>
+        public global::Microsoft.Graph.PowerShell.Teams.Client.Teams.Item.PrimaryChannel.Tags.TagsRequestBuilder Tags
+        {
+            get => new global::Microsoft.Graph.PowerShell.Teams.Client.Teams.Item.PrimaryChannel.Tags.TagsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The unarchive property</summary>
         public global::Microsoft.Graph.PowerShell.Teams.Client.Teams.Item.PrimaryChannel.Unarchive.UnarchiveRequestBuilder Unarchive

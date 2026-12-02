@@ -92,6 +92,14 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
 #else
         public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.LabelsRoot Labels { get; set; }
 #endif
+        /// <summary>Container for the security rules configured in Microsoft Defender XDR, including custom detection rules.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RulesRoot? Rules { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RulesRoot Rules { get; set; }
+#endif
         /// <summary>The secureScoreControlProfiles property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -168,6 +176,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "identities", n => { Identities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IdentityContainer>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IdentityContainer.CreateFromDiscriminatorValue); } },
                 { "incidents", n => { Incidents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Incident>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Incident.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "labels", n => { Labels = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.LabelsRoot>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.LabelsRoot.CreateFromDiscriminatorValue); } },
+                { "rules", n => { Rules = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RulesRoot>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RulesRoot.CreateFromDiscriminatorValue); } },
                 { "secureScoreControlProfiles", n => { SecureScoreControlProfiles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScoreControlProfile>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScoreControlProfile.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "secureScores", n => { SecureScores = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScore>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScore.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "subjectRightsRequests", n => { SubjectRightsRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequest>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequest.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -194,6 +203,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IdentityContainer>("identities", Identities);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Incident>("incidents", Incidents);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.LabelsRoot>("labels", Labels);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RulesRoot>("rules", Rules);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScoreControlProfile>("secureScoreControlProfiles", SecureScoreControlProfiles);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScore>("secureScores", SecureScores);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequest>("subjectRightsRequests", SubjectRightsRequests);

@@ -116,7 +116,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.FeatureRolloutPolicy> FeatureRolloutPolicies { get; set; }
 #endif
-        /// <summary>The federatedTokenValidationPolicy property</summary>
+        /// <summary>Represents a policy to control enabling or disabling validation of federation authentication tokens.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.FederatedTokenValidationPolicy? FederatedTokenValidationPolicy { get; set; }

@@ -43,7 +43,8 @@ directive:
     remove: true
 # Remove New/Update-CrossTenantMigrationJobUser, they are not supported operations
 # Wrapper migration: directive 4 suppresses user collection POST and item PATCH.
-# Scope: beta only; v1.0 is excluded, not an API-absence claim. All profile-local
+# Scope: both compatible profiles; the refreshed v1.0 spec now has reviewed
+# evidence matching beta and uses the same shared rules. All profile-local
 # readmes and src/readme.graph.md are ignored. Parameter aliases/transforms and
 # schema/response directives remain Deferred (none occur in this shared file).
   - where:

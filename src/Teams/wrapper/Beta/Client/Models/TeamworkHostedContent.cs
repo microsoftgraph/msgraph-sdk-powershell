@@ -40,6 +40,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             return mappingValue switch
             {
                 "#microsoft.graph.chatMessageHostedContent" => new global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessageHostedContent(),
+                "#microsoft.graph.teamworkCustomEmoji" => new global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkCustomEmoji(),
                 _ => new global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkHostedContent(),
             };
         }

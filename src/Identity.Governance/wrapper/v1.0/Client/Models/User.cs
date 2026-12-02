@@ -276,6 +276,14 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
 #else
         public string DisplayName { get; set; }
 #endif
+        /// <summary>The personal distribution lists in the user&apos;s mailbox. Read-only. Nullable.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DistributionList>? DistributionLists { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DistributionList> DistributionLists { get; set; }
+#endif
         /// <summary>The user&apos;s OneDrive. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -1071,6 +1079,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
                 { "deviceManagementTroubleshootingEvents", n => { DeviceManagementTroubleshootingEvents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DeviceManagementTroubleshootingEvent>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DeviceManagementTroubleshootingEvent.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "directReports", n => { DirectReports = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
+                { "distributionLists", n => { DistributionLists = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DistributionList>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DistributionList.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "drive", n => { Drive = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Drive>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Drive.CreateFromDiscriminatorValue); } },
                 { "drives", n => { Drives = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Drive>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Drive.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "employeeExperience", n => { EmployeeExperience = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.EmployeeExperienceUser>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.EmployeeExperienceUser.CreateFromDiscriminatorValue); } },
@@ -1217,6 +1226,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DeviceManagementTroubleshootingEvent>("deviceManagementTroubleshootingEvents", DeviceManagementTroubleshootingEvents);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DirectoryObject>("directReports", DirectReports);
             writer.WriteStringValue("displayName", DisplayName);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DistributionList>("distributionLists", DistributionLists);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Drive>("drive", Drive);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Drive>("drives", Drives);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.EmployeeExperienceUser>("employeeExperience", EmployeeExperience);

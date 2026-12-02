@@ -32,6 +32,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates
         public global::System.DateTimeOffset? LastModifiedDateTime { get; set; }
 
         [Parameter(Mandatory = false)]
+        public global::System.DateTimeOffset? StartDateTime { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApprovedBy? ApprovedBy { get; set; }
+
+        [Parameter(Mandatory = false)]
         public Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalStatus? Status { get; set; }
 
 
@@ -54,6 +60,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates
 
     if (this.IsParameterBound(nameof(LastModifiedDateTime)))
         body.LastModifiedDateTime = LastModifiedDateTime;
+
+    if (this.IsParameterBound(nameof(StartDateTime)))
+        body.StartDateTime = StartDateTime;
+
+    if (this.IsParameterBound(nameof(ApprovedBy)))
+        body.ApprovedBy = ApprovedBy;
 
     if (this.IsParameterBound(nameof(Status)))
         body.Status = Status;

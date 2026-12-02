@@ -1111,7 +1111,7 @@ paths:
       tags:
         - solutions.backupRestoreRoot
       summary: Update exchangeProtectionPolicy
-      description: Update an Exchange protection policy. This method adds a mailboxprotectionunit to or removes it from the protection policy.
+      description: Update an Exchange protection policy. This method updates retention settings or adds a mailboxProtectionUnit to or removes it from the protection policy.
       externalDocs:
         description: Find more info here
         url: https://learn.microsoft.com/graph/api/exchangeprotectionpolicy-update?view=graph-rest-1.0
@@ -3209,7 +3209,7 @@ paths:
       tags:
         - solutions.backupRestoreRoot
       summary: Update oneDriveForBusinessProtectionPolicy
-      description: Update the protection policy for the OneDrive service in Microsoft 365. This method adds a driveProtectionUnit to or removes it from a oneDriveForBusinessProtectionPolicy object.
+      description: Update the protection policy for the OneDrive service in Microsoft 365. This method updates retention settings or adds a driveProtectionUnit to or removes it from a oneDriveForBusinessProtectionPolicy object.
       externalDocs:
         description: Find more info here
         url: https://learn.microsoft.com/graph/api/onedriveforbusinessprotectionpolicy-update?view=graph-rest-1.0
@@ -5131,6 +5131,115 @@ paths:
           $ref: '#/components/responses/error'
         5XX:
           $ref: '#/components/responses/error'
+  /solutions/backupRestore/reports:
+    get:
+      tags:
+        - solutions.backupRestoreRoot
+      summary: Get reports from solutions
+      description: The backup reports available in the tenant.
+      operationId: solution.backupRestore_GetReport
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.backupReport'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - solutions.backupRestoreRoot
+      summary: Update the navigation property reports in solutions
+      operationId: solution.backupRestore_UpdateReport
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.backupReport'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.backupReport'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - solutions.backupRestoreRoot
+      summary: Delete navigation property reports for solutions
+      operationId: solution.backupRestore_DeleteReport
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  '/solutions/backupRestore/reports/getStatisticsByPolicy(policyId=''{policyId}'')':
+    get:
+      tags:
+        - solutions.backupRestoreRoot
+      summary: Invoke function getStatisticsByPolicy
+      description: Get the statistics that correspond to the specified policy ID of a backupPolicyReport.
+      externalDocs:
+        description: Find more info here
+        url: https://learn.microsoft.com/graph/api/backupreport-getstatisticsbypolicy?view=graph-rest-1.0
+      operationId: solution.backupRestore.report_getStatisticsGraphBPrePolicy
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                anyOf:
+                  - $ref: '#/components/schemas/microsoft.graph.backupPolicyReport'
+                  - type: object
+                    nullable: true
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: function
   /solutions/backupRestore/restorePoints:
     get:
       tags:
@@ -5301,7 +5410,7 @@ paths:
       tags:
         - solutions.backupRestoreRoot
       summary: Get protectionUnit from solutions
-      description: 'The site, drive, or mailbox units that are protected under a protection policy.'
+      description: 'The site, drive, or mailbox unit protected under a protection policy. Supports $expand and $filter on protectionUnit/policyId using the eq operator.'
       operationId: solution.backupRestore.restorePoint_GetProtectionUnit
       parameters:
         - name: $select
@@ -5357,7 +5466,7 @@ paths:
       tags:
         - solutions.backupRestoreRoot
       summary: Invoke action search
-      description: Search for the restorePoint objects associated with a protectionUnit.
+      description: Search for the restorePoint objects associated with a protectionUnit. You can also provide policyId to scope the search to a protection policy and validate that the specified protection units belong to that policy.
       externalDocs:
         description: Find more info here
         url: https://learn.microsoft.com/graph/api/restorepoint-search?view=graph-rest-1.0
@@ -5394,6 +5503,9 @@ paths:
                     - $ref: '#/components/schemas/microsoft.graph.artifactQuery'
                     - type: object
                       nullable: true
+                policyId:
+                  type: string
+                  nullable: true
         required: true
       responses:
         2XX:
@@ -6191,7 +6303,7 @@ paths:
       tags:
         - solutions.backupRestoreRoot
       summary: Update sharePointProtectionPolicy
-      description: Update a SharePoint protection policy. This method adds a siteprotectionunit to or removes it from the protection policy.
+      description: Update a SharePoint protection policy. This method updates retention settings or adds a siteProtectionUnit to or removes it from the protection policy.
       externalDocs:
         description: Find more info here
         url: https://learn.microsoft.com/graph/api/sharepointprotectionpolicy-update?view=graph-rest-1.0
@@ -8013,6 +8125,13 @@ components:
                 $ref: '#/components/schemas/microsoft.graph.protectionUnitBase'
               description: List of protection units in the tenant.
               x-ms-navigationProperty: true
+            reports:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.backupReport'
+                - type: object
+                  nullable: true
+              description: The backup reports available in the tenant.
+              x-ms-navigationProperty: true
             restorePoints:
               type: array
               items:
@@ -8152,6 +8271,18 @@ components:
         - '@odata.type'
       type: object
       properties:
+        createdBy:
+          anyOf:
+            - $ref: '#/components/schemas/microsoft.graph.identitySet'
+            - type: object
+              nullable: true
+          description: The identity of the user or application that created the item. Returned only when type is file or folder.
+        createdDateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: 'The date and time when the item was created. Returned only when type is file or folder. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.'
+          format: date-time
+          nullable: true
         itemKey:
           type: string
           description: Unique identifier of the returned item.
@@ -8162,6 +8293,18 @@ components:
           type: number
           description: 'The count of items present within the items; for example, the count of files in a folder.'
           format: int32
+          nullable: true
+        lastModifiedBy:
+          anyOf:
+            - $ref: '#/components/schemas/microsoft.graph.identitySet'
+            - type: object
+              nullable: true
+          description: The identity of the user or application that last modified the item. Returned only when type is file or folder.
+        lastModifiedDateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: 'The date and time when the item was last modified. Returned only when type is file or folder. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.'
+          format: date-time
           nullable: true
         name:
           type: string
@@ -8439,7 +8582,7 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.protectionUnitBase'
                 - type: object
                   nullable: true
-              description: 'The site, drive, or mailbox units that are protected under a protection policy.'
+              description: 'The site, drive, or mailbox unit protected under a protection policy. Supports $expand and $filter on protectionUnit/policyId using the eq operator.'
               x-ms-navigationProperty: true
             '@odata.type':
               type: string
@@ -8755,6 +8898,12 @@ components:
             - '@odata.type'
           type: object
           properties:
+            backupRetentionPeriodInDays:
+              maximum: 2147483647
+              minimum: -2147483648
+              type: number
+              description: 'The policy-configured retention period of the backup, in days. Not nullable.'
+              format: int32
             createdBy:
               anyOf:
                 - $ref: '#/components/schemas/microsoft.graph.identitySet'
@@ -8791,6 +8940,13 @@ components:
               description: 'The date and time when protection unit offboard was requested. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.'
               format: date-time
               nullable: true
+            pendingRetentionPeriodChange:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.retentionPeriodChange'
+                - type: object
+                  nullable: true
+              description: The retention period change to be applied to the protection unit when it moves between policies with different retention periods. Read-only. null when no change is pending.
+              readOnly: true
             policyId:
               type: string
               description: The unique identifier of the protection policy based on which protection unit was created.
@@ -8837,6 +8993,34 @@ components:
               type: string
               default: '#microsoft.graph.siteProtectionUnit'
       x-ms-discriminator-value: '#microsoft.graph.siteProtectionUnit'
+    microsoft.graph.backupReport:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.entity'
+        - title: backupReport
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            '@odata.type':
+              type: string
+      x-ms-discriminator-value: '#microsoft.graph.backupReport'
+    microsoft.graph.backupPolicyReport:
+      title: backupPolicyReport
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        backupPolicyId:
+          type: string
+          description: The ID of the backup policy.
+        countStatistics:
+          $ref: '#/components/schemas/microsoft.graph.backupCountStatistics'
+        displayName:
+          type: string
+          description: The display name of the backup policy.
+          nullable: true
+        '@odata.type':
+          type: string
     microsoft.graph.timePeriod:
       title: timePeriod
       required:
@@ -8957,6 +9141,10 @@ components:
               type: string
               description: Timestamp of the last modification of the restore session.
               format: date-time
+              nullable: true
+            policyId:
+              type: string
+              description: 'The identifier of the protection policy that scopes the restore session. When supplied during creation or update, the service validates that the referenced protection units belong to the specified policy.'
               nullable: true
             restoreJobType:
               anyOf:
@@ -9156,7 +9344,7 @@ components:
           properties:
             siteId:
               type: string
-              description: Id of the site in which artifact is present.
+              description: The ID of the site in which the artifact is present.
               nullable: true
             '@odata.type':
               type: string
@@ -9355,6 +9543,7 @@ components:
           '#microsoft.graph.b2BSignInActivityMetricsBase': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsBase'
           '#microsoft.graph.b2BSignInActivityMetricsInitial': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsInitial'
           '#microsoft.graph.b2BSignInActivityMetricsRecent': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsRecent'
+          '#microsoft.graph.backupReport': '#/components/schemas/microsoft.graph.backupReport'
           '#microsoft.graph.backupRestoreRoot': '#/components/schemas/microsoft.graph.backupRestoreRoot'
           '#microsoft.graph.baseItem': '#/components/schemas/microsoft.graph.baseItem'
           '#microsoft.graph.baseSitePage': '#/components/schemas/microsoft.graph.baseSitePage'
@@ -9497,6 +9686,8 @@ components:
           '#microsoft.graph.copilotPackageDetail': '#/components/schemas/microsoft.graph.copilotPackageDetail'
           '#microsoft.graph.copilotReportRoot': '#/components/schemas/microsoft.graph.copilotReportRoot'
           '#microsoft.graph.crossTenantAccessPolicyConfigurationDefault': '#/components/schemas/microsoft.graph.crossTenantAccessPolicyConfigurationDefault'
+          '#microsoft.graph.crossTenantMigrationJob': '#/components/schemas/microsoft.graph.crossTenantMigrationJob'
+          '#microsoft.graph.crossTenantMigrationTask': '#/components/schemas/microsoft.graph.crossTenantMigrationTask'
           '#microsoft.graph.customCalloutExtension': '#/components/schemas/microsoft.graph.customCalloutExtension'
           '#microsoft.graph.accessPackageAssignmentRequestWorkflowExtension': '#/components/schemas/microsoft.graph.accessPackageAssignmentRequestWorkflowExtension'
           '#microsoft.graph.accessPackageAssignmentWorkflowExtension': '#/components/schemas/microsoft.graph.accessPackageAssignmentWorkflowExtension'
@@ -9648,6 +9839,8 @@ components:
           '#microsoft.graph.agentIdentityBlueprintPrincipal': '#/components/schemas/microsoft.graph.agentIdentityBlueprintPrincipal'
           '#microsoft.graph.user': '#/components/schemas/microsoft.graph.user'
           '#microsoft.graph.agentUser': '#/components/schemas/microsoft.graph.agentUser'
+          '#microsoft.graph.directoryRoleManagementDeletedItemContainer': '#/components/schemas/microsoft.graph.directoryRoleManagementDeletedItemContainer'
+          '#microsoft.graph.distributionListMember': '#/components/schemas/microsoft.graph.distributionListMember'
           '#microsoft.graph.domain': '#/components/schemas/microsoft.graph.domain'
           '#microsoft.graph.domainDnsRecord': '#/components/schemas/microsoft.graph.domainDnsRecord'
           '#microsoft.graph.domainDnsCnameRecord': '#/components/schemas/microsoft.graph.domainDnsCnameRecord'
@@ -9829,6 +10022,7 @@ components:
           '#microsoft.graph.meetingAttendanceReport': '#/components/schemas/microsoft.graph.meetingAttendanceReport'
           '#microsoft.graph.messageRule': '#/components/schemas/microsoft.graph.messageRule'
           '#microsoft.graph.messageTracingRoot': '#/components/schemas/microsoft.graph.messageTracingRoot'
+          '#microsoft.graph.migrationsRoot': '#/components/schemas/microsoft.graph.migrationsRoot'
           '#microsoft.graph.mobileApp': '#/components/schemas/microsoft.graph.mobileApp'
           '#microsoft.graph.androidStoreApp': '#/components/schemas/microsoft.graph.androidStoreApp'
           '#microsoft.graph.iosiPadOSWebClip': '#/components/schemas/microsoft.graph.iosiPadOSWebClip'
@@ -9860,6 +10054,10 @@ components:
           '#microsoft.graph.mobileAppCategory': '#/components/schemas/microsoft.graph.mobileAppCategory'
           '#microsoft.graph.mobileAppContent': '#/components/schemas/microsoft.graph.mobileAppContent'
           '#microsoft.graph.mobileAppContentFile': '#/components/schemas/microsoft.graph.mobileAppContentFile'
+          '#microsoft.graph.mobileAppContentScript': '#/components/schemas/microsoft.graph.mobileAppContentScript'
+          '#microsoft.graph.win32LobAppScript': '#/components/schemas/microsoft.graph.win32LobAppScript'
+          '#microsoft.graph.win32LobAppInstallPowerShellScript': '#/components/schemas/microsoft.graph.win32LobAppInstallPowerShellScript'
+          '#microsoft.graph.win32LobAppUninstallPowerShellScript': '#/components/schemas/microsoft.graph.win32LobAppUninstallPowerShellScript'
           '#microsoft.graph.mobileAppRelationship': '#/components/schemas/microsoft.graph.mobileAppRelationship'
           '#microsoft.graph.mobileAppTroubleshootingEvent': '#/components/schemas/microsoft.graph.mobileAppTroubleshootingEvent'
           '#microsoft.graph.mobileContainedApp': '#/components/schemas/microsoft.graph.mobileContainedApp'
@@ -9901,6 +10099,7 @@ components:
           '#microsoft.graph.outlookCategory': '#/components/schemas/microsoft.graph.outlookCategory'
           '#microsoft.graph.outlookItem': '#/components/schemas/microsoft.graph.outlookItem'
           '#microsoft.graph.contact': '#/components/schemas/microsoft.graph.contact'
+          '#microsoft.graph.distributionList': '#/components/schemas/microsoft.graph.distributionList'
           '#microsoft.graph.event': '#/components/schemas/microsoft.graph.event'
           '#microsoft.graph.mailboxItem': '#/components/schemas/microsoft.graph.mailboxItem'
           '#microsoft.graph.message': '#/components/schemas/microsoft.graph.message'
@@ -10074,6 +10273,7 @@ components:
           '#microsoft.graph.simulation': '#/components/schemas/microsoft.graph.simulation'
           '#microsoft.graph.simulationAutomation': '#/components/schemas/microsoft.graph.simulationAutomation'
           '#microsoft.graph.simulationAutomationRun': '#/components/schemas/microsoft.graph.simulationAutomationRun'
+          '#microsoft.graph.singleValueExtendedProperty': '#/components/schemas/microsoft.graph.singleValueExtendedProperty'
           '#microsoft.graph.singleValueLegacyExtendedProperty': '#/components/schemas/microsoft.graph.singleValueLegacyExtendedProperty'
           '#microsoft.graph.softwareUpdateStatusSummary': '#/components/schemas/microsoft.graph.softwareUpdateStatusSummary'
           '#microsoft.graph.speakerAssignmentSubmission': '#/components/schemas/microsoft.graph.speakerAssignmentSubmission'
@@ -10301,7 +10501,9 @@ components:
           '#microsoft.graph.identityGovernance.taskReport': '#/components/schemas/microsoft.graph.identityGovernance.taskReport'
           '#microsoft.graph.identityGovernance.userProcessingResult': '#/components/schemas/microsoft.graph.identityGovernance.userProcessingResult'
           '#microsoft.graph.identityGovernance.workflowTemplate': '#/components/schemas/microsoft.graph.identityGovernance.workflowTemplate'
+          '#microsoft.graph.partners.billing.azureAggregatedUsage': '#/components/schemas/microsoft.graph.partners.billing.azureAggregatedUsage'
           '#microsoft.graph.partners.billing.azureUsage': '#/components/schemas/microsoft.graph.partners.billing.azureUsage'
+          '#microsoft.graph.partners.billing.billedAggregatedUsage': '#/components/schemas/microsoft.graph.partners.billing.billedAggregatedUsage'
           '#microsoft.graph.partners.billing.billedReconciliation': '#/components/schemas/microsoft.graph.partners.billing.billedReconciliation'
           '#microsoft.graph.partners.billing.billedUsage': '#/components/schemas/microsoft.graph.partners.billing.billedUsage'
           '#microsoft.graph.partners.billing.billing': '#/components/schemas/microsoft.graph.partners.billing.billing'
@@ -10358,6 +10560,7 @@ components:
           '#microsoft.graph.security.dataSourceContainer': '#/components/schemas/microsoft.graph.security.dataSourceContainer'
           '#microsoft.graph.security.ediscoveryCustodian': '#/components/schemas/microsoft.graph.security.ediscoveryCustodian'
           '#microsoft.graph.security.ediscoveryNoncustodialDataSource': '#/components/schemas/microsoft.graph.security.ediscoveryNoncustodialDataSource'
+          '#microsoft.graph.security.detectionRule': '#/components/schemas/microsoft.graph.security.detectionRule'
           '#microsoft.graph.security.dispositionReviewStage': '#/components/schemas/microsoft.graph.security.dispositionReviewStage'
           '#microsoft.graph.security.ediscoveryCaseMember': '#/components/schemas/microsoft.graph.security.ediscoveryCaseMember'
           '#microsoft.graph.security.ediscoveryCaseSettings': '#/components/schemas/microsoft.graph.security.ediscoveryCaseSettings'
@@ -10386,6 +10589,7 @@ components:
           '#microsoft.graph.security.retentionEvent': '#/components/schemas/microsoft.graph.security.retentionEvent'
           '#microsoft.graph.security.retentionEventType': '#/components/schemas/microsoft.graph.security.retentionEventType'
           '#microsoft.graph.security.retentionLabel': '#/components/schemas/microsoft.graph.security.retentionLabel'
+          '#microsoft.graph.security.rulesRoot': '#/components/schemas/microsoft.graph.security.rulesRoot'
           '#microsoft.graph.security.search': '#/components/schemas/microsoft.graph.security.search'
           '#microsoft.graph.security.ediscoveryReviewSetQuery': '#/components/schemas/microsoft.graph.security.ediscoveryReviewSetQuery'
           '#microsoft.graph.security.ediscoverySearch': '#/components/schemas/microsoft.graph.security.ediscoverySearch'
@@ -10456,6 +10660,42 @@ components:
         - failed
         - unknownFutureValue
       type: string
+    microsoft.graph.identitySet:
+      title: identitySet
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        application:
+          anyOf:
+            - $ref: '#/components/schemas/microsoft.graph.identity'
+            - type: object
+              nullable: true
+          description: Optional. The application associated with this action.
+        device:
+          anyOf:
+            - $ref: '#/components/schemas/microsoft.graph.identity'
+            - type: object
+              nullable: true
+          description: Optional. The device associated with this action.
+        user:
+          anyOf:
+            - $ref: '#/components/schemas/microsoft.graph.identity'
+            - type: object
+              nullable: true
+          description: Optional. The user associated with this action.
+        '@odata.type':
+          type: string
+      discriminator:
+        propertyName: '@odata.type'
+        mapping:
+          '#microsoft.graph.aiInteractionMentionedIdentitySet': '#/components/schemas/microsoft.graph.aiInteractionMentionedIdentitySet'
+          '#microsoft.graph.chatMessageFromIdentitySet': '#/components/schemas/microsoft.graph.chatMessageFromIdentitySet'
+          '#microsoft.graph.chatMessageMentionedIdentitySet': '#/components/schemas/microsoft.graph.chatMessageMentionedIdentitySet'
+          '#microsoft.graph.chatMessageReactionIdentitySet': '#/components/schemas/microsoft.graph.chatMessageReactionIdentitySet'
+          '#microsoft.graph.communicationsIdentitySet': '#/components/schemas/microsoft.graph.communicationsIdentitySet'
+          '#microsoft.graph.engagementIdentitySet': '#/components/schemas/microsoft.graph.engagementIdentitySet'
+          '#microsoft.graph.sharePointIdentitySet': '#/components/schemas/microsoft.graph.sharePointIdentitySet'
     microsoft.graph.browseQueryResponseItemType:
       title: browseQueryResponseItemType
       enum:
@@ -10750,42 +10990,6 @@ components:
         - userRequested
         - unknownFutureValue
       type: string
-    microsoft.graph.identitySet:
-      title: identitySet
-      required:
-        - '@odata.type'
-      type: object
-      properties:
-        application:
-          anyOf:
-            - $ref: '#/components/schemas/microsoft.graph.identity'
-            - type: object
-              nullable: true
-          description: Optional. The application associated with this action.
-        device:
-          anyOf:
-            - $ref: '#/components/schemas/microsoft.graph.identity'
-            - type: object
-              nullable: true
-          description: Optional. The device associated with this action.
-        user:
-          anyOf:
-            - $ref: '#/components/schemas/microsoft.graph.identity'
-            - type: object
-              nullable: true
-          description: Optional. The user associated with this action.
-        '@odata.type':
-          type: string
-      discriminator:
-        propertyName: '@odata.type'
-        mapping:
-          '#microsoft.graph.aiInteractionMentionedIdentitySet': '#/components/schemas/microsoft.graph.aiInteractionMentionedIdentitySet'
-          '#microsoft.graph.chatMessageFromIdentitySet': '#/components/schemas/microsoft.graph.chatMessageFromIdentitySet'
-          '#microsoft.graph.chatMessageMentionedIdentitySet': '#/components/schemas/microsoft.graph.chatMessageMentionedIdentitySet'
-          '#microsoft.graph.chatMessageReactionIdentitySet': '#/components/schemas/microsoft.graph.chatMessageReactionIdentitySet'
-          '#microsoft.graph.communicationsIdentitySet': '#/components/schemas/microsoft.graph.communicationsIdentitySet'
-          '#microsoft.graph.engagementIdentitySet': '#/components/schemas/microsoft.graph.engagementIdentitySet'
-          '#microsoft.graph.sharePointIdentitySet': '#/components/schemas/microsoft.graph.sharePointIdentitySet'
     microsoft.graph.backupServiceStatus:
       title: backupServiceStatus
       enum:
@@ -10813,6 +11017,12 @@ components:
               description: Date time when the artifact's restoration completes.
               format: date-time
               nullable: true
+            error:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.publicError'
+                - type: object
+                  nullable: true
+              description: Contains error details if the restoration fails or completes with an error.
             restoredItemKey:
               type: string
               description: The unique identifier for the restored artifact.
@@ -10890,12 +11100,12 @@ components:
       properties:
         interval:
           type: string
-          description: The frequency of the backup.
+          description: 'The backup frequency, expressed as an ISO 8601 repeating interval. The service defines the backup intervals: R/PT10M for 10-minute copies and R/P1W for weekly copies. Use R/P1W when specifying the policy retention period in a create or update request.'
           nullable: true
         period:
           pattern: '^-?P([0-9]+D)?(T([0-9]+H)?([0-9]+M)?([0-9]+([.][0-9]+)?S)?)?$'
           type: string
-          description: The period of time to retain the protected data for a single Microsoft 365 service.
+          description: 'The period of time to retain the protected data for a single Microsoft 365 service, expressed as an ISO 8601 duration. The supported policy retention periods in create and update requests are: P90D, P180D, P365D, P730D, P1095D, P1460D, P1825D, P2190D, P2555D, P2920D, P3285D, and P3650D. Other policy retention periods aren''t supported.'
           format: duration
           nullable: true
         '@odata.type':
@@ -10909,6 +11119,29 @@ components:
         - active
         - unknownFutureValue
       type: string
+    microsoft.graph.retentionPeriodChange:
+      title: retentionPeriodChange
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        effectiveFromDateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: 'The date and time from which the retention period change takes effect. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2026, is 2026-01-01T00:00:00Z. Nullable.'
+          format: date-time
+          nullable: true
+        status:
+          $ref: '#/components/schemas/microsoft.graph.retentionPeriodChangeStatus'
+        targetRetentionPeriodInDays:
+          maximum: 2147483647
+          minimum: -2147483648
+          type: number
+          description: 'Specifies the retention period, in days, that applies after the change is completed. Nullable.'
+          format: int32
+          nullable: true
+        '@odata.type':
+          type: string
     microsoft.graph.protectionSource:
       title: protectionSource
       enum:
@@ -10932,6 +11165,75 @@ components:
         - offboarded
         - cancelOffboardRequested
       type: string
+    microsoft.graph.backupCountStatistics:
+      title: backupCountStatistics
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        lastComputedDateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: 'The date and time when this metric was calculated. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.'
+          format: date-time
+        offboardRequested:
+          maximum: 2147483647
+          minimum: -2147483648
+          type: number
+          description: The count of artifacts in offboardRequested state. This metric captures artifacts in protection‑unit–level offboarding and artifacts offboarded due to an unhealthy billing profile.
+          format: int32
+          nullable: true
+        protectedCompleted:
+          maximum: 2147483647
+          minimum: -2147483648
+          type: number
+          description: The count of artifacts in protected state.
+          format: int32
+        protectedFailed:
+          maximum: 2147483647
+          minimum: -2147483648
+          type: number
+          description: The count of artifacts whose protection was attempted but failed. These artifacts typically have unprotected as their status.
+          format: int32
+        protectedInProgress:
+          maximum: 2147483647
+          minimum: -2147483648
+          type: number
+          description: The count of artifacts whose protection attempt is currently in progress. This metric applies to artifacts for which the process to start or resume taking backups is still required.
+          format: int32
+        removed:
+          maximum: 2147483647
+          minimum: -2147483648
+          type: number
+          description: The count of artifacts not associated with any policy. This property is always null for a policy-level report. Nullable.
+          format: int32
+          nullable: true
+        total:
+          maximum: 2147483647
+          minimum: -2147483648
+          type: number
+          description: The count of artifacts in the specified entity. The currently supported entity is a backup policy.
+          format: int32
+        unprotectedCompleted:
+          maximum: 2147483647
+          minimum: -2147483648
+          type: number
+          description: 'The count of artifacts that are no longer actively protected. These artifacts have historical restore points, but no new backups are taken.'
+          format: int32
+        unprotectedFailed:
+          maximum: 2147483647
+          minimum: -2147483648
+          type: number
+          description: The count of artifacts for which unprotection was attempted but didn't complete. These artifacts are typically in the protected state.
+          format: int32
+        unprotectedInProgress:
+          maximum: 2147483647
+          minimum: -2147483648
+          type: number
+          description: The count of artifacts for which unprotection is currently in progress.
+          format: int32
+        '@odata.type':
+          type: string
     microsoft.graph.restorableArtifact:
       title: restorableArtifact
       enum:
@@ -11040,6 +11342,7 @@ components:
           '#microsoft.graph.communicationsGuestIdentity': '#/components/schemas/microsoft.graph.communicationsGuestIdentity'
           '#microsoft.graph.communicationsPhoneIdentity': '#/components/schemas/microsoft.graph.communicationsPhoneIdentity'
           '#microsoft.graph.communicationsUserIdentity': '#/components/schemas/microsoft.graph.communicationsUserIdentity'
+          '#microsoft.graph.copilotPackageRequestPrincipal': '#/components/schemas/microsoft.graph.copilotPackageRequestPrincipal'
           '#microsoft.graph.emailIdentity': '#/components/schemas/microsoft.graph.emailIdentity'
           '#microsoft.graph.initiator': '#/components/schemas/microsoft.graph.initiator'
           '#microsoft.graph.provisionedIdentity': '#/components/schemas/microsoft.graph.provisionedIdentity'
@@ -11543,6 +11846,15 @@ components:
         - active
         - completed
         - completedWithErrors
+        - unknownFutureValue
+      type: string
+    microsoft.graph.retentionPeriodChangeStatus:
+      title: retentionPeriodChangeStatus
+      enum:
+        - none
+        - inProgress
+        - failed
+        - completed
         - unknownFutureValue
       type: string
     microsoft.graph.ODataErrors.MainError:

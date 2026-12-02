@@ -12,7 +12,15 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
     public partial class Policy : global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>Represents content applicable for offering to the related collection of devices.</summary>
+        /// <summary>The catalog entries that apply to devices targeted by the policy.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog>? ApplicableCatalogs { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog> ApplicableCatalogs { get; set; }
+#endif
+        /// <summary>The existing applicable-content collection. For driver and feature update applicability, use applicableCatalogs.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent>? ApplicableContent { get; set; }
@@ -28,7 +36,7 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
 #else
         public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule> ApprovalRules { get; set; }
 #endif
-        /// <summary>Represents a set of quality updates policy approval types.</summary>
+        /// <summary>The update content approvals associated with the policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval>? Approvals { get; set; }
@@ -56,7 +64,7 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
 #endif
         /// <summary>The date and time when the policy was last modified. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
-        /// <summary>Represents a set of deployment rings that contains update deployment settings.</summary>
+        /// <summary>The deployment rings that define targeting, deferral, and pause settings for the policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Ring>? Rings { get; set; }
@@ -82,6 +90,7 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
+                { "applicableCatalogs", n => { ApplicableCatalogs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "applicableContent", n => { ApplicableContent = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "approvalRules", n => { ApprovalRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "approvals", n => { Approvals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -100,6 +109,7 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog>("applicableCatalogs", ApplicableCatalogs);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent>("applicableContent", ApplicableContent);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule>("approvalRules", ApprovalRules);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval>("approvals", Approvals);

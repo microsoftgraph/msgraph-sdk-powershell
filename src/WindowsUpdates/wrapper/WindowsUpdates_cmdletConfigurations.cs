@@ -169,6 +169,9 @@ public static partial class CmdletConfigurator
         foreach (var (path, noun) in nouns)
             entries.Add(new(OverrideKind.ReplaceNoun, null, WindowsUpdatesRoot + path,
                 PathMatch.Exact, "WindowsUpdates" + noun, WindowsUpdatesNounReason));
+        // Keep reviewed exact exceptions first; newly added routes still inherit the shared rename.
+        entries.Add(new(OverrideKind.ReplaceNounPrefix, null, WindowsUpdatesRoot + "/",
+            PathMatch.Prefix, "WindowsUpdates", WindowsUpdatesNounReason, NounPrefix: "AdminWindowsUpdate"));
         return entries;
     }
 }

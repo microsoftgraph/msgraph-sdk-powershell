@@ -54,7 +54,8 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Planner.Plans_v2.Item.Tasks
         {
         }
         /// <summary>
-        /// The collection of tasks in the plan. Read-only. Nullable.
+        /// Get a list of the task objects and their properties.
+        /// Find more info here <see href="https://learn.microsoft.com/graph/api/plan-list-tasks?view=graph-rest-beta" />
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Planner.Client.Models.TaskCollectionResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -77,7 +78,7 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Planner.Plans_v2.Item.Tasks
             return await RequestAdapter.SendAsync<global::Microsoft.Graph.PowerShell.Planner.Client.Models.TaskCollectionResponse>(requestInfo, global::Microsoft.Graph.PowerShell.Planner.Client.Models.TaskCollectionResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// The collection of tasks in the plan. Read-only. Nullable.
+        /// Get a list of the task objects and their properties.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -105,7 +106,7 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Planner.Plans_v2.Item.Tasks
             return new global::Microsoft.Graph.PowerShell.Planner.Client.Planner.Plans_v2.Item.Tasks.TasksRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// The collection of tasks in the plan. Read-only. Nullable.
+        /// Get a list of the task objects and their properties.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class TasksRequestBuilderGetQueryParameters 

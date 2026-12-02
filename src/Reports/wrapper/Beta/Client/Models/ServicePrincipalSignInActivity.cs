@@ -20,7 +20,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
 #else
         public string AppId { get; set; }
 #endif
-        /// <summary>The sign-in activity of the application in a app-only authentication flow (app-to-app tokens) where the application acts like a client.</summary>
+        /// <summary>The sign-in activity reported as app-only authentication where the application acts as a client. Subject to the preview classification limitation described above.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity? ApplicationAuthenticationClientSignInActivity { get; set; }
@@ -28,7 +28,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
 #else
         public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity ApplicationAuthenticationClientSignInActivity { get; set; }
 #endif
-        /// <summary>The sign-in activity of the application in a app-only authentication flow (app-to-app tokens) where the application acts like a resource.</summary>
+        /// <summary>The sign-in activity reported as app-only authentication where the application acts as a resource. Subject to the preview classification limitation described above.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity? ApplicationAuthenticationResourceSignInActivity { get; set; }

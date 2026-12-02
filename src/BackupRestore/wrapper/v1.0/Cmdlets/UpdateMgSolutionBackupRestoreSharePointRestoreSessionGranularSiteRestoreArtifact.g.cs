@@ -50,6 +50,9 @@ namespace Microsoft.Graph.PowerShell.BackupRestore
         public string? SiteId { get; set; }
 
         [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError? Error { get; set; }
+
+        [Parameter(Mandatory = false)]
         public Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ArtifactRestoreStatus? Status { get; set; }
 
 
@@ -90,6 +93,9 @@ namespace Microsoft.Graph.PowerShell.BackupRestore
 
     if (this.IsParameterBound(nameof(SiteId)))
         body.SiteId = SiteId;
+
+    if (this.IsParameterBound(nameof(Error)))
+        body.Error = Error;
 
     if (this.IsParameterBound(nameof(Status)))
         body.Status = Status;

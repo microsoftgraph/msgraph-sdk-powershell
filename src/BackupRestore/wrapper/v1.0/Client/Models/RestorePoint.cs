@@ -16,7 +16,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         public DateTimeOffset? ExpirationDateTime { get; set; }
         /// <summary>Date time when the restore point was created.</summary>
         public DateTimeOffset? ProtectionDateTime { get; set; }
-        /// <summary>The site, drive, or mailbox units that are protected under a protection policy.</summary>
+        /// <summary>The site, drive, or mailbox unit protected under a protection policy. Supports $expand and $filter on protectionUnit/policyId using the eq operator.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase? ProtectionUnit { get; set; }

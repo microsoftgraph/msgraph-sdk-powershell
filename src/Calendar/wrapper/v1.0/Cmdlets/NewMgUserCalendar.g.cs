@@ -42,6 +42,9 @@ namespace Microsoft.Graph.PowerShell.Calendar
         public bool? IsRemovable { get; set; }
 
         [Parameter(Mandatory = false)]
+        public bool? IsSharedWithMe { get; set; }
+
+        [Parameter(Mandatory = false)]
         public bool? IsTallyingResponses { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -91,6 +94,9 @@ namespace Microsoft.Graph.PowerShell.Calendar
 
     if (this.IsParameterBound(nameof(IsRemovable)))
         body.IsRemovable = IsRemovable;
+
+    if (this.IsParameterBound(nameof(IsSharedWithMe)))
+        body.IsSharedWithMe = IsSharedWithMe;
 
     if (this.IsParameterBound(nameof(IsTallyingResponses)))
         body.IsTallyingResponses = IsTallyingResponses;

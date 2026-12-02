@@ -8,6 +8,7 @@ using Microsoft.Graph.PowerShell.Reports.Client.AuditLogs.GetSummarizedMSISignIn
 using Microsoft.Graph.PowerShell.Reports.Client.AuditLogs.GetSummarizedNonInteractiveSignInsWithAggregationWindow;
 using Microsoft.Graph.PowerShell.Reports.Client.AuditLogs.GetSummarizedServicePrincipalSignInsWithAggregationWindow;
 using Microsoft.Graph.PowerShell.Reports.Client.AuditLogs.Provisioning;
+using Microsoft.Graph.PowerShell.Reports.Client.AuditLogs.ResourcePolicy;
 using Microsoft.Graph.PowerShell.Reports.Client.AuditLogs.SignInEventsAppSummary;
 using Microsoft.Graph.PowerShell.Reports.Client.AuditLogs.SignInEventsSummary;
 using Microsoft.Graph.PowerShell.Reports.Client.AuditLogs.SignIns;
@@ -54,6 +55,11 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.AuditLogs
         public global::Microsoft.Graph.PowerShell.Reports.Client.AuditLogs.Provisioning.ProvisioningRequestBuilder Provisioning
         {
             get => new global::Microsoft.Graph.PowerShell.Reports.Client.AuditLogs.Provisioning.ProvisioningRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The resourcePolicy property</summary>
+        public global::Microsoft.Graph.PowerShell.Reports.Client.AuditLogs.ResourcePolicy.ResourcePolicyRequestBuilder ResourcePolicy
+        {
+            get => new global::Microsoft.Graph.PowerShell.Reports.Client.AuditLogs.ResourcePolicy.ResourcePolicyRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The signInEventsAppSummary property</summary>
         public global::Microsoft.Graph.PowerShell.Reports.Client.AuditLogs.SignInEventsAppSummary.SignInEventsAppSummaryRequestBuilder SignInEventsAppSummary

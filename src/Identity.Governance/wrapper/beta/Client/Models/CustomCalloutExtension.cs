@@ -66,6 +66,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             {
                 "#microsoft.graph.customAccessPackageWorkflowExtension" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomAccessPackageWorkflowExtension(),
                 "#microsoft.graph.identityGovernance.customTaskExtension" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtension(),
+                "#microsoft.graph.roleManagementCustomCalloutExtension" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleManagementCustomCalloutExtension(),
                 _ => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomCalloutExtension(),
             };
         }

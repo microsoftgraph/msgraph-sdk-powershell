@@ -42,7 +42,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Models.ODataErrors.ODataError">When receiving a 4XX or 5XX status code</exception>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Microsoft.Graph.PowerShell.Migrations.Client.Models.CrossTenantMigrationCancelResponse?> PostAsync(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -64,7 +63,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToPostRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -84,7 +82,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Cancel.CancelRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
         public global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Cancel.CancelRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Cancel.CancelRequestBuilder(rawUrl, RequestAdapter);

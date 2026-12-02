@@ -21,7 +21,10 @@ namespace Microsoft.Graph.PowerShell.Teams
         public string TeamworkCustomEmojiId { get; set; } = string.Empty;
 
         [Parameter(Mandatory = false)]
-        public string? ContentBytes { get; set; }
+        public byte[]? ContentBytes { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public string? ContentType { get; set; }
 
         [Parameter(Mandatory = false)]
         public global::System.DateTimeOffset? CreatedDateTime { get; set; }
@@ -46,6 +49,9 @@ namespace Microsoft.Graph.PowerShell.Teams
 
     if (this.IsParameterBound(nameof(ContentBytes)))
         body.ContentBytes = ContentBytes;
+
+    if (this.IsParameterBound(nameof(ContentType)))
+        body.ContentType = ContentType;
 
     if (this.IsParameterBound(nameof(CreatedDateTime)))
         body.CreatedDateTime = CreatedDateTime;

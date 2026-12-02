@@ -20,6 +20,8 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
 #else
         public List<string> CustomAttributes { get; set; }
 #endif
+        /// <summary>When true, enables the custom extension. When false, disables it. Nullable.</summary>
+        public bool? IsEnabled { get; set; }
         /// <summary>The resourceType property</summary>
         public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionResourceType? ResourceType { get; set; }
         /// <summary>The type property</summary>
@@ -50,6 +52,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "customAttributes", n => { CustomAttributes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
                 { "resourceType", n => { ResourceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionResourceType>(); } },
                 { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomCalloutExtensionType>(); } },
             };
@@ -63,6 +66,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteCollectionOfPrimitiveValues<string>("customAttributes", CustomAttributes);
+            writer.WriteBoolValue("isEnabled", IsEnabled);
             writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionResourceType>("resourceType", ResourceType);
             writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomCalloutExtensionType>("type", Type);
         }

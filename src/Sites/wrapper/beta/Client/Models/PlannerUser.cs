@@ -52,7 +52,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.PlannerPlan> Plans { get; set; }
 #endif
-        /// <summary>Read-only. Nullable. The collection of Planner Graph V4 plans associated with the user.</summary>
+        /// <summary>Read-only. Nullable. The collection of plans in the Planner Unified plans Graph API associated with the user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.Plan>? PlansV2 { get; set; }
@@ -92,7 +92,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.PlannerTask> Tasks { get; set; }
 #endif
-        /// <summary>Read-only. Nullable. The collection of Planner Graph V4 tasks assigned to the user.</summary>
+        /// <summary>Read-only. Nullable. The collection of tasks in the Planner Unified plans Graph API assigned to the user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.TaskObject>? TasksV2 { get; set; }

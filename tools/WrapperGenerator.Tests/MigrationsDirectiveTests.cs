@@ -87,21 +87,23 @@ public sealed class MigrationsDirectiveTests
         }
     }
 
-    [Fact]
-    public async Task LedgerAccountsForEveryActualLegacyAndCompatibleOperation()
+    [Theory]
+    [InlineData("v1.0")]
+    [InlineData("beta")]
+    public async Task LedgerAccountsForEveryActualLegacyAndCompatibleOperation(string profile)
     {
         var root = FindRepoRoot();
         var legacy = await ReadSpec(Path.Combine(root, "openApiDocs", "beta", "Migrations.yml"));
-        var compatible = await ReadSpec(Path.Combine(root, "openApiDocs_KiotaCompat", "beta", "Migrations.yml"));
+        var compatible = await ReadSpec(Path.Combine(root, "openApiDocs_KiotaCompat", profile, "Migrations.yml"));
         using var ledger = JsonDocument.Parse(await File.ReadAllTextAsync(
             Path.Combine(root, "src", "Migrations", "wrapper", "Migrations_directiveMigrationMap.json"),
             TestContext.Current.CancellationToken));
         var mappings = ledger.RootElement.GetProperty("mappings").EnumerateArray().ToArray();
         Assert.Equal(4, mappings.Length);
-        Assert.All(mappings, mapping => Assert.True(
-            mapping.GetProperty("profiles").GetProperty("v1.0").GetProperty("excluded").GetBoolean()));
+        Assert.All(mappings, mapping => Assert.False(
+            mapping.GetProperty("profiles").GetProperty(profile).GetProperty("absenceExpected").GetBoolean()));
         var evidence = mappings.SelectMany(mapping => mapping.GetProperty("profiles")
-            .GetProperty("beta").GetProperty("operations").EnumerateArray()).ToArray();
+            .GetProperty(profile).GetProperty("operations").EnumerateArray()).ToArray();
         var operations = compatible.Paths.SelectMany(path => path.Value.Operations!.Select(operation =>
             (Path: path.Key, Method: operation.Key, Operation: operation.Value))).ToArray();
         Assert.Equal(25, operations.Length);
@@ -165,11 +167,13 @@ public sealed class MigrationsDirectiveTests
     }
 
     [Theory]
-    [InlineData(false)]
-    [InlineData(true)]
-    public async Task GeneratesCompleteBetaSurfaceWithSeparateProfileContext(bool useCollisionData)
+    [InlineData("v1.0", false)]
+    [InlineData("v1.0", true)]
+    [InlineData("beta", false)]
+    [InlineData("beta", true)]
+    public async Task GeneratesCompleteSurfaceWithSeparateProfileContext(string profile, bool useCollisionData)
     {
-        var document = await ReadSpec(Path.Combine(FindRepoRoot(), "openApiDocs_KiotaCompat", "beta", "Migrations.yml"));
+        var document = await ReadSpec(Path.Combine(FindRepoRoot(), "openApiDocs_KiotaCompat", profile, "Migrations.yml"));
         Assert.All(document.Paths.Values, path =>
         {
             Assert.DoesNotContain(path.Parameters ?? [], parameter =>
@@ -182,7 +186,7 @@ public sealed class MigrationsDirectiveTests
         try
         {
             var service = new PowerShellWrapperGenerationService(document,
-                RunSettings(useCollisionData) with { OutputPath = output }, NullLogger.Instance, apiVersion: "beta");
+                RunSettings(useCollisionData) with { OutputPath = output }, NullLogger.Instance, apiVersion: profile);
             await service.GenerateAsync(TestContext.Current.CancellationToken);
             var files = Directory.GetFiles(output, "*.g.cs");
             string[] expected =
@@ -208,9 +212,9 @@ public sealed class MigrationsDirectiveTests
             Assert.All(directCalls, file =>
             {
                 var source = File.ReadAllText(file);
-                Assert.Contains("GetRequestAdapter(\"beta\")", source);
+                Assert.Contains($"GetRequestAdapter(\"{profile}\")", source);
                 Assert.DoesNotContain("GetRequestAdapter()", source);
-                Assert.DoesNotContain("GetRequestAdapter(\"v1.0\")", source);
+                Assert.DoesNotContain($"GetRequestAdapter(\"{(profile == "beta" ? "v1.0" : "beta")}\")", source);
             });
             var update = File.ReadAllText(Path.Combine(output, "UpdateMgCrossTenantMigrationJob.g.cs"));
             Assert.Single(System.Text.RegularExpressions.Regex.Matches(update, @"\.PatchAsync\("));

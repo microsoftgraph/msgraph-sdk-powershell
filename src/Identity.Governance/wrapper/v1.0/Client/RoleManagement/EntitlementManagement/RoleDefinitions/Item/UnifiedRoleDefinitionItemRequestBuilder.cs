@@ -3,6 +3,7 @@
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ODataErrors;
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.Models;
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.EntitlementManagement.RoleDefinitions.Item.InheritsPermissionsFrom;
+using Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.EntitlementManagement.RoleDefinitions.Item.Restore;
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
@@ -23,6 +24,11 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.E
         public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.EntitlementManagement.RoleDefinitions.Item.InheritsPermissionsFrom.InheritsPermissionsFromRequestBuilder InheritsPermissionsFrom
         {
             get => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.EntitlementManagement.RoleDefinitions.Item.InheritsPermissionsFrom.InheritsPermissionsFromRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The restore property</summary>
+        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.EntitlementManagement.RoleDefinitions.Item.Restore.RestoreRequestBuilder Restore
+        {
+            get => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.EntitlementManagement.RoleDefinitions.Item.Restore.RestoreRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>
         /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.EntitlementManagement.RoleDefinitions.Item.UnifiedRoleDefinitionItemRequestBuilder"/> and sets the default values.

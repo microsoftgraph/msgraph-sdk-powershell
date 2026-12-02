@@ -665,6 +665,66 @@
               "method": "GET",
               "path": "/deviceAppManagement/mobileApps/graph.managedIOSLobApp/$count",
               "operationId": "deviceAppManagement.MobileApp_GetCountAsManagedIOSLobApp"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion.script_GetCount"
             }
           ]
         },
@@ -4840,6 +4900,336 @@
               "method": "GET",
               "path": "/deviceAppManagement/windowsInformationProtectionPolicies/$count",
               "operationId": "deviceAppManagement.windowsInformationProtectionPolicy_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsWin32LobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsAppX.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion.script_GetCount"
             }
           ]
         },
@@ -14080,6 +14470,336 @@
               "method": "GET",
               "path": "/deviceAppManagement/windowsInformationProtectionPolicies/$count",
               "operationId": "deviceAppManagement.windowsInformationProtectionPolicy_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.androidLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsAndroidLobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.iosLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsIosLobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSDmgApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSDmgApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.macOSLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsMacOSLobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedAndroidLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsManagedAndroidLobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedIOSLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsManagedIOSLobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.managedMobileLobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsManagedMobileLobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWin32LobApp.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.win32LobApp/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsWin32LobApp.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsAppX.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsAppX/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsAppX.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsMobileMSI/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsMobileMSI.contentVersion.script_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_ListScript"
+            },
+            {
+              "method": "POST",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_CreateScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_GetScript"
+            },
+            {
+              "method": "PATCH",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_UpdateScript"
+            },
+            {
+              "method": "DELETE",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts/{mobileAppContentScript-id}",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion_DeleteScript"
+            },
+            {
+              "method": "GET",
+              "path": "/deviceAppManagement/mobileApps/{mobileApp-id}/graph.windowsUniversalAppX/contentVersions/{mobileAppContent-id}/scripts/$count",
+              "operationId": "deviceAppManagement.mobileAppAsWindowsUniversalAppX.contentVersion.script_GetCount"
             }
           ]
         },

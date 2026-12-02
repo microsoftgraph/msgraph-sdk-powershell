@@ -44,6 +44,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Mode
             return mappingValue switch
             {
                 "#microsoft.graph.contact" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.Contact(),
+                "#microsoft.graph.distributionList" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.DistributionList(),
                 "#microsoft.graph.event" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.Event(),
                 "#microsoft.graph.message" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.Message(),
                 "#microsoft.graph.note" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.Note(),

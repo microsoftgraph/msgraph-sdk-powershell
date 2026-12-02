@@ -15,11 +15,11 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The isFirstRefresh property</summary>
+        /// <summary>Indicates whether the operation is the first refresh of the related tenants list.</summary>
         public bool? IsFirstRefresh { get; set; }
-        /// <summary>The mostRecentRefreshDateTime property</summary>
+        /// <summary>The date and time of the most recent refresh operation. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.</summary>
         public DateTimeOffset? MostRecentRefreshDateTime { get; set; }
-        /// <summary>The mostRecentRefreshRequestStatus property</summary>
+        /// <summary>The status of the most recent refresh operation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? MostRecentRefreshRequestStatus { get; set; }

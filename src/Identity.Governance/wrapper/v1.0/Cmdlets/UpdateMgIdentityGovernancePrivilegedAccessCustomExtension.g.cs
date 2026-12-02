@@ -30,6 +30,9 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance
         public string[]? CustomAttributes { get; set; }
 
         [Parameter(Mandatory = false)]
+        public bool? IsEnabled { get; set; }
+
+        [Parameter(Mandatory = false)]
         public Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionAuthenticationConfiguration? AuthenticationConfiguration { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -64,6 +67,9 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance
 
     if (this.IsParameterBound(nameof(CustomAttributes)))
         body.CustomAttributes = CustomAttributes!.ToList();
+
+    if (this.IsParameterBound(nameof(IsEnabled)))
+        body.IsEnabled = IsEnabled;
 
     if (this.IsParameterBound(nameof(AuthenticationConfiguration)))
         body.AuthenticationConfiguration = AuthenticationConfiguration;

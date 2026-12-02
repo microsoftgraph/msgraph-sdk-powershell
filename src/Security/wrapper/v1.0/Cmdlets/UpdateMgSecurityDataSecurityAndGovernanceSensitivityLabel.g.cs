@@ -56,6 +56,9 @@ namespace Microsoft.Graph.PowerShell.Security
         [Parameter(Mandatory = false)]
         public Microsoft.Graph.PowerShell.Security.Client.Models.LabelActionSource? ActionSource { get; set; }
 
+        [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.Security.Client.Models.ApplicationMode? ApplicationMode { get; set; }
+
 
 
 
@@ -103,6 +106,9 @@ namespace Microsoft.Graph.PowerShell.Security
 
     if (this.IsParameterBound(nameof(ActionSource)))
         body.ActionSource = ActionSource;
+
+    if (this.IsParameterBound(nameof(ApplicationMode)))
+        body.ApplicationMode = ApplicationMode;
 
 
         var requestAdapter = GetRequestAdapter("v1.0");

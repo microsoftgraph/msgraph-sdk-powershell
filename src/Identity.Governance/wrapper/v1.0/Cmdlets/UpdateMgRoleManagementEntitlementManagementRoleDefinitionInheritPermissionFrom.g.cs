@@ -23,6 +23,9 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance
         public string UnifiedRoleDefinitionId1 { get; set; } = string.Empty;
 
         [Parameter(Mandatory = false)]
+        public global::System.DateTimeOffset? DeletedDateTime { get; set; }
+
+        [Parameter(Mandatory = false)]
         public string? Description { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -33,6 +36,9 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance
 
         [Parameter(Mandatory = false)]
         public bool? IsEnabled { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public bool? IsPrivileged { get; set; }
 
         [Parameter(Mandatory = false)]
         public string[]? ResourceScopes { get; set; }
@@ -58,6 +64,9 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance
 
             var body = new Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UnifiedRoleDefinition();
 
+    if (this.IsParameterBound(nameof(DeletedDateTime)))
+        body.DeletedDateTime = DeletedDateTime;
+
     if (this.IsParameterBound(nameof(Description)))
         body.Description = Description;
 
@@ -69,6 +78,9 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance
 
     if (this.IsParameterBound(nameof(IsEnabled)))
         body.IsEnabled = IsEnabled;
+
+    if (this.IsParameterBound(nameof(IsPrivileged)))
+        body.IsPrivileged = IsPrivileged;
 
     if (this.IsParameterBound(nameof(ResourceScopes)))
         body.ResourceScopes = ResourceScopes!.ToList();

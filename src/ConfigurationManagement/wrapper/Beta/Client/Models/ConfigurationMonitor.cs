@@ -66,7 +66,7 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
         /// <summary>The mode property</summary>
         public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.MonitorMode? Mode { get; set; }
-        /// <summary>Frequency at which the monitor runs. The default frequency is six hours. Regardless of when you create or update a monitor, it gets triggered within the next 6 hours. Currently, monitors are picked up at fixed times: 6 AM, 12 PM, 6 PM, and 12 AM (all in GMT). For example, if you create a monitor at 9 AM, it gets triggered around 12 PM. If you update a monitor at 4 PM, it gets triggered around 6 PM.</summary>
+        /// <summary>Frequency at which a monitorOnly monitor runs. The default frequency is six hours. Regardless of when you create or update a monitorOnly monitor, it gets triggered within the next 6 hours. Currently, monitors are picked up at fixed times: 6 AM, 12 PM, 6 PM, and 12 AM (all in GMT). For example, if you create a monitor at 9 AM, it gets triggered around 12 PM. If you update a monitor at 4 PM, it gets triggered around 6 PM. This schedule doesn&apos;t apply to applyOnce monitors.</summary>
         public int? MonitorRunFrequencyInHours { get; private set; }
         /// <summary>Key-value pairs that contain parameter values which might be used in the baseline. Requires $select to retrieve.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

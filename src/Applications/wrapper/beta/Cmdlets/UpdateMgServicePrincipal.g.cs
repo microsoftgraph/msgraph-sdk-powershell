@@ -69,6 +69,9 @@ namespace Microsoft.Graph.PowerShell.Applications
         public bool? IsDisabled { get; set; }
 
         [Parameter(Mandatory = false)]
+        public bool? IsHardDeleteProtectionEnabled { get; set; }
+
+        [Parameter(Mandatory = false)]
         public string? LoginUrl { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -121,6 +124,9 @@ namespace Microsoft.Graph.PowerShell.Applications
 
         [Parameter(Mandatory = false)]
         public Microsoft.Graph.PowerShell.Applications.Client.Models.CustomSecurityAttributeValue? CustomSecurityAttributes { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.Applications.Client.Models.IdJagServicePrincipalConfiguration? IdJag { get; set; }
 
         [Parameter(Mandatory = false)]
         public Microsoft.Graph.PowerShell.Applications.Client.Models.InformationalUrl? Info { get; set; }
@@ -203,6 +209,9 @@ namespace Microsoft.Graph.PowerShell.Applications
     if (this.IsParameterBound(nameof(IsDisabled)))
         body.IsDisabled = IsDisabled;
 
+    if (this.IsParameterBound(nameof(IsHardDeleteProtectionEnabled)))
+        body.IsHardDeleteProtectionEnabled = IsHardDeleteProtectionEnabled;
+
     if (this.IsParameterBound(nameof(LoginUrl)))
         body.LoginUrl = LoginUrl;
 
@@ -256,6 +265,9 @@ namespace Microsoft.Graph.PowerShell.Applications
 
     if (this.IsParameterBound(nameof(CustomSecurityAttributes)))
         body.CustomSecurityAttributes = CustomSecurityAttributes;
+
+    if (this.IsParameterBound(nameof(IdJag)))
+        body.IdJag = IdJag;
 
     if (this.IsParameterBound(nameof(Info)))
         body.Info = Info;

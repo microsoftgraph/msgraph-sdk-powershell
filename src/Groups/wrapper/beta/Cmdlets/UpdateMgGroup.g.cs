@@ -75,6 +75,9 @@ namespace Microsoft.Graph.PowerShell.Groups
         public bool? IsFavorite { get; set; }
 
         [Parameter(Mandatory = false)]
+        public bool? IsHardDeleteProtectionEnabled { get; set; }
+
+        [Parameter(Mandatory = false)]
         public bool? IsManagementRestricted { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -82,6 +85,9 @@ namespace Microsoft.Graph.PowerShell.Groups
 
         [Parameter(Mandatory = false)]
         public string? Mail { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public string? MailboxId { get; set; }
 
         [Parameter(Mandatory = false)]
         public bool? MailEnabled { get; set; }
@@ -257,6 +263,9 @@ namespace Microsoft.Graph.PowerShell.Groups
     if (this.IsParameterBound(nameof(IsFavorite)))
         body.IsFavorite = IsFavorite;
 
+    if (this.IsParameterBound(nameof(IsHardDeleteProtectionEnabled)))
+        body.IsHardDeleteProtectionEnabled = IsHardDeleteProtectionEnabled;
+
     if (this.IsParameterBound(nameof(IsManagementRestricted)))
         body.IsManagementRestricted = IsManagementRestricted;
 
@@ -265,6 +274,9 @@ namespace Microsoft.Graph.PowerShell.Groups
 
     if (this.IsParameterBound(nameof(Mail)))
         body.Mail = Mail;
+
+    if (this.IsParameterBound(nameof(MailboxId)))
+        body.MailboxId = MailboxId;
 
     if (this.IsParameterBound(nameof(MailEnabled)))
         body.MailEnabled = MailEnabled;

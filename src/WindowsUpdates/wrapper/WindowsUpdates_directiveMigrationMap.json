@@ -322,7 +322,7 @@
       "classification": "SubjectRename",
       "sourceContains": "subject: (.*)AdminWindowUpdate(.*)",
       "implementation": "CmdletConfigurator",
-      "notes": "After the earlier path suppression, all 207 remaining legacy operations have the AdminWindowUpdate subject family. Exact compatible-route noun overrides replace the structural AdminWindowsUpdate prefix with WindowsUpdates, preserving suffixes and methods. The root updatePolicies exception is recorded separately by directive 8. Suppressed cmdlets need no dead noun override. Existing derived data remains authoritative.",
+      "notes": "After the earlier path suppression, all 207 remaining legacy operations have the AdminWindowUpdate subject family. Exact compatible-route noun overrides retain reviewed exceptions, followed by a path-scoped AdminWindowsUpdate-to-WindowsUpdates prefix fallback for new operations, including the 39 added by the December 2026 refresh. The complete refreshed surface is checked by WindowsUpdatesDirectiveMigrationTests. The root updatePolicies exception is recorded separately by directive 8. Suppressed cmdlets need no dead noun override. Existing derived data remains authoritative.",
       "profiles": {
         "v1.0": {
           "excluded": true,
@@ -1366,6 +1366,201 @@
               "method": "GET",
               "path": "/admin/windows/updates/updatePolicies/$count",
               "operationId": "admin.window.update.updatePolicy_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data",
+              "operationId": "admin.window.update_GetData"
+            },
+            {
+              "method": "PATCH",
+              "path": "/admin/windows/updates/data",
+              "operationId": "admin.window.update_UpdateData"
+            },
+            {
+              "method": "DELETE",
+              "path": "/admin/windows/updates/data",
+              "operationId": "admin.window.update_DeleteData"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries",
+              "operationId": "admin.window.update.data_ListApplicableCatalogSummary"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries/{applicableCatalogSummary-id}",
+              "operationId": "admin.window.update.data_GetApplicableCatalogSummary"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries/{applicableCatalogSummary-id}/aggregatedDevices",
+              "operationId": "admin.window.update.data.applicableCatalogSummary_ListAggregatedDevice"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries/{applicableCatalogSummary-id}/aggregatedDevices/{applicableDevice-id}",
+              "operationId": "admin.window.update.data.applicableCatalogSummary_GetAggregatedDevice"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries/{applicableCatalogSummary-id}/aggregatedDevices/$count",
+              "operationId": "admin.window.update.data.applicableCatalogSummary.aggregatedDevice_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries/{applicableCatalogSummary-id}/catalogEntry",
+              "operationId": "admin.window.update.data.applicableCatalogSummary_GetCatalogEntry"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries/$count",
+              "operationId": "admin.window.update.data.applicableCatalogSummary_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/deviceProfiles",
+              "operationId": "admin.window.update.data_ListDeviceProfile"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/deviceProfiles/{deviceProfile-id}",
+              "operationId": "admin.window.update.data_GetDeviceProfile"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/deviceProfiles/$count",
+              "operationId": "admin.window.update.data.deviceProfile_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/drivers",
+              "operationId": "admin.window.update.data_ListDriver"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/drivers/{driverUpdateReport-id}",
+              "operationId": "admin.window.update.data_GetDriver"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/drivers/{driverUpdateReport-id}/deviceStatuses",
+              "operationId": "admin.window.update.data.driver_ListDeviceStatus"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/drivers/{driverUpdateReport-id}/deviceStatuses/{driverUpdateDeviceStatus-id}",
+              "operationId": "admin.window.update.data.driver_GetDeviceStatus"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/drivers/{driverUpdateReport-id}/deviceStatuses/$count",
+              "operationId": "admin.window.update.data.driver.deviceStatus_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/drivers/$count",
+              "operationId": "admin.window.update.data.driver_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/policyAssignments",
+              "operationId": "admin.window.update.data_ListPolicyAssignment"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/policyAssignments/{policyAssignment-id}",
+              "operationId": "admin.window.update.data_GetPolicyAssignment"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/policyAssignments/{policyAssignment-id}/deviceProfile",
+              "operationId": "admin.window.update.data.policyAssignment_GetDeviceProfile"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/policyAssignments/$count",
+              "operationId": "admin.window.update.data.policyAssignment_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs",
+              "operationId": "admin.window.update.policy_ListApplicableCatalog"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs/{applicableCatalog-id}",
+              "operationId": "admin.window.update.policy_GetApplicableCatalog"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs/{applicableCatalog-id}/catalogEntry",
+              "operationId": "admin.window.update.policy.applicableCatalog_GetCatalogEntry"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs/{applicableCatalog-id}/devices",
+              "operationId": "admin.window.update.policy.applicableCatalog_ListDevice"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs/{applicableCatalog-id}/devices/{applicableDevice-id}",
+              "operationId": "admin.window.update.policy.applicableCatalog_GetDevice"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs/{applicableCatalog-id}/devices/$count",
+              "operationId": "admin.window.update.policy.applicableCatalog.device_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs/$count",
+              "operationId": "admin.window.update.policy.applicableCatalog_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/tenantSettings",
+              "operationId": "admin.window.update_GetTenantSetting"
+            },
+            {
+              "method": "PATCH",
+              "path": "/admin/windows/updates/tenantSettings",
+              "operationId": "admin.window.update_UpdateTenantSetting"
+            },
+            {
+              "method": "DELETE",
+              "path": "/admin/windows/updates/tenantSettings",
+              "operationId": "admin.window.update_DeleteTenantSetting"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/tenantSettings/mdmAppSettings",
+              "operationId": "admin.window.update.tenantSetting_ListMdmAppSetting"
+            },
+            {
+              "method": "POST",
+              "path": "/admin/windows/updates/tenantSettings/mdmAppSettings",
+              "operationId": "admin.window.update.tenantSetting_CreateMdmAppSetting"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/tenantSettings/mdmAppSettings/{mdmAppSetting-mdmAppId}",
+              "operationId": "admin.window.update.tenantSetting_GetMdmAppSetting"
+            },
+            {
+              "method": "PATCH",
+              "path": "/admin/windows/updates/tenantSettings/mdmAppSettings/{mdmAppSetting-mdmAppId}",
+              "operationId": "admin.window.update.tenantSetting_UpdateMdmAppSetting"
+            },
+            {
+              "method": "DELETE",
+              "path": "/admin/windows/updates/tenantSettings/mdmAppSettings/{mdmAppSetting-mdmAppId}",
+              "operationId": "admin.window.update.tenantSetting_DeleteMdmAppSetting"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/tenantSettings/mdmAppSettings/$count",
+              "operationId": "admin.window.update.tenantSetting.mdmAppSetting_GetCount"
             }
           ]
         }
@@ -1862,7 +2057,7 @@
       "classification": "SubjectRename",
       "sourceContains": "subject: (.*)(Wu)(.*)",
       "implementation": "CmdletConfigurator",
-      "notes": "The final restore from temporary Wu subjects preserves WindowsUpdates names for all 207 post-path-filter operations. The temporary alias/rename group (directive 9) is explicitly deferred; never expose a Wu primary cmdlet noun or add a second rename. The existing exact shared-prefix configuration supplies the final names.",
+      "notes": "The final restore from temporary Wu subjects preserves WindowsUpdates names for all post-path-filter operations, including the 39 added by the December 2026 refresh. The temporary alias/rename group (directive 9) is explicitly deferred; never expose a Wu primary cmdlet noun or add a second rename. Reviewed exact names and the route-scoped shared-prefix fallback supply the final names.",
       "profiles": {
         "v1.0": {
           "excluded": true,
@@ -2906,6 +3101,201 @@
               "method": "GET",
               "path": "/admin/windows/updates/updatePolicies/$count",
               "operationId": "admin.window.update.updatePolicy_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data",
+              "operationId": "admin.window.update_GetData"
+            },
+            {
+              "method": "PATCH",
+              "path": "/admin/windows/updates/data",
+              "operationId": "admin.window.update_UpdateData"
+            },
+            {
+              "method": "DELETE",
+              "path": "/admin/windows/updates/data",
+              "operationId": "admin.window.update_DeleteData"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries",
+              "operationId": "admin.window.update.data_ListApplicableCatalogSummary"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries/{applicableCatalogSummary-id}",
+              "operationId": "admin.window.update.data_GetApplicableCatalogSummary"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries/{applicableCatalogSummary-id}/aggregatedDevices",
+              "operationId": "admin.window.update.data.applicableCatalogSummary_ListAggregatedDevice"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries/{applicableCatalogSummary-id}/aggregatedDevices/{applicableDevice-id}",
+              "operationId": "admin.window.update.data.applicableCatalogSummary_GetAggregatedDevice"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries/{applicableCatalogSummary-id}/aggregatedDevices/$count",
+              "operationId": "admin.window.update.data.applicableCatalogSummary.aggregatedDevice_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries/{applicableCatalogSummary-id}/catalogEntry",
+              "operationId": "admin.window.update.data.applicableCatalogSummary_GetCatalogEntry"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/applicableCatalogSummaries/$count",
+              "operationId": "admin.window.update.data.applicableCatalogSummary_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/deviceProfiles",
+              "operationId": "admin.window.update.data_ListDeviceProfile"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/deviceProfiles/{deviceProfile-id}",
+              "operationId": "admin.window.update.data_GetDeviceProfile"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/deviceProfiles/$count",
+              "operationId": "admin.window.update.data.deviceProfile_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/drivers",
+              "operationId": "admin.window.update.data_ListDriver"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/drivers/{driverUpdateReport-id}",
+              "operationId": "admin.window.update.data_GetDriver"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/drivers/{driverUpdateReport-id}/deviceStatuses",
+              "operationId": "admin.window.update.data.driver_ListDeviceStatus"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/drivers/{driverUpdateReport-id}/deviceStatuses/{driverUpdateDeviceStatus-id}",
+              "operationId": "admin.window.update.data.driver_GetDeviceStatus"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/drivers/{driverUpdateReport-id}/deviceStatuses/$count",
+              "operationId": "admin.window.update.data.driver.deviceStatus_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/drivers/$count",
+              "operationId": "admin.window.update.data.driver_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/policyAssignments",
+              "operationId": "admin.window.update.data_ListPolicyAssignment"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/policyAssignments/{policyAssignment-id}",
+              "operationId": "admin.window.update.data_GetPolicyAssignment"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/policyAssignments/{policyAssignment-id}/deviceProfile",
+              "operationId": "admin.window.update.data.policyAssignment_GetDeviceProfile"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/data/policyAssignments/$count",
+              "operationId": "admin.window.update.data.policyAssignment_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs",
+              "operationId": "admin.window.update.policy_ListApplicableCatalog"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs/{applicableCatalog-id}",
+              "operationId": "admin.window.update.policy_GetApplicableCatalog"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs/{applicableCatalog-id}/catalogEntry",
+              "operationId": "admin.window.update.policy.applicableCatalog_GetCatalogEntry"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs/{applicableCatalog-id}/devices",
+              "operationId": "admin.window.update.policy.applicableCatalog_ListDevice"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs/{applicableCatalog-id}/devices/{applicableDevice-id}",
+              "operationId": "admin.window.update.policy.applicableCatalog_GetDevice"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs/{applicableCatalog-id}/devices/$count",
+              "operationId": "admin.window.update.policy.applicableCatalog.device_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/policies/{policy-id}/applicableCatalogs/$count",
+              "operationId": "admin.window.update.policy.applicableCatalog_GetCount"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/tenantSettings",
+              "operationId": "admin.window.update_GetTenantSetting"
+            },
+            {
+              "method": "PATCH",
+              "path": "/admin/windows/updates/tenantSettings",
+              "operationId": "admin.window.update_UpdateTenantSetting"
+            },
+            {
+              "method": "DELETE",
+              "path": "/admin/windows/updates/tenantSettings",
+              "operationId": "admin.window.update_DeleteTenantSetting"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/tenantSettings/mdmAppSettings",
+              "operationId": "admin.window.update.tenantSetting_ListMdmAppSetting"
+            },
+            {
+              "method": "POST",
+              "path": "/admin/windows/updates/tenantSettings/mdmAppSettings",
+              "operationId": "admin.window.update.tenantSetting_CreateMdmAppSetting"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/tenantSettings/mdmAppSettings/{mdmAppSetting-mdmAppId}",
+              "operationId": "admin.window.update.tenantSetting_GetMdmAppSetting"
+            },
+            {
+              "method": "PATCH",
+              "path": "/admin/windows/updates/tenantSettings/mdmAppSettings/{mdmAppSetting-mdmAppId}",
+              "operationId": "admin.window.update.tenantSetting_UpdateMdmAppSetting"
+            },
+            {
+              "method": "DELETE",
+              "path": "/admin/windows/updates/tenantSettings/mdmAppSettings/{mdmAppSetting-mdmAppId}",
+              "operationId": "admin.window.update.tenantSetting_DeleteMdmAppSetting"
+            },
+            {
+              "method": "GET",
+              "path": "/admin/windows/updates/tenantSettings/mdmAppSettings/$count",
+              "operationId": "admin.window.update.tenantSetting.mdmAppSetting_GetCount"
             }
           ]
         }

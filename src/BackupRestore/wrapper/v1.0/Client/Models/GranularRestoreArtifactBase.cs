@@ -22,6 +22,14 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
 #endif
         /// <summary>Date time when the artifact&apos;s restoration completes.</summary>
         public DateTimeOffset? CompletionDateTime { get; set; }
+        /// <summary>Contains error details if the restoration fails or completes with an error.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError? Error { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError Error { get; set; }
+#endif
         /// <summary>The unique identifier for the restored artifact.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -86,6 +94,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             {
                 { "browseSessionId", n => { BrowseSessionId = n.GetStringValue(); } },
                 { "completionDateTime", n => { CompletionDateTime = n.GetDateTimeOffsetValue(); } },
+                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
                 { "restorePointDateTime", n => { RestorePointDateTime = n.GetDateTimeOffsetValue(); } },
                 { "restoredItemKey", n => { RestoredItemKey = n.GetStringValue(); } },
                 { "restoredItemPath", n => { RestoredItemPath = n.GetStringValue(); } },
@@ -105,6 +114,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("browseSessionId", BrowseSessionId);
             writer.WriteDateTimeOffsetValue("completionDateTime", CompletionDateTime);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError>("error", Error);
             writer.WriteStringValue("restoredItemKey", RestoredItemKey);
             writer.WriteStringValue("restoredItemPath", RestoredItemPath);
             writer.WriteStringValue("restoredItemWebUrl", RestoredItemWebUrl);

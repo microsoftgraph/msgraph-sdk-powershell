@@ -20,6 +20,14 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
 #else
         public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.BulkUpload BulkUpload { get; set; }
 #endif
+        /// <summary>Connector data store linkage records contained by the job. During public preview, retrieve an individual connection using a known objectId, or delete it to clear its cached linkage. Collection listing isn&apos;t supported and returns 400 Bad Request.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ObjectConnection>? ObjectConnections { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ObjectConnection> ObjectConnections { get; set; }
+#endif
         /// <summary>Schedule used to run the job. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -79,6 +87,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "bulkUpload", n => { BulkUpload = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.BulkUpload>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.BulkUpload.CreateFromDiscriminatorValue); } },
+                { "objectConnections", n => { ObjectConnections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ObjectConnection>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ObjectConnection.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "schedule", n => { Schedule = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SynchronizationSchedule>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SynchronizationSchedule.CreateFromDiscriminatorValue); } },
                 { "schema", n => { Schema = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SynchronizationSchema>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SynchronizationSchema.CreateFromDiscriminatorValue); } },
                 { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SynchronizationStatus>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SynchronizationStatus.CreateFromDiscriminatorValue); } },
@@ -95,6 +104,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.BulkUpload>("bulkUpload", BulkUpload);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ObjectConnection>("objectConnections", ObjectConnections);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SynchronizationSchedule>("schedule", Schedule);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SynchronizationSchema>("schema", Schema);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SynchronizationStatus>("status", Status);

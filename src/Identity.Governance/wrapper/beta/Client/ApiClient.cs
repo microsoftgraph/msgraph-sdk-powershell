@@ -4,7 +4,6 @@ using Microsoft.Graph.PowerShell.Identity.Governance.Client.AccessReviews;
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.Agreements;
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.BusinessFlowTemplates;
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.IdentityGovernance;
-using Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedAccess;
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedApproval;
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedOperationEvents;
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedRoleAssignmentRequests;
@@ -52,11 +51,6 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client
         public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.IdentityGovernance.IdentityGovernanceRequestBuilder IdentityGovernance
         {
             get => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.IdentityGovernance.IdentityGovernanceRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The privilegedAccess property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedAccess.PrivilegedAccessRequestBuilder PrivilegedAccess
-        {
-            get => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedAccess.PrivilegedAccessRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The privilegedApproval property</summary>
         public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedApproval.PrivilegedApprovalRequestBuilder PrivilegedApproval

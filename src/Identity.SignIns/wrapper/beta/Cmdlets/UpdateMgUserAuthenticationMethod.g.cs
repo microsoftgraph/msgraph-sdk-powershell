@@ -28,6 +28,8 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns
         [Parameter(Mandatory = false)]
         public global::System.DateTimeOffset? LastUsedDateTime { get; set; }
 
+        [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CredentialProvenance? Provenance { get; set; }
 
 
 
@@ -47,6 +49,8 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns
     if (this.IsParameterBound(nameof(LastUsedDateTime)))
         body.LastUsedDateTime = LastUsedDateTime;
 
+    if (this.IsParameterBound(nameof(Provenance)))
+        body.Provenance = Provenance;
 
 
         var requestAdapter = GetRequestAdapter("beta");

@@ -21,6 +21,9 @@ namespace Microsoft.Graph.PowerShell.BackupRestore
         public string MailboxProtectionUnitId { get; set; } = string.Empty;
 
         [Parameter(Mandatory = false)]
+        public int? BackupRetentionPeriodInDays { get; set; }
+
+        [Parameter(Mandatory = false)]
         public global::System.DateTimeOffset? CreatedDateTime { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -61,6 +64,9 @@ namespace Microsoft.Graph.PowerShell.BackupRestore
                 return;
 
             var body = new Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnit();
+
+    if (this.IsParameterBound(nameof(BackupRetentionPeriodInDays)))
+        body.BackupRetentionPeriodInDays = BackupRetentionPeriodInDays;
 
     if (this.IsParameterBound(nameof(CreatedDateTime)))
         body.CreatedDateTime = CreatedDateTime;

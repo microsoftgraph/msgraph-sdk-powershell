@@ -20,7 +20,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
 #else
         public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcBulkActionSummary ActionSummary { get; set; }
 #endif
-        /// <summary>The cloudPcIds property</summary>
+        /// <summary>IDs of the Cloud PCs the bulk action applies to. Individual Cloud PC IDs are GUID-formatted strings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? CloudPcIds { get; set; }

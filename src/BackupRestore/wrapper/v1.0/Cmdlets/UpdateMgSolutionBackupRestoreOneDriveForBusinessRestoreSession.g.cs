@@ -30,6 +30,9 @@ namespace Microsoft.Graph.PowerShell.BackupRestore
         public global::System.DateTimeOffset? LastModifiedDateTime { get; set; }
 
         [Parameter(Mandatory = false)]
+        public string? PolicyId { get; set; }
+
+        [Parameter(Mandatory = false)]
         public Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet? CreatedBy { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -67,6 +70,9 @@ namespace Microsoft.Graph.PowerShell.BackupRestore
 
     if (this.IsParameterBound(nameof(LastModifiedDateTime)))
         body.LastModifiedDateTime = LastModifiedDateTime;
+
+    if (this.IsParameterBound(nameof(PolicyId)))
+        body.PolicyId = PolicyId;
 
     if (this.IsParameterBound(nameof(CreatedBy)))
         body.CreatedBy = CreatedBy;

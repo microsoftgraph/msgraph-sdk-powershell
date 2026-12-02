@@ -6319,6 +6319,209 @@ paths:
         5XX:
           $ref: '#/components/responses/error'
       x-ms-docs-operation-type: operation
+  /reports/partners/billing/aggregatedUsage:
+    get:
+      tags:
+        - reports.partners
+      summary: Get aggregatedUsage from reports
+      description: Represents aggregated Azure usage data for partner billing.
+      operationId: report.partner.billing_GetAggregatedUsage
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.partners.billing.azureAggregatedUsage'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - reports.partners
+      summary: Update the navigation property aggregatedUsage in reports
+      operationId: report.partner.billing_UpdateAggregatedUsage
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.partners.billing.azureAggregatedUsage'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.partners.billing.azureAggregatedUsage'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - reports.partners
+      summary: Delete navigation property aggregatedUsage for reports
+      operationId: report.partner.billing_DeleteAggregatedUsage
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  /reports/partners/billing/aggregatedUsage/billed:
+    get:
+      tags:
+        - reports.partners
+      summary: Get billed from reports
+      description: The billed aggregated usage data that can be exported.
+      operationId: report.partner.billing.aggregatedUsage_GetBilled
+      parameters:
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Retrieved navigation property
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.partners.billing.billedAggregatedUsage'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    patch:
+      tags:
+        - reports.partners
+      summary: Update the navigation property billed in reports
+      operationId: report.partner.billing.aggregatedUsage_UpdateBilled
+      requestBody:
+        description: New navigation property values
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/microsoft.graph.partners.billing.billedAggregatedUsage'
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/microsoft.graph.partners.billing.billedAggregatedUsage'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+    delete:
+      tags:
+        - reports.partners
+      summary: Delete navigation property billed for reports
+      operationId: report.partner.billing.aggregatedUsage_DeleteBilled
+      parameters:
+        - name: If-Match
+          in: header
+          description: ETag
+          style: simple
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Success
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: operation
+  /reports/partners/billing/aggregatedUsage/billed/microsoft.graph.partners.billing.export:
+    post:
+      tags:
+        - reports.partners
+      summary: Invoke action export
+      description: Export billed aggregated Azure usage data for a specific invoice from a billedAggregatedUsage resource.
+      externalDocs:
+        description: Find more info here
+        url: https://learn.microsoft.com/graph/api/partners-billing-billedaggregatedusage-export?view=graph-rest-1.0
+      operationId: report.partner.billing.aggregatedUsage.billed_export
+      requestBody:
+        description: Action parameters
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                invoiceId:
+                  type: string
+        required: true
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                anyOf:
+                  - $ref: '#/components/schemas/microsoft.graph.partners.billing.operation'
+                  - type: object
+                    nullable: true
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: action
   /reports/partners/billing/manifests:
     get:
       tags:
@@ -8361,6 +8564,8 @@ components:
             - '@odata.type'
           type: object
           properties:
+            aggregatedUsage:
+              $ref: '#/components/schemas/microsoft.graph.partners.billing.azureAggregatedUsage'
             manifests:
               type: array
               items:
@@ -8380,6 +8585,62 @@ components:
             '@odata.type':
               type: string
       x-ms-discriminator-value: '#microsoft.graph.partners.billing.billing'
+    microsoft.graph.partners.billing.azureAggregatedUsage:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.entity'
+        - title: azureAggregatedUsage
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            billed:
+              $ref: '#/components/schemas/microsoft.graph.partners.billing.billedAggregatedUsage'
+            '@odata.type':
+              type: string
+      x-ms-discriminator-value: '#microsoft.graph.partners.billing.azureAggregatedUsage'
+    microsoft.graph.partners.billing.billedAggregatedUsage:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.entity'
+        - title: billedAggregatedUsage
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            '@odata.type':
+              type: string
+      x-ms-discriminator-value: '#microsoft.graph.partners.billing.billedAggregatedUsage'
+    microsoft.graph.partners.billing.operation:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.entity'
+        - title: operation
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            createdDateTime:
+              pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+              type: string
+              description: 'The start time of the operation. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.'
+              format: date-time
+            lastActionDateTime:
+              pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+              type: string
+              description: 'The time of the last action of the operation. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.'
+              format: date-time
+            status:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.longRunningOperationStatus'
+                - type: object
+                  nullable: true
+              description: 'The status of the operation. The possible values are: notStarted, running, completed, failed, unknownFutureValue.'
+            '@odata.type':
+              type: string
+          discriminator:
+            propertyName: '@odata.type'
+            mapping:
+              '#microsoft.graph.partners.billing.exportSuccessOperation': '#/components/schemas/microsoft.graph.partners.billing.exportSuccessOperation'
+              '#microsoft.graph.partners.billing.failedOperation': '#/components/schemas/microsoft.graph.partners.billing.failedOperation'
+              '#microsoft.graph.partners.billing.runningOperation': '#/components/schemas/microsoft.graph.partners.billing.runningOperation'
     microsoft.graph.partners.billing.manifest:
       allOf:
         - $ref: '#/components/schemas/microsoft.graph.entity'
@@ -8428,38 +8689,6 @@ components:
             '@odata.type':
               type: string
       x-ms-discriminator-value: '#microsoft.graph.partners.billing.manifest'
-    microsoft.graph.partners.billing.operation:
-      allOf:
-        - $ref: '#/components/schemas/microsoft.graph.entity'
-        - title: operation
-          required:
-            - '@odata.type'
-          type: object
-          properties:
-            createdDateTime:
-              pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
-              type: string
-              description: 'The start time of the operation. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.'
-              format: date-time
-            lastActionDateTime:
-              pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
-              type: string
-              description: 'The time of the last action of the operation. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.'
-              format: date-time
-            status:
-              anyOf:
-                - $ref: '#/components/schemas/microsoft.graph.longRunningOperationStatus'
-                - type: object
-                  nullable: true
-              description: 'The status of the operation. The possible values are: notStarted, running, completed, failed, unknownFutureValue.'
-            '@odata.type':
-              type: string
-          discriminator:
-            propertyName: '@odata.type'
-            mapping:
-              '#microsoft.graph.partners.billing.exportSuccessOperation': '#/components/schemas/microsoft.graph.partners.billing.exportSuccessOperation'
-              '#microsoft.graph.partners.billing.failedOperation': '#/components/schemas/microsoft.graph.partners.billing.failedOperation'
-              '#microsoft.graph.partners.billing.runningOperation': '#/components/schemas/microsoft.graph.partners.billing.runningOperation'
     microsoft.graph.partners.billing.billingReconciliation:
       allOf:
         - $ref: '#/components/schemas/microsoft.graph.entity'
@@ -8786,6 +9015,7 @@ components:
           '#microsoft.graph.b2BSignInActivityMetricsBase': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsBase'
           '#microsoft.graph.b2BSignInActivityMetricsInitial': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsInitial'
           '#microsoft.graph.b2BSignInActivityMetricsRecent': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsRecent'
+          '#microsoft.graph.backupReport': '#/components/schemas/microsoft.graph.backupReport'
           '#microsoft.graph.backupRestoreRoot': '#/components/schemas/microsoft.graph.backupRestoreRoot'
           '#microsoft.graph.baseItem': '#/components/schemas/microsoft.graph.baseItem'
           '#microsoft.graph.baseSitePage': '#/components/schemas/microsoft.graph.baseSitePage'
@@ -8928,6 +9158,8 @@ components:
           '#microsoft.graph.copilotPackageDetail': '#/components/schemas/microsoft.graph.copilotPackageDetail'
           '#microsoft.graph.copilotReportRoot': '#/components/schemas/microsoft.graph.copilotReportRoot'
           '#microsoft.graph.crossTenantAccessPolicyConfigurationDefault': '#/components/schemas/microsoft.graph.crossTenantAccessPolicyConfigurationDefault'
+          '#microsoft.graph.crossTenantMigrationJob': '#/components/schemas/microsoft.graph.crossTenantMigrationJob'
+          '#microsoft.graph.crossTenantMigrationTask': '#/components/schemas/microsoft.graph.crossTenantMigrationTask'
           '#microsoft.graph.customCalloutExtension': '#/components/schemas/microsoft.graph.customCalloutExtension'
           '#microsoft.graph.accessPackageAssignmentRequestWorkflowExtension': '#/components/schemas/microsoft.graph.accessPackageAssignmentRequestWorkflowExtension'
           '#microsoft.graph.accessPackageAssignmentWorkflowExtension': '#/components/schemas/microsoft.graph.accessPackageAssignmentWorkflowExtension'
@@ -9079,6 +9311,8 @@ components:
           '#microsoft.graph.agentIdentityBlueprintPrincipal': '#/components/schemas/microsoft.graph.agentIdentityBlueprintPrincipal'
           '#microsoft.graph.user': '#/components/schemas/microsoft.graph.user'
           '#microsoft.graph.agentUser': '#/components/schemas/microsoft.graph.agentUser'
+          '#microsoft.graph.directoryRoleManagementDeletedItemContainer': '#/components/schemas/microsoft.graph.directoryRoleManagementDeletedItemContainer'
+          '#microsoft.graph.distributionListMember': '#/components/schemas/microsoft.graph.distributionListMember'
           '#microsoft.graph.domain': '#/components/schemas/microsoft.graph.domain'
           '#microsoft.graph.domainDnsRecord': '#/components/schemas/microsoft.graph.domainDnsRecord'
           '#microsoft.graph.domainDnsCnameRecord': '#/components/schemas/microsoft.graph.domainDnsCnameRecord'
@@ -9260,6 +9494,7 @@ components:
           '#microsoft.graph.meetingAttendanceReport': '#/components/schemas/microsoft.graph.meetingAttendanceReport'
           '#microsoft.graph.messageRule': '#/components/schemas/microsoft.graph.messageRule'
           '#microsoft.graph.messageTracingRoot': '#/components/schemas/microsoft.graph.messageTracingRoot'
+          '#microsoft.graph.migrationsRoot': '#/components/schemas/microsoft.graph.migrationsRoot'
           '#microsoft.graph.mobileApp': '#/components/schemas/microsoft.graph.mobileApp'
           '#microsoft.graph.androidStoreApp': '#/components/schemas/microsoft.graph.androidStoreApp'
           '#microsoft.graph.iosiPadOSWebClip': '#/components/schemas/microsoft.graph.iosiPadOSWebClip'
@@ -9291,6 +9526,10 @@ components:
           '#microsoft.graph.mobileAppCategory': '#/components/schemas/microsoft.graph.mobileAppCategory'
           '#microsoft.graph.mobileAppContent': '#/components/schemas/microsoft.graph.mobileAppContent'
           '#microsoft.graph.mobileAppContentFile': '#/components/schemas/microsoft.graph.mobileAppContentFile'
+          '#microsoft.graph.mobileAppContentScript': '#/components/schemas/microsoft.graph.mobileAppContentScript'
+          '#microsoft.graph.win32LobAppScript': '#/components/schemas/microsoft.graph.win32LobAppScript'
+          '#microsoft.graph.win32LobAppInstallPowerShellScript': '#/components/schemas/microsoft.graph.win32LobAppInstallPowerShellScript'
+          '#microsoft.graph.win32LobAppUninstallPowerShellScript': '#/components/schemas/microsoft.graph.win32LobAppUninstallPowerShellScript'
           '#microsoft.graph.mobileAppRelationship': '#/components/schemas/microsoft.graph.mobileAppRelationship'
           '#microsoft.graph.mobileAppTroubleshootingEvent': '#/components/schemas/microsoft.graph.mobileAppTroubleshootingEvent'
           '#microsoft.graph.mobileContainedApp': '#/components/schemas/microsoft.graph.mobileContainedApp'
@@ -9332,6 +9571,7 @@ components:
           '#microsoft.graph.outlookCategory': '#/components/schemas/microsoft.graph.outlookCategory'
           '#microsoft.graph.outlookItem': '#/components/schemas/microsoft.graph.outlookItem'
           '#microsoft.graph.contact': '#/components/schemas/microsoft.graph.contact'
+          '#microsoft.graph.distributionList': '#/components/schemas/microsoft.graph.distributionList'
           '#microsoft.graph.event': '#/components/schemas/microsoft.graph.event'
           '#microsoft.graph.mailboxItem': '#/components/schemas/microsoft.graph.mailboxItem'
           '#microsoft.graph.message': '#/components/schemas/microsoft.graph.message'
@@ -9505,6 +9745,7 @@ components:
           '#microsoft.graph.simulation': '#/components/schemas/microsoft.graph.simulation'
           '#microsoft.graph.simulationAutomation': '#/components/schemas/microsoft.graph.simulationAutomation'
           '#microsoft.graph.simulationAutomationRun': '#/components/schemas/microsoft.graph.simulationAutomationRun'
+          '#microsoft.graph.singleValueExtendedProperty': '#/components/schemas/microsoft.graph.singleValueExtendedProperty'
           '#microsoft.graph.singleValueLegacyExtendedProperty': '#/components/schemas/microsoft.graph.singleValueLegacyExtendedProperty'
           '#microsoft.graph.softwareUpdateStatusSummary': '#/components/schemas/microsoft.graph.softwareUpdateStatusSummary'
           '#microsoft.graph.speakerAssignmentSubmission': '#/components/schemas/microsoft.graph.speakerAssignmentSubmission'
@@ -9732,7 +9973,9 @@ components:
           '#microsoft.graph.identityGovernance.taskReport': '#/components/schemas/microsoft.graph.identityGovernance.taskReport'
           '#microsoft.graph.identityGovernance.userProcessingResult': '#/components/schemas/microsoft.graph.identityGovernance.userProcessingResult'
           '#microsoft.graph.identityGovernance.workflowTemplate': '#/components/schemas/microsoft.graph.identityGovernance.workflowTemplate'
+          '#microsoft.graph.partners.billing.azureAggregatedUsage': '#/components/schemas/microsoft.graph.partners.billing.azureAggregatedUsage'
           '#microsoft.graph.partners.billing.azureUsage': '#/components/schemas/microsoft.graph.partners.billing.azureUsage'
+          '#microsoft.graph.partners.billing.billedAggregatedUsage': '#/components/schemas/microsoft.graph.partners.billing.billedAggregatedUsage'
           '#microsoft.graph.partners.billing.billedReconciliation': '#/components/schemas/microsoft.graph.partners.billing.billedReconciliation'
           '#microsoft.graph.partners.billing.billedUsage': '#/components/schemas/microsoft.graph.partners.billing.billedUsage'
           '#microsoft.graph.partners.billing.billing': '#/components/schemas/microsoft.graph.partners.billing.billing'
@@ -9789,6 +10032,7 @@ components:
           '#microsoft.graph.security.dataSourceContainer': '#/components/schemas/microsoft.graph.security.dataSourceContainer'
           '#microsoft.graph.security.ediscoveryCustodian': '#/components/schemas/microsoft.graph.security.ediscoveryCustodian'
           '#microsoft.graph.security.ediscoveryNoncustodialDataSource': '#/components/schemas/microsoft.graph.security.ediscoveryNoncustodialDataSource'
+          '#microsoft.graph.security.detectionRule': '#/components/schemas/microsoft.graph.security.detectionRule'
           '#microsoft.graph.security.dispositionReviewStage': '#/components/schemas/microsoft.graph.security.dispositionReviewStage'
           '#microsoft.graph.security.ediscoveryCaseMember': '#/components/schemas/microsoft.graph.security.ediscoveryCaseMember'
           '#microsoft.graph.security.ediscoveryCaseSettings': '#/components/schemas/microsoft.graph.security.ediscoveryCaseSettings'
@@ -9817,6 +10061,7 @@ components:
           '#microsoft.graph.security.retentionEvent': '#/components/schemas/microsoft.graph.security.retentionEvent'
           '#microsoft.graph.security.retentionEventType': '#/components/schemas/microsoft.graph.security.retentionEventType'
           '#microsoft.graph.security.retentionLabel': '#/components/schemas/microsoft.graph.security.retentionLabel'
+          '#microsoft.graph.security.rulesRoot': '#/components/schemas/microsoft.graph.security.rulesRoot'
           '#microsoft.graph.security.search': '#/components/schemas/microsoft.graph.security.search'
           '#microsoft.graph.security.ediscoveryReviewSetQuery': '#/components/schemas/microsoft.graph.security.ediscoveryReviewSetQuery'
           '#microsoft.graph.security.ediscoverySearch': '#/components/schemas/microsoft.graph.security.ediscoverySearch'
@@ -10547,6 +10792,15 @@ components:
         - NaN
       type: string
       nullable: true
+    microsoft.graph.longRunningOperationStatus:
+      title: longRunningOperationStatus
+      enum:
+        - notStarted
+        - running
+        - succeeded
+        - failed
+        - unknownFutureValue
+      type: string
     microsoft.graph.partners.billing.blob:
       title: blob
       required:
@@ -10561,15 +10815,6 @@ components:
           description: 'The partition that contains the file. A large partition is split into multiple files, each with the same partitionValue.'
         '@odata.type':
           type: string
-    microsoft.graph.longRunningOperationStatus:
-      title: longRunningOperationStatus
-      enum:
-        - notStarted
-        - running
-        - succeeded
-        - failed
-        - unknownFutureValue
-      type: string
     microsoft.graph.attackSimulationUser:
       title: attackSimulationUser
       required:
@@ -10786,6 +11031,7 @@ components:
           '#microsoft.graph.communicationsGuestIdentity': '#/components/schemas/microsoft.graph.communicationsGuestIdentity'
           '#microsoft.graph.communicationsPhoneIdentity': '#/components/schemas/microsoft.graph.communicationsPhoneIdentity'
           '#microsoft.graph.communicationsUserIdentity': '#/components/schemas/microsoft.graph.communicationsUserIdentity'
+          '#microsoft.graph.copilotPackageRequestPrincipal': '#/components/schemas/microsoft.graph.copilotPackageRequestPrincipal'
           '#microsoft.graph.emailIdentity': '#/components/schemas/microsoft.graph.emailIdentity'
           '#microsoft.graph.initiator': '#/components/schemas/microsoft.graph.initiator'
           '#microsoft.graph.provisionedIdentity': '#/components/schemas/microsoft.graph.provisionedIdentity'

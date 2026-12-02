@@ -145,6 +145,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 "#microsoft.graph.relyingPartyDetailedSummary" => new global::Microsoft.Graph.PowerShell.Reports.Client.Models.RelyingPartyDetailedSummary(),
                 "#microsoft.graph.remoteDesktopSecurityConfiguration" => new global::Microsoft.Graph.PowerShell.Reports.Client.Models.RemoteDesktopSecurityConfiguration(),
                 "#microsoft.graph.reportRoot" => new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ReportRoot(),
+                "#microsoft.graph.resourcePolicyEvaluationEvent" => new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent(),
                 "#microsoft.graph.securityReportsRoot" => new global::Microsoft.Graph.PowerShell.Reports.Client.Models.SecurityReportsRoot(),
                 "#microsoft.graph.selfServiceSignUp" => new global::Microsoft.Graph.PowerShell.Reports.Client.Models.SelfServiceSignUp(),
                 "#microsoft.graph.serviceActivity" => new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServiceActivity(),

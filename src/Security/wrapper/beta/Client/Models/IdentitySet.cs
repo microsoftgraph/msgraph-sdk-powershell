@@ -69,6 +69,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 "#microsoft.graph.chatMessageReactionIdentitySet" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.ChatMessageReactionIdentitySet(),
                 "#microsoft.graph.communicationsIdentitySet" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.CommunicationsIdentitySet(),
                 "#microsoft.graph.engagementIdentitySet" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.EngagementIdentitySet(),
+                "#microsoft.graph.investigationIdentitySet" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationIdentitySet(),
                 "#microsoft.graph.sharePointIdentitySet" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.SharePointIdentitySet(),
                 _ => new global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentitySet(),
             };

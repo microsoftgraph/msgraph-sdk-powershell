@@ -28,6 +28,14 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
 #else
         public string EmailAddress { get; set; }
 #endif
+        /// <summary>The list of real-time participant interaction behaviors during a meeting.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MeetingEngagement>? Engagements { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MeetingEngagement> Engagements { get; set; }
+#endif
         /// <summary>The external information for a virtualEventRegistration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -82,6 +90,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
             {
                 { "attendanceIntervals", n => { AttendanceIntervals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AttendanceInterval>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AttendanceInterval.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "emailAddress", n => { EmailAddress = n.GetStringValue(); } },
+                { "engagements", n => { Engagements = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MeetingEngagement>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MeetingEngagement.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "externalRegistrationInformation", n => { ExternalRegistrationInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.VirtualEventExternalRegistrationInformation>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.VirtualEventExternalRegistrationInformation.CreateFromDiscriminatorValue); } },
                 { "identity", n => { Identity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Identity.CreateFromDiscriminatorValue); } },
                 { "registrationId", n => { RegistrationId = n.GetStringValue(); } },
@@ -99,6 +108,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
             base.Serialize(writer);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AttendanceInterval>("attendanceIntervals", AttendanceIntervals);
             writer.WriteStringValue("emailAddress", EmailAddress);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MeetingEngagement>("engagements", Engagements);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.VirtualEventExternalRegistrationInformation>("externalRegistrationInformation", ExternalRegistrationInformation);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Identity>("identity", Identity);
             writer.WriteStringValue("registrationId", RegistrationId);

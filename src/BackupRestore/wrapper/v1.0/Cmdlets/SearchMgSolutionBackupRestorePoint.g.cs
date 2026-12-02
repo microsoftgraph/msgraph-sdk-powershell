@@ -25,6 +25,9 @@ namespace Microsoft.Graph.PowerShell.BackupRestore
         public string[]? ProtectionUnitIds { get; set; }
 
         [Parameter(Mandatory = false)]
+        public string? PolicyId { get; set; }
+
+        [Parameter(Mandatory = false)]
         public Microsoft.Graph.PowerShell.BackupRestore.Client.Models.TimePeriod? ProtectionTimePeriod { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -50,6 +53,9 @@ namespace Microsoft.Graph.PowerShell.BackupRestore
 
     if (this.IsParameterBound(nameof(ProtectionUnitIds)))
         body.ProtectionUnitIds = ProtectionUnitIds!.ToList();
+
+    if (this.IsParameterBound(nameof(PolicyId)))
+        body.PolicyId = PolicyId;
     if (this.IsParameterBound(nameof(ProtectionTimePeriod)))
         body.ProtectionTimePeriod = ProtectionTimePeriod;
 

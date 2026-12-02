@@ -14,9 +14,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The applicationMode property</summary>
+        /// <summary>The application mode associated with the sensitivity label. The possible values are: manual, automatic, recommended, unknownFutureValue.</summary>
         public global::Microsoft.Graph.PowerShell.Security.Client.Models.ApplicationMode? ApplicationMode { get; set; }
-        /// <summary>The id property</summary>
+        /// <summary>The GUID that identifies the sensitivity label.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Id { get; set; }
