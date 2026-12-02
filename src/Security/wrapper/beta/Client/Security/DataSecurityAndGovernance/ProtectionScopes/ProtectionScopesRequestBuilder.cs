@@ -63,7 +63,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Security.DataSecurityAndGov
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Container for actions related to computing tenant-wide data protection scopes.
+        /// The container for actions related to computing tenant-wide data protection scopes.
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.TenantProtectionScopeContainer"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -130,7 +130,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Security.DataSecurityAndGov
             return requestInfo;
         }
         /// <summary>
-        /// Container for actions related to computing tenant-wide data protection scopes.
+        /// The container for actions related to computing tenant-wide data protection scopes.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -188,7 +188,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Security.DataSecurityAndGov
         {
         }
         /// <summary>
-        /// Container for actions related to computing tenant-wide data protection scopes.
+        /// The container for actions related to computing tenant-wide data protection scopes.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ProtectionScopesRequestBuilderGetQueryParameters 

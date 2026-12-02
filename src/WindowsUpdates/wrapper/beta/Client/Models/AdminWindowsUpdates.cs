@@ -21,6 +21,14 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
 #else
         public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Catalog Catalog { get; set; }
 #endif
+        /// <summary>Read-only Windows Autopatch device, policy assignment, applicability, and driver reporting data.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdateData? Data { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdateData Data { get; set; }
+#endif
         /// <summary>The set of updatableAsset resources to which a deployment can apply.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -61,6 +69,14 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ResourceConnection> ResourceConnections { get; set; }
 #endif
+        /// <summary>The Windows Autopatch settings for the current tenant.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.TenantSetting? TenantSettings { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.TenantSetting TenantSettings { get; set; }
+#endif
         /// <summary>Assets registered with Windows Autopatch that can receive updates.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -96,11 +112,13 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "catalog", n => { Catalog = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Catalog>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Catalog.CreateFromDiscriminatorValue); } },
+                { "data", n => { Data = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdateData>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdateData.CreateFromDiscriminatorValue); } },
                 { "deploymentAudiences", n => { DeploymentAudiences = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeploymentAudience>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeploymentAudience.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "deployments", n => { Deployments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Deployment>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Deployment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "policies", n => { Policies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Policy>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Policy.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "products", n => { Products = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Product>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Product.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "resourceConnections", n => { ResourceConnections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ResourceConnection>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ResourceConnection.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "tenantSettings", n => { TenantSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.TenantSetting>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.TenantSetting.CreateFromDiscriminatorValue); } },
                 { "updatableAssets", n => { UpdatableAssets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdatableAsset>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdatableAsset.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "updatePolicies", n => { UpdatePolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdatePolicy>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdatePolicy.CreateFromDiscriminatorValue)?.AsList(); } },
             };
@@ -114,11 +132,13 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Catalog>("catalog", Catalog);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdateData>("data", Data);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeploymentAudience>("deploymentAudiences", DeploymentAudiences);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Deployment>("deployments", Deployments);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Policy>("policies", Policies);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Product>("products", Products);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ResourceConnection>("resourceConnections", ResourceConnections);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.TenantSetting>("tenantSettings", TenantSettings);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdatableAsset>("updatableAssets", UpdatableAssets);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdatePolicy>("updatePolicies", UpdatePolicies);
         }

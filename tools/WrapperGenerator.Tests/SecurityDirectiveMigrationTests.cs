@@ -338,8 +338,8 @@ public sealed class SecurityDirectiveMigrationTests
     private static GeneratorConfig Config(bool useCollisionData = true) => new("Test.Client", "unused", UseCollisionData: useCollisionData);
 
     [Theory]
-    [InlineData("v1.0", 87)]
-    [InlineData("beta", 135)]
+    [InlineData("v1.0", 89)]
+    [InlineData("beta", 136)]
     public void ActualSecurityQueryInventoryDoesNotInventRequiredMutationInputs(string profile, int patchCount)
     {
         var document = Specs.Value[$"openApiDocs_KiotaCompat|{profile}"];

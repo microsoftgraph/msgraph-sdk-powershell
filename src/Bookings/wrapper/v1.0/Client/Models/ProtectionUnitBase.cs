@@ -12,6 +12,8 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
     public partial class ProtectionUnitBase : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
+        /// <summary>The policy-configured retention period of the backup, in days. Not nullable.</summary>
+        public int? BackupRetentionPeriodInDays { get; set; }
         /// <summary>The identity of the person who created the protection unit.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -42,6 +44,14 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>The date and time when protection unit offboard was requested. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? OffboardRequestedDateTime { get; set; }
+        /// <summary>The retention period change to be applied to the protection unit when it moves between policies with different retention periods. Read-only. null when no change is pending.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RetentionPeriodChange? PendingRetentionPeriodChange { get; private set; }
+#nullable restore
+#else
+        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RetentionPeriodChange PendingRetentionPeriodChange { get; private set; }
+#endif
         /// <summary>The unique identifier of the protection policy based on which protection unit was created.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -79,12 +89,14 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
+                { "backupRetentionPeriodInDays", n => { BackupRetentionPeriodInDays = n.GetIntValue(); } },
                 { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
                 { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "offboardRequestedDateTime", n => { OffboardRequestedDateTime = n.GetDateTimeOffsetValue(); } },
+                { "pendingRetentionPeriodChange", n => { PendingRetentionPeriodChange = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RetentionPeriodChange>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RetentionPeriodChange.CreateFromDiscriminatorValue); } },
                 { "policyId", n => { PolicyId = n.GetStringValue(); } },
                 { "protectionSources", n => { ProtectionSources = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ProtectionSource>(); } },
                 { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ProtectionUnitStatus>(); } },
@@ -98,6 +110,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
+            writer.WriteIntValue("backupRetentionPeriodInDays", BackupRetentionPeriodInDays);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError>("error", Error);

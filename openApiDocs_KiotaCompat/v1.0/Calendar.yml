@@ -10328,6 +10328,76 @@ paths:
           $ref: '#/components/responses/error'
         5XX:
           $ref: '#/components/responses/error'
+  '/users/{user-id}/calendarGroups/{calendarGroup-id}/calendars/delta()':
+    get:
+      tags:
+        - users.calendarGroup
+      summary: Invoke function delta
+      description: 'Get a set of calendar resources added, updated, or deleted in a user''s mailbox. Typically, synchronizing calendars in a mailbox in a local store entails a round of multiple delta function calls. The initial call is a full synchronization, and every subsequent delta call in the same round gets the incremental changes (additions, deletions, or updates). Using deltas allows you to incrementally maintain and synchronize a local store of calendars in the specified mailbox.'
+      externalDocs:
+        description: Find more info here
+        url: https://learn.microsoft.com/graph/api/calendar-delta?view=graph-rest-1.0
+      operationId: user.calendarGroup.calendar_delta
+      parameters:
+        - $ref: '#/components/parameters/top'
+        - $ref: '#/components/parameters/skip'
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+        - $ref: '#/components/parameters/count'
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $orderby
+          in: query
+          description: Order items by property values
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                title: Collection of calendar
+                type: object
+                allOf:
+                  - $ref: '#/components/schemas/BaseDeltaFunctionResponse'
+                  - type: object
+                    properties:
+                      value:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/microsoft.graph.calendar'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: function
+      x-ms-pageable:
+        nextLinkName: '@odata.nextLink'
+        operationName: listMore
   '/users/{user-id}/calendarGroups/$count':
     get:
       tags:
@@ -12026,6 +12096,76 @@ paths:
           $ref: '#/components/responses/error'
         5XX:
           $ref: '#/components/responses/error'
+  '/users/{user-id}/calendars/delta()':
+    get:
+      tags:
+        - users.calendar
+      summary: Invoke function delta
+      description: 'Get a set of calendar resources added, updated, or deleted in a user''s mailbox. Typically, synchronizing calendars in a mailbox in a local store entails a round of multiple delta function calls. The initial call is a full synchronization, and every subsequent delta call in the same round gets the incremental changes (additions, deletions, or updates). Using deltas allows you to incrementally maintain and synchronize a local store of calendars in the specified mailbox.'
+      externalDocs:
+        description: Find more info here
+        url: https://learn.microsoft.com/graph/api/calendar-delta?view=graph-rest-1.0
+      operationId: user.calendar_delta
+      parameters:
+        - $ref: '#/components/parameters/top'
+        - $ref: '#/components/parameters/skip'
+        - $ref: '#/components/parameters/search'
+        - $ref: '#/components/parameters/filter'
+        - $ref: '#/components/parameters/count'
+        - name: $select
+          in: query
+          description: Select properties to be returned
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $orderby
+          in: query
+          description: Order items by property values
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+        - name: $expand
+          in: query
+          description: Expand related entities
+          style: form
+          explode: false
+          schema:
+            uniqueItems: true
+            type: array
+            items:
+              type: string
+      responses:
+        2XX:
+          description: Success
+          content:
+            application/json:
+              schema:
+                title: Collection of calendar
+                type: object
+                allOf:
+                  - $ref: '#/components/schemas/BaseDeltaFunctionResponse'
+                  - type: object
+                    properties:
+                      value:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/microsoft.graph.calendar'
+        4XX:
+          $ref: '#/components/responses/error'
+        5XX:
+          $ref: '#/components/responses/error'
+      x-ms-docs-operation-type: function
+      x-ms-pageable:
+        nextLinkName: '@odata.nextLink'
+        operationName: listMore
   '/users/{user-id}/calendarView':
     get:
       tags:
@@ -13298,6 +13438,10 @@ components:
               type: boolean
               description: Indicates whether this user calendar can be deleted from the user mailbox.
               nullable: true
+            isSharedWithMe:
+              type: boolean
+              description: true if someone shared this calendar with the user; false otherwise. This property is always false for a calendar owner. This property is set when sharing is initiated in an Outlook client and can be reset when sharing is canceled through the client or the corresponding calendarPermission resource. Read-only.
+              nullable: true
             isTallyingResponses:
               type: boolean
               description: Indicates whether this user calendar supports tracking of meeting responses. Only meeting invites sent from users' primary calendars support tracking of meeting responses.
@@ -13859,6 +14003,12 @@ components:
                 - type: object
                   nullable: true
               description: 'The physical address of the place, including the street, city, state, country or region, and postal code.'
+            customProperties:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.stringDictionary'
+                - type: object
+                  nullable: true
+              description: Custom properties for the place. Each property has a string key and a string value. Nullable.
             displayName:
               type: string
               description: The name that is associated with the place.
@@ -13876,6 +14026,13 @@ components:
               type: string
               description: User-defined description of the place.
               nullable: true
+            lastUpdatedTime:
+              pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+              type: string
+              description: The date and time when the place was last updated. The timestamp is in ISO 8601 format and is always in UTC. Read-only. Nullable.
+              format: date-time
+              nullable: true
+              readOnly: true
             parentId:
               type: string
               description: The ID of a parent place.
@@ -14444,6 +14601,7 @@ components:
           '#microsoft.graph.b2BSignInActivityMetricsBase': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsBase'
           '#microsoft.graph.b2BSignInActivityMetricsInitial': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsInitial'
           '#microsoft.graph.b2BSignInActivityMetricsRecent': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsRecent'
+          '#microsoft.graph.backupReport': '#/components/schemas/microsoft.graph.backupReport'
           '#microsoft.graph.backupRestoreRoot': '#/components/schemas/microsoft.graph.backupRestoreRoot'
           '#microsoft.graph.baseItem': '#/components/schemas/microsoft.graph.baseItem'
           '#microsoft.graph.baseSitePage': '#/components/schemas/microsoft.graph.baseSitePage'
@@ -14586,6 +14744,8 @@ components:
           '#microsoft.graph.copilotPackageDetail': '#/components/schemas/microsoft.graph.copilotPackageDetail'
           '#microsoft.graph.copilotReportRoot': '#/components/schemas/microsoft.graph.copilotReportRoot'
           '#microsoft.graph.crossTenantAccessPolicyConfigurationDefault': '#/components/schemas/microsoft.graph.crossTenantAccessPolicyConfigurationDefault'
+          '#microsoft.graph.crossTenantMigrationJob': '#/components/schemas/microsoft.graph.crossTenantMigrationJob'
+          '#microsoft.graph.crossTenantMigrationTask': '#/components/schemas/microsoft.graph.crossTenantMigrationTask'
           '#microsoft.graph.customCalloutExtension': '#/components/schemas/microsoft.graph.customCalloutExtension'
           '#microsoft.graph.accessPackageAssignmentRequestWorkflowExtension': '#/components/schemas/microsoft.graph.accessPackageAssignmentRequestWorkflowExtension'
           '#microsoft.graph.accessPackageAssignmentWorkflowExtension': '#/components/schemas/microsoft.graph.accessPackageAssignmentWorkflowExtension'
@@ -14737,6 +14897,8 @@ components:
           '#microsoft.graph.agentIdentityBlueprintPrincipal': '#/components/schemas/microsoft.graph.agentIdentityBlueprintPrincipal'
           '#microsoft.graph.user': '#/components/schemas/microsoft.graph.user'
           '#microsoft.graph.agentUser': '#/components/schemas/microsoft.graph.agentUser'
+          '#microsoft.graph.directoryRoleManagementDeletedItemContainer': '#/components/schemas/microsoft.graph.directoryRoleManagementDeletedItemContainer'
+          '#microsoft.graph.distributionListMember': '#/components/schemas/microsoft.graph.distributionListMember'
           '#microsoft.graph.domain': '#/components/schemas/microsoft.graph.domain'
           '#microsoft.graph.domainDnsRecord': '#/components/schemas/microsoft.graph.domainDnsRecord'
           '#microsoft.graph.domainDnsCnameRecord': '#/components/schemas/microsoft.graph.domainDnsCnameRecord'
@@ -14918,6 +15080,7 @@ components:
           '#microsoft.graph.meetingAttendanceReport': '#/components/schemas/microsoft.graph.meetingAttendanceReport'
           '#microsoft.graph.messageRule': '#/components/schemas/microsoft.graph.messageRule'
           '#microsoft.graph.messageTracingRoot': '#/components/schemas/microsoft.graph.messageTracingRoot'
+          '#microsoft.graph.migrationsRoot': '#/components/schemas/microsoft.graph.migrationsRoot'
           '#microsoft.graph.mobileApp': '#/components/schemas/microsoft.graph.mobileApp'
           '#microsoft.graph.androidStoreApp': '#/components/schemas/microsoft.graph.androidStoreApp'
           '#microsoft.graph.iosiPadOSWebClip': '#/components/schemas/microsoft.graph.iosiPadOSWebClip'
@@ -14949,6 +15112,10 @@ components:
           '#microsoft.graph.mobileAppCategory': '#/components/schemas/microsoft.graph.mobileAppCategory'
           '#microsoft.graph.mobileAppContent': '#/components/schemas/microsoft.graph.mobileAppContent'
           '#microsoft.graph.mobileAppContentFile': '#/components/schemas/microsoft.graph.mobileAppContentFile'
+          '#microsoft.graph.mobileAppContentScript': '#/components/schemas/microsoft.graph.mobileAppContentScript'
+          '#microsoft.graph.win32LobAppScript': '#/components/schemas/microsoft.graph.win32LobAppScript'
+          '#microsoft.graph.win32LobAppInstallPowerShellScript': '#/components/schemas/microsoft.graph.win32LobAppInstallPowerShellScript'
+          '#microsoft.graph.win32LobAppUninstallPowerShellScript': '#/components/schemas/microsoft.graph.win32LobAppUninstallPowerShellScript'
           '#microsoft.graph.mobileAppRelationship': '#/components/schemas/microsoft.graph.mobileAppRelationship'
           '#microsoft.graph.mobileAppTroubleshootingEvent': '#/components/schemas/microsoft.graph.mobileAppTroubleshootingEvent'
           '#microsoft.graph.mobileContainedApp': '#/components/schemas/microsoft.graph.mobileContainedApp'
@@ -14990,6 +15157,7 @@ components:
           '#microsoft.graph.outlookCategory': '#/components/schemas/microsoft.graph.outlookCategory'
           '#microsoft.graph.outlookItem': '#/components/schemas/microsoft.graph.outlookItem'
           '#microsoft.graph.contact': '#/components/schemas/microsoft.graph.contact'
+          '#microsoft.graph.distributionList': '#/components/schemas/microsoft.graph.distributionList'
           '#microsoft.graph.event': '#/components/schemas/microsoft.graph.event'
           '#microsoft.graph.mailboxItem': '#/components/schemas/microsoft.graph.mailboxItem'
           '#microsoft.graph.message': '#/components/schemas/microsoft.graph.message'
@@ -15163,6 +15331,7 @@ components:
           '#microsoft.graph.simulation': '#/components/schemas/microsoft.graph.simulation'
           '#microsoft.graph.simulationAutomation': '#/components/schemas/microsoft.graph.simulationAutomation'
           '#microsoft.graph.simulationAutomationRun': '#/components/schemas/microsoft.graph.simulationAutomationRun'
+          '#microsoft.graph.singleValueExtendedProperty': '#/components/schemas/microsoft.graph.singleValueExtendedProperty'
           '#microsoft.graph.singleValueLegacyExtendedProperty': '#/components/schemas/microsoft.graph.singleValueLegacyExtendedProperty'
           '#microsoft.graph.softwareUpdateStatusSummary': '#/components/schemas/microsoft.graph.softwareUpdateStatusSummary'
           '#microsoft.graph.speakerAssignmentSubmission': '#/components/schemas/microsoft.graph.speakerAssignmentSubmission'
@@ -15390,7 +15559,9 @@ components:
           '#microsoft.graph.identityGovernance.taskReport': '#/components/schemas/microsoft.graph.identityGovernance.taskReport'
           '#microsoft.graph.identityGovernance.userProcessingResult': '#/components/schemas/microsoft.graph.identityGovernance.userProcessingResult'
           '#microsoft.graph.identityGovernance.workflowTemplate': '#/components/schemas/microsoft.graph.identityGovernance.workflowTemplate'
+          '#microsoft.graph.partners.billing.azureAggregatedUsage': '#/components/schemas/microsoft.graph.partners.billing.azureAggregatedUsage'
           '#microsoft.graph.partners.billing.azureUsage': '#/components/schemas/microsoft.graph.partners.billing.azureUsage'
+          '#microsoft.graph.partners.billing.billedAggregatedUsage': '#/components/schemas/microsoft.graph.partners.billing.billedAggregatedUsage'
           '#microsoft.graph.partners.billing.billedReconciliation': '#/components/schemas/microsoft.graph.partners.billing.billedReconciliation'
           '#microsoft.graph.partners.billing.billedUsage': '#/components/schemas/microsoft.graph.partners.billing.billedUsage'
           '#microsoft.graph.partners.billing.billing': '#/components/schemas/microsoft.graph.partners.billing.billing'
@@ -15447,6 +15618,7 @@ components:
           '#microsoft.graph.security.dataSourceContainer': '#/components/schemas/microsoft.graph.security.dataSourceContainer'
           '#microsoft.graph.security.ediscoveryCustodian': '#/components/schemas/microsoft.graph.security.ediscoveryCustodian'
           '#microsoft.graph.security.ediscoveryNoncustodialDataSource': '#/components/schemas/microsoft.graph.security.ediscoveryNoncustodialDataSource'
+          '#microsoft.graph.security.detectionRule': '#/components/schemas/microsoft.graph.security.detectionRule'
           '#microsoft.graph.security.dispositionReviewStage': '#/components/schemas/microsoft.graph.security.dispositionReviewStage'
           '#microsoft.graph.security.ediscoveryCaseMember': '#/components/schemas/microsoft.graph.security.ediscoveryCaseMember'
           '#microsoft.graph.security.ediscoveryCaseSettings': '#/components/schemas/microsoft.graph.security.ediscoveryCaseSettings'
@@ -15475,6 +15647,7 @@ components:
           '#microsoft.graph.security.retentionEvent': '#/components/schemas/microsoft.graph.security.retentionEvent'
           '#microsoft.graph.security.retentionEventType': '#/components/schemas/microsoft.graph.security.retentionEventType'
           '#microsoft.graph.security.retentionLabel': '#/components/schemas/microsoft.graph.security.retentionLabel'
+          '#microsoft.graph.security.rulesRoot': '#/components/schemas/microsoft.graph.security.rulesRoot'
           '#microsoft.graph.security.search': '#/components/schemas/microsoft.graph.security.search'
           '#microsoft.graph.security.ediscoveryReviewSetQuery': '#/components/schemas/microsoft.graph.security.ediscoveryReviewSetQuery'
           '#microsoft.graph.security.ediscoverySearch': '#/components/schemas/microsoft.graph.security.ediscoverySearch'
@@ -15613,6 +15786,7 @@ components:
             propertyName: '@odata.type'
             mapping:
               '#microsoft.graph.contact': '#/components/schemas/microsoft.graph.contact'
+              '#microsoft.graph.distributionList': '#/components/schemas/microsoft.graph.distributionList'
               '#microsoft.graph.event': '#/components/schemas/microsoft.graph.event'
               '#microsoft.graph.mailboxItem': '#/components/schemas/microsoft.graph.mailboxItem'
               '#microsoft.graph.message': '#/components/schemas/microsoft.graph.message'
@@ -15947,6 +16121,17 @@ components:
           nullable: true
         '@odata.type':
           type: string
+    microsoft.graph.stringDictionary:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.Dictionary'
+        - title: stringDictionary
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            '@odata.type':
+              type: string
+      x-ms-discriminator-value: '#microsoft.graph.stringDictionary'
     microsoft.graph.outlookGeoCoordinates:
       title: outlookGeoCoordinates
       required:
@@ -16526,6 +16711,22 @@ components:
         propertyName: '@odata.type'
         mapping:
           '#microsoft.graph.customTimeZone': '#/components/schemas/microsoft.graph.customTimeZone'
+    microsoft.graph.Dictionary:
+      title: Dictionary
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        '@odata.type':
+          type: string
+      discriminator:
+        propertyName: '@odata.type'
+        mapping:
+          '#microsoft.graph.customMetadataDictionary': '#/components/schemas/microsoft.graph.customMetadataDictionary'
+          '#microsoft.graph.fileStorageContainerCustomPropertyDictionary': '#/components/schemas/microsoft.graph.fileStorageContainerCustomPropertyDictionary'
+          '#microsoft.graph.openComplexDictionaryType': '#/components/schemas/microsoft.graph.openComplexDictionaryType'
+          '#microsoft.graph.resultTemplateDictionary': '#/components/schemas/microsoft.graph.resultTemplateDictionary'
+          '#microsoft.graph.stringDictionary': '#/components/schemas/microsoft.graph.stringDictionary'
     ReferenceNumeric:
       enum:
         - '-INF'

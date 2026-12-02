@@ -608,6 +608,11 @@
               "operationId": "user.calendarGroup.calendar_GetCount"
             },
             {
+              "method": "GET",
+              "path": "/users/{user-id}/calendarGroups/{calendarGroup-id}/calendars/delta()",
+              "operationId": "user.calendarGroup.calendar_delta"
+            },
+            {
               "method": "PATCH",
               "path": "/users/{user-id}/calendars/{calendar-id}",
               "operationId": "user_UpdateCalendar"

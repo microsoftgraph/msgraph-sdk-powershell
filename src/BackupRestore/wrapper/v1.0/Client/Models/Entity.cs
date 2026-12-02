@@ -48,6 +48,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
+                "#microsoft.graph.backupReport" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupReport(),
                 "#microsoft.graph.backupRestoreRoot" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupRestoreRoot(),
                 "#microsoft.graph.browseSessionBase" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BrowseSessionBase(),
                 "#microsoft.graph.driveProtectionRule" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DriveProtectionRule(),

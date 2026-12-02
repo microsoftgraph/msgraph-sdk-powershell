@@ -20,7 +20,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityG
 #else
         public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtension> CustomTaskExtensions { get; set; }
 #endif
-        /// <summary>Deleted workflows in your lifecycle workflows instance.</summary>
+        /// <summary>Deleted workflows and lifecycle policies in your lifecycle workflows instance.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DeletedItemContainer? DeletedItems { get; set; }

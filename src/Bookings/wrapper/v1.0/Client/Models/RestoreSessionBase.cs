@@ -42,6 +42,14 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
 #endif
         /// <summary>Timestamp of the last modification of the restore session.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
+        /// <summary>The identifier of the protection policy that scopes the restore session. When supplied during creation or update, the service validates that the referenced protection units belong to the specified policy.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PolicyId { get; set; }
+#nullable restore
+#else
+        public string PolicyId { get; set; }
+#endif
         /// <summary>Indicates whether the restore session was created normally or by a bulk job.</summary>
         public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RestoreJobType? RestoreJobType { get; set; }
         /// <summary>The number of metadata artifacts that belong to this restore session.</summary>
@@ -85,6 +93,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
                 { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
                 { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
+                { "policyId", n => { PolicyId = n.GetStringValue(); } },
                 { "restoreJobType", n => { RestoreJobType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RestoreJobType>(); } },
                 { "restoreSessionArtifactCount", n => { RestoreSessionArtifactCount = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RestoreSessionArtifactCount>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RestoreSessionArtifactCount.CreateFromDiscriminatorValue); } },
                 { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RestoreSessionStatus>(); } },
@@ -104,6 +113,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError>("error", Error);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
+            writer.WriteStringValue("policyId", PolicyId);
             writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RestoreJobType>("restoreJobType", RestoreJobType);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RestoreSessionArtifactCount>("restoreSessionArtifactCount", RestoreSessionArtifactCount);
             writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RestoreSessionStatus>("status", Status);

@@ -21,7 +21,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
     public partial class UsersRequestBuilder : BaseRequestBuilder
     {
         /// <summary>The Count property</summary>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
         public global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.Count.CountRequestBuilder Count
         {
             get => new global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.Count.CountRequestBuilder(PathParameters, RequestAdapter);
@@ -29,7 +28,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// <summary>Gets an item from the Microsoft.Graph.PowerShell.Migrations.Client.solutions.migrations.crossTenantMigrationJobs.item.users.item collection</summary>
         /// <param name="position">Unique identifier of the item</param>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.Item.CrossTenantMigrationTaskItemRequestBuilder"/></returns>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
         public global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.Item.CrossTenantMigrationTaskItemRequestBuilder this[string position]
         {
             get
@@ -63,7 +61,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Models.ODataErrors.ODataError">When receiving a 4XX or 5XX status code</exception>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Microsoft.Graph.PowerShell.Migrations.Client.Models.CrossTenantMigrationTaskCollectionResponse?> GetAsync(Action<RequestConfiguration<global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.UsersRequestBuilder.UsersRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -88,7 +85,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Models.ODataErrors.ODataError">When receiving a 4XX or 5XX status code</exception>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Microsoft.Graph.PowerShell.Migrations.Client.Models.CrossTenantMigrationTask?> PostAsync(global::Microsoft.Graph.PowerShell.Migrations.Client.Models.CrossTenantMigrationTask body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -111,7 +107,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.UsersRequestBuilder.UsersRequestBuilderGetQueryParameters>>? requestConfiguration = default)
@@ -132,7 +127,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToPostRequestInformation(global::Microsoft.Graph.PowerShell.Migrations.Client.Models.CrossTenantMigrationTask body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -154,7 +148,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.Cros
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.UsersRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
         public global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.UsersRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.Item.Users.UsersRequestBuilder(rawUrl, RequestAdapter);

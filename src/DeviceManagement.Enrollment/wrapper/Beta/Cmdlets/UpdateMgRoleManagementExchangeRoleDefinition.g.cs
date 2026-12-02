@@ -21,6 +21,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment
         public string UnifiedRoleDefinitionId { get; set; } = string.Empty;
 
         [Parameter(Mandatory = false)]
+        public global::System.DateTimeOffset? DeletedDateTime { get; set; }
+
+        [Parameter(Mandatory = false)]
         public string? Description { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -61,6 +64,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment
                 return;
 
             var body = new Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRoleDefinition();
+
+    if (this.IsParameterBound(nameof(DeletedDateTime)))
+        body.DeletedDateTime = DeletedDateTime;
 
     if (this.IsParameterBound(nameof(Description)))
         body.Description = Description;

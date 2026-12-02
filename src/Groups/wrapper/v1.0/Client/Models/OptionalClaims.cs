@@ -30,6 +30,14 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim> IdToken { get; set; }
 #endif
+        /// <summary>Optional claims that control group SID resolution for Kerberos tickets. The supported claim name is groups.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim>? KerberosTicket { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim> KerberosTicket { get; set; }
+#endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -73,6 +81,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
             {
                 { "accessToken", n => { AccessToken = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "idToken", n => { IdToken = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "kerberosTicket", n => { KerberosTicket = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "saml2Token", n => { Saml2Token = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim.CreateFromDiscriminatorValue)?.AsList(); } },
             };
@@ -86,6 +95,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim>("accessToken", AccessToken);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim>("idToken", IdToken);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim>("kerberosTicket", KerberosTicket);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.OptionalClaim>("saml2Token", Saml2Token);
             writer.WriteAdditionalData(AdditionalData);

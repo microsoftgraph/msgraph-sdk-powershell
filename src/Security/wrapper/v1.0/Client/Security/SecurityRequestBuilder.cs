@@ -12,6 +12,7 @@ using Microsoft.Graph.PowerShell.Security.Client.Security.Identities;
 using Microsoft.Graph.PowerShell.Security.Client.Security.Incidents;
 using Microsoft.Graph.PowerShell.Security.Client.Security.Labels;
 using Microsoft.Graph.PowerShell.Security.Client.Security.MicrosoftGraphSecurityRunHuntingQuery;
+using Microsoft.Graph.PowerShell.Security.Client.Security.Rules;
 using Microsoft.Graph.PowerShell.Security.Client.Security.SecureScoreControlProfiles;
 using Microsoft.Graph.PowerShell.Security.Client.Security.SecureScores;
 using Microsoft.Graph.PowerShell.Security.Client.Security.SubjectRightsRequests;
@@ -83,6 +84,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Security
         public global::Microsoft.Graph.PowerShell.Security.Client.Security.MicrosoftGraphSecurityRunHuntingQuery.MicrosoftGraphSecurityRunHuntingQueryRequestBuilder MicrosoftGraphSecurityRunHuntingQuery
         {
             get => new global::Microsoft.Graph.PowerShell.Security.Client.Security.MicrosoftGraphSecurityRunHuntingQuery.MicrosoftGraphSecurityRunHuntingQueryRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The rules property</summary>
+        public global::Microsoft.Graph.PowerShell.Security.Client.Security.Rules.RulesRequestBuilder Rules
+        {
+            get => new global::Microsoft.Graph.PowerShell.Security.Client.Security.Rules.RulesRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The secureScoreControlProfiles property</summary>
         public global::Microsoft.Graph.PowerShell.Security.Client.Security.SecureScoreControlProfiles.SecureScoreControlProfilesRequestBuilder SecureScoreControlProfiles

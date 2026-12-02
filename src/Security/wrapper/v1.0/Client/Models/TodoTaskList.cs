@@ -32,6 +32,14 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public bool? IsOwner { get; set; }
         /// <summary>True if the task list is shared with other users</summary>
         public bool? IsShared { get; set; }
+        /// <summary>The collection of single-value extended properties defined for the task list. Nullable.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.SingleValueExtendedProperty>? SingleValueExtendedProperties { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.SingleValueExtendedProperty> SingleValueExtendedProperties { get; set; }
+#endif
         /// <summary>The tasks in this task list. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -64,6 +72,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "extensions", n => { Extensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Extension>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Extension.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isOwner", n => { IsOwner = n.GetBoolValue(); } },
                 { "isShared", n => { IsShared = n.GetBoolValue(); } },
+                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SingleValueExtendedProperty>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SingleValueExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.TodoTask>(global::Microsoft.Graph.PowerShell.Security.Client.Models.TodoTask.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "wellknownListName", n => { WellknownListName = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.WellknownListName>(); } },
             };
@@ -80,6 +89,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Extension>("extensions", Extensions);
             writer.WriteBoolValue("isOwner", IsOwner);
             writer.WriteBoolValue("isShared", IsShared);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SingleValueExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.TodoTask>("tasks", Tasks);
             writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.WellknownListName>("wellknownListName", WellknownListName);
         }

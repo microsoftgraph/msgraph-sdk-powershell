@@ -36,7 +36,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         public int? Removed { get; set; }
         /// <summary>The count of artifacts in the specified entity. The currently supported entity is a backup policy.</summary>
         public int? Total { get; set; }
-        /// <summary>The count of artifacts that are no longer actively protected. These artifacts have historical restore points, but no new backups are being taken.</summary>
+        /// <summary>The count of artifacts that are no longer actively protected. These artifacts have historical restore points, but no new backups are taken.</summary>
         public int? UnprotectedCompleted { get; set; }
         /// <summary>The count of artifacts for which unprotection was attempted but didn&apos;t complete. These artifacts are typically in the protected state.</summary>
         public int? UnprotectedFailed { get; set; }

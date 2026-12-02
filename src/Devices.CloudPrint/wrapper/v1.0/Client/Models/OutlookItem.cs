@@ -44,6 +44,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
             return mappingValue switch
             {
                 "#microsoft.graph.contact" => new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Contact(),
+                "#microsoft.graph.distributionList" => new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DistributionList(),
                 "#microsoft.graph.event" => new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Event(),
                 "#microsoft.graph.message" => new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Message(),
                 "#microsoft.graph.note" => new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Note(),

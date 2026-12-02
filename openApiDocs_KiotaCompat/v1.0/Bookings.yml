@@ -6539,6 +6539,13 @@ components:
           items:
             $ref: '#/components/schemas/microsoft.graph.bookingCurrency'
           x-ms-navigationProperty: true
+        migrations:
+          anyOf:
+            - $ref: '#/components/schemas/microsoft.graph.migrationsRoot'
+            - type: object
+              nullable: true
+          description: The entry point for cross-tenant migration operations.
+          x-ms-navigationProperty: true
         virtualEvents:
           anyOf:
             - $ref: '#/components/schemas/microsoft.graph.virtualEventsRoot'
@@ -7294,6 +7301,11 @@ components:
               type: string
               description: Email address of the user associated with this attendance record.
               nullable: true
+            engagements:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.meetingEngagement'
+              description: The list of real-time participant interaction behaviors during a meeting.
             externalRegistrationInformation:
               anyOf:
                 - $ref: '#/components/schemas/microsoft.graph.virtualEventExternalRegistrationInformation'
@@ -7630,6 +7642,13 @@ components:
                 $ref: '#/components/schemas/microsoft.graph.protectionUnitBase'
               description: List of protection units in the tenant.
               x-ms-navigationProperty: true
+            reports:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.backupReport'
+                - type: object
+                  nullable: true
+              description: The backup reports available in the tenant.
+              x-ms-navigationProperty: true
             restorePoints:
               type: array
               items:
@@ -7686,6 +7705,23 @@ components:
             '@odata.type':
               type: string
       x-ms-discriminator-value: '#microsoft.graph.backupRestoreRoot'
+    microsoft.graph.migrationsRoot:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.entity'
+        - title: migrationsRoot
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            crossTenantMigrationJobs:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.crossTenantMigrationJob'
+              description: Migration jobs associated with this tenant.
+              x-ms-navigationProperty: true
+            '@odata.type':
+              type: string
+      x-ms-discriminator-value: '#microsoft.graph.migrationsRoot'
     microsoft.graph.entity:
       title: entity
       required:
@@ -7832,6 +7868,7 @@ components:
           '#microsoft.graph.b2BSignInActivityMetricsBase': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsBase'
           '#microsoft.graph.b2BSignInActivityMetricsInitial': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsInitial'
           '#microsoft.graph.b2BSignInActivityMetricsRecent': '#/components/schemas/microsoft.graph.b2BSignInActivityMetricsRecent'
+          '#microsoft.graph.backupReport': '#/components/schemas/microsoft.graph.backupReport'
           '#microsoft.graph.backupRestoreRoot': '#/components/schemas/microsoft.graph.backupRestoreRoot'
           '#microsoft.graph.baseItem': '#/components/schemas/microsoft.graph.baseItem'
           '#microsoft.graph.baseSitePage': '#/components/schemas/microsoft.graph.baseSitePage'
@@ -7974,6 +8011,8 @@ components:
           '#microsoft.graph.copilotPackageDetail': '#/components/schemas/microsoft.graph.copilotPackageDetail'
           '#microsoft.graph.copilotReportRoot': '#/components/schemas/microsoft.graph.copilotReportRoot'
           '#microsoft.graph.crossTenantAccessPolicyConfigurationDefault': '#/components/schemas/microsoft.graph.crossTenantAccessPolicyConfigurationDefault'
+          '#microsoft.graph.crossTenantMigrationJob': '#/components/schemas/microsoft.graph.crossTenantMigrationJob'
+          '#microsoft.graph.crossTenantMigrationTask': '#/components/schemas/microsoft.graph.crossTenantMigrationTask'
           '#microsoft.graph.customCalloutExtension': '#/components/schemas/microsoft.graph.customCalloutExtension'
           '#microsoft.graph.accessPackageAssignmentRequestWorkflowExtension': '#/components/schemas/microsoft.graph.accessPackageAssignmentRequestWorkflowExtension'
           '#microsoft.graph.accessPackageAssignmentWorkflowExtension': '#/components/schemas/microsoft.graph.accessPackageAssignmentWorkflowExtension'
@@ -8125,6 +8164,8 @@ components:
           '#microsoft.graph.agentIdentityBlueprintPrincipal': '#/components/schemas/microsoft.graph.agentIdentityBlueprintPrincipal'
           '#microsoft.graph.user': '#/components/schemas/microsoft.graph.user'
           '#microsoft.graph.agentUser': '#/components/schemas/microsoft.graph.agentUser'
+          '#microsoft.graph.directoryRoleManagementDeletedItemContainer': '#/components/schemas/microsoft.graph.directoryRoleManagementDeletedItemContainer'
+          '#microsoft.graph.distributionListMember': '#/components/schemas/microsoft.graph.distributionListMember'
           '#microsoft.graph.domain': '#/components/schemas/microsoft.graph.domain'
           '#microsoft.graph.domainDnsRecord': '#/components/schemas/microsoft.graph.domainDnsRecord'
           '#microsoft.graph.domainDnsCnameRecord': '#/components/schemas/microsoft.graph.domainDnsCnameRecord'
@@ -8306,6 +8347,7 @@ components:
           '#microsoft.graph.meetingAttendanceReport': '#/components/schemas/microsoft.graph.meetingAttendanceReport'
           '#microsoft.graph.messageRule': '#/components/schemas/microsoft.graph.messageRule'
           '#microsoft.graph.messageTracingRoot': '#/components/schemas/microsoft.graph.messageTracingRoot'
+          '#microsoft.graph.migrationsRoot': '#/components/schemas/microsoft.graph.migrationsRoot'
           '#microsoft.graph.mobileApp': '#/components/schemas/microsoft.graph.mobileApp'
           '#microsoft.graph.androidStoreApp': '#/components/schemas/microsoft.graph.androidStoreApp'
           '#microsoft.graph.iosiPadOSWebClip': '#/components/schemas/microsoft.graph.iosiPadOSWebClip'
@@ -8337,6 +8379,10 @@ components:
           '#microsoft.graph.mobileAppCategory': '#/components/schemas/microsoft.graph.mobileAppCategory'
           '#microsoft.graph.mobileAppContent': '#/components/schemas/microsoft.graph.mobileAppContent'
           '#microsoft.graph.mobileAppContentFile': '#/components/schemas/microsoft.graph.mobileAppContentFile'
+          '#microsoft.graph.mobileAppContentScript': '#/components/schemas/microsoft.graph.mobileAppContentScript'
+          '#microsoft.graph.win32LobAppScript': '#/components/schemas/microsoft.graph.win32LobAppScript'
+          '#microsoft.graph.win32LobAppInstallPowerShellScript': '#/components/schemas/microsoft.graph.win32LobAppInstallPowerShellScript'
+          '#microsoft.graph.win32LobAppUninstallPowerShellScript': '#/components/schemas/microsoft.graph.win32LobAppUninstallPowerShellScript'
           '#microsoft.graph.mobileAppRelationship': '#/components/schemas/microsoft.graph.mobileAppRelationship'
           '#microsoft.graph.mobileAppTroubleshootingEvent': '#/components/schemas/microsoft.graph.mobileAppTroubleshootingEvent'
           '#microsoft.graph.mobileContainedApp': '#/components/schemas/microsoft.graph.mobileContainedApp'
@@ -8378,6 +8424,7 @@ components:
           '#microsoft.graph.outlookCategory': '#/components/schemas/microsoft.graph.outlookCategory'
           '#microsoft.graph.outlookItem': '#/components/schemas/microsoft.graph.outlookItem'
           '#microsoft.graph.contact': '#/components/schemas/microsoft.graph.contact'
+          '#microsoft.graph.distributionList': '#/components/schemas/microsoft.graph.distributionList'
           '#microsoft.graph.event': '#/components/schemas/microsoft.graph.event'
           '#microsoft.graph.mailboxItem': '#/components/schemas/microsoft.graph.mailboxItem'
           '#microsoft.graph.message': '#/components/schemas/microsoft.graph.message'
@@ -8551,6 +8598,7 @@ components:
           '#microsoft.graph.simulation': '#/components/schemas/microsoft.graph.simulation'
           '#microsoft.graph.simulationAutomation': '#/components/schemas/microsoft.graph.simulationAutomation'
           '#microsoft.graph.simulationAutomationRun': '#/components/schemas/microsoft.graph.simulationAutomationRun'
+          '#microsoft.graph.singleValueExtendedProperty': '#/components/schemas/microsoft.graph.singleValueExtendedProperty'
           '#microsoft.graph.singleValueLegacyExtendedProperty': '#/components/schemas/microsoft.graph.singleValueLegacyExtendedProperty'
           '#microsoft.graph.softwareUpdateStatusSummary': '#/components/schemas/microsoft.graph.softwareUpdateStatusSummary'
           '#microsoft.graph.speakerAssignmentSubmission': '#/components/schemas/microsoft.graph.speakerAssignmentSubmission'
@@ -8778,7 +8826,9 @@ components:
           '#microsoft.graph.identityGovernance.taskReport': '#/components/schemas/microsoft.graph.identityGovernance.taskReport'
           '#microsoft.graph.identityGovernance.userProcessingResult': '#/components/schemas/microsoft.graph.identityGovernance.userProcessingResult'
           '#microsoft.graph.identityGovernance.workflowTemplate': '#/components/schemas/microsoft.graph.identityGovernance.workflowTemplate'
+          '#microsoft.graph.partners.billing.azureAggregatedUsage': '#/components/schemas/microsoft.graph.partners.billing.azureAggregatedUsage'
           '#microsoft.graph.partners.billing.azureUsage': '#/components/schemas/microsoft.graph.partners.billing.azureUsage'
+          '#microsoft.graph.partners.billing.billedAggregatedUsage': '#/components/schemas/microsoft.graph.partners.billing.billedAggregatedUsage'
           '#microsoft.graph.partners.billing.billedReconciliation': '#/components/schemas/microsoft.graph.partners.billing.billedReconciliation'
           '#microsoft.graph.partners.billing.billedUsage': '#/components/schemas/microsoft.graph.partners.billing.billedUsage'
           '#microsoft.graph.partners.billing.billing': '#/components/schemas/microsoft.graph.partners.billing.billing'
@@ -8835,6 +8885,7 @@ components:
           '#microsoft.graph.security.dataSourceContainer': '#/components/schemas/microsoft.graph.security.dataSourceContainer'
           '#microsoft.graph.security.ediscoveryCustodian': '#/components/schemas/microsoft.graph.security.ediscoveryCustodian'
           '#microsoft.graph.security.ediscoveryNoncustodialDataSource': '#/components/schemas/microsoft.graph.security.ediscoveryNoncustodialDataSource'
+          '#microsoft.graph.security.detectionRule': '#/components/schemas/microsoft.graph.security.detectionRule'
           '#microsoft.graph.security.dispositionReviewStage': '#/components/schemas/microsoft.graph.security.dispositionReviewStage'
           '#microsoft.graph.security.ediscoveryCaseMember': '#/components/schemas/microsoft.graph.security.ediscoveryCaseMember'
           '#microsoft.graph.security.ediscoveryCaseSettings': '#/components/schemas/microsoft.graph.security.ediscoveryCaseSettings'
@@ -8863,6 +8914,7 @@ components:
           '#microsoft.graph.security.retentionEvent': '#/components/schemas/microsoft.graph.security.retentionEvent'
           '#microsoft.graph.security.retentionEventType': '#/components/schemas/microsoft.graph.security.retentionEventType'
           '#microsoft.graph.security.retentionLabel': '#/components/schemas/microsoft.graph.security.retentionLabel'
+          '#microsoft.graph.security.rulesRoot': '#/components/schemas/microsoft.graph.security.rulesRoot'
           '#microsoft.graph.security.search': '#/components/schemas/microsoft.graph.security.search'
           '#microsoft.graph.security.ediscoveryReviewSetQuery': '#/components/schemas/microsoft.graph.security.ediscoveryReviewSetQuery'
           '#microsoft.graph.security.ediscoverySearch': '#/components/schemas/microsoft.graph.security.ediscoverySearch'
@@ -9338,6 +9390,7 @@ components:
           '#microsoft.graph.communicationsGuestIdentity': '#/components/schemas/microsoft.graph.communicationsGuestIdentity'
           '#microsoft.graph.communicationsPhoneIdentity': '#/components/schemas/microsoft.graph.communicationsPhoneIdentity'
           '#microsoft.graph.communicationsUserIdentity': '#/components/schemas/microsoft.graph.communicationsUserIdentity'
+          '#microsoft.graph.copilotPackageRequestPrincipal': '#/components/schemas/microsoft.graph.copilotPackageRequestPrincipal'
           '#microsoft.graph.emailIdentity': '#/components/schemas/microsoft.graph.emailIdentity'
           '#microsoft.graph.initiator': '#/components/schemas/microsoft.graph.initiator'
           '#microsoft.graph.provisionedIdentity': '#/components/schemas/microsoft.graph.provisionedIdentity'
@@ -9605,6 +9658,30 @@ components:
           description: The time the attendee left in UTC.
           format: date-time
           nullable: true
+        '@odata.type':
+          type: string
+    microsoft.graph.meetingEngagement:
+      title: meetingEngagement
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        dateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: 'The date and time when the engagement event occurred. The timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2026 is 2026-01-01T00:00:00Z.'
+          format: date-time
+          nullable: true
+        engagementSubType:
+          type: string
+          description: 'The specific engagement action within the engagement type. The possible values are: like, love, applause, laugh, surprised for reaction; raiseHand for hand; cameraOn, cameraOff for camera; and mute, unmute for microphone.'
+          nullable: true
+        engagementType:
+          anyOf:
+            - $ref: '#/components/schemas/microsoft.graph.meetingEngagementType'
+            - type: object
+              nullable: true
+          description: 'The category of the engagement event. The possible values are: reaction, hand, camera, microphone, unknownFutureValue.'
         '@odata.type':
           type: string
     microsoft.graph.virtualEventExternalRegistrationInformation:
@@ -10363,6 +10440,12 @@ components:
             - '@odata.type'
           type: object
           properties:
+            backupRetentionPeriodInDays:
+              maximum: 2147483647
+              minimum: -2147483648
+              type: number
+              description: 'The policy-configured retention period of the backup, in days. Not nullable.'
+              format: int32
             createdBy:
               anyOf:
                 - $ref: '#/components/schemas/microsoft.graph.identitySet'
@@ -10399,6 +10482,13 @@ components:
               description: 'The date and time when protection unit offboard was requested. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.'
               format: date-time
               nullable: true
+            pendingRetentionPeriodChange:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.retentionPeriodChange'
+                - type: object
+                  nullable: true
+              description: The retention period change to be applied to the protection unit when it moves between policies with different retention periods. Read-only. null when no change is pending.
+              readOnly: true
             policyId:
               type: string
               description: The unique identifier of the protection policy based on which protection unit was created.
@@ -10419,6 +10509,17 @@ components:
               '#microsoft.graph.driveProtectionUnit': '#/components/schemas/microsoft.graph.driveProtectionUnit'
               '#microsoft.graph.mailboxProtectionUnit': '#/components/schemas/microsoft.graph.mailboxProtectionUnit'
               '#microsoft.graph.siteProtectionUnit': '#/components/schemas/microsoft.graph.siteProtectionUnit'
+    microsoft.graph.backupReport:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.entity'
+        - title: backupReport
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            '@odata.type':
+              type: string
+      x-ms-discriminator-value: '#microsoft.graph.backupReport'
     microsoft.graph.restorePoint:
       allOf:
         - $ref: '#/components/schemas/microsoft.graph.entity'
@@ -10450,7 +10551,7 @@ components:
                 - $ref: '#/components/schemas/microsoft.graph.protectionUnitBase'
                 - type: object
                   nullable: true
-              description: 'The site, drive, or mailbox units that are protected under a protection policy.'
+              description: 'The site, drive, or mailbox unit protected under a protection policy. Supports $expand and $filter on protectionUnit/policyId using the eq operator.'
               x-ms-navigationProperty: true
             '@odata.type':
               type: string
@@ -10498,6 +10599,10 @@ components:
               type: string
               description: Timestamp of the last modification of the restore session.
               format: date-time
+              nullable: true
+            policyId:
+              type: string
+              description: 'The identifier of the protection policy that scopes the restore session. When supplied during creation or update, the service validates that the referenced protection units belong to the specified policy.'
               nullable: true
             restoreJobType:
               anyOf:
@@ -10713,6 +10818,77 @@ components:
               type: string
               default: '#microsoft.graph.siteProtectionUnitsBulkAdditionJob'
       x-ms-discriminator-value: '#microsoft.graph.siteProtectionUnitsBulkAdditionJob'
+    microsoft.graph.crossTenantMigrationJob:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.entity'
+        - title: crossTenantMigrationJob
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            completeAfterDateTime:
+              pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+              type: string
+              description: 'Date and time after which the migration should be performed. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.'
+              format: date-time
+            createdBy:
+              type: string
+              description: User principal name (UPN) of the user who created the job. Read-only.
+            createdDateTime:
+              pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+              type: string
+              description: 'When the job was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z. Read-only.'
+              format: date-time
+            displayName:
+              type: string
+              description: Display name of the job. Must be unique per tenant.
+            exchangeSettings:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.exchangeOnlineCrossTenantMigrationSettings'
+                - type: object
+                  nullable: true
+              description: Settings to use for migration of Exchange workload. Nullable.
+            jobType:
+              $ref: '#/components/schemas/microsoft.graph.crossTenantMigrationJobType'
+            lastUpdatedDateTime:
+              pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+              type: string
+              description: 'When this migration job was last updated. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z. Read-only.'
+              format: date-time
+            message:
+              type: string
+              description: Status message of the migration job. Nullable. Read-only.
+              nullable: true
+            resources:
+              type: array
+              items:
+                type: string
+              description: IDs (GUID) of the resources that are migrated with the migration job.
+            resourceType:
+              type: string
+              description: Type of resource being migrated. Only Users is currently supported.
+            sourceTenantId:
+              type: string
+              description: ID (GUID) of the source tenant for the content migration.
+            status:
+              $ref: '#/components/schemas/microsoft.graph.crossTenantMigrationJobStatus'
+            targetTenantId:
+              type: string
+              description: ID of the target tenant for the content migration. Read-only.
+            workloads:
+              type: array
+              items:
+                type: string
+              description: 'Workloads to migrate. Supported workloads are Teams, Exchange, and ODSP (OneDrive/SharePoint).'
+            users:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.crossTenantMigrationTask'
+              description: Details and status of the users migrated in this migration job.
+              x-ms-navigationProperty: true
+            '@odata.type':
+              type: string
+      x-ms-discriminator-value: '#microsoft.graph.crossTenantMigrationJob'
     microsoft.graph.bookingPageAccessControl:
       title: bookingPageAccessControl
       enum:
@@ -11138,6 +11314,15 @@ components:
           nullable: true
         '@odata.type':
           type: string
+    microsoft.graph.meetingEngagementType:
+      title: meetingEngagementType
+      enum:
+        - reaction
+        - hand
+        - camera
+        - microphone
+        - unknownFutureValue
+      type: string
     microsoft.graph.ODataErrors.MainError:
       required:
         - code
@@ -11531,12 +11716,12 @@ components:
       properties:
         interval:
           type: string
-          description: The frequency of the backup.
+          description: 'The backup frequency, expressed as an ISO 8601 repeating interval. The service defines the backup intervals: R/PT10M for 10-minute copies and R/P1W for weekly copies. Use R/P1W when specifying the policy retention period in a create or update request.'
           nullable: true
         period:
           pattern: '^-?P([0-9]+D)?(T([0-9]+H)?([0-9]+M)?([0-9]+([.][0-9]+)?S)?)?$'
           type: string
-          description: The period of time to retain the protected data for a single Microsoft 365 service.
+          description: 'The period of time to retain the protected data for a single Microsoft 365 service, expressed as an ISO 8601 duration. The supported policy retention periods in create and update requests are: P90D, P180D, P365D, P730D, P1095D, P1460D, P1825D, P2190D, P2555D, P2920D, P3285D, and P3650D. Other policy retention periods aren''t supported.'
           format: duration
           nullable: true
         '@odata.type':
@@ -11550,6 +11735,29 @@ components:
         - active
         - unknownFutureValue
       type: string
+    microsoft.graph.retentionPeriodChange:
+      title: retentionPeriodChange
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        effectiveFromDateTime:
+          pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+          type: string
+          description: 'The date and time from which the retention period change takes effect. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2026, is 2026-01-01T00:00:00Z. Nullable.'
+          format: date-time
+          nullable: true
+        status:
+          $ref: '#/components/schemas/microsoft.graph.retentionPeriodChangeStatus'
+        targetRetentionPeriodInDays:
+          maximum: 2147483647
+          minimum: -2147483648
+          type: number
+          description: 'Specifies the retention period, in days, that applies after the change is completed. Nullable.'
+          format: int32
+          nullable: true
+        '@odata.type':
+          type: string
     microsoft.graph.protectionSource:
       title: protectionSource
       enum:
@@ -11656,7 +11864,7 @@ components:
           properties:
             siteId:
               type: string
-              description: Id of the site in which artifact is present.
+              description: The ID of the site in which the artifact is present.
               nullable: true
             '@odata.type':
               type: string
@@ -11709,6 +11917,74 @@ components:
             '@odata.type':
               type: string
       x-ms-discriminator-value: '#microsoft.graph.siteRestoreArtifactsBulkAdditionRequest'
+    microsoft.graph.exchangeOnlineCrossTenantMigrationSettings:
+      title: exchangeOnlineCrossTenantMigrationSettings
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        sourceEndpoint:
+          type: string
+          description: Name of the migration endpoint in the source tenant.
+        targetDeliveryDomain:
+          type: string
+          description: Delivery domain on the target tenant.
+        '@odata.type':
+          type: string
+    microsoft.graph.crossTenantMigrationJobType:
+      title: crossTenantMigrationJobType
+      enum:
+        - validate
+        - migrate
+        - unknownFutureValue
+      type: string
+    microsoft.graph.crossTenantMigrationJobStatus:
+      title: crossTenantMigrationJobStatus
+      enum:
+        - submitted
+        - approved
+        - processing
+        - cuttingOver
+        - inProgress
+        - completed
+        - completedWithErrors
+        - failed
+        - cancelled
+        - pendingCancel
+        - adminActionRequired
+        - validateSubmitted
+        - validateProcessing
+        - validateInProgress
+        - validatePassed
+        - validateFailed
+        - pendingDelete
+        - deleted
+        - unknownFutureValue
+      type: string
+    microsoft.graph.crossTenantMigrationTask:
+      allOf:
+        - $ref: '#/components/schemas/microsoft.graph.entity'
+        - title: crossTenantMigrationTask
+          required:
+            - '@odata.type'
+          type: object
+          properties:
+            currentStatus:
+              type: array
+              items:
+                $ref: '#/components/schemas/microsoft.graph.crossTenantMigrationServiceStatusDetails'
+              description: Most recent status of this migration task.
+            lastUpdatedDateTime:
+              pattern: '^[0-9]{4,}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]([.][0-9]{1,12})?(Z|[+-][0-9][0-9]:[0-9][0-9])$'
+              type: string
+              description: 'Date and time when the task was last updated. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.'
+              format: date-time
+            taskType:
+              type: string
+              description: 'Type of migration task. Currently, only Users is supported.'
+            '@odata.type':
+              type: string
+      x-ms-discriminator-value: '#microsoft.graph.crossTenantMigrationTask'
     microsoft.graph.bookingsServiceAvailabilityType:
       title: bookingsServiceAvailabilityType
       enum:
@@ -12010,6 +12286,12 @@ components:
               description: Date time when the artifact's restoration completes.
               format: date-time
               nullable: true
+            error:
+              anyOf:
+                - $ref: '#/components/schemas/microsoft.graph.publicError'
+                - type: object
+                  nullable: true
+              description: Contains error details if the restoration fails or completes with an error.
             restoredItemKey:
               type: string
               description: The unique identifier for the restored artifact.
@@ -12047,6 +12329,36 @@ components:
             mapping:
               '#microsoft.graph.granularDriveRestoreArtifact': '#/components/schemas/microsoft.graph.granularDriveRestoreArtifact'
               '#microsoft.graph.granularSiteRestoreArtifact': '#/components/schemas/microsoft.graph.granularSiteRestoreArtifact'
+    microsoft.graph.retentionPeriodChangeStatus:
+      title: retentionPeriodChangeStatus
+      enum:
+        - none
+        - inProgress
+        - failed
+        - completed
+        - unknownFutureValue
+      type: string
+    microsoft.graph.crossTenantMigrationServiceStatusDetails:
+      title: crossTenantMigrationServiceStatusDetails
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        errors:
+          type: array
+          items:
+            $ref: '#/components/schemas/microsoft.graph.error'
+          description: Errors associated with the migration for this service.
+        message:
+          type: string
+          description: Service status message.
+        service:
+          type: string
+          description: Service or workload associated with the status details.
+        status:
+          $ref: '#/components/schemas/microsoft.graph.crossTenantMigrationServiceStatus'
+        '@odata.type':
+          type: string
     microsoft.graph.destinationType:
       title: destinationType
       enum:
@@ -12099,6 +12411,40 @@ components:
         - active
         - completed
         - completedWithErrors
+        - unknownFutureValue
+      type: string
+    microsoft.graph.error:
+      title: error
+      required:
+        - '@odata.type'
+      type: object
+      properties:
+        code:
+          type: string
+          description: The error code.
+          nullable: true
+        message:
+          type: string
+          description: The message for the error.
+          nullable: true
+        '@odata.type':
+          type: string
+    microsoft.graph.crossTenantMigrationServiceStatus:
+      title: crossTenantMigrationServiceStatus
+      enum:
+        - notStarted
+        - valid
+        - invalid
+        - error
+        - inProgress
+        - completed
+        - failed
+        - cancelled
+        - pendingCancel
+        - syncing
+        - synced
+        - finalizing
+        - forceComplete
         - unknownFutureValue
       type: string
   responses:

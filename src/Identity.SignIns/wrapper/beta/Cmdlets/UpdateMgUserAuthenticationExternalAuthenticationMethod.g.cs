@@ -34,6 +34,8 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns
         [Parameter(Mandatory = false)]
         public string? DisplayName { get; set; }
 
+        [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CredentialProvenance? Provenance { get; set; }
 
 
 
@@ -59,6 +61,8 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns
     if (this.IsParameterBound(nameof(DisplayName)))
         body.DisplayName = DisplayName;
 
+    if (this.IsParameterBound(nameof(Provenance)))
+        body.Provenance = Provenance;
 
 
         var requestAdapter = GetRequestAdapter("beta");

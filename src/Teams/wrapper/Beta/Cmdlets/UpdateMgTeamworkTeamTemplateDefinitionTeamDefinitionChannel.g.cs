@@ -28,6 +28,9 @@ namespace Microsoft.Graph.PowerShell.Teams
         public global::System.DateTimeOffset? CreatedDateTime { get; set; }
 
         [Parameter(Mandatory = false)]
+        public global::System.DateTimeOffset? DeletedDateTime { get; set; }
+
+        [Parameter(Mandatory = false)]
         public string? Description { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -80,6 +83,9 @@ namespace Microsoft.Graph.PowerShell.Teams
 
     if (this.IsParameterBound(nameof(CreatedDateTime)))
         body.CreatedDateTime = CreatedDateTime;
+
+    if (this.IsParameterBound(nameof(DeletedDateTime)))
+        body.DeletedDateTime = DeletedDateTime;
 
     if (this.IsParameterBound(nameof(Description)))
         body.Description = Description;

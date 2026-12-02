@@ -383,9 +383,23 @@ The unit tests guard the naming and classification rules (their expected values 
 
 The generated cmdlets **are** compiled: `Build-WrapperModule.ps1` builds each module against the kiota client it was generated with, the only authority on whether an emitted parameter's CLR type matches the member it assigns. Compilation cannot see an *omitted* member, so the omission oracle exists separately; neither can see whether PowerShell converts a value at runtime, so the runtime gate exists separately again. Naming parity is enforced independently by `Compare-WrapperCmdletNames.ps1`. The runtime gate reads the packed artifact rather than `bin/`, and refuses one packed before any of its compile inputs under `src`, so it cannot validate a stale build and report green.
 
-## Gaps / not done yet
+## Refresh both v3 profiles
 
-- **Only v1.0 output is committed.** The beta docs exist (`openApiDocs_KiotaCompat/beta`) but no beta output is generated or checked in yet; the layout already accommodates it at `src/{Module}/wrapper/beta/`.
+Refresh the Kiota-compatible inputs before regenerating the clients and wrappers:
+
+```powershell
+.\tools\UpdateOpenApiKiotaCompat.ps1
+.\tools\UpdateOpenApiKiotaCompat.ps1 -BetaGraphVersion
+.\tools\Build-WrapperModule.ps1 -ApiVersion v1.0 -Configuration Release
+.\tools\Build-WrapperModule.ps1 -ApiVersion beta -Configuration Release
+```
+
+The refresh projects singularized PowerShell operation IDs onto each Plain document by exact
+method/path, then applies `TweakOpenApi.ps1 -OperationIdsOnly` before deprecation pruning.
+Run both steps for every refresh so new operations receive the same ID transformations as
+existing operations and remain discoverable by operation-ID directives. The legacy
+`openApiDocs` inputs are not used for v3 generation. Compliance is retired and is no longer
+in the module mapping or either profile's source/specification population.
 
 ## Migrate module AutoRest directives
 
@@ -413,7 +427,7 @@ of scope. Parameter aliases/transforms and schema/response directives remain `De
 Inventory shared directives without changing the worktree:
 
 ```powershell
-.\tools\Get-WrapperDirectiveMigrationInventory.ps1 -Module Compliance |
+.\tools\Get-WrapperDirectiveMigrationInventory.ps1 -Module Applications |
     Format-Table Module,DirectiveIndex,Classification,Status,Implementation
 .\tools\Test-WrapperDirectiveMigrationInventory.ps1
 ```
@@ -430,7 +444,7 @@ configuration, structural naming, and unrelated or not-yet-reconciled configurat
 For each reviewed directive:
 
 1. Record `classification`, an exact `sourceContains` anchor, and an `implementation` disposition,
-   preserving the existing Compliance pilot format. Declare both `v1.0` and `beta` under
+   preserving the reviewed mapping format. Declare both `v1.0` and `beta` under
    `profiles`, each with an explicit `operations` array and boolean `absenceExpected` unless
    explicitly excluded for a missing compatible specification as described below. Every
    operation needs exact `method`, case-sensitive `path`, and case-sensitive `operationId`
@@ -490,7 +504,7 @@ A module with no shared directives (or an empty `directive:` block) returns zero
 passes the completion gate without a ledger. Record that empty inventory as the module's audit
 disposition in its review; do not add fake overrides or operation mappings. Ignored profile-local
 or global directives do not change that result. The validation script uses isolated exact
-fixtures for valid Compliance and operation-ID mappings, including stale-evidence rejection,
+fixtures for retired Compliance and operation-ID mappings, including stale-evidence rejection,
 plus read-only live inventory checks; passing those tests does not certify a live module ledger.
 
 The inventory command is read-only unless `-OutputPath` is supplied. JSON and CSV are supported

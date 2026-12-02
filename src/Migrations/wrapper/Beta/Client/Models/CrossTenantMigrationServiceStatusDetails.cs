@@ -14,7 +14,7 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Errors associated with the migration for this service</summary>
+        /// <summary>Errors associated with the migration for this service.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Graph.PowerShell.Migrations.Client.Models.Error>? Errors { get; set; }
@@ -22,7 +22,7 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.Migrations.Client.Models.Error> Errors { get; set; }
 #endif
-        /// <summary>Service status message</summary>
+        /// <summary>Service status message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Message { get; set; }
@@ -38,7 +38,7 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Models
 #else
         public string OdataType { get; set; }
 #endif
-        /// <summary>Service or workload the status details are associated with</summary>
+        /// <summary>Service or workload associated with the status details.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Service { get; set; }

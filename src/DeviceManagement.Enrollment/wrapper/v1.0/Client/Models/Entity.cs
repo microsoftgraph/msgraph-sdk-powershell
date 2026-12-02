@@ -51,6 +51,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
                 "#microsoft.graph.appScope" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.AppScope(),
                 "#microsoft.graph.deviceEnrollmentConfiguration" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DeviceEnrollmentConfiguration(),
                 "#microsoft.graph.directoryObject" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DirectoryObject(),
+                "#microsoft.graph.directoryRoleManagementDeletedItemContainer" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DirectoryRoleManagementDeletedItemContainer(),
                 "#microsoft.graph.enrollmentConfigurationAssignment" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentConfigurationAssignment(),
                 "#microsoft.graph.importedWindowsAutopilotDeviceIdentity" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.ImportedWindowsAutopilotDeviceIdentity(),
                 "#microsoft.graph.onPremisesConditionalAccessSettings" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.OnPremisesConditionalAccessSettings(),

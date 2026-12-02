@@ -2,6 +2,7 @@
 #pragma warning disable CS0618
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ODataErrors;
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.Models;
+using Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.DirectoryNamespace.DeletedItems;
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.DirectoryNamespace.ResourceNamespaces;
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.DirectoryNamespace.RoleAssignmentScheduleInstances;
 using Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.DirectoryNamespace.RoleAssignmentScheduleRequests;
@@ -27,6 +28,11 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.D
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class DirectoryRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The deletedItems property</summary>
+        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.DirectoryNamespace.DeletedItems.DeletedItemsRequestBuilder DeletedItems
+        {
+            get => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.DirectoryNamespace.DeletedItems.DeletedItemsRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The resourceNamespaces property</summary>
         public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.RoleManagement.DirectoryNamespace.ResourceNamespaces.ResourceNamespacesRequestBuilder ResourceNamespaces
         {

@@ -22,7 +22,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
 #else
         public string OdataType { get; set; }
 #endif
-        /// <summary>The value property</summary>
+        /// <summary>The identifier of the participant. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Value { get; set; }

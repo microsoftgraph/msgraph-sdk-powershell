@@ -52,6 +52,10 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         #pragma warning disable CS1591
         RestoreTaskCompleted,
         #pragma warning restore CS1591
+        [EnumMember(Value = "backupPolicyDeleted")]
+        #pragma warning disable CS1591
+        BackupPolicyDeleted,
+        #pragma warning restore CS1591
         [EnumMember(Value = "unknownFutureValue")]
         #pragma warning disable CS1591
         UnknownFutureValue,

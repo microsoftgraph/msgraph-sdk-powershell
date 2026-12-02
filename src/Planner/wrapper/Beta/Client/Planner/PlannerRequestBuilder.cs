@@ -95,8 +95,7 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Planner
             return await RequestAdapter.SendAsync<global::Microsoft.Graph.PowerShell.Planner.Client.Models.Planner>(requestInfo, global::Microsoft.Graph.PowerShell.Planner.Client.Models.Planner.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update the properties of a planner object.
-        /// Find more info here <see href="https://learn.microsoft.com/graph/api/planner-update?view=graph-rest-beta" />
+        /// Update planner
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Planner.Client.Models.Planner"/></returns>
         /// <param name="body">The request body</param>
@@ -140,7 +139,7 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Planner
             return requestInfo;
         }
         /// <summary>
-        /// Update the properties of a planner object.
+        /// Update planner
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

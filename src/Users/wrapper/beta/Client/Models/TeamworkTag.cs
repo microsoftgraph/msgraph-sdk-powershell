@@ -38,7 +38,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.TeamworkTagMember> Members { get; set; }
 #endif
-        /// <summary>The type of tag. Default is standard.</summary>
+        /// <summary>The type of tag. The possible values are: standard, unknownFutureValue. The default value is standard.</summary>
         public global::Microsoft.Graph.PowerShell.Users.Client.Models.TeamworkTagType? TagType { get; set; }
         /// <summary>ID of the team in which the tag is defined.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -56,7 +56,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public static new global::Microsoft.Graph.PowerShell.Users.Client.Models.TeamworkTag CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.TeamworkTag();
+            var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
+            return mappingValue switch
+            {
+                "#microsoft.graph.teamworkChannelTag" => new global::Microsoft.Graph.PowerShell.Users.Client.Models.TeamworkChannelTag(),
+                _ => new global::Microsoft.Graph.PowerShell.Users.Client.Models.TeamworkTag(),
+            };
         }
         /// <summary>
         /// The deserialization information for the current model

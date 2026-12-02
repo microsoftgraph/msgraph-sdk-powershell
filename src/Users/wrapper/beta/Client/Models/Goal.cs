@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
 #else
         public global::Microsoft.Graph.PowerShell.Users.Client.Models.ItemBody Notes { get; set; }
 #endif
-        /// <summary>ID of the plan that contains the goal. Required, and immutable after creation.</summary>
+        /// <summary>ID of the plan that contains the goal. Immutable after creation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PlanId { get; set; }

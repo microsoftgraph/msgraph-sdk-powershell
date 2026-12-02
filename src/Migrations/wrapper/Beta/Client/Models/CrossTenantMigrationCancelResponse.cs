@@ -14,7 +14,7 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The customer facing description of the cancellation request</summary>
+        /// <summary>The description of the cancellation request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Message { get; set; }
@@ -30,7 +30,7 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Models
 #else
         public string OdataType { get; set; }
 #endif
-        /// <summary>The cancellation request status</summary>
+        /// <summary>The cancellation request status.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Status { get; set; }

@@ -112,6 +112,14 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Mode
 #else
         public global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.DateTimeTimeZone ReminderDateTime { get; set; }
 #endif
+        /// <summary>A collection of custom fields linked to the task.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.SingleValueExtendedProperty>? SingleValueExtendedProperties { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.SingleValueExtendedProperty> SingleValueExtendedProperties { get; set; }
+#endif
         /// <summary>The date and time in the specified time zone at which the task is scheduled to start.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -165,6 +173,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Mode
                 { "linkedResources", n => { LinkedResources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.LinkedResource>(global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.LinkedResource.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "recurrence", n => { Recurrence = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.PatternedRecurrence>(global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.PatternedRecurrence.CreateFromDiscriminatorValue); } },
                 { "reminderDateTime", n => { ReminderDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.SingleValueExtendedProperty>(global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.SingleValueExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "startDateTime", n => { StartDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
                 { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.TaskStatus>(); } },
                 { "title", n => { Title = n.GetStringValue(); } },
@@ -195,6 +204,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Mode
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.LinkedResource>("linkedResources", LinkedResources);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.PatternedRecurrence>("recurrence", Recurrence);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.DateTimeTimeZone>("reminderDateTime", ReminderDateTime);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.SingleValueExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.DateTimeTimeZone>("startDateTime", StartDateTime);
             writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Administration.Client.Models.TaskStatus>("status", Status);
             writer.WriteStringValue("title", Title);

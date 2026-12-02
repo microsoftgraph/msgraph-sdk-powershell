@@ -64,6 +64,14 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
 #else
         public string OdataType { get; set; }
 #endif
+        /// <summary>Caller-supplied sensitivity labels describing the content.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CurrentLabel>? SensitivityLabels { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CurrentLabel> SensitivityLabels { get; set; }
+#endif
         /// <summary>A sequence number indicating the order in which content was generated or should be processed, required when correlationId is used.</summary>
         public long? SequenceNumber { get; set; }
         /// <summary>
@@ -101,6 +109,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
                 { "modifiedDateTime", n => { ModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
+                { "sensitivityLabels", n => { SensitivityLabels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CurrentLabel>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CurrentLabel.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "sequenceNumber", n => { SequenceNumber = n.GetLongValue(); } },
             };
         }
@@ -121,6 +130,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             writer.WriteDateTimeOffsetValue("modifiedDateTime", ModifiedDateTime);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CurrentLabel>("sensitivityLabels", SensitivityLabels);
             writer.WriteLongValue("sequenceNumber", SequenceNumber);
             writer.WriteAdditionalData(AdditionalData);
         }

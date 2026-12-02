@@ -60,6 +60,9 @@ namespace Microsoft.Graph.PowerShell.Applications
         public bool? IsFallbackPublicClient { get; set; }
 
         [Parameter(Mandatory = false)]
+        public bool? IsHardDeleteProtectionEnabled { get; set; }
+
+        [Parameter(Mandatory = false)]
         public byte[]? Logo { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -100,6 +103,12 @@ namespace Microsoft.Graph.PowerShell.Applications
 
         [Parameter(Mandatory = false)]
         public Microsoft.Graph.PowerShell.Applications.Client.Models.Certification? Certification { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationIdentifierUriConfiguration? IdentifierUriConfiguration { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.Applications.Client.Models.IdJagApplicationConfiguration? IdJag { get; set; }
 
         [Parameter(Mandatory = false)]
         public Microsoft.Graph.PowerShell.Applications.Client.Models.InformationalUrl? Info { get; set; }
@@ -200,6 +209,9 @@ namespace Microsoft.Graph.PowerShell.Applications
     if (this.IsParameterBound(nameof(IsFallbackPublicClient)))
         body.IsFallbackPublicClient = IsFallbackPublicClient;
 
+    if (this.IsParameterBound(nameof(IsHardDeleteProtectionEnabled)))
+        body.IsHardDeleteProtectionEnabled = IsHardDeleteProtectionEnabled;
+
     if (this.IsParameterBound(nameof(Logo)))
         body.Logo = Logo;
 
@@ -241,6 +253,12 @@ namespace Microsoft.Graph.PowerShell.Applications
 
     if (this.IsParameterBound(nameof(Certification)))
         body.Certification = Certification;
+
+    if (this.IsParameterBound(nameof(IdentifierUriConfiguration)))
+        body.IdentifierUriConfiguration = IdentifierUriConfiguration;
+
+    if (this.IsParameterBound(nameof(IdJag)))
+        body.IdJag = IdJag;
 
     if (this.IsParameterBound(nameof(Info)))
         body.Info = Info;

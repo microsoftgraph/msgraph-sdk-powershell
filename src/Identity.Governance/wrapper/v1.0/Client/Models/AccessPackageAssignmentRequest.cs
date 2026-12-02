@@ -56,7 +56,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
 #else
         public string Justification { get; set; }
 #endif
-        /// <summary>The parameters property</summary>
+        /// <summary>Additional parameters that control how the request is processed, such as bypassing the approval requirement configured on the access package policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageAssignmentRequestParameters? Parameters { get; set; }

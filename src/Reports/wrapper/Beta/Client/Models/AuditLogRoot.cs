@@ -62,6 +62,14 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary> Provisioning { get; set; }
 #endif
+        /// <summary>The resourcePolicy property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent>? ResourcePolicy { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent> ResourcePolicy { get; set; }
+#endif
         /// <summary>Represents the number of sign-in events for a specific application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -125,6 +133,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 { "directoryProvisioning", n => { DirectoryProvisioning = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "provisioning", n => { Provisioning = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "resourcePolicy", n => { ResourcePolicy = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "signInEventsAppSummary", n => { SignInEventsAppSummary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsAppActivity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsAppActivity.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "signInEventsSummary", n => { SignInEventsSummary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsActivity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsActivity.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "signIns", n => { SignIns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignIn>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignIn.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -144,6 +153,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary>("directoryProvisioning", DirectoryProvisioning);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary>("provisioning", Provisioning);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent>("resourcePolicy", ResourcePolicy);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsAppActivity>("signInEventsAppSummary", SignInEventsAppSummary);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsActivity>("signInEventsSummary", SignInEventsSummary);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignIn>("signIns", SignIns);

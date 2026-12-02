@@ -68,7 +68,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedAccessGroupEligibilitySchedule> EligibilitySchedules { get; set; }
 #endif
-        /// <summary>The resources property</summary>
+        /// <summary>The groups managed through PIM for groups.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GroupResource>? Resources { get; set; }

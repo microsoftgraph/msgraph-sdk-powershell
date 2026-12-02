@@ -39,8 +39,9 @@ directive:
 # sources and the ledger records exact current IDs without unmerged helper fields.
   - remove-path-by-operation: ^(admin(_.*Window|.window_.*Update|.window.update.deployment_.*Audience)|admin(?!\.window).*|admin\.window\.update(\.deploymentAudience(\.|\_).*)|.*DeploymentAudience)|admin\.window\.update\.updatePolicy\.audience_updateAudience$
 # Pluralize.
-# Wrapper migration: exact surviving-route noun overrides replace the structural
-# AdminWindowsUpdate prefix with WindowsUpdates, preserving every unique suffix.
+# Wrapper migration: exact surviving-route noun overrides retain reviewed exceptions.
+# A route-scoped prefix fallback replaces AdminWindowsUpdate with WindowsUpdates
+# for new operations too, preserving every unique suffix.
   - where:
       subject: (.*)AdminWindowUpdate(.*)
     set:

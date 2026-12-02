@@ -100,7 +100,7 @@ public sealed class WindowsUpdatesDirectiveMigrationTests
                     Normalize(operation.GetProperty("path").GetString()!));
         }
         Assert.Equal(77, suppressed.Count);
-        Assert.Equal(266, Compatible.Value.Count);
+        Assert.Equal(305, Compatible.Value.Count);
         var config = new GeneratorConfig("Test.Client", "unused", useCollisionData);
         foreach (var route in Compatible.Value)
             Assert.Equal(suppressed.Contains(route.Method + " " + Normalize(route.Path)),
@@ -115,7 +115,7 @@ public sealed class WindowsUpdatesDirectiveMigrationTests
         var config = new GeneratorConfig("Test.Client", "unused", useCollisionData);
         var survivors = Compatible.Value.Where(route =>
             !CmdletConfigurator.IsSuppressed(new HttpMethod(route.Method), route.Path, config, apiVersion: "beta")).ToArray();
-        Assert.Equal(189, survivors.Length);
+        Assert.Equal(228, survivors.Length);
         var names = survivors.Select(route => Naming.Resolve(
             new OperationInfo(new HttpMethod(route.Method), route.Path, Kind: route.Kind), config, apiVersion: "beta")).ToArray();
         Assert.All(names, name => Assert.StartsWith("MgWindowsUpdates", name.Noun));
@@ -162,6 +162,21 @@ public sealed class WindowsUpdatesDirectiveMigrationTests
         var name = Naming.Resolve(new OperationInfo(new HttpMethod(method), path, Kind: route.Kind), config, apiVersion: "beta");
         Assert.Equal(expectedVerb, name.VerbName);
         Assert.Equal(expectedNoun, name.Noun);
+    }
+
+    [Theory]
+    [InlineData("v1.0", false)]
+    [InlineData("v1.0", true)]
+    [InlineData("beta", false)]
+    [InlineData("beta", true)]
+    public void SharedPrefixRenameCoversNewRoutesWithoutChangingNeighboringApis(string profile, bool useCollisionData)
+    {
+        var config = new GeneratorConfig("Test.Client", "unused", useCollisionData);
+        var name = Naming.Resolve(new OperationInfo(HttpMethod.Get,
+            "/admin/windows/updates/futureItems/{futureItem-id}"), config, apiVersion: profile);
+        Assert.Equal("MgWindowsUpdatesFutureItem", name.Noun);
+        Assert.Equal("AdminWindowsUpdateFutureItem", CmdletConfigurator.ApplyNounOverrides(HttpMethod.Get,
+            "/admin/windows/updateSettings/futureItems", "AdminWindowsUpdateFutureItem", config, profile));
     }
 
     [Theory]
@@ -223,7 +238,7 @@ public sealed class WindowsUpdatesDirectiveMigrationTests
         var document = (await OpenApiDocument.LoadAsync(stream, settings: settings)).Document!;
         var operations = document.Paths.SelectMany(path => path.Value.Operations!.Select(operation =>
             (Path: path.Key, Item: path.Value, Method: operation.Key, Operation: operation.Value))).ToArray();
-        Assert.Equal(266, operations.Length);
+        Assert.Equal(305, operations.Length);
         Assert.All(operations, operation => Assert.Empty(
             (operation.Item.Parameters ?? []).Concat(operation.Operation.Parameters ?? [])
                 .Where(parameter => parameter.In == ParameterLocation.Query && parameter.Required)));

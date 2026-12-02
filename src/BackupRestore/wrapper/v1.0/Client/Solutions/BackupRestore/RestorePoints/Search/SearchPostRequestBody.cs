@@ -23,6 +23,14 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestor
 #else
         public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ArtifactQuery ArtifactQuery { get; set; }
 #endif
+        /// <summary>The policyId property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PolicyId { get; set; }
+#nullable restore
+#else
+        public string PolicyId { get; set; }
+#endif
         /// <summary>The protectionTimePeriod property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -69,6 +77,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestor
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "artifactQuery", n => { ArtifactQuery = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ArtifactQuery>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ArtifactQuery.CreateFromDiscriminatorValue); } },
+                { "policyId", n => { PolicyId = n.GetStringValue(); } },
                 { "protectionTimePeriod", n => { ProtectionTimePeriod = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.TimePeriod>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.TimePeriod.CreateFromDiscriminatorValue); } },
                 { "protectionUnitIds", n => { ProtectionUnitIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "restorePointPreference", n => { RestorePointPreference = n.GetEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePointPreference>(); } },
@@ -83,6 +92,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestor
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ArtifactQuery>("artifactQuery", ArtifactQuery);
+            writer.WriteStringValue("policyId", PolicyId);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.TimePeriod>("protectionTimePeriod", ProtectionTimePeriod);
             writer.WriteCollectionOfPrimitiveValues<string>("protectionUnitIds", ProtectionUnitIds);
             writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePointPreference>("restorePointPreference", RestorePointPreference);

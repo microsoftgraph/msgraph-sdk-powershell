@@ -2,6 +2,7 @@
 #pragma warning disable CS0618
 using Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ODataErrors;
 using Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models;
+using Microsoft.Graph.PowerShell.Identity.SignIns.Client.Users.Item.Authentication.Methods.Item.AttestProvenance;
 using Microsoft.Graph.PowerShell.Identity.SignIns.Client.Users.Item.Authentication.Methods.Item.DisableSmsSignIn;
 using Microsoft.Graph.PowerShell.Identity.SignIns.Client.Users.Item.Authentication.Methods.Item.EnableSmsSignIn;
 using Microsoft.Graph.PowerShell.Identity.SignIns.Client.Users.Item.Authentication.Methods.Item.ResetPassword;
@@ -21,6 +22,11 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Users.Item.Authenti
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class AuthenticationMethodItemRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The attestProvenance property</summary>
+        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Users.Item.Authentication.Methods.Item.AttestProvenance.AttestProvenanceRequestBuilder AttestProvenance
+        {
+            get => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Users.Item.Authentication.Methods.Item.AttestProvenance.AttestProvenanceRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The disableSmsSignIn property</summary>
         public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Users.Item.Authentication.Methods.Item.DisableSmsSignIn.DisableSmsSignInRequestBuilder DisableSmsSignIn
         {

@@ -2,12 +2,14 @@
 #pragma warning disable CS0618
 using Microsoft.Graph.PowerShell.Security.Client.Models.ODataErrors;
 using Microsoft.Graph.PowerShell.Security.Client.Models.Security;
+using Microsoft.Graph.PowerShell.Security.Client.Security.AgenticSecurity;
 using Microsoft.Graph.PowerShell.Security.Client.Security.Alerts_v2;
 using Microsoft.Graph.PowerShell.Security.Client.Security.AttackSimulation;
 using Microsoft.Graph.PowerShell.Security.Client.Security.AuditLog;
 using Microsoft.Graph.PowerShell.Security.Client.Security.CaseManagement;
 using Microsoft.Graph.PowerShell.Security.Client.Security.Cases;
 using Microsoft.Graph.PowerShell.Security.Client.Security.Collaboration;
+using Microsoft.Graph.PowerShell.Security.Client.Security.ContentManagement;
 using Microsoft.Graph.PowerShell.Security.Client.Security.DataDiscovery;
 using Microsoft.Graph.PowerShell.Security.Client.Security.DataSecurityAndGovernance;
 using Microsoft.Graph.PowerShell.Security.Client.Security.Identities;
@@ -47,6 +49,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Security
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class SecurityRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The agenticSecurity property</summary>
+        public global::Microsoft.Graph.PowerShell.Security.Client.Security.AgenticSecurity.AgenticSecurityRequestBuilder AgenticSecurity
+        {
+            get => new global::Microsoft.Graph.PowerShell.Security.Client.Security.AgenticSecurity.AgenticSecurityRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The alerts_v2 property</summary>
         public global::Microsoft.Graph.PowerShell.Security.Client.Security.Alerts_v2.Alerts_v2RequestBuilder Alerts_v2
         {
@@ -76,6 +83,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Security
         public global::Microsoft.Graph.PowerShell.Security.Client.Security.Collaboration.CollaborationRequestBuilder Collaboration
         {
             get => new global::Microsoft.Graph.PowerShell.Security.Client.Security.Collaboration.CollaborationRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The contentManagement property</summary>
+        public global::Microsoft.Graph.PowerShell.Security.Client.Security.ContentManagement.ContentManagementRequestBuilder ContentManagement
+        {
+            get => new global::Microsoft.Graph.PowerShell.Security.Client.Security.ContentManagement.ContentManagementRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The dataDiscovery property</summary>
         public global::Microsoft.Graph.PowerShell.Security.Client.Security.DataDiscovery.DataDiscoveryRequestBuilder DataDiscovery

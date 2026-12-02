@@ -28,6 +28,14 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.CheckInClaim> CheckIns { get; set; }
 #endif
+        /// <summary>Custom properties for the place. Each property has a string key and a string value. Nullable.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.StringDictionary? CustomProperties { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.StringDictionary CustomProperties { get; set; }
+#endif
         /// <summary>The name that is associated with the place.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -54,6 +62,8 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
 #else
         public string Label { get; set; }
 #endif
+        /// <summary>The date and time when the place was last updated. The timestamp is in ISO 8601 format and is always in UTC. Read-only. Nullable.</summary>
+        public DateTimeOffset? LastUpdatedTime { get; private set; }
         /// <summary>The ID of a parent place.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -117,10 +127,12 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
             {
                 { "address", n => { Address = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PhysicalAddress>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PhysicalAddress.CreateFromDiscriminatorValue); } },
                 { "checkIns", n => { CheckIns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.CheckInClaim>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.CheckInClaim.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "customProperties", n => { CustomProperties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.StringDictionary>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.StringDictionary.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "geoCoordinates", n => { GeoCoordinates = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.OutlookGeoCoordinates>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.OutlookGeoCoordinates.CreateFromDiscriminatorValue); } },
                 { "isWheelChairAccessible", n => { IsWheelChairAccessible = n.GetBoolValue(); } },
                 { "label", n => { Label = n.GetStringValue(); } },
+                { "lastUpdatedTime", n => { LastUpdatedTime = n.GetDateTimeOffsetValue(); } },
                 { "parentId", n => { ParentId = n.GetStringValue(); } },
                 { "phone", n => { Phone = n.GetStringValue(); } },
                 { "placeId", n => { PlaceId = n.GetStringValue(); } },
@@ -137,6 +149,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
             base.Serialize(writer);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PhysicalAddress>("address", Address);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.CheckInClaim>("checkIns", CheckIns);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.StringDictionary>("customProperties", CustomProperties);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.OutlookGeoCoordinates>("geoCoordinates", GeoCoordinates);
             writer.WriteBoolValue("isWheelChairAccessible", IsWheelChairAccessible);

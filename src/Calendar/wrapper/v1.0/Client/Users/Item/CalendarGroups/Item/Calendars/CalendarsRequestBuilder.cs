@@ -3,6 +3,7 @@
 using Microsoft.Graph.PowerShell.Calendar.Client.Models.ODataErrors;
 using Microsoft.Graph.PowerShell.Calendar.Client.Models;
 using Microsoft.Graph.PowerShell.Calendar.Client.Users.Item.CalendarGroups.Item.Calendars.Count;
+using Microsoft.Graph.PowerShell.Calendar.Client.Users.Item.CalendarGroups.Item.Calendars.Delta;
 using Microsoft.Graph.PowerShell.Calendar.Client.Users.Item.CalendarGroups.Item.Calendars.Item;
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
@@ -24,6 +25,11 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Users.Item.CalendarGroups.I
         public global::Microsoft.Graph.PowerShell.Calendar.Client.Users.Item.CalendarGroups.Item.Calendars.Count.CountRequestBuilder Count
         {
             get => new global::Microsoft.Graph.PowerShell.Calendar.Client.Users.Item.CalendarGroups.Item.Calendars.Count.CountRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The delta property</summary>
+        public global::Microsoft.Graph.PowerShell.Calendar.Client.Users.Item.CalendarGroups.Item.Calendars.Delta.DeltaRequestBuilder Delta
+        {
+            get => new global::Microsoft.Graph.PowerShell.Calendar.Client.Users.Item.CalendarGroups.Item.Calendars.Delta.DeltaRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Gets an item from the Microsoft.Graph.PowerShell.Calendar.Client.users.item.calendarGroups.item.calendars.item collection</summary>
         /// <param name="position">Unique identifier of the item</param>

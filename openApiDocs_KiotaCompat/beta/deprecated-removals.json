@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-10-23T19:31:13.9823247Z",
-  "cutoffDate": "2026-10-21",
+  "generatedAtUtc": "2026-12-02T11:35:14.3808856Z",
+  "cutoffDate": "2026-11-30",
   "bufferDays": 2,
   "modules": {
     "CloudCommunications": {
@@ -99,802 +99,6 @@
         "uriRemoved": true
       },
       "/users/{user-id}/onlineMeetings/{onlineMeeting-id}/registration/registrants/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      }
-    },
-    "Compliance": {
-      "/compliance/ediscovery": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/lastIndexOperation": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/microsoft.graph.ediscovery.activate": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/microsoft.graph.ediscovery.applyHold": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/microsoft.graph.ediscovery.release": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/microsoft.graph.ediscovery.removeHold": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/microsoft.graph.ediscovery.updateIndex": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/siteSources": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/siteSources/{siteSource-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/siteSources/{siteSource-id}/site": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/siteSources/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/unifiedGroupSources": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/unifiedGroupSources/{unifiedGroupSource-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/unifiedGroupSources/{unifiedGroupSource-id}/group": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/unifiedGroupSources/{unifiedGroupSource-id}/group/serviceProvisioningErrors": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/unifiedGroupSources/{unifiedGroupSource-id}/group/serviceProvisioningErrors/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/unifiedGroupSources/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/userSources": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/userSources/{userSource-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/{custodian-id}/userSources/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/microsoft.graph.ediscovery.applyHold": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/custodians/microsoft.graph.ediscovery.removeHold": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}/siteSources": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}/siteSources/{siteSource-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}/siteSources/{siteSource-id}/site": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}/siteSources/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}/unifiedGroupSources": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}/unifiedGroupSources/{unifiedGroupSource-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}/unifiedGroupSources/{unifiedGroupSource-id}/group": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}/unifiedGroupSources/{unifiedGroupSource-id}/group/serviceProvisioningErrors": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}/unifiedGroupSources/{unifiedGroupSource-id}/group/serviceProvisioningErrors/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}/unifiedGroupSources/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}/userSources": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}/userSources/{userSource-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/{legalHold-id}/userSources/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/legalHolds/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/microsoft.graph.ediscovery.close": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/microsoft.graph.ediscovery.reopen": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/noncustodialDataSources": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/noncustodialDataSources/{noncustodialDataSource-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/noncustodialDataSources/{noncustodialDataSource-id}/dataSource": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/noncustodialDataSources/{noncustodialDataSource-id}/lastIndexOperation": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/noncustodialDataSources/{noncustodialDataSource-id}/microsoft.graph.ediscovery.applyHold": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/noncustodialDataSources/{noncustodialDataSource-id}/microsoft.graph.ediscovery.release": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/noncustodialDataSources/{noncustodialDataSource-id}/microsoft.graph.ediscovery.removeHold": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/noncustodialDataSources/{noncustodialDataSource-id}/microsoft.graph.ediscovery.updateIndex": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/noncustodialDataSources/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/noncustodialDataSources/microsoft.graph.ediscovery.applyHold": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/noncustodialDataSources/microsoft.graph.ediscovery.removeHold": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/operations": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/operations/{caseOperation-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/operations/{caseOperation-id}/microsoft.graph.ediscovery.caseExportOperation": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/operations/{caseOperation-id}/microsoft.graph.ediscovery.caseExportOperation/reviewSet": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/operations/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/operations/microsoft.graph.ediscovery.caseExportOperation": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/operations/microsoft.graph.ediscovery.caseExportOperation/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/reviewSets": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/reviewSets/{reviewSet-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/reviewSets/{reviewSet-id}/microsoft.graph.ediscovery.addToReviewSet": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/reviewSets/{reviewSet-id}/microsoft.graph.ediscovery.export": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/reviewSets/{reviewSet-id}/queries": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/reviewSets/{reviewSet-id}/queries/{reviewSetQuery-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/reviewSets/{reviewSet-id}/queries/{reviewSetQuery-id}/microsoft.graph.ediscovery.applyTags": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/reviewSets/{reviewSet-id}/queries/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/reviewSets/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/settings": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/settings/microsoft.graph.ediscovery.resetToDefault": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}/additionalSources": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}/additionalSources/{dataSource-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}/additionalSources/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}/addToReviewSetOperation": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}/custodianSources": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}/custodianSources/{dataSource-id}": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}/custodianSources/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}/lastEstimateStatisticsOperation": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}/microsoft.graph.ediscovery.estimateStatistics": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}/microsoft.graph.ediscovery.purgeData": {
-        "operationsRemoved": [
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}/noncustodialSources": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}/noncustodialSources/{noncustodialDataSource-id}": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/{sourceCollection-id}/noncustodialSources/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/sourceCollections/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/tags": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/tags/{tag-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/tags/{tag-id}/childTags": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/tags/{tag-id}/childTags/{tag-id1}": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/tags/{tag-id}/childTags/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/tags/{tag-id}/parent": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/tags/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/{case-id}/tags/microsoft.graph.ediscovery.asHierarchy()": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/compliance/ediscovery/cases/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/approvers": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/approvers/{user-id}": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/approvers/{user-id}/mailboxSettings": {
-        "operationsRemoved": [
-          "get",
-          "patch"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/approvers/{user-id}/serviceProvisioningErrors": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/approvers/{user-id}/serviceProvisioningErrors/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/approvers(userPrincipalName=''{userPrincipalName}'')": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/approvers/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/collaborators": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/collaborators/{user-id}": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/collaborators/{user-id}/mailboxSettings": {
-        "operationsRemoved": [
-          "get",
-          "patch"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/collaborators/{user-id}/serviceProvisioningErrors": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/collaborators/{user-id}/serviceProvisioningErrors/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/collaborators(userPrincipalName=''{userPrincipalName}'')": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/collaborators/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/getFinalAttachment()": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/getFinalReport()": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/notes": {
-        "operationsRemoved": [
-          "get",
-          "post"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/notes/{authoredNote-id}": {
-        "operationsRemoved": [
-          "get",
-          "patch",
-          "delete"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/notes/$count": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/{subjectRightsRequest-id}/team": {
-        "operationsRemoved": [
-          "get"
-        ],
-        "uriRemoved": true
-      },
-      "/privacy/subjectRightsRequests/$count": {
         "operationsRemoved": [
           "get"
         ],
@@ -4118,6 +3322,12 @@
         ],
         "uriRemoved": true
       },
+      "/identityGovernance/lifecycleWorkflows/deletedItems/workflows/{workflow-id}/microsoft.graph.identityGovernance.cancelProcessing": {
+        "operationsRemoved": [
+          "post"
+        ],
+        "uriRemoved": true
+      },
       "/identityGovernance/lifecycleWorkflows/deletedItems/workflows/{workflow-id}/microsoft.graph.identityGovernance.previewTaskFailures": {
         "operationsRemoved": [
           "post"
@@ -4148,6 +3358,12 @@
         ],
         "uriRemoved": true
       },
+      "/identityGovernance/lifecycleWorkflows/workflows/{workflow-id}/microsoft.graph.identityGovernance.cancelProcessing": {
+        "operationsRemoved": [
+          "post"
+        ],
+        "uriRemoved": true
+      },
       "/identityGovernance/lifecycleWorkflows/workflows/{workflow-id}/microsoft.graph.identityGovernance.previewTaskFailures": {
         "operationsRemoved": [
           "post"
@@ -4173,6 +3389,488 @@
         "uriRemoved": true
       },
       "/identityGovernance/lifecycleWorkflows/workflows/{workflow-id}/previewScope/$count": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess": {
+        "operationsRemoved": [
+          "get",
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources": {
+        "operationsRemoved": [
+          "get",
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/parent": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignmentRequests": {
+        "operationsRemoved": [
+          "get",
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/cancel": {
+        "operationsRemoved": [
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/updateRequest": {
+        "operationsRemoved": [
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/roleDefinition": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/roleDefinition/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/roleDefinition/roleSetting": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/subject": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignmentRequests/$count": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignments": {
+        "operationsRemoved": [
+          "get",
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignments/{governanceRoleAssignment-id}": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignments/{governanceRoleAssignment-id}/linkedEligibleRoleAssignment": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignments/{governanceRoleAssignment-id}/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignments/{governanceRoleAssignment-id}/roleDefinition": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignments/{governanceRoleAssignment-id}/roleDefinition/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignments/{governanceRoleAssignment-id}/roleDefinition/roleSetting": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignments/{governanceRoleAssignment-id}/subject": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignments/$count": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleAssignments/export()": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleDefinitions": {
+        "operationsRemoved": [
+          "get",
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleDefinitions/{governanceRoleDefinition-id}": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleDefinitions/{governanceRoleDefinition-id}/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleDefinitions/{governanceRoleDefinition-id}/roleSetting": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleDefinitions/$count": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleSettings": {
+        "operationsRemoved": [
+          "get",
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleSettings/{governanceRoleSetting-id}": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleSettings/{governanceRoleSetting-id}/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleSettings/{governanceRoleSetting-id}/roleDefinition": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleSettings/{governanceRoleSetting-id}/roleDefinition/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleSettings/{governanceRoleSetting-id}/roleDefinition/roleSetting": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/{governanceResource-id}/roleSettings/$count": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/$count": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/resources/register": {
+        "operationsRemoved": [
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests": {
+        "operationsRemoved": [
+          "get",
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/cancel": {
+        "operationsRemoved": [
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/updateRequest": {
+        "operationsRemoved": [
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/roleDefinition": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/roleDefinition/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/roleDefinition/roleSetting": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}/subject": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignmentRequests/$count": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignments": {
+        "operationsRemoved": [
+          "get",
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignments/{governanceRoleAssignment-id}": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignments/{governanceRoleAssignment-id}/linkedEligibleRoleAssignment": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignments/{governanceRoleAssignment-id}/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignments/{governanceRoleAssignment-id}/roleDefinition": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignments/{governanceRoleAssignment-id}/roleDefinition/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignments/{governanceRoleAssignment-id}/roleDefinition/roleSetting": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignments/{governanceRoleAssignment-id}/subject": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignments/$count": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleAssignments/export()": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleDefinitions": {
+        "operationsRemoved": [
+          "get",
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleDefinitions/{governanceRoleDefinition-id}": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleDefinitions/{governanceRoleDefinition-id}/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleDefinitions/{governanceRoleDefinition-id}/roleSetting": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleDefinitions/$count": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleSettings": {
+        "operationsRemoved": [
+          "get",
+          "post"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleSettings/{governanceRoleSetting-id}": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleSettings/{governanceRoleSetting-id}/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleSettings/{governanceRoleSetting-id}/roleDefinition": {
+        "operationsRemoved": [
+          "get",
+          "patch",
+          "delete"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleSettings/{governanceRoleSetting-id}/roleDefinition/resource": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleSettings/{governanceRoleSetting-id}/roleDefinition/roleSetting": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/{privilegedAccess-id}/roleSettings/$count": {
+        "operationsRemoved": [
+          "get"
+        ],
+        "uriRemoved": true
+      },
+      "/privilegedAccess/$count": {
         "operationsRemoved": [
           "get"
         ],

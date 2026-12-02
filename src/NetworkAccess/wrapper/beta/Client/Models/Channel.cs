@@ -22,6 +22,8 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
 #endif
         /// <summary>Read-only. Timestamp at which the channel was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
+        /// <summary>The deletedDateTime property</summary>
+        public DateTimeOffset? DeletedDateTime { get; set; }
         /// <summary>Optional textual description for the channel.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -138,6 +140,14 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamsTab> Tabs { get; set; }
 #endif
+        /// <summary>The tags owned by the channel.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkChannelTag>? Tags { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkChannelTag> Tags { get; set; }
+#endif
         /// <summary>The ID of the Microsoft Entra tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -174,6 +184,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             {
                 { "allMembers", n => { AllMembers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ConversationMember>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ConversationMember.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
+                { "deletedDateTime", n => { DeletedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "email", n => { Email = n.GetStringValue(); } },
@@ -193,6 +204,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
                 { "sharedWithTeams", n => { SharedWithTeams = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SharedWithChannelTeamInfo>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SharedWithChannelTeamInfo.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "summary", n => { Summary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ChannelSummary>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ChannelSummary.CreateFromDiscriminatorValue); } },
                 { "tabs", n => { Tabs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamsTab>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamsTab.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "tags", n => { Tags = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkChannelTag>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkChannelTag.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
                 { "webUrl", n => { WebUrl = n.GetStringValue(); } },
             };
@@ -207,6 +219,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             base.Serialize(writer);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ConversationMember>("allMembers", AllMembers);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
+            writer.WriteDateTimeOffsetValue("deletedDateTime", DeletedDateTime);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("email", Email);
@@ -226,6 +239,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SharedWithChannelTeamInfo>("sharedWithTeams", SharedWithTeams);
             writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ChannelSummary>("summary", Summary);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamsTab>("tabs", Tabs);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkChannelTag>("tags", Tags);
             writer.WriteStringValue("tenantId", TenantId);
             writer.WriteStringValue("webUrl", WebUrl);
         }

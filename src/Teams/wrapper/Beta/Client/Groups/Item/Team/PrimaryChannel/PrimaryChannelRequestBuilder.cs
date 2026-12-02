@@ -15,6 +15,7 @@ using Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Re
 using Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.SharedWithTeams;
 using Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.StartMigration;
 using Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Tabs;
+using Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Tags;
 using Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Unarchive;
 using Microsoft.Graph.PowerShell.Teams.Client.Models.ODataErrors;
 using Microsoft.Graph.PowerShell.Teams.Client.Models;
@@ -108,6 +109,11 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChanne
         public global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Tabs.TabsRequestBuilder Tabs
         {
             get => new global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Tabs.TabsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The tags property</summary>
+        public global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Tags.TagsRequestBuilder Tags
+        {
+            get => new global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Tags.TagsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The unarchive property</summary>
         public global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Unarchive.UnarchiveRequestBuilder Unarchive

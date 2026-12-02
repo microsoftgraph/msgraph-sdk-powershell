@@ -104,6 +104,9 @@ namespace Microsoft.Graph.PowerShell.Users
         public string[]? Interests { get; set; }
 
         [Parameter(Mandatory = false)]
+        public bool? IsHardDeleteProtectionEnabled { get; set; }
+
+        [Parameter(Mandatory = false)]
         public bool? IsLicenseReconciliationNeeded { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -378,6 +381,9 @@ namespace Microsoft.Graph.PowerShell.Users
 
     if (this.IsParameterBound(nameof(Interests)))
         body.Interests = Interests!.ToList();
+
+    if (this.IsParameterBound(nameof(IsHardDeleteProtectionEnabled)))
+        body.IsHardDeleteProtectionEnabled = IsHardDeleteProtectionEnabled;
 
     if (this.IsParameterBound(nameof(IsLicenseReconciliationNeeded)))
         body.IsLicenseReconciliationNeeded = IsLicenseReconciliationNeeded;

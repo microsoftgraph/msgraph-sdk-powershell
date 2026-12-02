@@ -3,6 +3,7 @@
 using Microsoft.Graph.PowerShell.Applications.Client.Models.ODataErrors;
 using Microsoft.Graph.PowerShell.Applications.Client.Models;
 using Microsoft.Graph.PowerShell.Applications.Client.ServicePrincipals.Item.Synchronization.Jobs.Item.BulkUpload;
+using Microsoft.Graph.PowerShell.Applications.Client.ServicePrincipals.Item.Synchronization.Jobs.Item.ObjectConnections;
 using Microsoft.Graph.PowerShell.Applications.Client.ServicePrincipals.Item.Synchronization.Jobs.Item.Pause;
 using Microsoft.Graph.PowerShell.Applications.Client.ServicePrincipals.Item.Synchronization.Jobs.Item.ProvisionOnDemand;
 using Microsoft.Graph.PowerShell.Applications.Client.ServicePrincipals.Item.Synchronization.Jobs.Item.Restart;
@@ -29,6 +30,11 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.ServicePrincipals.Item.
         public global::Microsoft.Graph.PowerShell.Applications.Client.ServicePrincipals.Item.Synchronization.Jobs.Item.BulkUpload.BulkUploadRequestBuilder BulkUpload
         {
             get => new global::Microsoft.Graph.PowerShell.Applications.Client.ServicePrincipals.Item.Synchronization.Jobs.Item.BulkUpload.BulkUploadRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The objectConnections property</summary>
+        public global::Microsoft.Graph.PowerShell.Applications.Client.ServicePrincipals.Item.Synchronization.Jobs.Item.ObjectConnections.ObjectConnectionsRequestBuilder ObjectConnections
+        {
+            get => new global::Microsoft.Graph.PowerShell.Applications.Client.ServicePrincipals.Item.Synchronization.Jobs.Item.ObjectConnections.ObjectConnectionsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The pause property</summary>
         public global::Microsoft.Graph.PowerShell.Applications.Client.ServicePrincipals.Item.Synchronization.Jobs.Item.Pause.PauseRequestBuilder Pause

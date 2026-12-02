@@ -4,6 +4,7 @@ using Microsoft.Graph.PowerShell.Security.Client.Models.CloudLicensing;
 using Microsoft.Graph.PowerShell.Security.Client.Models.IdentityGovernance;
 using Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security;
 using Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement;
+using Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement;
 using Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot;
 using Microsoft.Graph.PowerShell.Security.Client.Models.Security;
 using Microsoft.Graph.PowerShell.Security.Client.Models.TermStore;
@@ -64,6 +65,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 "#microsoft.graph.activityHistoryItem" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.ActivityHistoryItem(),
                 "#microsoft.graph.activityStatistics" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.ActivityStatistics(),
                 "#microsoft.graph.adhocCall" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.AdhocCall(),
+                "#microsoft.graph.agenticSecurityRoot" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.AgenticSecurityRoot(),
+                "#microsoft.graph.agentRun" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.AgentRun(),
                 "#microsoft.graph.agreementAcceptance" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.AgreementAcceptance(),
                 "#microsoft.graph.alert" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Alert(),
                 "#microsoft.graph.appConsentRequest" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.AppConsentRequest(),
@@ -129,6 +132,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 "#microsoft.graph.contactMergeSuggestions" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.ContactMergeSuggestions(),
                 "#microsoft.graph.contentActivity" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentActivity(),
                 "#microsoft.graph.contentLink" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentLink(),
+                "#microsoft.graph.contentManagementRoot" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentManagementRoot(),
                 "#microsoft.graph.contentModel" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentModel(),
                 "#microsoft.graph.contentType" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentType(),
                 "#microsoft.graph.conversation" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Conversation(),
@@ -200,11 +204,17 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 "#microsoft.graph.identityGovernance.lifecyclePolicyRule" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentityGovernance.LifecyclePolicyRule(),
                 "#microsoft.graph.identityGovernance.lifecyclePolicySubjectReport" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentityGovernance.LifecyclePolicySubjectReport(),
                 "#microsoft.graph.identityGovernance.userIdentityLifecycle" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentityGovernance.UserIdentityLifecycle(),
+                "#microsoft.graph.identityVerificationEvent" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentityVerificationEvent(),
+                "#microsoft.graph.identityVerificationStatus" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentityVerificationStatus(),
                 "#microsoft.graph.inferenceClassification" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.InferenceClassification(),
                 "#microsoft.graph.inferenceClassificationOverride" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.InferenceClassificationOverride(),
                 "#microsoft.graph.informationProtection" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.InformationProtection(),
                 "#microsoft.graph.informationProtectionLabel" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.InformationProtectionLabel(),
                 "#microsoft.graph.informationProtectionPolicy" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.InformationProtectionPolicy(),
+                "#microsoft.graph.investigationInput" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationInput(),
+                "#microsoft.graph.investigationMessage" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessage(),
+                "#microsoft.graph.investigationOutput" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationOutput(),
+                "#microsoft.graph.investigationSession" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationSession(),
                 "#microsoft.graph.ipSecurityProfile" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.IpSecurityProfile(),
                 "#microsoft.graph.itemActivity" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActivity(),
                 "#microsoft.graph.itemActivityOLD" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActivityOLD(),
@@ -316,6 +326,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 "#microsoft.graph.plannerTaskDetails" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerTaskDetails(),
                 "#microsoft.graph.plannerUser" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerUser(),
                 "#microsoft.graph.platformCredentialAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.PlatformCredentialAuthenticationMethod(),
+                "#microsoft.graph.playbookDefinition" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.PlaybookDefinition(),
                 "#microsoft.graph.policyBase" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyBase(),
                 "#microsoft.graph.policyFile" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyFile(),
                 "#microsoft.graph.post" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Post(),
@@ -369,6 +380,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 "#microsoft.graph.security.caseManagement.caseTypeConfiguration" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CaseTypeConfiguration(),
                 "#microsoft.graph.security.caseManagement.customFieldDefinition" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CustomFieldDefinition(),
                 "#microsoft.graph.security.caseManagement.relation" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.Relation(),
+                "#microsoft.graph.security.caseManagement.slaPolicyDefinition" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition(),
                 "#microsoft.graph.security.caseManagement.statusDefinition" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.StatusDefinition(),
                 "#microsoft.graph.security.caseManagement.task" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.TaskObject(),
                 "#microsoft.graph.security.caseManagementRoot" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagementRoot(),
@@ -378,6 +390,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 "#microsoft.graph.security.citationTemplate" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CitationTemplate(),
                 "#microsoft.graph.security.cloudAppDiscoveryReport" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CloudAppDiscoveryReport(),
                 "#microsoft.graph.security.collaborationRoot" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CollaborationRoot(),
+                "#microsoft.graph.security.contentManagement.contentManagementRepository" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.ContentManagementRepository(),
                 "#microsoft.graph.security.dataDiscoveryReport" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataDiscoveryReport(),
                 "#microsoft.graph.security.dataDiscoveryRoot" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataDiscoveryRoot(),
                 "#microsoft.graph.security.dataSet" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSet(),
@@ -517,6 +530,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 "#microsoft.graph.teamsTemplate" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamsTemplate(),
                 "#microsoft.graph.teamTemplateDefinition" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamTemplateDefinition(),
                 "#microsoft.graph.teamworkBot" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkBot(),
+                "#microsoft.graph.teamworkChannelTag" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkChannelTag(),
                 "#microsoft.graph.teamworkHostedContent" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkHostedContent(),
                 "#microsoft.graph.teamworkSection" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkSection(),
                 "#microsoft.graph.teamworkSectionItem" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkSectionItem(),

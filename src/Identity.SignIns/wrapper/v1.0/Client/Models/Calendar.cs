@@ -74,6 +74,8 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public bool? IsDefaultCalendar { get; set; }
         /// <summary>Indicates whether this user calendar can be deleted from the user mailbox.</summary>
         public bool? IsRemovable { get; set; }
+        /// <summary>true if someone shared this calendar with the user; false otherwise. This property is always false for a calendar owner. This property is set when sharing is initiated in an Outlook client and can be reset when sharing is canceled through the client or the corresponding calendarPermission resource. Read-only.</summary>
+        public bool? IsSharedWithMe { get; set; }
         /// <summary>Indicates whether this user calendar supports tracking of meeting responses. Only meeting invites sent from users&apos; primary calendars support tracking of meeting responses.</summary>
         public bool? IsTallyingResponses { get; set; }
         /// <summary>The collection of multi-value extended properties defined for the calendar. Read-only. Nullable.</summary>
@@ -139,6 +141,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
                 { "hexColor", n => { HexColor = n.GetStringValue(); } },
                 { "isDefaultCalendar", n => { IsDefaultCalendar = n.GetBoolValue(); } },
                 { "isRemovable", n => { IsRemovable = n.GetBoolValue(); } },
+                { "isSharedWithMe", n => { IsSharedWithMe = n.GetBoolValue(); } },
                 { "isTallyingResponses", n => { IsTallyingResponses = n.GetBoolValue(); } },
                 { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
@@ -167,6 +170,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             writer.WriteStringValue("hexColor", HexColor);
             writer.WriteBoolValue("isDefaultCalendar", IsDefaultCalendar);
             writer.WriteBoolValue("isRemovable", IsRemovable);
+            writer.WriteBoolValue("isSharedWithMe", IsSharedWithMe);
             writer.WriteBoolValue("isTallyingResponses", IsTallyingResponses);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
             writer.WriteStringValue("name", Name);

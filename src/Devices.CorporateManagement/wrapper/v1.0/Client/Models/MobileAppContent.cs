@@ -29,6 +29,14 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentFile> Files { get; set; }
 #endif
+        /// <summary>The list of scripts for this app content version.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentScript>? Scripts { get; set; }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentScript> Scripts { get; set; }
+#endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
@@ -49,6 +57,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             {
                 { "containedApps", n => { ContainedApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileContainedApp>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileContainedApp.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "files", n => { Files = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentFile>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentFile.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "scripts", n => { Scripts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentScript>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentScript.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -61,6 +70,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             base.Serialize(writer);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileContainedApp>("containedApps", ContainedApps);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentFile>("files", Files);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentScript>("scripts", Scripts);
         }
     }
 }

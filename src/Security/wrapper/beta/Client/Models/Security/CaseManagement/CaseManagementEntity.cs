@@ -47,6 +47,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
                 "#microsoft.graph.security.caseManagement.attachment" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.Attachment(),
                 "#microsoft.graph.security.caseManagement.case" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.Case(),
                 "#microsoft.graph.security.caseManagement.relation" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.Relation(),
+                "#microsoft.graph.security.caseManagement.slaPolicyDefinition" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition(),
                 "#microsoft.graph.security.caseManagement.task" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.TaskObject(),
                 _ => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CaseManagementEntity(),
             };

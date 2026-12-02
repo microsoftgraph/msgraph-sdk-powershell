@@ -35,7 +35,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestor
         {
         }
         /// <summary>
-        /// Search for the restorePoint objects associated with a protectionUnit. Optionally provide policyId to scope the search to a protection policy and validate that the specified protection units belong to that policy.
+        /// Search for the restorePoint objects associated with a protectionUnit. You can also provide policyId to scope the search to a protection policy and validate that the specified protection units belong to that policy.
         /// Find more info here <see href="https://learn.microsoft.com/graph/api/restorepoint-search?view=graph-rest-beta" />
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePointSearchResponse"/></returns>
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Solutions.BackupRestor
             return await RequestAdapter.SendAsync<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePointSearchResponse>(requestInfo, global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePointSearchResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Search for the restorePoint objects associated with a protectionUnit. Optionally provide policyId to scope the search to a protection policy and validate that the specified protection units belong to that policy.
+        /// Search for the restorePoint objects associated with a protectionUnit. You can also provide policyId to scope the search to a protection policy and validate that the specified protection units belong to that policy.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

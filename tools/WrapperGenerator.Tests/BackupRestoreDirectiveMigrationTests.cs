@@ -28,7 +28,7 @@ public sealed class BackupRestoreDirectiveMigrationTests
     }
 
     [Theory]
-    [InlineData("v1.0", 150, 247)]
+    [InlineData("v1.0", 152, 251)]
     [InlineData("beta", 197, 320)]
     public async Task EveryRealSpecOperationRetainsCuratedAndDerivedDecisions(
         string profile, int expectedPaths, int expectedOperations)

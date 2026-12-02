@@ -14,6 +14,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
     {
         /// <summary>The actionSource property</summary>
         public global::Microsoft.Graph.PowerShell.Security.Client.Models.LabelActionSource? ActionSource { get; set; }
+        /// <summary>The applicationMode property</summary>
+        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ApplicationMode? ApplicationMode { get; set; }
         /// <summary>The autoTooltip property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -107,6 +109,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "actionSource", n => { ActionSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.LabelActionSource>(); } },
+                { "applicationMode", n => { ApplicationMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ApplicationMode>(); } },
                 { "autoTooltip", n => { AutoTooltip = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
@@ -131,6 +134,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.LabelActionSource>("actionSource", ActionSource);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ApplicationMode>("applicationMode", ApplicationMode);
             writer.WriteStringValue("autoTooltip", AutoTooltip);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);

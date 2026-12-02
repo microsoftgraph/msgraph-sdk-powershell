@@ -6,6 +6,7 @@ using Microsoft.Graph.PowerShell.Identity.SignIns.Client.Identity.ConditionalAcc
 using Microsoft.Graph.PowerShell.Identity.SignIns.Client.Identity.ConditionalAccess.Evaluate;
 using Microsoft.Graph.PowerShell.Identity.SignIns.Client.Identity.ConditionalAccess.NamedLocations;
 using Microsoft.Graph.PowerShell.Identity.SignIns.Client.Identity.ConditionalAccess.Policies;
+using Microsoft.Graph.PowerShell.Identity.SignIns.Client.Identity.ConditionalAccess.Settings;
 using Microsoft.Graph.PowerShell.Identity.SignIns.Client.Identity.ConditionalAccess.Templates;
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
@@ -50,6 +51,11 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Identity.Conditiona
         public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Identity.ConditionalAccess.Policies.PoliciesRequestBuilder Policies
         {
             get => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Identity.ConditionalAccess.Policies.PoliciesRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The settings property</summary>
+        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Identity.ConditionalAccess.Settings.SettingsRequestBuilder Settings
+        {
+            get => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Identity.ConditionalAccess.Settings.SettingsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The templates property</summary>
         public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Identity.ConditionalAccess.Templates.TemplatesRequestBuilder Templates

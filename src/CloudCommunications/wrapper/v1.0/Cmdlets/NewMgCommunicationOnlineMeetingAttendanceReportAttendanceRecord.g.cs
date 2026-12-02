@@ -38,6 +38,9 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications
         public Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.AttendanceInterval[]? AttendanceIntervals { get; set; }
 
         [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingEngagement[]? Engagements { get; set; }
+
+        [Parameter(Mandatory = false)]
         public Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.VirtualEventExternalRegistrationInformation? ExternalRegistrationInformation { get; set; }
 
         [Parameter(Mandatory = false)]
@@ -69,6 +72,9 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications
 
     if (this.IsParameterBound(nameof(AttendanceIntervals)))
         body.AttendanceIntervals = AttendanceIntervals!.ToList();
+
+    if (this.IsParameterBound(nameof(Engagements)))
+        body.Engagements = Engagements!.ToList();
 
     if (this.IsParameterBound(nameof(ExternalRegistrationInformation)))
         body.ExternalRegistrationInformation = ExternalRegistrationInformation;

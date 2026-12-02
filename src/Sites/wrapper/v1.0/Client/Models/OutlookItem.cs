@@ -44,6 +44,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             return mappingValue switch
             {
                 "#microsoft.graph.contact" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.Contact(),
+                "#microsoft.graph.distributionList" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.DistributionList(),
                 "#microsoft.graph.event" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.Event(),
                 "#microsoft.graph.message" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.Message(),
                 "#microsoft.graph.note" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.Note(),

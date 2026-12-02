@@ -3,9 +3,9 @@
 Validates reviewed directive mappings and the completion gate using isolated fixtures.
 
 .DESCRIPTION
-Copies the inventory tool and preserved Compliance pilot inputs into a temporary repository
+Copies the inventory tool and retired Compliance pilot fixtures into a temporary repository
 layout. Exact fixture specifications exercise valid and stale evidence independently of live
-API pruning. Also checks read-only live candidate, deferred, and empty-module inventory.
+API pruning. Also checks read-only live reviewed, deferred, and empty-module inventory.
 This is not a claim that every live module ledger passes; audit those modules separately.
 #>
 [CmdletBinding()]
@@ -14,7 +14,8 @@ param()
 $ErrorActionPreference = 'Stop'
 $repoRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $tool = Join-Path $PSScriptRoot 'Get-WrapperDirectiveMigrationInventory.ps1'
-$mapping = Join-Path $repoRoot 'src\Compliance\wrapper\Compliance_directiveMigrationMap.json'
+$pilotFixtures = Join-Path $PSScriptRoot 'Tests\Fixtures\Compliance'
+$mapping = Join-Path $pilotFixtures 'Compliance_directiveMigrationMap.json'
 $before = & git -c core.longpaths=true -C $repoRoot status --porcelain
 $fixtureRoot = Join-Path ([IO.Path]::GetTempPath()) "directive-inventory-$([guid]::NewGuid())"
 $fixtureTool = Join-Path $fixtureRoot 'tools\Get-WrapperDirectiveMigrationInventory.ps1'
@@ -42,9 +43,9 @@ function Assert-Failure {
 try {
     $null = New-Item (Split-Path $fixtureTool -Parent) -ItemType Directory -Force
     Copy-Item $tool $fixtureTool
-    Write-FixtureFile 'src\Compliance\Compliance.md' (Get-Content (Join-Path $repoRoot 'src\Compliance\Compliance.md') -Raw)
+    Write-FixtureFile 'src\Compliance\Compliance.md' (Get-Content (Join-Path $pilotFixtures 'Compliance.md') -Raw)
     Write-FixtureFile 'src\Compliance\wrapper\Compliance_directiveMigrationMap.json' (Get-Content $mapping -Raw)
-    Write-FixtureFile 'src\Compliance\wrapper\Compliance_cmdletConfigurations.cs' (Get-Content (Join-Path $repoRoot 'src\Compliance\wrapper\Compliance_cmdletConfigurations.cs') -Raw)
+    Write-FixtureFile 'src\Compliance\wrapper\Compliance_cmdletConfigurations.cs' (Get-Content (Join-Path $pilotFixtures 'Compliance_cmdletConfigurations.cs') -Raw)
     Write-FixtureFile 'openApiDocs_KiotaCompat\beta\Compliance.yml' @'
 openapi: 3.0.4
 paths:
@@ -318,14 +319,14 @@ directive:
 
     $applications = @((& $tool -Module Applications -AsJson | Out-String) | ConvertFrom-Json)
     if (@($applications | Where-Object Status -eq 'Deferred').Count -lt 1 -or
-        @($applications | Where-Object Status -eq 'Unresolved').Count -lt 1) {
-        throw 'Live Applications must retain deferred and unresolved shared directives.'
+        @($applications | Where-Object Status -notin @('Mapped', 'Deferred')).Count -ne 0) {
+        throw 'Live Applications must retain its reviewed mappings and deferred shared directives.'
     }
     $calendar = @(& $tool -Module Calendar)
-    if (@($calendar | Where-Object { $_.Status -eq 'Resolved' -and $_.Implementation -eq 'Candidate' }).Count -lt 1) {
-        throw 'Live Calendar operation-ID matches must remain candidates without reviewed evidence.'
+    if ($calendar.Count -eq 0 -or @($calendar | Where-Object Status -ne 'Mapped').Count -ne 0) {
+        throw 'Live Calendar operation-ID matches must retain complete reviewed evidence.'
     }
-    Assert-Failure { & $tool -Module Calendar -FailOnUnresolved } 'lack reviewed mappings'
+    $null = & $tool -Module Calendar -FailOnUnresolved
     $schemaDirective = @(& $tool -Module Identity.SignIns) | Where-Object Classification -eq 'DeferredSchema'
     if (@($schemaDirective).Count -ne 1 -or $schemaDirective.Status -ne 'Deferred') {
         throw 'Live schema/response directives must remain deferred.'

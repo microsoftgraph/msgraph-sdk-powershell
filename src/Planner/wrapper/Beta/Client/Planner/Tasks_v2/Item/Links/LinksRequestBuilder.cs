@@ -54,7 +54,7 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Planner.Tasks_v2.Item.Links
         {
         }
         /// <summary>
-        /// The collection of content links attached to the task. Read-only. Nullable.
+        /// Content links attached to the task. Can be supplied when creating a task by using a deep insert. Nullable.
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Planner.Client.Models.ContentLinkCollectionResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -102,7 +102,7 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Planner.Tasks_v2.Item.Links
             return await RequestAdapter.SendAsync<global::Microsoft.Graph.PowerShell.Planner.Client.Models.ContentLink>(requestInfo, global::Microsoft.Graph.PowerShell.Planner.Client.Models.ContentLink.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// The collection of content links attached to the task. Read-only. Nullable.
+        /// Content links attached to the task. Can be supplied when creating a task by using a deep insert. Nullable.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -152,7 +152,7 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Planner.Tasks_v2.Item.Links
             return new global::Microsoft.Graph.PowerShell.Planner.Client.Planner.Tasks_v2.Item.Links.LinksRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// The collection of content links attached to the task. Read-only. Nullable.
+        /// Content links attached to the task. Can be supplied when creating a task by using a deep insert. Nullable.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class LinksRequestBuilderGetQueryParameters 

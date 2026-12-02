@@ -21,7 +21,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations
     public partial class MigrationsRequestBuilder : BaseRequestBuilder
     {
         /// <summary>The crossTenantMigrationJobs property</summary>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
         public global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.CrossTenantMigrationJobsRequestBuilder CrossTenantMigrationJobs
         {
             get => new global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobs.CrossTenantMigrationJobsRequestBuilder(PathParameters, RequestAdapter);
@@ -46,7 +45,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations
         /// Builds and executes requests for operations under \solutions\migrations\crossTenantMigrationJobs(displayName=&apos;{displayName}&apos;)
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobsWithDisplayName.CrossTenantMigrationJobsWithDisplayNameRequestBuilder"/></returns>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
         public global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobsWithDisplayName.CrossTenantMigrationJobsWithDisplayNameRequestBuilder CrossTenantMigrationJobsWithDisplayName()
         {
             return new global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.CrossTenantMigrationJobsWithDisplayName.CrossTenantMigrationJobsWithDisplayNameRequestBuilder(PathParameters, RequestAdapter);
@@ -57,7 +55,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Models.ODataErrors.ODataError">When receiving a 4XX or 5XX status code</exception>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task DeleteAsync(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -81,7 +78,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Models.ODataErrors.ODataError">When receiving a 4XX or 5XX status code</exception>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Microsoft.Graph.PowerShell.Migrations.Client.Models.MigrationsRoot?> GetAsync(Action<RequestConfiguration<global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.MigrationsRequestBuilder.MigrationsRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -106,7 +102,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Models.ODataErrors.ODataError">When receiving a 4XX or 5XX status code</exception>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Microsoft.Graph.PowerShell.Migrations.Client.Models.MigrationsRoot?> PatchAsync(global::Microsoft.Graph.PowerShell.Migrations.Client.Models.MigrationsRoot body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -129,7 +124,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -149,7 +143,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.MigrationsRequestBuilder.MigrationsRequestBuilderGetQueryParameters>>? requestConfiguration = default)
@@ -170,7 +163,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToPatchRequestInformation(global::Microsoft.Graph.PowerShell.Migrations.Client.Models.MigrationsRoot body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -192,7 +184,6 @@ namespace Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.MigrationsRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
-        [Obsolete(" as of 2023-11/PrivatePreview:CrossTenantContentMigrationAPI on 2023-11-15 and will be removed 2026-07-09")]
         public global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.MigrationsRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Microsoft.Graph.PowerShell.Migrations.Client.Solutions.Migrations.MigrationsRequestBuilder(rawUrl, RequestAdapter);

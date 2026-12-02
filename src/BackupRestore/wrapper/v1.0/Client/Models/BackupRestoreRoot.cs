@@ -132,6 +132,14 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
 #else
         public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase> ProtectionUnits { get; set; }
 #endif
+        /// <summary>The backup reports available in the tenant.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupReport? Reports { get; set; }
+#nullable restore
+#else
+        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupReport Reports { get; set; }
+#endif
         /// <summary>List of restore points in the tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -245,6 +253,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
                 { "oneDriveForBusinessRestoreSessions", n => { OneDriveForBusinessRestoreSessions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.OneDriveForBusinessRestoreSession>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.OneDriveForBusinessRestoreSession.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "protectionPolicies", n => { ProtectionPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionPolicyBase>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionPolicyBase.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "protectionUnits", n => { ProtectionUnits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "reports", n => { Reports = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupReport>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupReport.CreateFromDiscriminatorValue); } },
                 { "restorePoints", n => { RestorePoints = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePoint>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePoint.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "restoreSessions", n => { RestoreSessions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestoreSessionBase>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestoreSessionBase.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "serviceApps", n => { ServiceApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ServiceApp>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ServiceApp.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -280,6 +289,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.OneDriveForBusinessRestoreSession>("oneDriveForBusinessRestoreSessions", OneDriveForBusinessRestoreSessions);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionPolicyBase>("protectionPolicies", ProtectionPolicies);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase>("protectionUnits", ProtectionUnits);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupReport>("reports", Reports);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePoint>("restorePoints", RestorePoints);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestoreSessionBase>("restoreSessions", RestoreSessions);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ServiceApp>("serviceApps", ServiceApps);

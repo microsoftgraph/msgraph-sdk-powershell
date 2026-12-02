@@ -1,8 +1,9 @@
 {
   "audit": {
     "source": "src/Migrations/Migrations.md",
-    "requiredProfiles": ["beta"],
-    "excludedProfiles": ["v1.0"],
+    "requiredProfiles": ["v1.0", "beta"],
+    "excludedProfiles": [],
+    "refreshReview": "The December 2026 refresh adds the v1.0 compatible specification. All 25 method/path/operation-ID triples match beta exactly. The existing shared configuration covers both profiles without new naming or suppression rules; both profiles now have reviewed evidence.",
     "ignoredSources": ["src/readme.graph.md", "all profile-local readmes"],
     "deferredClasses": ["parameter aliases/transforms", "schema/response directives"],
     "legacySpecBlob": "85b5fb01c8a2d204767ed3c04ec0b6979194d16d",
@@ -48,7 +49,33 @@
       "implementation": "CmdletConfigurator",
       "notes": "Strip the remaining Migration prefix after the existing Solution strip on job CRUD and descendants. Four surviving action routes use exact published noun/verb repairs. All 22 original job-family operations are recorded, including operations subsequently removed by directives 2-4.",
       "profiles": {
-        "v1.0": { "excluded": true, "operations": [], "notes": "Explicitly excluded profile; no compatible Migrations spec. Not an assertion of API absence." },
+        "v1.0": {
+          "absenceExpected": false,
+          "operations": [
+            { "method": "GET", "path": "/solutions/migrations/crossTenantMigrationJobs", "operationId": "solution.migration_ListCrossTenantMigrationJob" },
+            { "method": "POST", "path": "/solutions/migrations/crossTenantMigrationJobs", "operationId": "solution.migration_CreateCrossTenantMigrationJob" },
+            { "method": "GET", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}", "operationId": "solution.migration_GetCrossTenantMigrationJob" },
+            { "method": "PATCH", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}", "operationId": "solution.migration_UpdateCrossTenantMigrationJob" },
+            { "method": "DELETE", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}", "operationId": "solution.migration_DeleteCrossTenantMigrationJob" },
+            { "method": "POST", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/cancel", "operationId": "solution.migration.crossTenantMigrationJob_cancel" },
+            { "method": "POST", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/migrate", "operationId": "solution.migration.crossTenantMigrationJob_migrate" },
+            { "method": "POST", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/validate", "operationId": "solution.migration.crossTenantMigrationJob_validate" },
+            { "method": "GET", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/users", "operationId": "solution.migration.crossTenantMigrationJob_ListUser" },
+            { "method": "POST", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/users", "operationId": "solution.migration.crossTenantMigrationJob_CreateUser" },
+            { "method": "GET", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/users/{crossTenantMigrationTask-id}", "operationId": "solution.migration.crossTenantMigrationJob_GetUser" },
+            { "method": "PATCH", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/users/{crossTenantMigrationTask-id}", "operationId": "solution.migration.crossTenantMigrationJob_UpdateUser" },
+            { "method": "DELETE", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/users/{crossTenantMigrationTask-id}", "operationId": "solution.migration.crossTenantMigrationJob_DeleteUser" },
+            { "method": "POST", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/users/{crossTenantMigrationTask-id}/cancel", "operationId": "solution.migration.crossTenantMigrationJob.user.crossTenantMigrationTask_cancel" },
+            { "method": "GET", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/users/$count", "operationId": "solution.migration.crossTenantMigrationJob.user_GetCount" },
+            { "method": "GET", "path": "/solutions/migrations/crossTenantMigrationJobs(displayName='{displayName}')", "operationId": "solution.migration.crossTenantMigrationJob_GetGraphBPreDisplayName" },
+            { "method": "PATCH", "path": "/solutions/migrations/crossTenantMigrationJobs(displayName='{displayName}')", "operationId": "solution.migration.crossTenantMigrationJob_UpdateGraphBPreDisplayName" },
+            { "method": "DELETE", "path": "/solutions/migrations/crossTenantMigrationJobs(displayName='{displayName}')", "operationId": "solution.migration.crossTenantMigrationJob_DeleteGraphBPreDisplayName" },
+            { "method": "POST", "path": "/solutions/migrations/crossTenantMigrationJobs(displayName='{displayName}')/cancel", "operationId": "solution.migration.crossTenantMigrationJob.displayName_cancel" },
+            { "method": "POST", "path": "/solutions/migrations/crossTenantMigrationJobs(displayName='{displayName}')/migrate", "operationId": "solution.migration.crossTenantMigrationJob.displayName_migrate" },
+            { "method": "POST", "path": "/solutions/migrations/crossTenantMigrationJobs(displayName='{displayName}')/validate", "operationId": "solution.migration.crossTenantMigrationJob.displayName_validate" },
+            { "method": "GET", "path": "/solutions/migrations/crossTenantMigrationJobs/$count", "operationId": "solution.migration.crossTenantMigrationJob_GetCount" }
+          ]
+        },
         "beta": {
           "absenceExpected": false,
           "operations": [
@@ -86,7 +113,22 @@
       "implementation": "CmdletConfigurator",
       "notes": "Remove the root singleton (3), alternate-displayName family (6), and count routes (2); retain both collection and item job/user GET operations.",
       "profiles": {
-        "v1.0": { "excluded": true, "operations": [], "notes": "Explicitly excluded profile; no compatible Migrations spec. Not an assertion of API absence." },
+        "v1.0": {
+          "absenceExpected": false,
+          "operations": [
+            { "method": "GET", "path": "/solutions/migrations", "operationId": "solution_GetMigration" },
+            { "method": "PATCH", "path": "/solutions/migrations", "operationId": "solution_UpdateMigration" },
+            { "method": "DELETE", "path": "/solutions/migrations", "operationId": "solution_DeleteMigration" },
+            { "method": "GET", "path": "/solutions/migrations/crossTenantMigrationJobs(displayName='{displayName}')", "operationId": "solution.migration.crossTenantMigrationJob_GetGraphBPreDisplayName" },
+            { "method": "PATCH", "path": "/solutions/migrations/crossTenantMigrationJobs(displayName='{displayName}')", "operationId": "solution.migration.crossTenantMigrationJob_UpdateGraphBPreDisplayName" },
+            { "method": "DELETE", "path": "/solutions/migrations/crossTenantMigrationJobs(displayName='{displayName}')", "operationId": "solution.migration.crossTenantMigrationJob_DeleteGraphBPreDisplayName" },
+            { "method": "POST", "path": "/solutions/migrations/crossTenantMigrationJobs(displayName='{displayName}')/cancel", "operationId": "solution.migration.crossTenantMigrationJob.displayName_cancel" },
+            { "method": "POST", "path": "/solutions/migrations/crossTenantMigrationJobs(displayName='{displayName}')/migrate", "operationId": "solution.migration.crossTenantMigrationJob.displayName_migrate" },
+            { "method": "POST", "path": "/solutions/migrations/crossTenantMigrationJobs(displayName='{displayName}')/validate", "operationId": "solution.migration.crossTenantMigrationJob.displayName_validate" },
+            { "method": "GET", "path": "/solutions/migrations/crossTenantMigrationJobs/$count", "operationId": "solution.migration.crossTenantMigrationJob_GetCount" },
+            { "method": "GET", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/users/$count", "operationId": "solution.migration.crossTenantMigrationJob.user_GetCount" }
+          ]
+        },
         "beta": {
           "absenceExpected": false,
           "operations": [
@@ -113,7 +155,12 @@
       "implementation": "CmdletConfigurator",
       "notes": "After directive 2 removes alternate-key operations, only user-item DELETE matches the Remove verb and a nonempty suffix after CrossTenantMigrationJob. Keep job DELETE and user cancel.",
       "profiles": {
-        "v1.0": { "excluded": true, "operations": [], "notes": "Explicitly excluded profile; no compatible Migrations spec. Not an assertion of API absence." },
+        "v1.0": {
+          "absenceExpected": false,
+          "operations": [
+            { "method": "DELETE", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/users/{crossTenantMigrationTask-id}", "operationId": "solution.migration.crossTenantMigrationJob_DeleteUser" }
+          ]
+        },
         "beta": {
           "absenceExpected": false,
           "operations": [
@@ -130,7 +177,13 @@
       "implementation": "CmdletConfigurator",
       "notes": "Remove unsupported user collection POST and user item PATCH, but retain user collection/item GET and user cancel.",
       "profiles": {
-        "v1.0": { "excluded": true, "operations": [], "notes": "Explicitly excluded profile; no compatible Migrations spec. Not an assertion of API absence." },
+        "v1.0": {
+          "absenceExpected": false,
+          "operations": [
+            { "method": "POST", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/users", "operationId": "solution.migration.crossTenantMigrationJob_CreateUser" },
+            { "method": "PATCH", "path": "/solutions/migrations/crossTenantMigrationJobs/{crossTenantMigrationJob-id}/users/{crossTenantMigrationTask-id}", "operationId": "solution.migration.crossTenantMigrationJob_UpdateUser" }
+          ]
+        },
         "beta": {
           "absenceExpected": false,
           "operations": [
