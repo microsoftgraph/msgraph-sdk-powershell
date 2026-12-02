@@ -105,14 +105,6 @@
         },
         {
           "originalMethod": "GET",
-          "originalPath": "/groups/{group-id}/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "group.site.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/groups/{group-id}/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "group.site.column_GetSourceColumn"
-        },
-        {
-          "originalMethod": "GET",
           "originalPath": "/groups/{group-id}/sites/{site-id}/contentTypes/{contentType-id}/base",
           "originalOperationId": "group.site.contentType_GetBase",
           "currentMethod": "GET",
@@ -150,30 +142,6 @@
           "currentMethod": "GET",
           "currentPath": "/groups/{group-id}/sites/{site-id}/contentTypes/{contentType-id}/columnPositions/{columnDefinition-id}",
           "currentOperationId": "group.site.contentType_GetColumnPosition"
-        },
-        {
-          "originalMethod": "GET",
-          "originalPath": "/groups/{group-id}/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "group.site.contentType.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/groups/{group-id}/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "group.site.contentType.column_GetSourceColumn"
-        },
-        {
-          "originalMethod": "GET",
-          "originalPath": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "group.site.list.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "group.site.list.column_GetSourceColumn"
-        },
-        {
-          "originalMethod": "GET",
-          "originalPath": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "group.site.list.contentType.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "group.site.list.contentType.column_GetSourceColumn"
         },
         {
           "originalMethod": "GET",
@@ -1513,14 +1481,6 @@
         },
         {
           "originalMethod": "GET",
-          "originalPath": "/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "site.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "site.column_GetSourceColumn"
-        },
-        {
-          "originalMethod": "GET",
           "originalPath": "/sites/{site-id}/contentTypes/{contentType-id}/base",
           "originalOperationId": "site.contentType_GetBase",
           "currentMethod": "GET",
@@ -1560,28 +1520,12 @@
           "currentOperationId": "site.contentType_GetColumnPosition"
         },
         {
-          "originalMethod": "GET",
-          "originalPath": "/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "site.contentType.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "site.contentType.column_GetSourceColumn"
-        },
-        {
-          "originalMethod": "GET",
-          "originalPath": "/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "site.list.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "site.list.column_GetSourceColumn"
-        },
-        {
-          "originalMethod": "GET",
-          "originalPath": "/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "site.list.contentType.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "site.list.contentType.column_GetSourceColumn"
+          "originalMethod": "PATCH",
+          "originalPath": "/sites/{site-id}/pages/{baseSitePage-id}",
+          "originalOperationId": "site_UpdatePage",
+          "currentMethod": "PATCH",
+          "currentPath": "/sites/{site-id}/pages/{baseSitePage-id}",
+          "currentOperationId": "site_UpdatePage"
         },
         {
           "originalMethod": "POST",
@@ -1699,14 +1643,6 @@
         },
         {
           "originalMethod": "GET",
-          "originalPath": "/groups/{group-id}/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "group.site.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/groups/{group-id}/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "group.site.column_GetSourceColumn"
-        },
-        {
-          "originalMethod": "GET",
           "originalPath": "/groups/{group-id}/sites/{site-id}/contentTypes/{contentType-id}/base",
           "originalOperationId": "group.site.contentType_GetBase",
           "currentMethod": "GET",
@@ -1746,36 +1682,12 @@
           "currentOperationId": "group.site.contentType_GetColumnPosition"
         },
         {
-          "originalMethod": "GET",
-          "originalPath": "/groups/{group-id}/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "group.site.contentType.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/groups/{group-id}/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "group.site.contentType.column_GetSourceColumn"
-        },
-        {
           "originalMethod": "POST",
           "originalPath": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/activities",
           "originalOperationId": "group.site.list_CreateActivity",
           "currentMethod": "POST",
           "currentPath": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/activities",
           "currentOperationId": "group.site.list_CreateActivity"
-        },
-        {
-          "originalMethod": "GET",
-          "originalPath": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "group.site.list.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "group.site.list.column_GetSourceColumn"
-        },
-        {
-          "originalMethod": "GET",
-          "originalPath": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "group.site.list.contentType.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "group.site.list.contentType.column_GetSourceColumn"
         },
         {
           "originalMethod": "POST",
@@ -3235,14 +3147,6 @@
         },
         {
           "originalMethod": "GET",
-          "originalPath": "/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "site.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "site.column_GetSourceColumn"
-        },
-        {
-          "originalMethod": "GET",
           "originalPath": "/sites/{site-id}/contentTypes/{contentType-id}/base",
           "originalOperationId": "site.contentType_GetBase",
           "currentMethod": "GET",
@@ -3282,36 +3186,12 @@
           "currentOperationId": "site.contentType_GetColumnPosition"
         },
         {
-          "originalMethod": "GET",
-          "originalPath": "/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "site.contentType.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "site.contentType.column_GetSourceColumn"
-        },
-        {
           "originalMethod": "POST",
           "originalPath": "/sites/{site-id}/lists/{list-id}/activities",
           "originalOperationId": "site.list_CreateActivity",
           "currentMethod": "POST",
           "currentPath": "/sites/{site-id}/lists/{list-id}/activities",
           "currentOperationId": "site.list_CreateActivity"
-        },
-        {
-          "originalMethod": "GET",
-          "originalPath": "/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "site.list.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "site.list.column_GetSourceColumn"
-        },
-        {
-          "originalMethod": "GET",
-          "originalPath": "/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "originalOperationId": "site.list.contentType.column_GetSourceColumn",
-          "currentMethod": "GET",
-          "currentPath": "/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-          "currentOperationId": "site.list.contentType.column_GetSourceColumn"
         },
         {
           "originalMethod": "POST",
@@ -3402,6 +3282,14 @@
           "currentOperationId": "site.list.item.activity_GetCount"
         },
         {
+          "originalMethod": "PATCH",
+          "originalPath": "/sites/{site-id}/pages/{baseSitePage-id}",
+          "originalOperationId": "site_UpdatePage",
+          "currentMethod": "PATCH",
+          "currentPath": "/sites/{site-id}/pages/{baseSitePage-id}",
+          "currentOperationId": "site_UpdatePage"
+        },
+        {
           "originalMethod": "POST",
           "originalPath": "/sites/microsoft.graph.add",
           "originalOperationId": "site_add",
@@ -3425,9 +3313,9 @@
       "module": "Sites",
       "directiveIndex": 1,
       "classification": "OperationIdSuppression",
-      "sourceContains": "remove-path-by-operation: group\\.site_.*Onenote$|group\\.site\\.onenote.*$|.*\\.onenote\\..*\\.parent.*|.*\\.notebook\\.section.*|.*\\.sectionGroup\\.section.*|.*\\.section\\.page.*|site\\..*_(Create|Get|Update|Delete)Activity$|site\\..*\\.activity.*|^site_(remove|add)$|^.*site\\.(.*_.*SourceColumn|contentType_.*(Base|BaseType|ColumnPosition)|.*_(Get|Create|Update|Delete)Activity|.*\\.activity.*|^(user|group|site)_.*Onenote$|.*\\.onenote\\..*parent.*|.*\\.notebook_(Get|Update|Delete)Section.*|.*\\.sectionGroup_(Get|Update|Delete)Section.*|.*\\.section_(Get|Update|Delete)Page|.*\\.section.page.*|.*\\.onenote_(List|Create|Update|Delete)(Operation|Resource)|^site_UpdatePage$)",
+      "sourceContains": "remove-path-by-operation: group\\.site_.*Onenote$|group\\.site\\.onenote.*$|.*\\.onenote\\..*\\.parent.*|.*\\.notebook\\.section.*|.*\\.sectionGroup\\.section.*|.*\\.section\\.page.*|site\\..*_(Create|Get|Update|Delete)Activity$|site\\..*\\.activity.*|^site_(remove|add)$|^.*site\\.(.*_.*SourceColumn|contentType)_.*(Base|BaseType|ColumnPosition)|.*_(Get|Create|Update|Delete)Activity|.*\\.activity.*|^(user|group|site)_.*Onenote$|.*\\.onenote\\..*parent.*|.*\\.notebook_(Get|Update|Delete)Section.*|.*\\.sectionGroup_(Get|Update|Delete)Section.*|.*\\.section_(Get|Update|Delete)Page|.*\\.section.page.*|.*\\.onenote_(List|Create|Update|Delete)(Operation|Resource)|^site_UpdatePage$",
       "implementation": "CmdletConfigurator",
-      "notes": "The baseline selector was syntactically invalid and had no defined match set. Authorized repair adds exactly one terminal closing parenthesis. Evaluate that actual active original selector on each full legacy source, bridge every survivor by unique exact normalized route (or actual-kind-guarded final operation qualification), then prove equality with literal aligned current matches. No removed APIs claimed; source lineage retained in audit/tests. No unmerged helper schema used.",
+      "notes": "The baseline selector was syntactically invalid and had no defined match set. The user-corrected repair inserts the missing closing parenthesis immediately after contentType, with no terminal parenthesis or other regex edits. Evaluate that active corrected original selector on each full legacy source, bridge every survivor by unique exact normalized route (or actual-kind-guarded final operation qualification), then prove equality with literal aligned current matches. No removed APIs claimed; source lineage retained in audit/tests. No unmerged helper schema used.",
       "profiles": {
         "v1.0": {
           "absenceExpected": false,
@@ -3479,11 +3367,6 @@
             },
             {
               "method": "GET",
-              "path": "/groups/{group-id}/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "group.site.column_GetSourceColumn"
-            },
-            {
-              "method": "GET",
               "path": "/groups/{group-id}/sites/{site-id}/contentTypes/{contentType-id}/base",
               "operationId": "group.site.contentType_GetBase"
             },
@@ -3506,21 +3389,6 @@
               "method": "GET",
               "path": "/groups/{group-id}/sites/{site-id}/contentTypes/{contentType-id}/columnPositions/{columnDefinition-id}",
               "operationId": "group.site.contentType_GetColumnPosition"
-            },
-            {
-              "method": "GET",
-              "path": "/groups/{group-id}/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "group.site.contentType.column_GetSourceColumn"
-            },
-            {
-              "method": "GET",
-              "path": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "group.site.list.column_GetSourceColumn"
-            },
-            {
-              "method": "GET",
-              "path": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "group.site.list.contentType.column_GetSourceColumn"
             },
             {
               "method": "GET",
@@ -4359,11 +4227,6 @@
             },
             {
               "method": "GET",
-              "path": "/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "site.column_GetSourceColumn"
-            },
-            {
-              "method": "GET",
               "path": "/sites/{site-id}/contentTypes/{contentType-id}/base",
               "operationId": "site.contentType_GetBase"
             },
@@ -4388,19 +4251,9 @@
               "operationId": "site.contentType_GetColumnPosition"
             },
             {
-              "method": "GET",
-              "path": "/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "site.contentType.column_GetSourceColumn"
-            },
-            {
-              "method": "GET",
-              "path": "/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "site.list.column_GetSourceColumn"
-            },
-            {
-              "method": "GET",
-              "path": "/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "site.list.contentType.column_GetSourceColumn"
+              "method": "PATCH",
+              "path": "/sites/{site-id}/pages/{baseSitePage-id}",
+              "operationId": "site_UpdatePage"
             },
             {
               "method": "POST",
@@ -4413,7 +4266,7 @@
               "operationId": "site_remove"
             }
           ],
-          "notes": "Complete corrected ACTUAL original selector: 196 legacy matches, 196 unique compatible survivors, 196 literal current selections, identical exact triples; zero removals. Lineage retained in audit.originalSelectorLineage and tests."
+          "notes": "Complete corrected ACTUAL original selector: 189 legacy matches, 189 unique compatible survivors, 189 literal current selections, identical exact triples; zero removals. Lineage retained in audit.originalSelectorLineage and tests."
         },
         "beta": {
           "absenceExpected": false,
@@ -4480,11 +4333,6 @@
             },
             {
               "method": "GET",
-              "path": "/groups/{group-id}/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "group.site.column_GetSourceColumn"
-            },
-            {
-              "method": "GET",
               "path": "/groups/{group-id}/sites/{site-id}/contentTypes/{contentType-id}/base",
               "operationId": "group.site.contentType_GetBase"
             },
@@ -4509,24 +4357,9 @@
               "operationId": "group.site.contentType_GetColumnPosition"
             },
             {
-              "method": "GET",
-              "path": "/groups/{group-id}/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "group.site.contentType.column_GetSourceColumn"
-            },
-            {
               "method": "POST",
               "path": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/activities",
               "operationId": "group.site.list_CreateActivity"
-            },
-            {
-              "method": "GET",
-              "path": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "group.site.list.column_GetSourceColumn"
-            },
-            {
-              "method": "GET",
-              "path": "/groups/{group-id}/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "group.site.list.contentType.column_GetSourceColumn"
             },
             {
               "method": "POST",
@@ -5440,11 +5273,6 @@
             },
             {
               "method": "GET",
-              "path": "/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "site.column_GetSourceColumn"
-            },
-            {
-              "method": "GET",
               "path": "/sites/{site-id}/contentTypes/{contentType-id}/base",
               "operationId": "site.contentType_GetBase"
             },
@@ -5469,24 +5297,9 @@
               "operationId": "site.contentType_GetColumnPosition"
             },
             {
-              "method": "GET",
-              "path": "/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "site.contentType.column_GetSourceColumn"
-            },
-            {
               "method": "POST",
               "path": "/sites/{site-id}/lists/{list-id}/activities",
               "operationId": "site.list_CreateActivity"
-            },
-            {
-              "method": "GET",
-              "path": "/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "site.list.column_GetSourceColumn"
-            },
-            {
-              "method": "GET",
-              "path": "/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn",
-              "operationId": "site.list.contentType.column_GetSourceColumn"
             },
             {
               "method": "POST",
@@ -5544,6 +5357,11 @@
               "operationId": "site.list.item.activity_GetCount"
             },
             {
+              "method": "PATCH",
+              "path": "/sites/{site-id}/pages/{baseSitePage-id}",
+              "operationId": "site_UpdatePage"
+            },
+            {
               "method": "POST",
               "path": "/sites/add",
               "operationId": "site_add"
@@ -5554,7 +5372,7 @@
               "operationId": "site_remove"
             }
           ],
-          "notes": "Complete corrected ACTUAL original selector: 227 legacy matches, 227 unique compatible survivors, 227 literal current selections, identical exact triples; zero removals. Lineage retained in audit.originalSelectorLineage and tests."
+          "notes": "Complete corrected ACTUAL original selector: 220 legacy matches, 220 unique compatible survivors, 220 literal current selections, identical exact triples; zero removals. Lineage retained in audit.originalSelectorLineage and tests."
         }
       }
     },

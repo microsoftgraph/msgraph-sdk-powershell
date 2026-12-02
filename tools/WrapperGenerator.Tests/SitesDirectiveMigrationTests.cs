@@ -89,13 +89,51 @@ public sealed class SitesDirectiveMigrationTests
         Assert.Equal(1, original.Count(character => character == '(') - original.Count(character => character == ')'));
         var source = File.ReadAllText(Path.Combine(FindRepoRoot(), "src", "Sites", "Sites.md"));
         var active = Regex.Match(source, @"(?m)^\s+- remove-path-by-operation: (.+)$").Groups[1].Value.TrimEnd('\r');
-        Assert.Equal(original + ")", active);
+        Assert.Equal(original.Replace("SourceColumn|contentType_", "SourceColumn|contentType)_", StringComparison.Ordinal), active);
         Assert.Contains("# Original invalid selector: " + original, source);
     }
 
     [Theory]
-    [InlineData("v1.0", 196)]
-    [InlineData("beta", 227)]
+    [InlineData("site.contentType_GetBase", true)]
+    [InlineData("site.contentType_ListBaseType", true)]
+    [InlineData("site.contentType_GetColumnPosition", true)]
+    [InlineData("site_UpdatePage", true)]
+    [InlineData("site.column_GetSourceColumn", false)]
+    [InlineData("group.site.list.contentType.column_GetSourceColumn", false)]
+    [InlineData("site.contentType_GetColumn", false)]
+    public void CorrectedSelectorClosesTheGroupAfterContentType(string operationId, bool expected)
+    {
+        var source = File.ReadAllText(Path.Combine(FindRepoRoot(), "src", "Sites", "Sites.md"));
+        var selector = new Regex(Regex.Match(source, @"(?m)^\s+- remove-path-by-operation: (.+)$").Groups[1].Value.TrimEnd('\r'));
+        Assert.Equal(expected, selector.IsMatch(operationId));
+    }
+
+    [Theory]
+    [InlineData("/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn")]
+    [InlineData("/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn")]
+    [InlineData("/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn")]
+    [InlineData("/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn")]
+    [InlineData("/groups/{group-id}/sites/{site-id}/columns/{columnDefinition-id}/sourceColumn")]
+    [InlineData("/groups/{group-id}/sites/{site-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn")]
+    [InlineData("/groups/{group-id}/sites/{site-id}/lists/{list-id}/columns/{columnDefinition-id}/sourceColumn")]
+    [InlineData("/groups/{group-id}/sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{columnDefinition-id}/sourceColumn")]
+    public void SourceColumnGetsAreNotSuppressedByTheCorrectedSelector(string path)
+    {
+        Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Get, path, new("Test.Client", "unused", UseCollisionData: false)));
+    }
+
+    [Fact]
+    public void PageUpdateAlternativeDoesNotSuppressReadOrTypedSitePageUpdate()
+    {
+        var config = new GeneratorConfig("Test.Client", "unused", UseCollisionData: false);
+        Assert.True(CmdletConfigurator.IsSuppressed(HttpMethod.Patch, "/sites/{site-id}/pages/{baseSitePage-id}", config));
+        Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Get, "/sites/{site-id}/pages/{baseSitePage-id}", config));
+        Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Patch, "/sites/{site-id}/pages/{baseSitePage-id}/microsoft.graph.sitePage", config));
+    }
+
+    [Theory]
+    [InlineData("v1.0", 189)]
+    [InlineData("beta", 220)]
     public void CorrectedSelectorAccountsForAllLegacyMatchesWithoutExtraSuppressions(string profile, int expectedCount)
     {
         var root = FindRepoRoot();
