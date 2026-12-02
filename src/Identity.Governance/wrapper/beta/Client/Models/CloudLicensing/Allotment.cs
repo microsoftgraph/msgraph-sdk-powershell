@@ -5,24 +5,24 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Allotment : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class Allotment : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The number of licenses contained within the allotment. Not nullable. Read-only.</summary>
         public int? AllottedUnits { get; set; }
         /// <summary>The assignableTo property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.AssigneeTypes? AssignableTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.AssigneeTypes? AssignableTo { get; set; }
         /// <summary>The list of license assignments that consume licenses from this allotment. Not nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Assignment>? Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Assignment>? Assignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Assignment> Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Assignment> Assignments { get; set; }
 #endif
         /// <summary>The number of licenses that are currently consumed by assignments from this allotment. Not nullable. Read-only.</summary>
         public int? ConsumedUnits { get; set; }
@@ -37,10 +37,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLice
         /// <summary>The list of services that might be enabled or disabled for assignments from this allotment. Not nullable. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Service>? Services { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Service>? Services { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Service> Services { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Service> Services { get; set; }
 #endif
         /// <summary>Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object. Read-only. Supports $filter.</summary>
         public Guid? SkuId { get; set; }
@@ -55,28 +55,28 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLice
         /// <summary>Basic information about the subscriptions that supports this allotment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Subscription>? Subscriptions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Subscription>? Subscriptions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Subscription> Subscriptions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Subscription> Subscriptions { get; set; }
 #endif
         /// <summary>List of over-assigned users who are in the waiting room for an allotment due to license capacity limits.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.WaitingMember>? WaitingMembers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.WaitingMember>? WaitingMembers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.WaitingMember> WaitingMembers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.WaitingMember> WaitingMembers { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Allotment"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Allotment"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Allotment CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Allotment CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Allotment();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Allotment();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -87,15 +87,15 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLice
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "allottedUnits", n => { AllottedUnits = n.GetIntValue(); } },
-                { "assignableTo", n => { AssignableTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.AssigneeTypes>(); } },
-                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Assignment>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Assignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignableTo", n => { AssignableTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.AssigneeTypes>(); } },
+                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Assignment>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Assignment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "consumedUnits", n => { ConsumedUnits = n.GetIntValue(); } },
                 { "externalServiceIdentifier", n => { ExternalServiceIdentifier = n.GetStringValue(); } },
-                { "services", n => { Services = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Service>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Service.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "services", n => { Services = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Service>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Service.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "skuId", n => { SkuId = n.GetGuidValue(); } },
                 { "skuPartNumber", n => { SkuPartNumber = n.GetStringValue(); } },
-                { "subscriptions", n => { Subscriptions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Subscription>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Subscription.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "waitingMembers", n => { WaitingMembers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.WaitingMember>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.WaitingMember.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "subscriptions", n => { Subscriptions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Subscription>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Subscription.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "waitingMembers", n => { WaitingMembers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.WaitingMember>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.WaitingMember.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -107,15 +107,15 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLice
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteIntValue("allottedUnits", AllottedUnits);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.AssigneeTypes>("assignableTo", AssignableTo);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Assignment>("assignments", Assignments);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.AssigneeTypes>("assignableTo", AssignableTo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Assignment>("assignments", Assignments);
             writer.WriteIntValue("consumedUnits", ConsumedUnits);
             writer.WriteStringValue("externalServiceIdentifier", ExternalServiceIdentifier);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Service>("services", Services);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Service>("services", Services);
             writer.WriteGuidValue("skuId", SkuId);
             writer.WriteStringValue("skuPartNumber", SkuPartNumber);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.Subscription>("subscriptions", Subscriptions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CloudLicensing.WaitingMember>("waitingMembers", WaitingMembers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.Subscription>("subscriptions", Subscriptions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CloudLicensing.WaitingMember>("waitingMembers", WaitingMembers);
         }
     }
 }

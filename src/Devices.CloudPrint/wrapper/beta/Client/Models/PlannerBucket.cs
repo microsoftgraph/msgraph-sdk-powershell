@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PlannerBucket : global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerDelta, IParsable
+    public partial class PlannerBucket : global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerDelta, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Read-only. Nullable. Contains information about who archived or unarchived the bucket and why.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerArchivalInfo? ArchivalInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerArchivalInfo? ArchivalInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerArchivalInfo ArchivalInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerArchivalInfo ArchivalInfo { get; set; }
 #endif
         /// <summary>Contains information about the origin of the bucket.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerBucketCreation? CreationSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerBucketCreation? CreationSource { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerBucketCreation CreationSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerBucketCreation CreationSource { get; set; }
 #endif
         /// <summary>Read-only. If set totrue, the bucket is archived. An archived bucket is read-only.</summary>
         public bool? IsArchived { get; set; }
@@ -57,20 +57,20 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>Read-only. Nullable. The collection of tasks in the bucket.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerTask>? Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerTask>? Tasks { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerTask> Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerTask> Tasks { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerBucket"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerBucket"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerBucket CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerBucket CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerBucket();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerBucket();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -80,13 +80,13 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "archivalInfo", n => { ArchivalInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerArchivalInfo>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerArchivalInfo.CreateFromDiscriminatorValue); } },
-                { "creationSource", n => { CreationSource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerBucketCreation>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerBucketCreation.CreateFromDiscriminatorValue); } },
+                { "archivalInfo", n => { ArchivalInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerArchivalInfo>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerArchivalInfo.CreateFromDiscriminatorValue); } },
+                { "creationSource", n => { CreationSource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerBucketCreation>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerBucketCreation.CreateFromDiscriminatorValue); } },
                 { "isArchived", n => { IsArchived = n.GetBoolValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "orderHint", n => { OrderHint = n.GetStringValue(); } },
                 { "planId", n => { PlanId = n.GetStringValue(); } },
-                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerTask>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerTask.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerTask>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerTask.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -97,13 +97,13 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerArchivalInfo>("archivalInfo", ArchivalInfo);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerBucketCreation>("creationSource", CreationSource);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerArchivalInfo>("archivalInfo", ArchivalInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerBucketCreation>("creationSource", CreationSource);
             writer.WriteBoolValue("isArchived", IsArchived);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("orderHint", OrderHint);
             writer.WriteStringValue("planId", PlanId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.PlannerTask>("tasks", Tasks);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.PlannerTask>("tasks", Tasks);
         }
     }
 }

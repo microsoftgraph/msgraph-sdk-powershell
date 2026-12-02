@@ -5,31 +5,31 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ChatMessageMentionedIdentitySet : global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentitySet, IParsable
+    public partial class ChatMessageMentionedIdentitySet : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IdentitySet, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>If present, represents a conversation (for example, team, channel, or chat) @mentioned in a message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkConversationIdentity? Conversation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkConversationIdentity? Conversation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkConversationIdentity Conversation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkConversationIdentity Conversation { get; set; }
 #endif
         /// <summary>If present, represents a tag @mentioned in a team message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkTagIdentity? Tag { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkTagIdentity? Tag { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkTagIdentity Tag { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkTagIdentity Tag { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.ChatMessageMentionedIdentitySet"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ChatMessageMentionedIdentitySet"/> and sets the default values.
         /// </summary>
         public ChatMessageMentionedIdentitySet() : base()
         {
@@ -38,12 +38,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.ChatMessageMentionedIdentitySet"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ChatMessageMentionedIdentitySet"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.ChatMessageMentionedIdentitySet CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ChatMessageMentionedIdentitySet CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.ChatMessageMentionedIdentitySet();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ChatMessageMentionedIdentitySet();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -53,8 +53,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "conversation", n => { Conversation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkConversationIdentity>(global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkConversationIdentity.CreateFromDiscriminatorValue); } },
-                { "tag", n => { Tag = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkTagIdentity>(global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkTagIdentity.CreateFromDiscriminatorValue); } },
+                { "conversation", n => { Conversation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkConversationIdentity>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkConversationIdentity.CreateFromDiscriminatorValue); } },
+                { "tag", n => { Tag = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkTagIdentity>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkTagIdentity.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -65,8 +65,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkConversationIdentity>("conversation", Conversation);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkTagIdentity>("tag", Tag);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkConversationIdentity>("conversation", Conversation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkTagIdentity>("tag", Tag);
         }
     }
 }

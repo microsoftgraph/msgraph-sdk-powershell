@@ -170,6 +170,34 @@ try {
     $resolutions = @(Import-Csv (Join-Path $fixtureRoot 'parity-resolution-ledger.v1.0.csv'))
     Assert-RouteTest (@($resolutions | Where-Object Action -eq 'defer-no-oracle').Count -eq 9) 'Expected every distinct secondary route to be explicitly deferred.'
 
+    $betaRoot = Join-Path $fixtureRoot 'beta-derivation'
+    $null = New-Item $betaRoot -ItemType Directory
+    $betaOracle = Join-Path $betaRoot 'oracle.json'
+    @(
+        @{ ApiVersion = 'beta'; Method = 'GET'; Uri = '/renamed'; Command = 'Find-MgBetaThingById' }
+        @{ ApiVersion = 'beta'; Method = 'GET'; Uri = '/kept'; Command = 'Get-MgBetaThing' }
+    ) | ConvertTo-Json | Set-Content $betaOracle
+    @([pscustomobject]@{
+        ApiVersion = 'beta'; Method = 'GET'; Uri = '/renamed'; Command = 'Get-MgBetaThing'
+        Disposition = 'mismatch'; OracleCommands = 'Find-MgBetaThingById'; RouteCount = 1
+    }) | Export-Csv (Join-Path $betaRoot 'parity-input-ledger.beta.csv') -NoTypeInformation
+    $betaParityOutput = & pwsh -NoProfile -File "$PSScriptRoot\Derive-ParityResolutions.ps1" `
+        -ApiVersion beta -OraclePath $betaOracle -OutDir $betaRoot 2>&1
+    Assert-RouteTest ($LASTEXITCODE -eq 0) "Beta parity derivation failed: $betaParityOutput"
+    $betaRename = @(Get-Content (Join-Path $betaRoot 'parity-renames.beta.json') -Raw | ConvertFrom-Json)
+    Assert-RouteTest ($betaRename.Count -eq 1 -and $betaRename[0].replacementNoun -ceq 'ThingById' -and
+        $betaRename[0].replacementVerb -ceq 'Find') 'Beta parity must strip only the profile prefix, preserving the published verb and suffix.'
+    $betaInventory = Join-Path $betaRoot 'collision-inventory.beta.txt'
+    "Fixture :: GetMgBetaThing.g.cs: 'Get-MgBetaThing [/renamed]' collides with already-written 'Get-MgBetaThing [/kept]'" |
+        Set-Content $betaInventory
+    $betaCollisionOutput = & pwsh -NoProfile -File "$PSScriptRoot\Derive-CollisionResolutions.ps1" `
+        -ApiVersion beta -InventoryPath $betaInventory -OraclePath $betaOracle -OutDir $betaRoot `
+        -LedgerPath (Join-Path $betaRoot 'collision-resolution-ledger.beta.csv') 2>&1
+    Assert-RouteTest ($LASTEXITCODE -eq 0) "Beta collision derivation failed: $betaCollisionOutput"
+    $betaRename = @(Get-Content (Join-Path $betaRoot 'collision-renames.beta.json') -Raw | ConvertFrom-Json)
+    Assert-RouteTest ($betaRename.Count -eq 1 -and $betaRename[0].replacementNoun -ceq 'ThingById' -and
+        $betaRename[0].replacementVerb -ceq 'Find') 'Beta collision data must not duplicate Beta in a generated noun.'
+
     $completeOracle = @(Get-Content $oraclePath -Raw | ConvertFrom-Json) + @(
         @{ ApiVersion = 'v1.0'; Method = 'GET'; Uri = '/parents/{id}/things'; Command = 'Get-MgThing' }
         @{ ApiVersion = 'v1.0'; Method = 'GET'; Uri = '/parents/{id}/things/{id}'; Command = 'Get-MgThing' }

@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CloudPcPool : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Entity, IParsable
+    public partial class CloudPcPool : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The collection of assignments that grant user or service principal identities access to this pool.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPoolAssignment>? Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPoolAssignment>? Assignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPoolAssignment> Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPoolAssignment> Assignments { get; set; }
 #endif
         /// <summary>The cloudPcConfiguration property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConfiguration? CloudPcConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConfiguration? CloudPcConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConfiguration CloudPcConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConfiguration CloudPcConfiguration { get; set; }
 #endif
         /// <summary>The date and time when the pool was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2026 is 2026-01-01T00:00:00Z. Read-only.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -51,20 +51,20 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The networkConfiguration property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcNetworkConfiguration? NetworkConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcNetworkConfiguration? NetworkConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcNetworkConfiguration NetworkConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcNetworkConfiguration NetworkConfiguration { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPool"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPool"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPool CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPool CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPool();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPool();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,13 +74,13 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPoolAssignment>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPoolAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "cloudPcConfiguration", n => { CloudPcConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConfiguration>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConfiguration.CreateFromDiscriminatorValue); } },
+                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPoolAssignment>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPoolAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "cloudPcConfiguration", n => { CloudPcConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConfiguration.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "networkConfiguration", n => { NetworkConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcNetworkConfiguration>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcNetworkConfiguration.CreateFromDiscriminatorValue); } },
+                { "networkConfiguration", n => { NetworkConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcNetworkConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcNetworkConfiguration.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -91,13 +91,13 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPoolAssignment>("assignments", Assignments);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConfiguration>("cloudPcConfiguration", CloudPcConfiguration);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPoolAssignment>("assignments", Assignments);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConfiguration>("cloudPcConfiguration", CloudPcConfiguration);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcNetworkConfiguration>("networkConfiguration", NetworkConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcNetworkConfiguration>("networkConfiguration", NetworkConfiguration);
         }
     }
 }

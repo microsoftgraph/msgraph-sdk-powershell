@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ReadingCoachPassage : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class ReadingCoachPassage : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Indicates if the reading passage was completed.</summary>
@@ -33,7 +33,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         public List<string> PracticeWords { get; set; }
 #endif
         /// <summary>The storyType property</summary>
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingCoachStoryType? StoryType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingCoachStoryType? StoryType { get; set; }
         /// <summary>ID of the student that practiced the reading passage.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -51,12 +51,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingCoachPassage"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingCoachPassage"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingCoachPassage CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingCoachPassage CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingCoachPassage();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingCoachPassage();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -70,7 +70,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
                 { "languageTag", n => { LanguageTag = n.GetStringValue(); } },
                 { "practiceWords", n => { PracticeWords = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "practicedAtDateTime", n => { PracticedAtDateTime = n.GetDateTimeOffsetValue(); } },
-                { "storyType", n => { StoryType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingCoachStoryType>(); } },
+                { "storyType", n => { StoryType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingCoachStoryType>(); } },
                 { "studentId", n => { StudentId = n.GetStringValue(); } },
                 { "timeSpentReadingInSeconds", n => { TimeSpentReadingInSeconds = n.GetDoubleValue(); } },
                 { "wordsAccuracyPercentage", n => { WordsAccuracyPercentage = n.GetDoubleValue(); } },
@@ -89,7 +89,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             writer.WriteStringValue("languageTag", LanguageTag);
             writer.WriteDateTimeOffsetValue("practicedAtDateTime", PracticedAtDateTime);
             writer.WriteCollectionOfPrimitiveValues<string>("practiceWords", PracticeWords);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingCoachStoryType>("storyType", StoryType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingCoachStoryType>("storyType", StoryType);
             writer.WriteStringValue("studentId", StudentId);
             writer.WriteDoubleValue("timeSpentReadingInSeconds", TimeSpentReadingInSeconds);
             writer.WriteDoubleValue("wordsAccuracyPercentage", WordsAccuracyPercentage);

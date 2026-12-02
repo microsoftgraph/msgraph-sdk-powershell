@@ -6,7 +6,7 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -28,7 +28,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>The time of the day when work starts. For example, 08:00:00.0000000.</summary>
         public Time? Start { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkTimeSlot"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkTimeSlot"/> and sets the default values.
         /// </summary>
         public BookingWorkTimeSlot()
         {
@@ -37,12 +37,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkTimeSlot"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkTimeSlot"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkTimeSlot CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkTimeSlot CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkTimeSlot();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkTimeSlot();
         }
         /// <summary>
         /// The deserialization information for the current model

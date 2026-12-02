@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DocumentSetVersion : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ListItemVersion, IParsable
+    public partial class DocumentSetVersion : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ListItemVersion, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Comment about the captured version.</summary>
@@ -23,25 +23,25 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>User who captured the version.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentitySet? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentitySet? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentitySet CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentitySet CreatedBy { get; set; }
 #endif
         /// <summary>Date and time when this version was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>Items within the document set that are captured as part of this version.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DocumentSetVersionItem>? Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DocumentSetVersionItem>? Items { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DocumentSetVersionItem> Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DocumentSetVersionItem> Items { get; set; }
 #endif
         /// <summary>If true, minor versions of items are also captured; otherwise, only major versions are captured. The default value is false.</summary>
         public bool? ShouldCaptureMinorVersion { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DocumentSetVersion"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DocumentSetVersion"/> and sets the default values.
         /// </summary>
         public DocumentSetVersion() : base()
         {
@@ -50,12 +50,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DocumentSetVersion"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DocumentSetVersion"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DocumentSetVersion CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DocumentSetVersion CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DocumentSetVersion();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DocumentSetVersion();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -66,9 +66,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "comment", n => { Comment = n.GetStringValue(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DocumentSetVersionItem>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DocumentSetVersionItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DocumentSetVersionItem>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DocumentSetVersionItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "shouldCaptureMinorVersion", n => { ShouldCaptureMinorVersion = n.GetBoolValue(); } },
             };
         }
@@ -81,9 +81,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("comment", Comment);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentitySet>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DocumentSetVersionItem>("items", Items);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DocumentSetVersionItem>("items", Items);
             writer.WriteBoolValue("shouldCaptureMinorVersion", ShouldCaptureMinorVersion);
         }
     }

@@ -153,6 +153,7 @@ function Assert-Request($Request, [string]$Method, [string]$Path, [hashtable]$Qu
     Assert-Probe ([object]::ReferenceEquals($client, $session.GraphHttpClient) -and [object]::Equals($baseAddress, $client.BaseAddress)) 'Required-query invocation mutated the shared session transport.'
 }
 function Assert-Binder([string]$Name, [hashtable]$Arguments, [string]$Description) {
+    if ($ApiVersion -eq 'beta') { $Name = $Name -replace '-Mg(?!Beta)', '-MgBeta' }
     $before = $handler.Requests.Count
     $failure = $null
     try { & $Name @Arguments -ErrorAction Stop | Out-Null } catch { $failure = $_ }
@@ -172,6 +173,7 @@ function Assert-Output([object[]]$Output, [string]$Name, [string]$Method, [strin
 }
 function Invoke-Case([string]$Name, [hashtable]$Arguments, [string]$Method, [string]$Path,
     [hashtable]$Query, [hashtable]$Body) {
+    if ($ApiVersion -eq 'beta') { $Name = $Name -replace '-Mg(?!Beta)', '-MgBeta' }
     $arguments = $Arguments.Clone()
     $arguments.Headers = @{ 'x-query-probe' = 'custom-value' }
     $mutation = $Method -ne 'GET'
@@ -208,6 +210,8 @@ function Invoke-Case([string]$Name, [hashtable]$Arguments, [string]$Method, [str
     $checks.Add([pscustomobject]@{ Command = $Name; Check = 'transport'; Requests = $expectedCount; OutputCount = $output.Count })
 }
 try {
+    $nounPrefix = if ($ApiVersion -eq 'beta') { 'MgBeta' } else { 'Mg' }
+    $getWidget = "Get-${nounPrefix}Widget"
     $family = Build-Probe 'Families' $fixture @()
     $module = $family
     $adversarial = "tenant /%?#&=+'`"$([char]0xE9)"
@@ -217,7 +221,7 @@ try {
     $post = @{ QueryInherited = 'path-default'; QueryTenantId = $adversarial; QueryAttempt = [long]0; QueryForce = $false; DisplayName = 'typed-name'; Enabled = $false; Detail = @{ Description = 'nested' } }
     Invoke-Case 'New-MgWidget' $post POST '/widgets' @{ inherited = 'path-default'; tenantId = $adversarial; attempt = '0'; force = 'false' } $body
     $patch = @{ WidgetId = $widget; QueryTenantId = $adversarial; DisplayName = 'typed-name'; IfMatch = 'W/"query-proof"' }
-    Assert-Probe (-not (Get-Command Update-MgWidget).Parameters.ContainsKey('QueryView')) 'PATCH acquired a GET-only required parameter.'
+    Assert-Probe (-not (Get-Command "Update-${nounPrefix}Widget").Parameters.ContainsKey('QueryView')) 'PATCH acquired a GET-only required parameter.'
     Invoke-Case 'Update-MgWidget' $patch PATCH $widgetPath @{ tenantId = $adversarial } @{ displayName = 'typed-name' }
     foreach ($missing in 'QueryTenantId') {
         $arguments = $patch.Clone()
@@ -234,11 +238,11 @@ try {
     Invoke-Case 'Get-MgWidget' @{ QueryTop = 0; QueryEnabled = $false; QueryCount = $false; Select = @('id'); Filter = 'active' } GET '/widgets' @{ '$top' = '0'; enabled = 'false'; '$count' = 'false'; inherited = ''; '$select' = 'id'; '$filter' = 'active' } $null
     Invoke-Case 'Get-MgWidget' @{ WidgetId = $widget; QueryView = $adversarial; Select = @('id') } GET $widgetPath @{ view = $adversarial; '$select' = 'id' } $null
     $before = $handler.Requests.Count
-    $pages = @(Get-MgWidget -QueryTop 10 -QueryEnabled:$false -QueryCount:$false -Filter pages -All -Headers @{ 'x-query-probe' = 'custom-value' } -ErrorAction Stop)
+    $pages = @(& $getWidget -QueryTop 10 -QueryEnabled:$false -QueryCount:$false -Filter pages -All -Headers @{ 'x-query-probe' = 'custom-value' } -ErrorAction Stop)
     Assert-Probe ($handler.Requests.Count -eq $before + 2 -and $pages.Count -eq 2) 'Required-query list paging failed.'
     Assert-Request $handler.Requests[$before] GET '/widgets' @{ '$top' = '10'; enabled = 'false'; '$count' = 'false'; inherited = ''; '$filter' = 'pages' } $null
     Assert-Request $handler.Requests[$before + 1] GET '/widgets' @{ continued = '1' } $null
-    $checks.Add([pscustomobject]@{ Command = 'Get-MgWidget'; Check = 'continuation-query-isolation'; Requests = 2; OutputCount = $pages.Count })
+    $checks.Add([pscustomobject]@{ Command = $getWidget; Check = 'continuation-query-isolation'; Requests = 2; OutputCount = $pages.Count })
     Invoke-Case 'Get-MgWidgetCount' @{ QueryFilter = $adversarial } GET '/widgets/$count' @{ '$filter' = $adversarial } $null
     Invoke-Case 'Invoke-MgWidgetPromote' @{ WidgetId = $widget; QueryThreshold = [double]0; Title = 'promote' } POST "$widgetPath/promote" @{ threshold = '0' } @{ title = 'promote' }
     $code = 'inline /% space'
@@ -258,7 +262,7 @@ try {
     Invoke-Case 'Get-MgWidgetDelta' @{ DeltaLink = "$endpoint/$ApiVersion/widgets/delta()?serverState=next" } GET '/widgets/delta()' @{ serverState = 'next' } $null
     Invoke-Case 'Get-MgSelectedWidget' @{ QuerySelect = @('id', 'displayName') } GET '/selectedWidgets' @{ '$select' = @{ Encoded = 'id,displayName' } } $null
 
-    $typeCommand = Get-Command Get-MgQueryType
+    $typeCommand = Get-Command "Get-${nounPrefix}QueryType"
     $day = [Activator]::CreateInstance($typeCommand.Parameters['QueryDay'].ParameterType, [object[]]@([int]2026, [int]11, [int]4))
     $clock = [Activator]::CreateInstance($typeCommand.Parameters['QueryClock'].ParameterType, [object[]]@([int]1, [int]2, [int]3))
     $types = @{ QueryTenantId = $adversarial; QueryTenantName = 'dot'; QueryUnderscoreName = 'underscore'; QueryEnabled = $false; QueryIndex = 0; QuerySize = [long]0; QueryRatio = [double]0; QuerySingle = [float]0; QueryAmount = [decimal]0; QueryGuid = [guid]'00000000-0000-0000-0000-000000000001'; QueryTimestamp = [datetimeoffset]'2026-11-04T00:00:00Z'; QueryDay = $day; QueryClock = $clock; QueryNames = @('one /%', 'two'); QueryCounts = @(0, 2) }

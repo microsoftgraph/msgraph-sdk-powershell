@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     /// <summary>
     /// Contains properties for the installation state for a device.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DeviceInstallState : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Entity, IParsable
+    public partial class DeviceInstallState : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Device Id.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -38,7 +38,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public string ErrorCode { get; set; }
 #endif
         /// <summary>Possible values for install state.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.InstallState? InstallState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.InstallState? InstallState { get; set; }
         /// <summary>Last sync date and time.</summary>
         public DateTimeOffset? LastSyncDateTime { get; set; }
         /// <summary>OS Description.</summary>
@@ -68,12 +68,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DeviceInstallState"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DeviceInstallState"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DeviceInstallState CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DeviceInstallState CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DeviceInstallState();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DeviceInstallState();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -86,7 +86,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
                 { "deviceId", n => { DeviceId = n.GetStringValue(); } },
                 { "deviceName", n => { DeviceName = n.GetStringValue(); } },
                 { "errorCode", n => { ErrorCode = n.GetStringValue(); } },
-                { "installState", n => { InstallState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.InstallState>(); } },
+                { "installState", n => { InstallState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.InstallState>(); } },
                 { "lastSyncDateTime", n => { LastSyncDateTime = n.GetDateTimeOffsetValue(); } },
                 { "osDescription", n => { OsDescription = n.GetStringValue(); } },
                 { "osVersion", n => { OsVersion = n.GetStringValue(); } },
@@ -104,7 +104,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             writer.WriteStringValue("deviceId", DeviceId);
             writer.WriteStringValue("deviceName", DeviceName);
             writer.WriteStringValue("errorCode", ErrorCode);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.InstallState>("installState", InstallState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.InstallState>("installState", InstallState);
             writer.WriteDateTimeOffsetValue("lastSyncDateTime", LastSyncDateTime);
             writer.WriteStringValue("osDescription", OsDescription);
             writer.WriteStringValue("osVersion", OsVersion);

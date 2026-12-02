@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     /// <summary>
     /// Contains properties for a single installer file that is associated with a given mobileAppContent version.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class MobileAppContentFile : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Entity, IParsable
+    public partial class MobileAppContentFile : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Indicates the Azure Storage URI that the file is uploaded to. Created by the service upon receiving a valid mobileAppContentFile. Read-only. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -52,18 +52,18 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>Indicates the size of the file after encryption, in bytes.</summary>
         public long? SizeEncrypted { get; set; }
         /// <summary>Indicates optional error details when uploadState is indicating an error. For example, when uploadState has commitFileFailed value, this field may have the error code of apkIsInvalid. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentFileUploadErrorCode? UploadErrorCode { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentFileUploadErrorCode? UploadErrorCode { get; private set; }
         /// <summary>Contains properties for upload request states.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentFileUploadState? UploadState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentFileUploadState? UploadState { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentFile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentFile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentFile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentFile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentFile();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentFile();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -83,8 +83,8 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "size", n => { Size = n.GetLongValue(); } },
                 { "sizeEncrypted", n => { SizeEncrypted = n.GetLongValue(); } },
-                { "uploadErrorCode", n => { UploadErrorCode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentFileUploadErrorCode>(); } },
-                { "uploadState", n => { UploadState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentFileUploadState>(); } },
+                { "uploadErrorCode", n => { UploadErrorCode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentFileUploadErrorCode>(); } },
+                { "uploadState", n => { UploadState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentFileUploadState>(); } },
             };
         }
         /// <summary>
@@ -101,7 +101,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             writer.WriteStringValue("name", Name);
             writer.WriteLongValue("size", Size);
             writer.WriteLongValue("sizeEncrypted", SizeEncrypted);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentFileUploadState>("uploadState", UploadState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentFileUploadState>("uploadState", UploadState);
         }
     }
 }

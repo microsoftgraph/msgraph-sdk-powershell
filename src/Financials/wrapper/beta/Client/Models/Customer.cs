@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Financials.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Financials.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The address property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.PostalAddressType? Address { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PostalAddressType? Address { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.PostalAddressType Address { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PostalAddressType Address { get; set; }
 #endif
         /// <summary>The blocked property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -33,10 +33,10 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The currency property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.Currency? Currency { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Currency? Currency { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.Currency Currency { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Currency Currency { get; set; }
 #endif
         /// <summary>The currencyCode property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -87,20 +87,20 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The paymentMethod property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentMethod? PaymentMethod { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentMethod? PaymentMethod { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentMethod PaymentMethod { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentMethod PaymentMethod { get; set; }
 #endif
         /// <summary>The paymentMethodId property</summary>
         public Guid? PaymentMethodId { get; set; }
         /// <summary>The paymentTerm property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentTerm? PaymentTerm { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentTerm? PaymentTerm { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentTerm PaymentTerm { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentTerm PaymentTerm { get; set; }
 #endif
         /// <summary>The paymentTermsId property</summary>
         public Guid? PaymentTermsId { get; set; }
@@ -115,18 +115,18 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The picture property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture>? Picture { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture>? Picture { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture> Picture { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture> Picture { get; set; }
 #endif
         /// <summary>The shipmentMethod property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.ShipmentMethod? ShipmentMethod { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ShipmentMethod? ShipmentMethod { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.ShipmentMethod ShipmentMethod { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ShipmentMethod ShipmentMethod { get; set; }
 #endif
         /// <summary>The shipmentMethodId property</summary>
         public Guid? ShipmentMethodId { get; set; }
@@ -167,7 +167,7 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         public string Website { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Financials.Client.Models.Customer"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Customer"/> and sets the default values.
         /// </summary>
         public Customer()
         {
@@ -176,12 +176,12 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Financials.Client.Models.Customer"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Customer"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Financials.Client.Models.Customer CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Customer CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Financials.Client.Models.Customer();
+            return new global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Customer();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -191,9 +191,9 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "address", n => { Address = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PostalAddressType>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.PostalAddressType.CreateFromDiscriminatorValue); } },
+                { "address", n => { Address = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PostalAddressType>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PostalAddressType.CreateFromDiscriminatorValue); } },
                 { "blocked", n => { Blocked = n.GetStringValue(); } },
-                { "currency", n => { Currency = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Currency>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Currency.CreateFromDiscriminatorValue); } },
+                { "currency", n => { Currency = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Currency>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Currency.CreateFromDiscriminatorValue); } },
                 { "currencyCode", n => { CurrencyCode = n.GetStringValue(); } },
                 { "currencyId", n => { CurrencyId = n.GetGuidValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
@@ -202,13 +202,13 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "number", n => { Number = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "paymentMethod", n => { PaymentMethod = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentMethod>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentMethod.CreateFromDiscriminatorValue); } },
+                { "paymentMethod", n => { PaymentMethod = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentMethod>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentMethod.CreateFromDiscriminatorValue); } },
                 { "paymentMethodId", n => { PaymentMethodId = n.GetGuidValue(); } },
-                { "paymentTerm", n => { PaymentTerm = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentTerm>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentTerm.CreateFromDiscriminatorValue); } },
+                { "paymentTerm", n => { PaymentTerm = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentTerm>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentTerm.CreateFromDiscriminatorValue); } },
                 { "paymentTermsId", n => { PaymentTermsId = n.GetGuidValue(); } },
                 { "phoneNumber", n => { PhoneNumber = n.GetStringValue(); } },
-                { "picture", n => { Picture = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "shipmentMethod", n => { ShipmentMethod = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.ShipmentMethod>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.ShipmentMethod.CreateFromDiscriminatorValue); } },
+                { "picture", n => { Picture = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "shipmentMethod", n => { ShipmentMethod = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ShipmentMethod>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ShipmentMethod.CreateFromDiscriminatorValue); } },
                 { "shipmentMethodId", n => { ShipmentMethodId = n.GetGuidValue(); } },
                 { "taxAreaDisplayName", n => { TaxAreaDisplayName = n.GetStringValue(); } },
                 { "taxAreaId", n => { TaxAreaId = n.GetGuidValue(); } },
@@ -225,9 +225,9 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PostalAddressType>("address", Address);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PostalAddressType>("address", Address);
             writer.WriteStringValue("blocked", Blocked);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Currency>("currency", Currency);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Currency>("currency", Currency);
             writer.WriteStringValue("currencyCode", CurrencyCode);
             writer.WriteGuidValue("currencyId", CurrencyId);
             writer.WriteStringValue("displayName", DisplayName);
@@ -236,13 +236,13 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("number", Number);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentMethod>("paymentMethod", PaymentMethod);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentMethod>("paymentMethod", PaymentMethod);
             writer.WriteGuidValue("paymentMethodId", PaymentMethodId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentTerm>("paymentTerm", PaymentTerm);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentTerm>("paymentTerm", PaymentTerm);
             writer.WriteGuidValue("paymentTermsId", PaymentTermsId);
             writer.WriteStringValue("phoneNumber", PhoneNumber);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture>("picture", Picture);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.ShipmentMethod>("shipmentMethod", ShipmentMethod);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture>("picture", Picture);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ShipmentMethod>("shipmentMethod", ShipmentMethod);
             writer.WriteGuidValue("shipmentMethodId", ShipmentMethodId);
             writer.WriteStringValue("taxAreaDisplayName", TaxAreaDisplayName);
             writer.WriteGuidValue("taxAreaId", TaxAreaId);

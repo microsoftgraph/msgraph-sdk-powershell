@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PartnerSecurityScore : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class PartnerSecurityScore : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The current security score for the partner.</summary>
@@ -17,18 +17,18 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
         /// <summary>Contains customer-specific information for certain requirements.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.CustomerInsight>? CustomerInsights { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.CustomerInsight>? CustomerInsights { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.CustomerInsight> CustomerInsights { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.CustomerInsight> CustomerInsights { get; set; }
 #endif
         /// <summary>Contains a list of recent score changes.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityScoreHistory>? History { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityScoreHistory>? History { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityScoreHistory> History { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityScoreHistory> History { get; set; }
 #endif
         /// <summary>The last time the data was checked.</summary>
         public DateTimeOffset? LastRefreshDateTime { get; set; }
@@ -37,22 +37,22 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
         /// <summary>Contains the list of security requirements that make up the score.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirement>? Requirements { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirement>? Requirements { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirement> Requirements { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirement> Requirements { get; set; }
 #endif
         /// <summary>The last time the security score or related properties changed.</summary>
         public DateTimeOffset? UpdatedDateTime { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurityScore"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurityScore"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurityScore CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurityScore CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurityScore();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurityScore();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,11 +63,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "currentScore", n => { CurrentScore = n.GetFloatValue(); } },
-                { "customerInsights", n => { CustomerInsights = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.CustomerInsight>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.CustomerInsight.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "history", n => { History = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityScoreHistory>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityScoreHistory.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "customerInsights", n => { CustomerInsights = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.CustomerInsight>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.CustomerInsight.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "history", n => { History = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityScoreHistory>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityScoreHistory.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "lastRefreshDateTime", n => { LastRefreshDateTime = n.GetDateTimeOffsetValue(); } },
                 { "maxScore", n => { MaxScore = n.GetFloatValue(); } },
-                { "requirements", n => { Requirements = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirement>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirement.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "requirements", n => { Requirements = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirement>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirement.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "updatedDateTime", n => { UpdatedDateTime = n.GetDateTimeOffsetValue(); } },
             };
         }
@@ -80,11 +80,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteFloatValue("currentScore", CurrentScore);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.CustomerInsight>("customerInsights", CustomerInsights);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityScoreHistory>("history", History);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.CustomerInsight>("customerInsights", CustomerInsights);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityScoreHistory>("history", History);
             writer.WriteDateTimeOffsetValue("lastRefreshDateTime", LastRefreshDateTime);
             writer.WriteFloatValue("maxScore", MaxScore);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirement>("requirements", Requirements);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirement>("requirements", Requirements);
             writer.WriteDateTimeOffsetValue("updatedDateTime", UpdatedDateTime);
         }
     }

@@ -5,46 +5,46 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Connectivity : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Entity, IParsable
+    public partial class Connectivity : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The locations for connectivity. DEPRECATED AND TO BE RETIRED SOON. Use the remoteNetwork relationship and its associated APIs instead.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BranchSite>? Branches { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BranchSite>? Branches { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BranchSite> Branches { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BranchSite> Branches { get; set; }
 #endif
         /// <summary>The locations, such as branches, that are connected to Global Secure Access services through an IPsec tunnel.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.RemoteNetwork>? RemoteNetworks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.RemoteNetwork>? RemoteNetworks { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.RemoteNetwork> RemoteNetworks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.RemoteNetwork> RemoteNetworks { get; set; }
 #endif
         /// <summary>The URL category.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.WebCategory>? WebCategories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.WebCategory>? WebCategories { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.WebCategory> WebCategories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.WebCategory> WebCategories { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Connectivity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Connectivity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Connectivity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Connectivity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Connectivity();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Connectivity();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -54,9 +54,9 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "branches", n => { Branches = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BranchSite>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BranchSite.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "remoteNetworks", n => { RemoteNetworks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.RemoteNetwork>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.RemoteNetwork.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "webCategories", n => { WebCategories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.WebCategory>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.WebCategory.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "branches", n => { Branches = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BranchSite>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BranchSite.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "remoteNetworks", n => { RemoteNetworks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.RemoteNetwork>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.RemoteNetwork.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "webCategories", n => { WebCategories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.WebCategory>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.WebCategory.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -67,9 +67,9 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BranchSite>("branches", Branches);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.RemoteNetwork>("remoteNetworks", RemoteNetworks);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.WebCategory>("webCategories", WebCategories);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BranchSite>("branches", Branches);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.RemoteNetwork>("remoteNetworks", RemoteNetworks);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.WebCategory>("webCategories", WebCategories);
         }
     }
 }

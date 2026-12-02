@@ -63,6 +63,7 @@ if (-not $InventoryPath) { $InventoryPath = "$PSScriptRoot\WrapperGenerator\data
 if (-not $LedgerPath) { $LedgerPath = "$PSScriptRoot\WrapperGenerator\data\collision-resolution-ledger.$ApiVersion.csv" }
 
 $ErrorActionPreference = 'Stop'
+$nounPrefixPattern = if ($ApiVersion -eq 'beta') { '^MgBeta' } else { '^Mg' }
 
 # ---- parse the inventory -------------------------------------------------------------------
 $lineRx = "^(?<mod>[^:]+?) :: (?<file>\S+): '(?<verb>[A-Za-z]+)-(?<noun>[A-Za-z0-9]+) \[(?<lost>[^\]]*(?:\[[^\]]*\][^\]]*)*)\]' collides with already-written '(?<verb2>[A-Za-z]+)-(?<noun2>[A-Za-z0-9]+) \[(?<kept>[^\]]*(?:\[[^\]]*\][^\]]*)*)\]'$"
@@ -179,7 +180,7 @@ foreach ($key in ($routes.Keys | Sort-Object)) {
     if ($ships.Count -eq 0) { 'suppress' }
     elseif ($ships -ccontains $r.OurName) { 'keep' }
     else {
-        $shippedNouns = @($ships | ForEach-Object { ($_ -split '-', 2)[1] -replace '^Mg', '' } | Sort-Object -Unique)
+        $shippedNouns = @($ships | ForEach-Object { ($_ -split '-', 2)[1] -replace $nounPrefixPattern, '' } | Sort-Object -Unique)
         if ($shippedNouns.Count -ne 1) {
             $failures += "ambiguous rename: $key ships as [$($ships -join ', ')] - more than one target noun."
         }
@@ -234,7 +235,7 @@ foreach ($key in ($routes.Keys | Sort-Object)) {
     }
     if ($r.Action -eq 'suppress-deferred') { $entry.deferredCrossPathMerge = $true }
     if ($r.Action -eq 'rename') {
-        $entry.replacementNoun = (@($r.ShipsAs)[0] -split '-', 2)[1] -replace '^Mg', ''
+        $entry.replacementNoun = (@($r.ShipsAs)[0] -split '-', 2)[1] -replace $nounPrefixPattern, ''
         # Emitted only where the published verb differs from the one the generator derives, so
         # the data stays the diff against structural naming rather than a full restatement of it.
         if ($r.PSObject.Properties['Verb']) { $entry.replacementVerb = $r.Verb }

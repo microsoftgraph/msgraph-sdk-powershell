@@ -108,11 +108,11 @@ public sealed class UsersFunctionsDirectiveMigrationTests
 
     [Theory]
     [InlineData("v1.0", "/users/delta()", "Get", "MgUserDelta")]
-    [InlineData("beta", "/users/delta()", "Get", "MgUserDelta")]
+    [InlineData("beta", "/users/delta()", "Get", "MgBetaUserDelta")]
     [InlineData("v1.0", "/users/{user-id}/getManagedAppPolicies()", "Get", "MgUserManagedAppPolicy")]
-    [InlineData("beta", "/users/{user-id}/getManagedAppPolicies()", "Get", "MgUserGetManagedAppPolicies")]
+    [InlineData("beta", "/users/{user-id}/getManagedAppPolicies()", "Get", "MgBetaUserGetManagedAppPolicies")]
     [InlineData("v1.0", "/users/{user-id}/exportDeviceAndAppManagementData()", "Export", "MgUserDeviceAndAppManagementData")]
-    [InlineData("beta", "/users/{user-id}/findRooms()", "Get", "MgUserFindRooms")]
+    [InlineData("beta", "/users/{user-id}/findRooms()", "Get", "MgBetaUserFindRooms")]
     public void UnaffectedFunctionsRetainExistingConfiguredNames(string profile, string path, string verb, string noun)
     {
         var operation = Assert.Single(ReadOperations("openApiDocs_KiotaCompat", profile), op => op.Path == path);
@@ -127,9 +127,9 @@ public sealed class UsersFunctionsDirectiveMigrationTests
 
     [Theory]
     [InlineData("v1.0", false, "MgUserGetManagedAppPolicies")]
-    [InlineData("beta", false, "MgUserGetManagedAppPolicies")]
+    [InlineData("beta", false, "MgBetaUserGetManagedAppPolicies")]
     [InlineData("v1.0", true, "MgUserManagedAppPolicy")]
-    [InlineData("beta", true, "MgUserGetManagedAppPolicies")]
+    [InlineData("beta", true, "MgBetaUserGetManagedAppPolicies")]
     public void RuntimeProfileSelectsDerivedDataWithoutChangingSharedConfiguration(
         string profile, bool useCollisionData, string noun)
     {
@@ -165,8 +165,8 @@ public sealed class UsersFunctionsDirectiveMigrationTests
             foreach (var path in document.Paths.Keys)
                 Assert.Single(sources, text => text.Contains($"[GraphRoute(\"GET\", \"{path}\")]", StringComparison.Ordinal));
             var neighbor = useCollisionData && profile == "v1.0"
-                ? "GetMgUserManagedAppPolicy.g.cs"
-                : "GetMgUserGetManagedAppPolicies.g.cs";
+                ? ProfileName.For("GetMgUserManagedAppPolicy.g.cs", profile)
+                : ProfileName.For("GetMgUserGetManagedAppPolicies.g.cs", profile);
             Assert.Contains(files, file => Path.GetFileName(file) == neighbor);
         }
         finally

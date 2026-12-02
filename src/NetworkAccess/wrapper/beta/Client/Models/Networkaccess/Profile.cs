@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Profile : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BaseEntity, IParsable
+    public partial class Profile : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BaseEntity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Description.</summary>
@@ -25,13 +25,13 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>The traffic forwarding policies associated with this profile.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PolicyLink>? Policies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PolicyLink>? Policies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PolicyLink> Policies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PolicyLink> Policies { get; set; }
 #endif
         /// <summary>The state property</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Status? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Status? State { get; set; }
         /// <summary>Profile version.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -41,7 +41,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         public string Version { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Profile"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Profile"/> and sets the default values.
         /// </summary>
         public Profile() : base()
         {
@@ -50,18 +50,18 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Profile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Profile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Profile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Profile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.networkaccess.filteringProfile" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.FilteringProfile(),
-                "#microsoft.graph.networkaccess.forwardingProfile" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ForwardingProfile(),
-                "#microsoft.graph.networkaccess.forwardingProfileBase" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ForwardingProfileBase(),
-                _ => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Profile(),
+                "#microsoft.graph.networkaccess.filteringProfile" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.FilteringProfile(),
+                "#microsoft.graph.networkaccess.forwardingProfile" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ForwardingProfile(),
+                "#microsoft.graph.networkaccess.forwardingProfileBase" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ForwardingProfileBase(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Profile(),
             };
         }
         /// <summary>
@@ -74,8 +74,8 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
             {
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "policies", n => { Policies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PolicyLink>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PolicyLink.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Status>(); } },
+                { "policies", n => { Policies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PolicyLink>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PolicyLink.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Status>(); } },
                 { "version", n => { Version = n.GetStringValue(); } },
             };
         }
@@ -89,8 +89,8 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
             base.Serialize(writer);
             writer.WriteStringValue("description", Description);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PolicyLink>("policies", Policies);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Status>("state", State);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PolicyLink>("policies", Policies);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Status>("state", State);
             writer.WriteStringValue("version", Version);
         }
     }

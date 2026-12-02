@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SynchronizationSchema : global::Microsoft.Graph.PowerShell.Files.Client.Models.Entity, IParsable
+    public partial class SynchronizationSchema : global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Contains the collection of directories and all of their objects.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.DirectoryDefinition>? Directories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DirectoryDefinition>? Directories { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.DirectoryDefinition> Directories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DirectoryDefinition> Directories { get; set; }
 #endif
         /// <summary>A collection of synchronization rules configured for the synchronizationJob or synchronizationTemplate.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationRule>? SynchronizationRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationRule>? SynchronizationRules { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationRule> SynchronizationRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationRule> SynchronizationRules { get; set; }
 #endif
         /// <summary>The version of the schema, updated automatically with every schema change.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,12 +39,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationSchema"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationSchema"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationSchema CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationSchema CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationSchema();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationSchema();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -54,8 +54,8 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "directories", n => { Directories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.DirectoryDefinition>(global::Microsoft.Graph.PowerShell.Files.Client.Models.DirectoryDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "synchronizationRules", n => { SynchronizationRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationRule>(global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationRule.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "directories", n => { Directories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DirectoryDefinition>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DirectoryDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "synchronizationRules", n => { SynchronizationRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationRule>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationRule.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "version", n => { Version = n.GetStringValue(); } },
             };
         }
@@ -67,8 +67,8 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.DirectoryDefinition>("directories", Directories);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationRule>("synchronizationRules", SynchronizationRules);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DirectoryDefinition>("directories", Directories);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationRule>("synchronizationRules", SynchronizationRules);
             writer.WriteStringValue("version", Version);
         }
     }

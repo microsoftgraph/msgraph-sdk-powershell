@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TeamworkSection : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class TeamworkSection : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Date and time when the section was created. Read-only. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.</summary>
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The icon displayed for the section.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SectionDisplayIcon? DisplayIcon { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SectionDisplayIcon? DisplayIcon { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SectionDisplayIcon DisplayIcon { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SectionDisplayIcon DisplayIcon { get; set; }
 #endif
         /// <summary>The display name of the section. Required. Maximum length is 50 characters. Display names are case-sensitive and must be unique within a user&apos;s sections. The following names are reserved for system-defined sections and can&apos;t be used when creating a user-defined section: RecentChats, QuickViews, TeamsAndChannels, MutedChats, MeetingChats, EngageCommunities.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -37,26 +37,26 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The items (chats, channels, meetings, or communities) organized within the section.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkSectionItem>? Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkSectionItem>? Items { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkSectionItem> Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkSectionItem> Items { get; set; }
 #endif
         /// <summary>Date and time when the section was last modified. Read-only. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>The type of the section. The possible values are: userDefined, systemDefined, unknownFutureValue. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SectionType? SectionType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SectionType? SectionType { get; set; }
         /// <summary>The sort order of items in the section. The valid values depend on the sectionType. The possible values are: mostRecent, unreadThenMostRecent, nameAlphabetical, userDefinedCustomOrder, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SectionSortType? SortType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SectionSortType? SortType { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkSection"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkSection"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkSection CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkSection CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkSection();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkSection();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,14 +67,14 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "displayIcon", n => { DisplayIcon = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SectionDisplayIcon>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SectionDisplayIcon.CreateFromDiscriminatorValue); } },
+                { "displayIcon", n => { DisplayIcon = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SectionDisplayIcon>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SectionDisplayIcon.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "isExpanded", n => { IsExpanded = n.GetBoolValue(); } },
                 { "isHierarchicalViewEnabled", n => { IsHierarchicalViewEnabled = n.GetBoolValue(); } },
-                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkSectionItem>(global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkSectionItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkSectionItem>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkSectionItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "sectionType", n => { SectionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SectionType>(); } },
-                { "sortType", n => { SortType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SectionSortType>(); } },
+                { "sectionType", n => { SectionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SectionType>(); } },
+                { "sortType", n => { SortType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SectionSortType>(); } },
             };
         }
         /// <summary>
@@ -86,14 +86,14 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SectionDisplayIcon>("displayIcon", DisplayIcon);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SectionDisplayIcon>("displayIcon", DisplayIcon);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteBoolValue("isExpanded", IsExpanded);
             writer.WriteBoolValue("isHierarchicalViewEnabled", IsHierarchicalViewEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.TeamworkSectionItem>("items", Items);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TeamworkSectionItem>("items", Items);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SectionType>("sectionType", SectionType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SectionSortType>("sortType", SortType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SectionType>("sectionType", SectionType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SectionSortType>("sortType", SortType);
         }
     }
 }

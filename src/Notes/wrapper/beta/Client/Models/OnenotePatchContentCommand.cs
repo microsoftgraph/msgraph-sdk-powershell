@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Notes.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Notes.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -13,7 +13,7 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
     #pragma warning restore CS1591
     {
         /// <summary>The action property</summary>
-        public global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenotePatchActionType? Action { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenotePatchActionType? Action { get; set; }
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>A string of well-formed HTML to add to the page, and any image or file binary data. If the content contains binary data, the request must be sent using the multipart/form-data content type with a &apos;Commands&apos; part.</summary>
@@ -33,7 +33,7 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The location to add the supplied content, relative to the target element. The possible values are: after (default) or before.</summary>
-        public global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenotePatchInsertPosition? Position { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenotePatchInsertPosition? Position { get; set; }
         /// <summary>The element to update. Must be the #&lt;data-id&gt; or the generated {id} of the element, or the body or title keyword.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -43,7 +43,7 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
         public string Target { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenotePatchContentCommand"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenotePatchContentCommand"/> and sets the default values.
         /// </summary>
         public OnenotePatchContentCommand()
         {
@@ -52,12 +52,12 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenotePatchContentCommand"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenotePatchContentCommand"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenotePatchContentCommand CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenotePatchContentCommand CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenotePatchContentCommand();
+            return new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenotePatchContentCommand();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,10 +67,10 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "action", n => { Action = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenotePatchActionType>(); } },
+                { "action", n => { Action = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenotePatchActionType>(); } },
                 { "content", n => { Content = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "position", n => { Position = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenotePatchInsertPosition>(); } },
+                { "position", n => { Position = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenotePatchInsertPosition>(); } },
                 { "target", n => { Target = n.GetStringValue(); } },
             };
         }
@@ -81,10 +81,10 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenotePatchActionType>("action", Action);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenotePatchActionType>("action", Action);
             writer.WriteStringValue("content", Content);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenotePatchInsertPosition>("position", Position);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenotePatchInsertPosition>("position", Position);
             writer.WriteStringValue("target", Target);
             writer.WriteAdditionalData(AdditionalData);
         }

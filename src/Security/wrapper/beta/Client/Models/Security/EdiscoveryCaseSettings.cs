@@ -5,50 +5,50 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EdiscoveryCaseSettings : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class EdiscoveryCaseSettings : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The caseType property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseType? CaseType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseType? CaseType { get; set; }
         /// <summary>The OCR (Optical Character Recognition) settings for the case.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.OcrSettings? Ocr { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.OcrSettings? Ocr { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.OcrSettings Ocr { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.OcrSettings Ocr { get; set; }
 #endif
         /// <summary>The redundancy (near duplicate and email threading) detection settings for the case.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RedundancyDetectionSettings? RedundancyDetection { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RedundancyDetectionSettings? RedundancyDetection { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RedundancyDetectionSettings RedundancyDetection { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RedundancyDetectionSettings RedundancyDetection { get; set; }
 #endif
         /// <summary>The settings of the review set for the case. The possible values are: none, disableGrouping, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ReviewSetSettings? ReviewSetSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ReviewSetSettings? ReviewSetSettings { get; set; }
         /// <summary>The Topic Modeling (Themes) settings for the case.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TopicModelingSettings? TopicModeling { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TopicModelingSettings? TopicModeling { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TopicModelingSettings TopicModeling { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TopicModelingSettings TopicModeling { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -58,11 +58,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "caseType", n => { CaseType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseType>(); } },
-                { "ocr", n => { Ocr = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.OcrSettings>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.OcrSettings.CreateFromDiscriminatorValue); } },
-                { "redundancyDetection", n => { RedundancyDetection = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RedundancyDetectionSettings>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RedundancyDetectionSettings.CreateFromDiscriminatorValue); } },
-                { "reviewSetSettings", n => { ReviewSetSettings = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ReviewSetSettings>(); } },
-                { "topicModeling", n => { TopicModeling = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TopicModelingSettings>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TopicModelingSettings.CreateFromDiscriminatorValue); } },
+                { "caseType", n => { CaseType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseType>(); } },
+                { "ocr", n => { Ocr = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.OcrSettings>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.OcrSettings.CreateFromDiscriminatorValue); } },
+                { "redundancyDetection", n => { RedundancyDetection = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RedundancyDetectionSettings>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RedundancyDetectionSettings.CreateFromDiscriminatorValue); } },
+                { "reviewSetSettings", n => { ReviewSetSettings = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ReviewSetSettings>(); } },
+                { "topicModeling", n => { TopicModeling = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TopicModelingSettings>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TopicModelingSettings.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -73,11 +73,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseType>("caseType", CaseType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.OcrSettings>("ocr", Ocr);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RedundancyDetectionSettings>("redundancyDetection", RedundancyDetection);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ReviewSetSettings>("reviewSetSettings", ReviewSetSettings);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TopicModelingSettings>("topicModeling", TopicModeling);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseType>("caseType", CaseType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.OcrSettings>("ocr", Ocr);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RedundancyDetectionSettings>("redundancyDetection", RedundancyDetection);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ReviewSetSettings>("reviewSetSettings", ReviewSetSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TopicModelingSettings>("topicModeling", TopicModeling);
         }
     }
 }

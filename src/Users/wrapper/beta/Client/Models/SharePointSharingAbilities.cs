@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,18 +17,18 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>The anyone link abilities.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities? AnyoneLinkAbilities { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities? AnyoneLinkAbilities { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities AnyoneLinkAbilities { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities AnyoneLinkAbilities { get; set; }
 #endif
         /// <summary>The direct sharing abilities.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.DirectSharingAbilities? DirectSharingAbilities { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DirectSharingAbilities? DirectSharingAbilities { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.DirectSharingAbilities DirectSharingAbilities { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DirectSharingAbilities DirectSharingAbilities { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,21 +41,21 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>The organization link abilities.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities? OrganizationLinkAbilities { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities? OrganizationLinkAbilities { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities OrganizationLinkAbilities { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities OrganizationLinkAbilities { get; set; }
 #endif
         /// <summary>The specificPeople link abilities.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities? SpecificPeopleLinkAbilities { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities? SpecificPeopleLinkAbilities { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities SpecificPeopleLinkAbilities { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities SpecificPeopleLinkAbilities { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.SharePointSharingAbilities"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SharePointSharingAbilities"/> and sets the default values.
         /// </summary>
         public SharePointSharingAbilities()
         {
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.SharePointSharingAbilities"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SharePointSharingAbilities"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Client.Models.SharePointSharingAbilities CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SharePointSharingAbilities CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.SharePointSharingAbilities();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SharePointSharingAbilities();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -79,11 +79,11 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "anyoneLinkAbilities", n => { AnyoneLinkAbilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities>(global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities.CreateFromDiscriminatorValue); } },
-                { "directSharingAbilities", n => { DirectSharingAbilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.DirectSharingAbilities>(global::Microsoft.Graph.PowerShell.Users.Client.Models.DirectSharingAbilities.CreateFromDiscriminatorValue); } },
+                { "anyoneLinkAbilities", n => { AnyoneLinkAbilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities.CreateFromDiscriminatorValue); } },
+                { "directSharingAbilities", n => { DirectSharingAbilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DirectSharingAbilities>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DirectSharingAbilities.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "organizationLinkAbilities", n => { OrganizationLinkAbilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities>(global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities.CreateFromDiscriminatorValue); } },
-                { "specificPeopleLinkAbilities", n => { SpecificPeopleLinkAbilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities>(global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities.CreateFromDiscriminatorValue); } },
+                { "organizationLinkAbilities", n => { OrganizationLinkAbilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities.CreateFromDiscriminatorValue); } },
+                { "specificPeopleLinkAbilities", n => { SpecificPeopleLinkAbilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -93,11 +93,11 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities>("anyoneLinkAbilities", AnyoneLinkAbilities);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.DirectSharingAbilities>("directSharingAbilities", DirectSharingAbilities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities>("anyoneLinkAbilities", AnyoneLinkAbilities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DirectSharingAbilities>("directSharingAbilities", DirectSharingAbilities);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities>("organizationLinkAbilities", OrganizationLinkAbilities);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.LinkScopeAbilities>("specificPeopleLinkAbilities", SpecificPeopleLinkAbilities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities>("organizationLinkAbilities", OrganizationLinkAbilities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LinkScopeAbilities>("specificPeopleLinkAbilities", SpecificPeopleLinkAbilities);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

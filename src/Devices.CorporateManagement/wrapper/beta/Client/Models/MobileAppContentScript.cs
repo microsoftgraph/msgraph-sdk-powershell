@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     /// <summary>
     /// Contains properties for a script associated with amobileLobApp entity.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class MobileAppContentScript : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Entity, IParsable
+    public partial class MobileAppContentScript : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The content of the script. This is a Base64-encoded representation of the script&apos;s original content. The content has a maximum size limit of 100KB.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -30,16 +30,16 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>A list of possible script lifecycle states.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentScriptState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentScriptState? State { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentScript"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentScript"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentScript CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentScript CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentScript();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentScript();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -51,7 +51,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             {
                 { "content", n => { Content = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentScriptState>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentScriptState>(); } },
             };
         }
         /// <summary>
@@ -64,7 +64,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("content", Content);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppContentScriptState>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppContentScriptState>("state", State);
         }
     }
 }

@@ -162,6 +162,9 @@ $cases = @(
        Path = "/deviceManagement/managedDevices/$([uri]::EscapeDataString($parentId))/deviceHealthScriptStates/id='$escapedId',policyId='$([uri]::EscapeDataString('path policy /%'))',deviceId='$([uri]::EscapeDataString('path device /%'))'"
        GenericConditional = $true; RequiredQueries = $true; Composite = $true }
 )
+$nounPrefix = if ($ApiVersion -eq 'beta') { 'MgBeta' } else { 'Mg' }
+foreach ($case in $cases) { $case.Name = $case.Name -replace '-Mg', "-$nounPrefix" }
+$getAgreement = "Get-${nounPrefix}Agreement"
 
 function Invoke-Confirmed([string]$Name, [hashtable]$Arguments, [bool]$Accept) {
     $hostProbe.Accept = $Accept
@@ -354,12 +357,12 @@ try {
     $handler.RejectGet = $true
     $before = $handler.Requests.Count
     $failure = $null
-    try { $null = Get-MgAgreement -AgreementId $id -QueryView $queryView -ErrorAction Stop } catch { $failure = $_ }
+    try { $null = & $getAgreement -AgreementId $id -QueryView $queryView -ErrorAction Stop } catch { $failure = $_ }
     if (-not $failure -or $failure.FullyQualifiedErrorId -notlike 'GraphRequestFailed,*' -or
         $handler.Requests.Count -ne $before + 1 -or $handler.Requests[$before].ResponseStatus -ne 403) {
         throw 'Explicit GET rejection did not remain a separate retrieval error.'
     }
-    $checks.Add(@{ Command = 'Get-MgAgreement'; Check = 'Rejected explicit retrieval is independent of earlier successful PATCH204'; Requests = 1 })
+    $checks.Add(@{ Command = $getAgreement; Check = 'Rejected explicit retrieval is independent of earlier successful PATCH204'; Requests = 1 })
     foreach ($name in 'Microsoft.Graph.Wrapper.Runtime', 'Microsoft.Graph.Wrapper.RefetchProbe', 'Microsoft.Graph.Wrapper.RefetchProbe.Client') {
         $assemblies = @([AppDomain]::CurrentDomain.GetAssemblies() | Where-Object { $_.GetName().Name -eq $name })
         if ($assemblies.Count -ne 1 -or $assemblies[0].Location -cne "$(Split-Path $manifest)\$name.dll" -or

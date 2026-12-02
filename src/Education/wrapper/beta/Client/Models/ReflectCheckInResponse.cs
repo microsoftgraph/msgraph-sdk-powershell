@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ReflectCheckInResponse : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class ReflectCheckInResponse : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Identifier for the Reflect check-in.</summary>
@@ -57,20 +57,20 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         public string ResponderId { get; set; }
 #endif
         /// <summary>The responseEmotion property</summary>
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.ResponseEmotionType? ResponseEmotion { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ResponseEmotionType? ResponseEmotion { get; set; }
         /// <summary>The responseFeedback property</summary>
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.ResponseFeedbackType? ResponseFeedback { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ResponseFeedbackType? ResponseFeedback { get; set; }
         /// <summary>Date and time when the response to the Reflect check-in was submitted. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? SubmitDateTime { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.ReflectCheckInResponse"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReflectCheckInResponse"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.ReflectCheckInResponse CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReflectCheckInResponse CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.ReflectCheckInResponse();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReflectCheckInResponse();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -87,8 +87,8 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
                 { "creatorId", n => { CreatorId = n.GetStringValue(); } },
                 { "isClosed", n => { IsClosed = n.GetBoolValue(); } },
                 { "responderId", n => { ResponderId = n.GetStringValue(); } },
-                { "responseEmotion", n => { ResponseEmotion = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.ResponseEmotionType>(); } },
-                { "responseFeedback", n => { ResponseFeedback = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.ResponseFeedbackType>(); } },
+                { "responseEmotion", n => { ResponseEmotion = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ResponseEmotionType>(); } },
+                { "responseFeedback", n => { ResponseFeedback = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ResponseFeedbackType>(); } },
                 { "submitDateTime", n => { SubmitDateTime = n.GetDateTimeOffsetValue(); } },
             };
         }
@@ -107,8 +107,8 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             writer.WriteStringValue("creatorId", CreatorId);
             writer.WriteBoolValue("isClosed", IsClosed);
             writer.WriteStringValue("responderId", ResponderId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.ResponseEmotionType>("responseEmotion", ResponseEmotion);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.ResponseFeedbackType>("responseFeedback", ResponseFeedback);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ResponseEmotionType>("responseEmotion", ResponseEmotion);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ResponseFeedbackType>("responseFeedback", ResponseFeedback);
             writer.WriteDateTimeOffsetValue("submitDateTime", SubmitDateTime);
         }
     }

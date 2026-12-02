@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class HostPair : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class HostPair : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The childHost property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host? ChildHost { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host? ChildHost { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host ChildHost { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host ChildHost { get; set; }
 #endif
         /// <summary>The first date and time when Microsoft Defender Threat Intelligence observed the hostPair. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014, is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? FirstSeenDateTime { get; set; }
@@ -35,20 +35,20 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The parentHost property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host? ParentHost { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host? ParentHost { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host ParentHost { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host ParentHost { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPair"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPair"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPair CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPair CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPair();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPair();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -58,11 +58,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "childHost", n => { ChildHost = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host.CreateFromDiscriminatorValue); } },
+                { "childHost", n => { ChildHost = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host.CreateFromDiscriminatorValue); } },
                 { "firstSeenDateTime", n => { FirstSeenDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastSeenDateTime", n => { LastSeenDateTime = n.GetDateTimeOffsetValue(); } },
                 { "linkKind", n => { LinkKind = n.GetStringValue(); } },
-                { "parentHost", n => { ParentHost = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host.CreateFromDiscriminatorValue); } },
+                { "parentHost", n => { ParentHost = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -73,11 +73,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host>("childHost", ChildHost);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host>("childHost", ChildHost);
             writer.WriteDateTimeOffsetValue("firstSeenDateTime", FirstSeenDateTime);
             writer.WriteDateTimeOffsetValue("lastSeenDateTime", LastSeenDateTime);
             writer.WriteStringValue("linkKind", LinkKind);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host>("parentHost", ParentHost);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host>("parentHost", ParentHost);
         }
     }
 }

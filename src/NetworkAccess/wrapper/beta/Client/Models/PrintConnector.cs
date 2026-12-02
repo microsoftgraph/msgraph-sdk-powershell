@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PrintConnector : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Entity, IParsable
+    public partial class PrintConnector : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The connector&apos;s version.</summary>
@@ -23,10 +23,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>The connector&apos;s device health.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DeviceHealth? DeviceHealth { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DeviceHealth? DeviceHealth { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DeviceHealth DeviceHealth { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DeviceHealth DeviceHealth { get; set; }
 #endif
         /// <summary>The name of the connector.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,10 +47,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>The physical and/or organizational location of the connector.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PrinterLocation? Location { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PrinterLocation? Location { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PrinterLocation Location { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PrinterLocation Location { get; set; }
 #endif
         /// <summary>The name property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -73,12 +73,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PrintConnector"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PrintConnector"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PrintConnector CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PrintConnector CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PrintConnector();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PrintConnector();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -89,10 +89,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "appVersion", n => { AppVersion = n.GetStringValue(); } },
-                { "deviceHealth", n => { DeviceHealth = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DeviceHealth>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DeviceHealth.CreateFromDiscriminatorValue); } },
+                { "deviceHealth", n => { DeviceHealth = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DeviceHealth>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DeviceHealth.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "fullyQualifiedDomainName", n => { FullyQualifiedDomainName = n.GetStringValue(); } },
-                { "location", n => { Location = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PrinterLocation>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PrinterLocation.CreateFromDiscriminatorValue); } },
+                { "location", n => { Location = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PrinterLocation>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PrinterLocation.CreateFromDiscriminatorValue); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "operatingSystem", n => { OperatingSystem = n.GetStringValue(); } },
                 { "registeredDateTime", n => { RegisteredDateTime = n.GetDateTimeOffsetValue(); } },
@@ -107,10 +107,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("appVersion", AppVersion);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DeviceHealth>("deviceHealth", DeviceHealth);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DeviceHealth>("deviceHealth", DeviceHealth);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("fullyQualifiedDomainName", FullyQualifiedDomainName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PrinterLocation>("location", Location);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PrinterLocation>("location", Location);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("operatingSystem", OperatingSystem);
             writer.WriteDateTimeOffsetValue("registeredDateTime", RegisteredDateTime);

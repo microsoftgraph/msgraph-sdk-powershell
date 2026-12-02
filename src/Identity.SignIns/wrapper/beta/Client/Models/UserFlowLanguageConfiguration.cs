@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class UserFlowLanguageConfiguration : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class UserFlowLanguageConfiguration : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Collection of pages with the default content to display in a user flow for a specified language. This collection doesn&apos;t allow any kind of modification.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguagePage>? DefaultPages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguagePage>? DefaultPages { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguagePage> DefaultPages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguagePage> DefaultPages { get; set; }
 #endif
         /// <summary>The language name to display. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -33,20 +33,20 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Collection of pages with the overrides messages to display in a user flow for a specified language. This collection only allows to modify the content of the page, any other modification isn&apos;t allowed (creation or deletion of pages).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguagePage>? OverridesPages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguagePage>? OverridesPages { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguagePage> OverridesPages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguagePage> OverridesPages { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,10 +56,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "defaultPages", n => { DefaultPages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguagePage>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguagePage.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "defaultPages", n => { DefaultPages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguagePage>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguagePage.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
-                { "overridesPages", n => { OverridesPages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguagePage>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguagePage.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "overridesPages", n => { OverridesPages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguagePage>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguagePage.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -70,10 +70,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguagePage>("defaultPages", DefaultPages);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguagePage>("defaultPages", DefaultPages);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteBoolValue("isEnabled", IsEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguagePage>("overridesPages", OverridesPages);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguagePage>("overridesPages", OverridesPages);
         }
     }
 }

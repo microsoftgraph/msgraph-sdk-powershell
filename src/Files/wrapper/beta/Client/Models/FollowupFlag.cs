@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,21 +17,21 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>The date and time that the follow-up was finished.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone? CompletedDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone? CompletedDateTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone CompletedDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone CompletedDateTime { get; set; }
 #endif
         /// <summary>The date and time that the follow-up is to be finished. Note: To set the due date, you must also specify the startDateTime; otherwise, you get a 400 Bad Request response.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone? DueDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone? DueDateTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone DueDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone DueDateTime { get; set; }
 #endif
         /// <summary>The status for follow-up for an item. Possible values are notFlagged, complete, and flagged.</summary>
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.FollowupFlagStatus? FlagStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FollowupFlagStatus? FlagStatus { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -43,13 +43,13 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>The date and time that the follow-up is to begin.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone? StartDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone? StartDateTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone StartDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone StartDateTime { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.FollowupFlag"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FollowupFlag"/> and sets the default values.
         /// </summary>
         public FollowupFlag()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.FollowupFlag"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FollowupFlag"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Files.Client.Models.FollowupFlag CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FollowupFlag CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.FollowupFlag();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FollowupFlag();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,11 +73,11 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "completedDateTime", n => { CompletedDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
-                { "dueDateTime", n => { DueDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
-                { "flagStatus", n => { FlagStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.FollowupFlagStatus>(); } },
+                { "completedDateTime", n => { CompletedDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "dueDateTime", n => { DueDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "flagStatus", n => { FlagStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FollowupFlagStatus>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "startDateTime", n => { StartDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "startDateTime", n => { StartDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -87,11 +87,11 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone>("completedDateTime", CompletedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone>("dueDateTime", DueDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.FollowupFlagStatus>("flagStatus", FlagStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone>("completedDateTime", CompletedDateTime);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone>("dueDateTime", DueDateTime);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FollowupFlagStatus>("flagStatus", FlagStatus);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.DateTimeTimeZone>("startDateTime", StartDateTime);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DateTimeTimeZone>("startDateTime", StartDateTime);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

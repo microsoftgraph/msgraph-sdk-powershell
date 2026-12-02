@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     /// <summary>
     /// A read-only stored-file output owned and contained by an investigation session. Inherited id is the existing stable opaque stored-file identifier, unique within its session. Metadata and content reads enforce the same parent-session authorization.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class InvestigationOutput : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class InvestigationOutput : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     {
         /// <summary>The output bytes, retrieved through /security/agenticSecurity/sessions/{session-id}/outputs/{output-id}/content. The stream isn&apos;t inline in the metadata response. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -22,16 +22,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public byte[] Content { get; private set; }
 #endif
         /// <summary>Output category: summary text or an artifact, both retrieved through the authenticated content stream.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationOutputType? Kind { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationOutputType? Kind { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationOutput"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationOutput"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationOutput CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationOutput CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationOutput();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationOutput();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -42,7 +42,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "content", n => { Content = n.GetByteArrayValue(); } },
-                { "kind", n => { Kind = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationOutputType>(); } },
+                { "kind", n => { Kind = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationOutputType>(); } },
             };
         }
         /// <summary>
@@ -53,7 +53,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationOutputType>("kind", Kind);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationOutputType>("kind", Kind);
         }
     }
 }

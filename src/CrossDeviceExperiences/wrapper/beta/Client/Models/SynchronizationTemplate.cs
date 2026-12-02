@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SynchronizationTemplate : global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Entity, IParsable
+    public partial class SynchronizationTemplate : global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Identifier of the application this template belongs to.</summary>
@@ -37,28 +37,28 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>Additional extension properties. Unless mentioned explicitly, metadata values shouldn&apos;t be changed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.SynchronizationMetadataEntry>? Metadata { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.SynchronizationMetadataEntry>? Metadata { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.SynchronizationMetadataEntry> Metadata { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.SynchronizationMetadataEntry> Metadata { get; set; }
 #endif
         /// <summary>Default synchronization schema for the jobs based on this template.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.SynchronizationSchema? Schema { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.SynchronizationSchema? Schema { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.SynchronizationSchema Schema { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.SynchronizationSchema Schema { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.SynchronizationTemplate"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.SynchronizationTemplate"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.SynchronizationTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.SynchronizationTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.SynchronizationTemplate();
+            return new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.SynchronizationTemplate();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,8 +73,8 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "discoverable", n => { Discoverable = n.GetBoolValue(); } },
                 { "factoryTag", n => { FactoryTag = n.GetStringValue(); } },
-                { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.SynchronizationMetadataEntry>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.SynchronizationMetadataEntry.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "schema", n => { Schema = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.SynchronizationSchema>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.SynchronizationSchema.CreateFromDiscriminatorValue); } },
+                { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.SynchronizationMetadataEntry>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.SynchronizationMetadataEntry.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "schema", n => { Schema = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.SynchronizationSchema>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.SynchronizationSchema.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -90,8 +90,8 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
             writer.WriteStringValue("description", Description);
             writer.WriteBoolValue("discoverable", Discoverable);
             writer.WriteStringValue("factoryTag", FactoryTag);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.SynchronizationMetadataEntry>("metadata", Metadata);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.SynchronizationSchema>("schema", Schema);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.SynchronizationMetadataEntry>("metadata", Metadata);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.SynchronizationSchema>("schema", Schema);
         }
     }
 }

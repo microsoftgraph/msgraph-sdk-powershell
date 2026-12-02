@@ -5,39 +5,39 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class OneDriveForBusinessRestoreSession : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RestoreSessionBase, IParsable
+    public partial class OneDriveForBusinessRestoreSession : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.RestoreSessionBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>A collection of restore points and destination details that can be used to restore a OneDrive for work or school drive.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveRestoreArtifact>? DriveRestoreArtifacts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveRestoreArtifact>? DriveRestoreArtifacts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveRestoreArtifact> DriveRestoreArtifacts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveRestoreArtifact> DriveRestoreArtifacts { get; set; }
 #endif
         /// <summary>A collection of user mailboxes and destination details that can be used to restore a OneDrive for work or school drive.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveRestoreArtifactsBulkAdditionRequest>? DriveRestoreArtifactsBulkAdditionRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveRestoreArtifactsBulkAdditionRequest>? DriveRestoreArtifactsBulkAdditionRequests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveRestoreArtifactsBulkAdditionRequest> DriveRestoreArtifactsBulkAdditionRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveRestoreArtifactsBulkAdditionRequest> DriveRestoreArtifactsBulkAdditionRequests { get; set; }
 #endif
         /// <summary>A collection of browse session id and item key details that can be used to restore OneDrive for work or school files and folders.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.GranularDriveRestoreArtifact>? GranularDriveRestoreArtifacts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.GranularDriveRestoreArtifact>? GranularDriveRestoreArtifacts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.GranularDriveRestoreArtifact> GranularDriveRestoreArtifacts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.GranularDriveRestoreArtifact> GranularDriveRestoreArtifacts { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.OneDriveForBusinessRestoreSession"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.OneDriveForBusinessRestoreSession"/> and sets the default values.
         /// </summary>
         public OneDriveForBusinessRestoreSession() : base()
         {
@@ -46,12 +46,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.OneDriveForBusinessRestoreSession"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.OneDriveForBusinessRestoreSession"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.OneDriveForBusinessRestoreSession CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.OneDriveForBusinessRestoreSession CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.OneDriveForBusinessRestoreSession();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.OneDriveForBusinessRestoreSession();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -61,9 +61,9 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "driveRestoreArtifacts", n => { DriveRestoreArtifacts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveRestoreArtifact>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveRestoreArtifact.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "driveRestoreArtifactsBulkAdditionRequests", n => { DriveRestoreArtifactsBulkAdditionRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveRestoreArtifactsBulkAdditionRequest>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveRestoreArtifactsBulkAdditionRequest.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "granularDriveRestoreArtifacts", n => { GranularDriveRestoreArtifacts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.GranularDriveRestoreArtifact>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.GranularDriveRestoreArtifact.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "driveRestoreArtifacts", n => { DriveRestoreArtifacts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveRestoreArtifact>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveRestoreArtifact.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "driveRestoreArtifactsBulkAdditionRequests", n => { DriveRestoreArtifactsBulkAdditionRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveRestoreArtifactsBulkAdditionRequest>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveRestoreArtifactsBulkAdditionRequest.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "granularDriveRestoreArtifacts", n => { GranularDriveRestoreArtifacts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.GranularDriveRestoreArtifact>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.GranularDriveRestoreArtifact.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -74,9 +74,9 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveRestoreArtifact>("driveRestoreArtifacts", DriveRestoreArtifacts);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveRestoreArtifactsBulkAdditionRequest>("driveRestoreArtifactsBulkAdditionRequests", DriveRestoreArtifactsBulkAdditionRequests);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.GranularDriveRestoreArtifact>("granularDriveRestoreArtifacts", GranularDriveRestoreArtifacts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveRestoreArtifact>("driveRestoreArtifacts", DriveRestoreArtifacts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveRestoreArtifactsBulkAdditionRequest>("driveRestoreArtifactsBulkAdditionRequests", DriveRestoreArtifactsBulkAdditionRequests);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.GranularDriveRestoreArtifact>("granularDriveRestoreArtifacts", GranularDriveRestoreArtifacts);
         }
     }
 }

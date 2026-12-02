@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     /// <summary>
     /// A `managedAppLogUpload` represents the log upload result for a given Mobile Application Management (MAM) Logs Uploading Component. Such components can be the application itself, the MAM SDK, and other on-device components that are capable of uploading diagnostic logs.
@@ -40,9 +40,9 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public string ReferenceId { get; set; }
 #endif
         /// <summary>Represents the current status of the associated `managedAppLogCollectionRequest`.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ManagedAppLogUploadState? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ManagedAppLogUploadState? Status { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.ManagedAppLogUpload"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ManagedAppLogUpload"/> and sets the default values.
         /// </summary>
         public ManagedAppLogUpload()
         {
@@ -51,12 +51,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.ManagedAppLogUpload"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ManagedAppLogUpload"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Client.Models.ManagedAppLogUpload CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ManagedAppLogUpload CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.ManagedAppLogUpload();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ManagedAppLogUpload();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
                 { "managedAppComponentDescription", n => { ManagedAppComponentDescription = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "referenceId", n => { ReferenceId = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ManagedAppLogUploadState>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ManagedAppLogUploadState>(); } },
             };
         }
         /// <summary>
@@ -82,7 +82,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
             writer.WriteStringValue("managedAppComponentDescription", ManagedAppComponentDescription);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("referenceId", ReferenceId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ManagedAppLogUploadState>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ManagedAppLogUploadState>("status", Status);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

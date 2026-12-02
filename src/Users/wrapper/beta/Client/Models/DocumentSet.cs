@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,18 +17,18 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>Content types allowed in document set.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentTypeInfo>? AllowedContentTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentTypeInfo>? AllowedContentTypes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentTypeInfo> AllowedContentTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentTypeInfo> AllowedContentTypes { get; set; }
 #endif
         /// <summary>Default contents of document set.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.DocumentSetContent>? DefaultContents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DocumentSetContent>? DefaultContents { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.DocumentSetContent> DefaultContents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DocumentSetContent> DefaultContents { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -43,20 +43,20 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>The sharedColumns property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition>? SharedColumns { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition>? SharedColumns { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition> SharedColumns { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition> SharedColumns { get; set; }
 #endif
         /// <summary>Add the name of the Document Set to each file name.</summary>
         public bool? ShouldPrefixNameToFile { get; set; }
         /// <summary>The welcomePageColumns property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition>? WelcomePageColumns { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition>? WelcomePageColumns { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition> WelcomePageColumns { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition> WelcomePageColumns { get; set; }
 #endif
         /// <summary>Welcome page absolute URL.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -67,7 +67,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public string WelcomePageUrl { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.DocumentSet"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DocumentSet"/> and sets the default values.
         /// </summary>
         public DocumentSet()
         {
@@ -76,12 +76,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.DocumentSet"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DocumentSet"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Client.Models.DocumentSet CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DocumentSet CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.DocumentSet();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DocumentSet();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -91,13 +91,13 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "allowedContentTypes", n => { AllowedContentTypes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentTypeInfo>(global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentTypeInfo.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "defaultContents", n => { DefaultContents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.DocumentSetContent>(global::Microsoft.Graph.PowerShell.Users.Client.Models.DocumentSetContent.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "allowedContentTypes", n => { AllowedContentTypes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentTypeInfo>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentTypeInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "defaultContents", n => { DefaultContents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DocumentSetContent>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DocumentSetContent.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "propagateWelcomePageChanges", n => { PropagateWelcomePageChanges = n.GetBoolValue(); } },
-                { "sharedColumns", n => { SharedColumns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition>(global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sharedColumns", n => { SharedColumns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "shouldPrefixNameToFile", n => { ShouldPrefixNameToFile = n.GetBoolValue(); } },
-                { "welcomePageColumns", n => { WelcomePageColumns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition>(global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "welcomePageColumns", n => { WelcomePageColumns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "welcomePageUrl", n => { WelcomePageUrl = n.GetStringValue(); } },
             };
         }
@@ -108,13 +108,13 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentTypeInfo>("allowedContentTypes", AllowedContentTypes);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.DocumentSetContent>("defaultContents", DefaultContents);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentTypeInfo>("allowedContentTypes", AllowedContentTypes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DocumentSetContent>("defaultContents", DefaultContents);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteBoolValue("propagateWelcomePageChanges", PropagateWelcomePageChanges);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition>("sharedColumns", SharedColumns);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition>("sharedColumns", SharedColumns);
             writer.WriteBoolValue("shouldPrefixNameToFile", ShouldPrefixNameToFile);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition>("welcomePageColumns", WelcomePageColumns);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition>("welcomePageColumns", WelcomePageColumns);
             writer.WriteStringValue("welcomePageUrl", WelcomePageUrl);
             writer.WriteAdditionalData(AdditionalData);
         }

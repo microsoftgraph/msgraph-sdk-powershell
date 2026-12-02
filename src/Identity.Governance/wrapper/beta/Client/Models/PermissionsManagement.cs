@@ -5,46 +5,46 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PermissionsManagement : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class PermissionsManagement : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Represents a change event of the scheduledPermissionsRequest entity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsRequestChange>? PermissionsRequestChanges { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsRequestChange>? PermissionsRequestChanges { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsRequestChange> PermissionsRequestChanges { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsRequestChange> PermissionsRequestChanges { get; set; }
 #endif
         /// <summary>The scheduledPermissionsApprovals property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Approval>? ScheduledPermissionsApprovals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Approval>? ScheduledPermissionsApprovals { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Approval> ScheduledPermissionsApprovals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Approval> ScheduledPermissionsApprovals { get; set; }
 #endif
         /// <summary>Represents a permissions request that Permissions Management uses to manage permissions for an identity on resources in the authorization system. This request can be granted, rejected or canceled by identities in Permissions Management.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ScheduledPermissionsRequest>? ScheduledPermissionsRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ScheduledPermissionsRequest>? ScheduledPermissionsRequests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ScheduledPermissionsRequest> ScheduledPermissionsRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ScheduledPermissionsRequest> ScheduledPermissionsRequests { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsManagement"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsManagement"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsManagement CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsManagement CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsManagement();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsManagement();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -54,9 +54,9 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "permissionsRequestChanges", n => { PermissionsRequestChanges = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsRequestChange>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsRequestChange.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "scheduledPermissionsApprovals", n => { ScheduledPermissionsApprovals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Approval>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Approval.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "scheduledPermissionsRequests", n => { ScheduledPermissionsRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ScheduledPermissionsRequest>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ScheduledPermissionsRequest.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "permissionsRequestChanges", n => { PermissionsRequestChanges = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsRequestChange>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsRequestChange.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "scheduledPermissionsApprovals", n => { ScheduledPermissionsApprovals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Approval>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Approval.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "scheduledPermissionsRequests", n => { ScheduledPermissionsRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ScheduledPermissionsRequest>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ScheduledPermissionsRequest.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -67,9 +67,9 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsRequestChange>("permissionsRequestChanges", PermissionsRequestChanges);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Approval>("scheduledPermissionsApprovals", ScheduledPermissionsApprovals);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ScheduledPermissionsRequest>("scheduledPermissionsRequests", ScheduledPermissionsRequests);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsRequestChange>("permissionsRequestChanges", PermissionsRequestChanges);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Approval>("scheduledPermissionsApprovals", ScheduledPermissionsApprovals);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ScheduledPermissionsRequest>("scheduledPermissionsRequests", ScheduledPermissionsRequests);
         }
     }
 }

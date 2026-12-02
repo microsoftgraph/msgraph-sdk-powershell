@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class UserActivity : global::Microsoft.Graph.PowerShell.Files.Client.Models.Entity, IParsable
+    public partial class UserActivity : global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Required. URL used to launch the activity in the best native experience represented by the appId. Might launch a web-based app if no native app exists.</summary>
@@ -75,15 +75,15 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>Optional. NavigationProperty/Containment; navigation property to the activity&apos;s activityHistoryItems.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.ActivityHistoryItem>? HistoryItems { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ActivityHistoryItem>? HistoryItems { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.ActivityHistoryItem> HistoryItems { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ActivityHistoryItem> HistoryItems { get; set; }
 #endif
         /// <summary>Set by the server. DateTime in UTC when the object was modified on the server.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Set by the server. A status code used to identify valid objects. Values: active, updated, deleted, ignored.</summary>
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.Status? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Status? Status { get; set; }
         /// <summary>Optional. The timezone in which the user&apos;s device used to generate the activity was located at activity creation time; values supplied as Olson IDs in order to support cross-platform representation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -95,20 +95,20 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>The visualElements property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.VisualInfo? VisualElements { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.VisualInfo? VisualElements { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.VisualInfo VisualElements { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.VisualInfo VisualElements { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.UserActivity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.UserActivity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Files.Client.Models.UserActivity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.UserActivity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.UserActivity();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.UserActivity();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -127,11 +127,11 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "expirationDateTime", n => { ExpirationDateTime = n.GetDateTimeOffsetValue(); } },
                 { "fallbackUrl", n => { FallbackUrl = n.GetStringValue(); } },
-                { "historyItems", n => { HistoryItems = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.ActivityHistoryItem>(global::Microsoft.Graph.PowerShell.Files.Client.Models.ActivityHistoryItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "historyItems", n => { HistoryItems = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ActivityHistoryItem>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ActivityHistoryItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.Status>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Status>(); } },
                 { "userTimezone", n => { UserTimezone = n.GetStringValue(); } },
-                { "visualElements", n => { VisualElements = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.VisualInfo>(global::Microsoft.Graph.PowerShell.Files.Client.Models.VisualInfo.CreateFromDiscriminatorValue); } },
+                { "visualElements", n => { VisualElements = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.VisualInfo>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.VisualInfo.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -151,11 +151,11 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDateTimeOffsetValue("expirationDateTime", ExpirationDateTime);
             writer.WriteStringValue("fallbackUrl", FallbackUrl);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.ActivityHistoryItem>("historyItems", HistoryItems);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ActivityHistoryItem>("historyItems", HistoryItems);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.Status>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Status>("status", Status);
             writer.WriteStringValue("userTimezone", UserTimezone);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.VisualInfo>("visualElements", VisualElements);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.VisualInfo>("visualElements", VisualElements);
         }
     }
 }

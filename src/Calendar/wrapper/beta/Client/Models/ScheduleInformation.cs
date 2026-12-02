@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>Error information from attempting to get the availability of the user, distribution list, or resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.FreeBusyError? Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.FreeBusyError? Error { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.FreeBusyError Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.FreeBusyError Error { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,21 +49,21 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>Contains the items that describe the availability of the user or resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ScheduleItem>? ScheduleItems { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ScheduleItem>? ScheduleItems { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ScheduleItem> ScheduleItems { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ScheduleItem> ScheduleItems { get; set; }
 #endif
         /// <summary>The days of the week and hours in a specific time zone that the user works. These are set as part of the user&apos;s mailboxSettings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.WorkingHours? WorkingHours { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.WorkingHours? WorkingHours { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.WorkingHours WorkingHours { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.WorkingHours WorkingHours { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ScheduleInformation"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ScheduleInformation"/> and sets the default values.
         /// </summary>
         public ScheduleInformation()
         {
@@ -72,12 +72,12 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ScheduleInformation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ScheduleInformation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ScheduleInformation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ScheduleInformation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ScheduleInformation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ScheduleInformation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -88,11 +88,11 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "availabilityView", n => { AvailabilityView = n.GetStringValue(); } },
-                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.FreeBusyError>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.FreeBusyError.CreateFromDiscriminatorValue); } },
+                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.FreeBusyError>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.FreeBusyError.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "scheduleId", n => { ScheduleId = n.GetStringValue(); } },
-                { "scheduleItems", n => { ScheduleItems = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ScheduleItem>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ScheduleItem.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "workingHours", n => { WorkingHours = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.WorkingHours>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.WorkingHours.CreateFromDiscriminatorValue); } },
+                { "scheduleItems", n => { ScheduleItems = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ScheduleItem>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ScheduleItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "workingHours", n => { WorkingHours = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.WorkingHours>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.WorkingHours.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -103,11 +103,11 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("availabilityView", AvailabilityView);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.FreeBusyError>("error", Error);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.FreeBusyError>("error", Error);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("scheduleId", ScheduleId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ScheduleItem>("scheduleItems", ScheduleItems);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.WorkingHours>("workingHours", WorkingHours);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ScheduleItem>("scheduleItems", ScheduleItems);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.WorkingHours>("workingHours", WorkingHours);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

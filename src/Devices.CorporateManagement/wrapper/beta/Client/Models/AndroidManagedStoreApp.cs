@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     /// <summary>
     /// Contains properties and inherited properties for Android Managed Store Apps.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class AndroidManagedStoreApp : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileApp, IParsable
+    public partial class AndroidManagedStoreApp : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileApp, IParsable
     {
         /// <summary>The Identity Name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -32,10 +32,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The tracks that are visible to this enterprise. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.AndroidManagedStoreAppTrack>? AppTracks { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.AndroidManagedStoreAppTrack>? AppTracks { get; private set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.AndroidManagedStoreAppTrack> AppTracks { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.AndroidManagedStoreAppTrack> AppTracks { get; private set; }
 #endif
         /// <summary>Indicates whether the app is only available to a given enterprise&apos;s users. This property is read-only.</summary>
         public bool? IsPrivate { get; private set; }
@@ -56,7 +56,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The number of VPP licenses in use. This property is read-only.</summary>
         public int? UsedLicenseCount { get; private set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.AndroidManagedStoreApp"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.AndroidManagedStoreApp"/> and sets the default values.
         /// </summary>
         public AndroidManagedStoreApp() : base()
         {
@@ -65,12 +65,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.AndroidManagedStoreApp"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.AndroidManagedStoreApp"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.AndroidManagedStoreApp CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.AndroidManagedStoreApp CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.AndroidManagedStoreApp();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.AndroidManagedStoreApp();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -82,7 +82,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             {
                 { "appIdentifier", n => { AppIdentifier = n.GetStringValue(); } },
                 { "appStoreUrl", n => { AppStoreUrl = n.GetStringValue(); } },
-                { "appTracks", n => { AppTracks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.AndroidManagedStoreAppTrack>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.AndroidManagedStoreAppTrack.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "appTracks", n => { AppTracks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.AndroidManagedStoreAppTrack>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.AndroidManagedStoreAppTrack.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isPrivate", n => { IsPrivate = n.GetBoolValue(); } },
                 { "isSystemApp", n => { IsSystemApp = n.GetBoolValue(); } },
                 { "packageId", n => { PackageId = n.GetStringValue(); } },

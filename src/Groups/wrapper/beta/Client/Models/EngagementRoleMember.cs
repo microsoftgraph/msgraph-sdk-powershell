@@ -5,23 +5,23 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     /// <summary>
     /// Entity to represent the assignment of a role to a user.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class EngagementRoleMember : global::Microsoft.Graph.PowerShell.Groups.Client.Models.Entity, IParsable
+    public partial class EngagementRoleMember : global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.Entity, IParsable
     {
         /// <summary>The date and time when the role was assigned to the user. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CreatedDateTime { get; private set; }
         /// <summary>The user who has this role assigned.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.User? User { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.User? User { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.User User { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.User User { get; set; }
 #endif
         /// <summary>The Microsoft Entra ID of the user who has the role assigned.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -34,12 +34,12 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.EngagementRoleMember"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.EngagementRoleMember"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Groups.Client.Models.EngagementRoleMember CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.EngagementRoleMember CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Groups.Client.Models.EngagementRoleMember();
+            return new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.EngagementRoleMember();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -50,7 +50,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "user", n => { User = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.User>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.User.CreateFromDiscriminatorValue); } },
+                { "user", n => { User = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.User>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.User.CreateFromDiscriminatorValue); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
             };
         }
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.User>("user", User);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.User>("user", User);
         }
     }
 }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -19,10 +19,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Count of items per insight.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair>? InsightCounts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair>? InsightCounts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair> InsightCounts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair> InsightCounts { get; set; }
 #endif
         /// <summary>Count of items found.</summary>
         public long? ItemCount { get; set; }
@@ -39,17 +39,17 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Count of items per product, such as Exchange, SharePoint, OneDrive, and Teams.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair>? ProductItemCounts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair>? ProductItemCounts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair> ProductItemCounts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair> ProductItemCounts { get; set; }
 #endif
         /// <summary>Count of items signed off by the administrator.</summary>
         public long? SignedOffItemCount { get; set; }
         /// <summary>Total item size in bytes.</summary>
         public long? TotalItemSize { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestDetail"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestDetail"/> and sets the default values.
         /// </summary>
         public SubjectRightsRequestDetail()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestDetail"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestDetail"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestDetail CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestDetail CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestDetail();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestDetail();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,11 +74,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "excludedItemCount", n => { ExcludedItemCount = n.GetLongValue(); } },
-                { "insightCounts", n => { InsightCounts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "insightCounts", n => { InsightCounts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "itemCount", n => { ItemCount = n.GetLongValue(); } },
                 { "itemNeedReview", n => { ItemNeedReview = n.GetLongValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "productItemCounts", n => { ProductItemCounts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "productItemCounts", n => { ProductItemCounts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "signedOffItemCount", n => { SignedOffItemCount = n.GetLongValue(); } },
                 { "totalItemSize", n => { TotalItemSize = n.GetLongValue(); } },
             };
@@ -91,11 +91,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteLongValue("excludedItemCount", ExcludedItemCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair>("insightCounts", InsightCounts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair>("insightCounts", InsightCounts);
             writer.WriteLongValue("itemCount", ItemCount);
             writer.WriteLongValue("itemNeedReview", ItemNeedReview);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair>("productItemCounts", ProductItemCounts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair>("productItemCounts", ProductItemCounts);
             writer.WriteLongValue("signedOffItemCount", SignedOffItemCount);
             writer.WriteLongValue("totalItemSize", TotalItemSize);
             writer.WriteAdditionalData(AdditionalData);

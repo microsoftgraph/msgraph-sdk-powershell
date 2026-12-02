@@ -182,7 +182,13 @@ public static class Naming
         // plurality the spec author chose, while the published SDK names follow the path:
         // GET /users/{id}/messages is Get-MgUserMessage. The few hand-tuned exceptions the
         // published SDK carries are mirrored as data in CmdletConfigurator, never as code here.
-        var noun = GeneratorConstants.NounPrefix + CmdletConfigurator.ApplyNounOverrides(operation.HttpMethod, operation.Path, BuildNounFromPath(operation.Path, operation.Kind), config, apiVersion);
+        var prefix = apiVersion switch
+        {
+            "v1.0" => GeneratorConstants.NounPrefix,
+            "beta" => GeneratorConstants.NounPrefix + "Beta",
+            _ => throw new ArgumentException("The Graph API version must be v1.0 or beta.", nameof(apiVersion)),
+        };
+        var noun = prefix + CmdletConfigurator.ApplyNounOverrides(operation.HttpMethod, operation.Path, BuildNounFromPath(operation.Path, operation.Kind), config, apiVersion);
 
         // A list GET (/users/{id}/messages) and its item GET (/users/{id}/messages/{message-id})
         // get the same noun on purpose. PowerShellWrapperGenerationService pairs them into one

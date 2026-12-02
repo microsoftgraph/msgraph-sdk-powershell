@@ -5,37 +5,37 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     /// <summary>
     /// Per-user singleton tracking identity verification state and bounded event history.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class IdentityVerificationStatus : global::Microsoft.Graph.PowerShell.Files.Client.Models.Entity, IParsable
+    public partial class IdentityVerificationStatus : global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Entity, IParsable
     {
         /// <summary>The effective expiry of the user&apos;s overall verified state, computed as the latest expiresDateTime across active verification events. null when no active event has an expiry. Read-only.</summary>
         public DateTimeOffset? ExpiryDateTime { get; private set; }
         /// <summary>The date and time of the most recent successful identity verification. null when state is unverified. Read-only.</summary>
         public DateTimeOffset? LastVerifiedDateTime { get; private set; }
         /// <summary>The state property</summary>
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.VerificationState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.VerificationState? State { get; set; }
         /// <summary>The user&apos;s recent verification events, automatically included when the status is retrieved. Contains up to 10 events, ordered by recency. Older events are removed when the limit is reached.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentityVerificationEvent>? VerificationEvents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentityVerificationEvent>? VerificationEvents { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentityVerificationEvent> VerificationEvents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentityVerificationEvent> VerificationEvents { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentityVerificationStatus"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentityVerificationStatus"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentityVerificationStatus CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentityVerificationStatus CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentityVerificationStatus();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentityVerificationStatus();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -47,8 +47,8 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             {
                 { "expiryDateTime", n => { ExpiryDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastVerifiedDateTime", n => { LastVerifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.VerificationState>(); } },
-                { "verificationEvents", n => { VerificationEvents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentityVerificationEvent>(global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentityVerificationEvent.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.VerificationState>(); } },
+                { "verificationEvents", n => { VerificationEvents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentityVerificationEvent>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentityVerificationEvent.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -59,8 +59,8 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.VerificationState>("state", State);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentityVerificationEvent>("verificationEvents", VerificationEvents);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.VerificationState>("state", State);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentityVerificationEvent>("verificationEvents", VerificationEvents);
         }
     }
 }

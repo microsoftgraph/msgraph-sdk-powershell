@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EducationUser : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class EducationUser : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>True if the account is enabled; otherwise, false. This property is required when a user is created. Supports /$filter.</summary>
@@ -17,26 +17,26 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>The licenses that are assigned to the user. Not nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.AssignedLicense>? AssignedLicenses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AssignedLicense>? AssignedLicenses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.AssignedLicense> AssignedLicenses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AssignedLicense> AssignedLicenses { get; set; }
 #endif
         /// <summary>The plans that are assigned to the user. Read-only. Not nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.AssignedPlan>? AssignedPlans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AssignedPlan>? AssignedPlans { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.AssignedPlan> AssignedPlans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AssignedPlan> AssignedPlans { get; set; }
 #endif
         /// <summary>List of assignments for the user. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAssignment>? Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAssignment>? Assignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAssignment> Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAssignment> Assignments { get; set; }
 #endif
         /// <summary>The telephone numbers for the user. Note: Although this is a string collection, only one number can be set for this property.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,18 +49,18 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>Classes to which the user belongs. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass>? Classes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass>? Classes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass> Classes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass> Classes { get; set; }
 #endif
         /// <summary>Entity who created the user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.IdentitySet? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.IdentitySet? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.IdentitySet CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.IdentitySet CreatedBy { get; set; }
 #endif
         /// <summary>The name for the department in which the user works. Supports /$filter.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -79,7 +79,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>The type of external source this resource was generated from (automatically determined from externalSourceDetail). The possible values are: sis, lms, or manual.</summary>
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationExternalSource? ExternalSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationExternalSource? ExternalSource { get; set; }
         /// <summary>The name of the external source this resource was generated from.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -107,10 +107,10 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>Mail address of user. Note: type and postOfficeBox aren&apos;t supported for educationUser resources.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress? MailingAddress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress? MailingAddress { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress MailingAddress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress MailingAddress { get; set; }
 #endif
         /// <summary>The mail alias for the user. This property must be specified when a user is created. Supports /$filter.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -147,10 +147,10 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>Additional information used to associate the Microsoft Entra user with its Active Directory counterpart.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationOnPremisesInfo? OnPremisesInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationOnPremisesInfo? OnPremisesInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationOnPremisesInfo OnPremisesInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationOnPremisesInfo OnPremisesInfo { get; set; }
 #endif
         /// <summary>Specifies password policies for the user. For more details, see the standard [user] resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -163,10 +163,10 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>Specifies the password profile for the user. The profile contains the user&apos;s password. This property is required when a user is created. For more details, see the standard [user] resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.PasswordProfile? PasswordProfile { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PasswordProfile? PasswordProfile { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.PasswordProfile PasswordProfile { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PasswordProfile PasswordProfile { get; set; }
 #endif
         /// <summary>The preferred language for the user. Should follow ISO 639-1 Code; for example, &apos;en-US&apos;.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -177,58 +177,58 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         public string PreferredLanguage { get; set; }
 #endif
         /// <summary>The primaryRole property</summary>
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUserRole? PrimaryRole { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUserRole? PrimaryRole { get; set; }
         /// <summary>The plans that are provisioned for the user. Read-only. Not nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.ProvisionedPlan>? ProvisionedPlans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ProvisionedPlan>? ProvisionedPlans { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.ProvisionedPlan> ProvisionedPlans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ProvisionedPlan> ProvisionedPlans { get; set; }
 #endif
         /// <summary>The refreshTokensValidFromDateTime property</summary>
         public DateTimeOffset? RefreshTokensValidFromDateTime { get; set; }
         /// <summary>Related records related to the user. Possible relationships are parent, relative, aide, doctor, guardian, child, other, unknownFutureValue</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.RelatedContact>? RelatedContacts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RelatedContact>? RelatedContacts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.RelatedContact> RelatedContacts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RelatedContact> RelatedContacts { get; set; }
 #endif
         /// <summary>Address where user lives. Note: type and postOfficeBox aren&apos;t supported for educationUser resources.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress? ResidenceAddress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress? ResidenceAddress { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress ResidenceAddress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress ResidenceAddress { get; set; }
 #endif
         /// <summary>When set, the grading rubric attached to the assignment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationRubric>? Rubrics { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationRubric>? Rubrics { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationRubric> Rubrics { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationRubric> Rubrics { get; set; }
 #endif
         /// <summary>Schools to which the user belongs. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool>? Schools { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool>? Schools { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool> Schools { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool> Schools { get; set; }
 #endif
         /// <summary>The showInAddressList property</summary>
         public bool? ShowInAddressList { get; set; }
         /// <summary>If the primary role is student, this block contains student specific data.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationStudent? Student { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationStudent? Student { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationStudent Student { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationStudent Student { get; set; }
 #endif
         /// <summary>The user&apos;s surname (family name or last name). Supports /$filter.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -241,18 +241,18 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>Classes for which the user is a teacher.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass>? TaughtClasses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass>? TaughtClasses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass> TaughtClasses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass> TaughtClasses { get; set; }
 #endif
         /// <summary>If the primary role is teacher, this block contains teacher specific data.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationTeacher? Teacher { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationTeacher? Teacher { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationTeacher Teacher { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationTeacher Teacher { get; set; }
 #endif
         /// <summary>A two-letter country code ([ISO 3166 Alpha-2]). Required for users who are assigned licenses. Not nullable. Supports /$filter.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -265,10 +265,10 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>The user property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.User? User { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.User? User { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.User User { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.User User { get; set; }
 #endif
         /// <summary>The user principal name (UPN) for the user. Supports $filter and $orderby. For more details, see the standard [user] resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -289,12 +289,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -305,41 +305,41 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "accountEnabled", n => { AccountEnabled = n.GetBoolValue(); } },
-                { "assignedLicenses", n => { AssignedLicenses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.AssignedLicense>(global::Microsoft.Graph.PowerShell.Education.Client.Models.AssignedLicense.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "assignedPlans", n => { AssignedPlans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.AssignedPlan>(global::Microsoft.Graph.PowerShell.Education.Client.Models.AssignedPlan.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAssignment>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignedLicenses", n => { AssignedLicenses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AssignedLicense>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AssignedLicense.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignedPlans", n => { AssignedPlans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AssignedPlan>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AssignedPlan.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAssignment>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "businessPhones", n => { BusinessPhones = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "classes", n => { Classes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Education.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "classes", n => { Classes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "department", n => { Department = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "externalSource", n => { ExternalSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationExternalSource>(); } },
+                { "externalSource", n => { ExternalSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationExternalSource>(); } },
                 { "externalSourceDetail", n => { ExternalSourceDetail = n.GetStringValue(); } },
                 { "givenName", n => { GivenName = n.GetStringValue(); } },
                 { "mail", n => { Mail = n.GetStringValue(); } },
                 { "mailNickname", n => { MailNickname = n.GetStringValue(); } },
-                { "mailingAddress", n => { MailingAddress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress>(global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress.CreateFromDiscriminatorValue); } },
+                { "mailingAddress", n => { MailingAddress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress.CreateFromDiscriminatorValue); } },
                 { "middleName", n => { MiddleName = n.GetStringValue(); } },
                 { "mobilePhone", n => { MobilePhone = n.GetStringValue(); } },
                 { "officeLocation", n => { OfficeLocation = n.GetStringValue(); } },
-                { "onPremisesInfo", n => { OnPremisesInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationOnPremisesInfo>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationOnPremisesInfo.CreateFromDiscriminatorValue); } },
+                { "onPremisesInfo", n => { OnPremisesInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationOnPremisesInfo>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationOnPremisesInfo.CreateFromDiscriminatorValue); } },
                 { "passwordPolicies", n => { PasswordPolicies = n.GetStringValue(); } },
-                { "passwordProfile", n => { PasswordProfile = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.PasswordProfile>(global::Microsoft.Graph.PowerShell.Education.Client.Models.PasswordProfile.CreateFromDiscriminatorValue); } },
+                { "passwordProfile", n => { PasswordProfile = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PasswordProfile>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PasswordProfile.CreateFromDiscriminatorValue); } },
                 { "preferredLanguage", n => { PreferredLanguage = n.GetStringValue(); } },
-                { "primaryRole", n => { PrimaryRole = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUserRole>(); } },
-                { "provisionedPlans", n => { ProvisionedPlans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.ProvisionedPlan>(global::Microsoft.Graph.PowerShell.Education.Client.Models.ProvisionedPlan.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "primaryRole", n => { PrimaryRole = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUserRole>(); } },
+                { "provisionedPlans", n => { ProvisionedPlans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ProvisionedPlan>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ProvisionedPlan.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "refreshTokensValidFromDateTime", n => { RefreshTokensValidFromDateTime = n.GetDateTimeOffsetValue(); } },
-                { "relatedContacts", n => { RelatedContacts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.RelatedContact>(global::Microsoft.Graph.PowerShell.Education.Client.Models.RelatedContact.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "residenceAddress", n => { ResidenceAddress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress>(global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress.CreateFromDiscriminatorValue); } },
-                { "rubrics", n => { Rubrics = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationRubric>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationRubric.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "schools", n => { Schools = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "relatedContacts", n => { RelatedContacts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RelatedContact>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RelatedContact.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "residenceAddress", n => { ResidenceAddress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress.CreateFromDiscriminatorValue); } },
+                { "rubrics", n => { Rubrics = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationRubric>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationRubric.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "schools", n => { Schools = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "showInAddressList", n => { ShowInAddressList = n.GetBoolValue(); } },
-                { "student", n => { Student = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationStudent>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationStudent.CreateFromDiscriminatorValue); } },
+                { "student", n => { Student = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationStudent>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationStudent.CreateFromDiscriminatorValue); } },
                 { "surname", n => { Surname = n.GetStringValue(); } },
-                { "taughtClasses", n => { TaughtClasses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "teacher", n => { Teacher = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationTeacher>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationTeacher.CreateFromDiscriminatorValue); } },
+                { "taughtClasses", n => { TaughtClasses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "teacher", n => { Teacher = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationTeacher>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationTeacher.CreateFromDiscriminatorValue); } },
                 { "usageLocation", n => { UsageLocation = n.GetStringValue(); } },
-                { "user", n => { User = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.User>(global::Microsoft.Graph.PowerShell.Education.Client.Models.User.CreateFromDiscriminatorValue); } },
+                { "user", n => { User = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.User>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.User.CreateFromDiscriminatorValue); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
                 { "userType", n => { UserType = n.GetStringValue(); } },
             };
@@ -353,41 +353,41 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteBoolValue("accountEnabled", AccountEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.AssignedLicense>("assignedLicenses", AssignedLicenses);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.AssignedPlan>("assignedPlans", AssignedPlans);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAssignment>("assignments", Assignments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AssignedLicense>("assignedLicenses", AssignedLicenses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AssignedPlan>("assignedPlans", AssignedPlans);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAssignment>("assignments", Assignments);
             writer.WriteCollectionOfPrimitiveValues<string>("businessPhones", BusinessPhones);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass>("classes", Classes);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.IdentitySet>("createdBy", CreatedBy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass>("classes", Classes);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteStringValue("department", Department);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationExternalSource>("externalSource", ExternalSource);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationExternalSource>("externalSource", ExternalSource);
             writer.WriteStringValue("externalSourceDetail", ExternalSourceDetail);
             writer.WriteStringValue("givenName", GivenName);
             writer.WriteStringValue("mail", Mail);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress>("mailingAddress", MailingAddress);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress>("mailingAddress", MailingAddress);
             writer.WriteStringValue("mailNickname", MailNickname);
             writer.WriteStringValue("middleName", MiddleName);
             writer.WriteStringValue("mobilePhone", MobilePhone);
             writer.WriteStringValue("officeLocation", OfficeLocation);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationOnPremisesInfo>("onPremisesInfo", OnPremisesInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationOnPremisesInfo>("onPremisesInfo", OnPremisesInfo);
             writer.WriteStringValue("passwordPolicies", PasswordPolicies);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.PasswordProfile>("passwordProfile", PasswordProfile);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PasswordProfile>("passwordProfile", PasswordProfile);
             writer.WriteStringValue("preferredLanguage", PreferredLanguage);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUserRole>("primaryRole", PrimaryRole);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.ProvisionedPlan>("provisionedPlans", ProvisionedPlans);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUserRole>("primaryRole", PrimaryRole);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ProvisionedPlan>("provisionedPlans", ProvisionedPlans);
             writer.WriteDateTimeOffsetValue("refreshTokensValidFromDateTime", RefreshTokensValidFromDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.RelatedContact>("relatedContacts", RelatedContacts);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress>("residenceAddress", ResidenceAddress);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationRubric>("rubrics", Rubrics);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool>("schools", Schools);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RelatedContact>("relatedContacts", RelatedContacts);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress>("residenceAddress", ResidenceAddress);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationRubric>("rubrics", Rubrics);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool>("schools", Schools);
             writer.WriteBoolValue("showInAddressList", ShowInAddressList);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationStudent>("student", Student);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationStudent>("student", Student);
             writer.WriteStringValue("surname", Surname);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass>("taughtClasses", TaughtClasses);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationTeacher>("teacher", Teacher);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass>("taughtClasses", TaughtClasses);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationTeacher>("teacher", Teacher);
             writer.WriteStringValue("usageLocation", UsageLocation);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.User>("user", User);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.User>("user", User);
             writer.WriteStringValue("userPrincipalName", UserPrincipalName);
             writer.WriteStringValue("userType", UserType);
         }

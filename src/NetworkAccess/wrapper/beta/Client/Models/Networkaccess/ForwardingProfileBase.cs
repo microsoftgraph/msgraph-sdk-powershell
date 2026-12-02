@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ForwardingProfileBase : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Profile, IParsable
+    public partial class ForwardingProfileBase : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Profile, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The associations property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Association>? Associations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Association>? Associations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Association> Associations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Association> Associations { get; set; }
 #endif
         /// <summary>The isCustomProfile property</summary>
         public bool? IsCustomProfile { get; set; }
@@ -27,15 +27,15 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>The servicePrincipal property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ServicePrincipal? ServicePrincipal { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ServicePrincipal? ServicePrincipal { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ServicePrincipal ServicePrincipal { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ServicePrincipal ServicePrincipal { get; set; }
 #endif
         /// <summary>The trafficForwardingType property</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TrafficForwardingType? TrafficForwardingType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TrafficForwardingType? TrafficForwardingType { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ForwardingProfileBase"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ForwardingProfileBase"/> and sets the default values.
         /// </summary>
         public ForwardingProfileBase() : base()
         {
@@ -44,16 +44,16 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ForwardingProfileBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ForwardingProfileBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ForwardingProfileBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ForwardingProfileBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.networkaccess.forwardingProfile" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ForwardingProfile(),
-                _ => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ForwardingProfileBase(),
+                "#microsoft.graph.networkaccess.forwardingProfile" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ForwardingProfile(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ForwardingProfileBase(),
             };
         }
         /// <summary>
@@ -64,11 +64,11 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "associations", n => { Associations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Association>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Association.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "associations", n => { Associations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Association>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Association.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isCustomProfile", n => { IsCustomProfile = n.GetBoolValue(); } },
                 { "priority", n => { Priority = n.GetIntValue(); } },
-                { "servicePrincipal", n => { ServicePrincipal = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ServicePrincipal>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ServicePrincipal.CreateFromDiscriminatorValue); } },
-                { "trafficForwardingType", n => { TrafficForwardingType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TrafficForwardingType>(); } },
+                { "servicePrincipal", n => { ServicePrincipal = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ServicePrincipal>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ServicePrincipal.CreateFromDiscriminatorValue); } },
+                { "trafficForwardingType", n => { TrafficForwardingType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TrafficForwardingType>(); } },
             };
         }
         /// <summary>
@@ -79,11 +79,11 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Association>("associations", Associations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Association>("associations", Associations);
             writer.WriteBoolValue("isCustomProfile", IsCustomProfile);
             writer.WriteIntValue("priority", Priority);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ServicePrincipal>("servicePrincipal", ServicePrincipal);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TrafficForwardingType>("trafficForwardingType", TrafficForwardingType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ServicePrincipal>("servicePrincipal", ServicePrincipal);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TrafficForwardingType>("trafficForwardingType", TrafficForwardingType);
         }
     }
 }

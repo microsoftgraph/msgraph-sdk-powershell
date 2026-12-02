@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ConversationThread : global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Entity, IParsable
+    public partial class ConversationThread : global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The Cc: recipients for the thread. Returned only on $select.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>? CcRecipients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>? CcRecipients { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient> CcRecipients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient> CcRecipients { get; set; }
 #endif
         /// <summary>Indicates whether any of the posts within this thread has at least one attachment. Returned by default.</summary>
         public bool? HasAttachments { get; set; }
@@ -29,10 +29,10 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>The posts property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Post>? Posts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Post>? Posts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Post> Posts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Post> Posts { get; set; }
 #endif
         /// <summary>A short summary from the body of the latest post in this conversation. Returned by default.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -53,10 +53,10 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>The To: recipients for the thread. Returned only on $select.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>? ToRecipients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>? ToRecipients { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient> ToRecipients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient> ToRecipients { get; set; }
 #endif
         /// <summary>All the users that sent a message to this thread. Returned by default.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -69,12 +69,12 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.ConversationThread"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.ConversationThread"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.ConversationThread CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.ConversationThread CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.ConversationThread();
+            return new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.ConversationThread();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -84,13 +84,13 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "ccRecipients", n => { CcRecipients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "ccRecipients", n => { CcRecipients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "hasAttachments", n => { HasAttachments = n.GetBoolValue(); } },
                 { "isLocked", n => { IsLocked = n.GetBoolValue(); } },
                 { "lastDeliveredDateTime", n => { LastDeliveredDateTime = n.GetDateTimeOffsetValue(); } },
-                { "posts", n => { Posts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Post>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Post.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "posts", n => { Posts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Post>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Post.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "preview", n => { Preview = n.GetStringValue(); } },
-                { "toRecipients", n => { ToRecipients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "toRecipients", n => { ToRecipients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "topic", n => { Topic = n.GetStringValue(); } },
                 { "uniqueSenders", n => { UniqueSenders = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
@@ -103,14 +103,14 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>("ccRecipients", CcRecipients);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>("ccRecipients", CcRecipients);
             writer.WriteBoolValue("hasAttachments", HasAttachments);
             writer.WriteBoolValue("isLocked", IsLocked);
             writer.WriteDateTimeOffsetValue("lastDeliveredDateTime", LastDeliveredDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Post>("posts", Posts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Post>("posts", Posts);
             writer.WriteStringValue("preview", Preview);
             writer.WriteStringValue("topic", Topic);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>("toRecipients", ToRecipients);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>("toRecipients", ToRecipients);
             writer.WriteCollectionOfPrimitiveValues<string>("uniqueSenders", UniqueSenders);
         }
     }

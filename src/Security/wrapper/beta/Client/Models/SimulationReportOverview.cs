@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,31 +25,31 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>List of recommended actions for a tenant to improve its security posture based on the attack simulation and training campaign attack type.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.RecommendedAction>? RecommendedActions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.RecommendedAction>? RecommendedActions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.RecommendedAction> RecommendedActions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.RecommendedAction> RecommendedActions { get; set; }
 #endif
         /// <summary>Number of valid users in the attack simulation and training campaign.</summary>
         public int? ResolvedTargetsCount { get; set; }
         /// <summary>Summary of simulation events in the attack simulation and training campaign.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationEventsContent? SimulationEventsContent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationEventsContent? SimulationEventsContent { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationEventsContent SimulationEventsContent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationEventsContent SimulationEventsContent { get; set; }
 #endif
         /// <summary>Summary of assigned trainings in the attack simulation and training campaign.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingEventsContent? TrainingEventsContent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingEventsContent? TrainingEventsContent { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingEventsContent TrainingEventsContent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingEventsContent TrainingEventsContent { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationReportOverview"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationReportOverview"/> and sets the default values.
         /// </summary>
         public SimulationReportOverview()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationReportOverview"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationReportOverview"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationReportOverview CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationReportOverview CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationReportOverview();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationReportOverview();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,10 +74,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "recommendedActions", n => { RecommendedActions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.RecommendedAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.RecommendedAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "recommendedActions", n => { RecommendedActions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.RecommendedAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.RecommendedAction.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "resolvedTargetsCount", n => { ResolvedTargetsCount = n.GetIntValue(); } },
-                { "simulationEventsContent", n => { SimulationEventsContent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationEventsContent>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationEventsContent.CreateFromDiscriminatorValue); } },
-                { "trainingEventsContent", n => { TrainingEventsContent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingEventsContent>(global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingEventsContent.CreateFromDiscriminatorValue); } },
+                { "simulationEventsContent", n => { SimulationEventsContent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationEventsContent>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationEventsContent.CreateFromDiscriminatorValue); } },
+                { "trainingEventsContent", n => { TrainingEventsContent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingEventsContent>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingEventsContent.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -88,10 +88,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.RecommendedAction>("recommendedActions", RecommendedActions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.RecommendedAction>("recommendedActions", RecommendedActions);
             writer.WriteIntValue("resolvedTargetsCount", ResolvedTargetsCount);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationEventsContent>("simulationEventsContent", SimulationEventsContent);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingEventsContent>("trainingEventsContent", TrainingEventsContent);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationEventsContent>("simulationEventsContent", SimulationEventsContent);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingEventsContent>("trainingEventsContent", TrainingEventsContent);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

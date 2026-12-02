@@ -5,30 +5,30 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EducationModuleResource : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class EducationModuleResource : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Resource object that has been associated with this module.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationResource? Resource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationResource? Resource { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationResource Resource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationResource Resource { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationModuleResource"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationModuleResource"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationModuleResource CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationModuleResource CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationModuleResource();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationModuleResource();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -38,7 +38,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "resource", n => { Resource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationResource>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationResource.CreateFromDiscriminatorValue); } },
+                { "resource", n => { Resource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationResource>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationResource.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -49,7 +49,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationResource>("resource", Resource);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationResource>("resource", Resource);
         }
     }
 }

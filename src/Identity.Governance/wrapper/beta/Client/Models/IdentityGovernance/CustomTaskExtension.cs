@@ -5,45 +5,45 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CustomTaskExtension : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomCalloutExtension, IParsable
+    public partial class CustomTaskExtension : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomCalloutExtension, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The callback configuration for a custom task extension.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionCallbackConfiguration? CallbackConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionCallbackConfiguration? CallbackConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionCallbackConfiguration CallbackConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionCallbackConfiguration CallbackConfiguration { get; set; }
 #endif
         /// <summary>The unique identifier of the Microsoft Entra user that created the custom task extension.Supports $filter(eq, ne) and $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.User? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.User? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.User CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.User CreatedBy { get; set; }
 #endif
         /// <summary>When the custom task extension was created.Supports $filter(lt, le, gt, ge, eq, ne) and $orderby.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>The unique identifier of the Microsoft Entra user that modified the custom task extension last.Supports $filter(eq, ne) and $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.User? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.User? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.User LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.User LastModifiedBy { get; set; }
 #endif
         /// <summary>When the custom extension was last modified.Supports $filter(lt, le, gt, ge, eq, ne) and $orderby.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>The replyMode property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtensionReplyMode? ReplyMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtensionReplyMode? ReplyMode { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtension"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtension"/> and sets the default values.
         /// </summary>
         public CustomTaskExtension() : base()
         {
@@ -52,12 +52,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityG
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtension"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtension"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtension CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtension CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtension();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtension();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,12 +67,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityG
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "callbackConfiguration", n => { CallbackConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionCallbackConfiguration>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionCallbackConfiguration.CreateFromDiscriminatorValue); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.User>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.User.CreateFromDiscriminatorValue); } },
+                { "callbackConfiguration", n => { CallbackConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionCallbackConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionCallbackConfiguration.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.User>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.User.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.User>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.User.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.User>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.User.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "replyMode", n => { ReplyMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtensionReplyMode>(); } },
+                { "replyMode", n => { ReplyMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtensionReplyMode>(); } },
             };
         }
         /// <summary>
@@ -83,12 +83,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityG
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionCallbackConfiguration>("callbackConfiguration", CallbackConfiguration);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.User>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionCallbackConfiguration>("callbackConfiguration", CallbackConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.User>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.User>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.User>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtensionReplyMode>("replyMode", ReplyMode);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.CustomTaskExtensionReplyMode>("replyMode", ReplyMode);
         }
     }
 }

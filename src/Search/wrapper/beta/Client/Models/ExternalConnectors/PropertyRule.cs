@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,7 +23,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         public string OdataType { get; set; }
 #endif
         /// <summary>The operation property</summary>
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.RuleOperation? Operation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.RuleOperation? Operation { get; set; }
         /// <summary>The property from the externalItem schema. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -41,9 +41,9 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         public List<string> Values { get; set; }
 #endif
         /// <summary>The valuesJoinedBy property</summary>
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.BinaryOperator? ValuesJoinedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.BinaryOperator? ValuesJoinedBy { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.PropertyRule"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.PropertyRule"/> and sets the default values.
         /// </summary>
         public PropertyRule()
         {
@@ -52,12 +52,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.PropertyRule"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.PropertyRule"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.PropertyRule CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.PropertyRule CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.PropertyRule();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.PropertyRule();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -68,10 +68,10 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "operation", n => { Operation = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.RuleOperation>(); } },
+                { "operation", n => { Operation = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.RuleOperation>(); } },
                 { "property", n => { Property = n.GetStringValue(); } },
                 { "values", n => { Values = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "valuesJoinedBy", n => { ValuesJoinedBy = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.BinaryOperator>(); } },
+                { "valuesJoinedBy", n => { ValuesJoinedBy = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.BinaryOperator>(); } },
             };
         }
         /// <summary>
@@ -82,10 +82,10 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.RuleOperation>("operation", Operation);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.RuleOperation>("operation", Operation);
             writer.WriteStringValue("property", Property);
             writer.WriteCollectionOfPrimitiveValues<string>("values", Values);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.BinaryOperator>("valuesJoinedBy", ValuesJoinedBy);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.BinaryOperator>("valuesJoinedBy", ValuesJoinedBy);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

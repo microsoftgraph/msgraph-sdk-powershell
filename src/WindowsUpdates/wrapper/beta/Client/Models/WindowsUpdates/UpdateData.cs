@@ -5,54 +5,54 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class UpdateData : global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity, IParsable
+    public partial class UpdateData : global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Catalog applicability aggregated across Autopatch policies. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalogSummary>? ApplicableCatalogSummaries { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalogSummary>? ApplicableCatalogSummaries { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalogSummary> ApplicableCatalogSummaries { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalogSummary> ApplicableCatalogSummaries { get; set; }
 #endif
         /// <summary>Device profile and Windows servicing information. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile>? DeviceProfiles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile>? DeviceProfiles { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile> DeviceProfiles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile> DeviceProfiles { get; set; }
 #endif
         /// <summary>Driver updates available in the tenant and their per-device rollout status. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateReport>? Drivers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateReport>? Drivers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateReport> Drivers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateReport> Drivers { get; set; }
 #endif
         /// <summary>Assignments that associate Autopatch policies with devices. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyAssignment>? PolicyAssignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.PolicyAssignment>? PolicyAssignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyAssignment> PolicyAssignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.PolicyAssignment> PolicyAssignments { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdateData"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.UpdateData"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdateData CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.UpdateData CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.UpdateData();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.UpdateData();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,10 +62,10 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "applicableCatalogSummaries", n => { ApplicableCatalogSummaries = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalogSummary>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalogSummary.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "deviceProfiles", n => { DeviceProfiles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "drivers", n => { Drivers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateReport>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateReport.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "policyAssignments", n => { PolicyAssignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyAssignment>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "applicableCatalogSummaries", n => { ApplicableCatalogSummaries = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalogSummary>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalogSummary.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceProfiles", n => { DeviceProfiles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "drivers", n => { Drivers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateReport>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateReport.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "policyAssignments", n => { PolicyAssignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.PolicyAssignment>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.PolicyAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -76,10 +76,10 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalogSummary>("applicableCatalogSummaries", ApplicableCatalogSummaries);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile>("deviceProfiles", DeviceProfiles);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateReport>("drivers", Drivers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyAssignment>("policyAssignments", PolicyAssignments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalogSummary>("applicableCatalogSummaries", ApplicableCatalogSummaries);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile>("deviceProfiles", DeviceProfiles);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateReport>("drivers", Drivers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.PolicyAssignment>("policyAssignments", PolicyAssignments);
         }
     }
 }

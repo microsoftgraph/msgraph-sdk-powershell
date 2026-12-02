@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EducationOrganization : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class EducationOrganization : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Organization description.</summary>
@@ -29,7 +29,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>Where this user was created from. The possible values are: sis, lms, or manual.</summary>
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationExternalSource? ExternalSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationExternalSource? ExternalSource { get; set; }
         /// <summary>The externalSourceDetail property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -41,16 +41,16 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationOrganization"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationOrganization"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationOrganization CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationOrganization CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.educationSchool" => new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool(),
-                _ => new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationOrganization(),
+                "#microsoft.graph.educationSchool" => new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationOrganization(),
             };
         }
         /// <summary>
@@ -63,7 +63,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             {
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "externalSource", n => { ExternalSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationExternalSource>(); } },
+                { "externalSource", n => { ExternalSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationExternalSource>(); } },
                 { "externalSourceDetail", n => { ExternalSourceDetail = n.GetStringValue(); } },
             };
         }
@@ -77,7 +77,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationExternalSource>("externalSource", ExternalSource);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationExternalSource>("externalSource", ExternalSource);
             writer.WriteStringValue("externalSourceDetail", ExternalSourceDetail);
         }
     }

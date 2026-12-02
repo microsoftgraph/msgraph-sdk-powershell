@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -27,9 +27,9 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>The total number of transactions.</summary>
         public int? TotalCount { get; set; }
         /// <summary>The trafficType property</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TrafficType? TrafficType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TrafficType? TrafficType { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TransactionSummary"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TransactionSummary"/> and sets the default values.
         /// </summary>
         public TransactionSummary()
         {
@@ -38,12 +38,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TransactionSummary"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TransactionSummary"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TransactionSummary CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TransactionSummary CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TransactionSummary();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TransactionSummary();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,7 +56,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
                 { "blockedCount", n => { BlockedCount = n.GetIntValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "totalCount", n => { TotalCount = n.GetIntValue(); } },
-                { "trafficType", n => { TrafficType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TrafficType>(); } },
+                { "trafficType", n => { TrafficType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TrafficType>(); } },
             };
         }
         /// <summary>
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
             writer.WriteIntValue("blockedCount", BlockedCount);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteIntValue("totalCount", TotalCount);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TrafficType>("trafficType", TrafficType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TrafficType>("trafficType", TrafficType);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

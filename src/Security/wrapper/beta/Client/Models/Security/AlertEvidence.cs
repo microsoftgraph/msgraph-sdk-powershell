@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -33,7 +33,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string OdataType { get; set; }
 #endif
         /// <summary>The remediationStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EvidenceRemediationStatus? RemediationStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EvidenceRemediationStatus? RemediationStatus { get; set; }
         /// <summary>Details about the remediation status.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -45,10 +45,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The role/s that an evidence entity represents in an alert, for example, an IP address that is associated with an attacker has the evidence role Attacker.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EvidenceRole?>? Roles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EvidenceRole?>? Roles { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EvidenceRole?> Roles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EvidenceRole?> Roles { get; set; }
 #endif
         /// <summary>Array of custom tags associated with an evidence instance, for example, to denote a group of devices, high-value assets, etc.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -59,9 +59,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public List<string> Tags { get; set; }
 #endif
         /// <summary>The verdict property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EvidenceVerdict? Verdict { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EvidenceVerdict? Verdict { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertEvidence"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertEvidence"/> and sets the default values.
         /// </summary>
         public AlertEvidence()
         {
@@ -70,12 +70,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertEvidence"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertEvidence"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertEvidence CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertEvidence CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertEvidence();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertEvidence();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -88,11 +88,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "detailedRoles", n => { DetailedRoles = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "remediationStatus", n => { RemediationStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EvidenceRemediationStatus>(); } },
+                { "remediationStatus", n => { RemediationStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EvidenceRemediationStatus>(); } },
                 { "remediationStatusDetails", n => { RemediationStatusDetails = n.GetStringValue(); } },
-                { "roles", n => { Roles = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EvidenceRole>()?.AsList(); } },
+                { "roles", n => { Roles = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EvidenceRole>()?.AsList(); } },
                 { "tags", n => { Tags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "verdict", n => { Verdict = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EvidenceVerdict>(); } },
+                { "verdict", n => { Verdict = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EvidenceVerdict>(); } },
             };
         }
         /// <summary>
@@ -105,11 +105,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteCollectionOfPrimitiveValues<string>("detailedRoles", DetailedRoles);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EvidenceRemediationStatus>("remediationStatus", RemediationStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EvidenceRemediationStatus>("remediationStatus", RemediationStatus);
             writer.WriteStringValue("remediationStatusDetails", RemediationStatusDetails);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EvidenceRole>("roles", Roles);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EvidenceRole>("roles", Roles);
             writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EvidenceVerdict>("verdict", Verdict);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EvidenceVerdict>("verdict", Verdict);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -31,9 +31,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string Resource { get; set; }
 #endif
         /// <summary>Represents type of security resources related to an alert. The possible values are: attacked, related.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityResourceType? ResourceType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityResourceType? ResourceType { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityResource"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityResource"/> and sets the default values.
         /// </summary>
         public SecurityResource()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityResource"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityResource"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityResource CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityResource CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityResource();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityResource();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "resource", n => { Resource = n.GetStringValue(); } },
-                { "resourceType", n => { ResourceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityResourceType>(); } },
+                { "resourceType", n => { ResourceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityResourceType>(); } },
             };
         }
         /// <summary>
@@ -71,7 +71,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("resource", Resource);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityResourceType>("resourceType", ResourceType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityResourceType>("resourceType", ResourceType);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

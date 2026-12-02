@@ -5,46 +5,46 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CustomFieldDefinition : global::Microsoft.Graph.PowerShell.Groups.Client.Models.PlannerDelta, IParsable
+    public partial class CustomFieldDefinition : global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PlannerDelta, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Information about whether the entity is archived, and when it was archived.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PlannerArchivalInfo? ArchivalInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PlannerArchivalInfo? ArchivalInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PlannerArchivalInfo ArchivalInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PlannerArchivalInfo ArchivalInfo { get; set; }
 #endif
         /// <summary>The collection of selectable choice options for a single-choice or multiple-choice custom field. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomChoiceOption>? ChoiceOptions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomChoiceOption>? ChoiceOptions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomChoiceOption> ChoiceOptions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomChoiceOption> ChoiceOptions { get; set; }
 #endif
         /// <summary>Identity of the user (or application) who created the entity. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet? CreatedBy { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet? CreatedBy { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet CreatedBy { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet CreatedBy { get; private set; }
 #endif
         /// <summary>Date and time the entity was created. The value is represented in ISO 8601 format and is always in UTC time. Read-only.</summary>
         public DateTimeOffset? CreatedDateTime { get; private set; }
         /// <summary>Identity of the user who deleted the custom field definition, if it was deleted. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet? DeletedBy { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet? DeletedBy { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet DeletedBy { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet DeletedBy { get; private set; }
 #endif
         /// <summary>Date and time the custom field definition was deleted, if applicable. Read-only.</summary>
         public DateTimeOffset? DeletedDateTime { get; private set; }
@@ -59,10 +59,10 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>Identity of the user (or application) who last modified the entity. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>Date and time the entity was last modified. The value is represented in ISO 8601 format and is always in UTC time. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -75,18 +75,18 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         public string PlanId { get; set; }
 #endif
         /// <summary>How values of this custom field are rolled up across tasks. The possible values are: noRollup, max, min, sum, average, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomFieldRollupType? RollupType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomFieldRollupType? RollupType { get; set; }
         /// <summary>Data type of the custom field&apos;s values. Immutable after creation. The possible values are: text, date, utcDateTime, number, decimal, flag, singleChoiceText, multipleChoiceText, unknownFutureValue. The values utcDateTime, decimal, and multipleChoiceText can occur on existing fields; they aren&apos;t supported types for new field definitions.</summary>
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomFieldValueType? ValueType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomFieldValueType? ValueType { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomFieldDefinition"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomFieldDefinition"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomFieldDefinition CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomFieldDefinition CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomFieldDefinition();
+            return new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomFieldDefinition();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -96,18 +96,18 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "archivalInfo", n => { ArchivalInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PlannerArchivalInfo>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.PlannerArchivalInfo.CreateFromDiscriminatorValue); } },
-                { "choiceOptions", n => { ChoiceOptions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomChoiceOption>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomChoiceOption.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "archivalInfo", n => { ArchivalInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PlannerArchivalInfo>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PlannerArchivalInfo.CreateFromDiscriminatorValue); } },
+                { "choiceOptions", n => { ChoiceOptions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomChoiceOption>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomChoiceOption.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "deletedBy", n => { DeletedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "deletedBy", n => { DeletedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "deletedDateTime", n => { DeletedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "planId", n => { PlanId = n.GetStringValue(); } },
-                { "rollupType", n => { RollupType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomFieldRollupType>(); } },
-                { "valueType", n => { ValueType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomFieldValueType>(); } },
+                { "rollupType", n => { RollupType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomFieldRollupType>(); } },
+                { "valueType", n => { ValueType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomFieldValueType>(); } },
             };
         }
         /// <summary>
@@ -118,14 +118,14 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PlannerArchivalInfo>("archivalInfo", ArchivalInfo);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomChoiceOption>("choiceOptions", ChoiceOptions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PlannerArchivalInfo>("archivalInfo", ArchivalInfo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomChoiceOption>("choiceOptions", ChoiceOptions);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("planId", PlanId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomFieldRollupType>("rollupType", RollupType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.CustomFieldValueType>("valueType", ValueType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomFieldRollupType>("rollupType", RollupType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CustomFieldValueType>("valueType", ValueType);
         }
     }
 }

@@ -26,15 +26,15 @@ public sealed class PatchOperationTests
             await PatchOperationFixture.GenerateAsync(root, profile);
             var files = Directory.GetFiles(Path.Combine(root, "Cmdlets"), "*.g.cs")
                 .ToDictionary(path => Path.GetFileName(path)!, File.ReadAllText);
-            foreach (var name in new[] { "UpdateMgAgreement", "UpdateMgProfileWidget_Route0", "UpdateMgProfileWidget_Route1",
-                "UpdateMgProfileOrphanWidget_Route0", "UpdateMgDeviceManagementManagedDeviceHealthScriptStateIdidpolicyIdpolicyIddeviceIddeviceId" })
+            foreach (var name in new[] { ProfileName.For("UpdateMgAgreement", profile), ProfileName.For("UpdateMgProfileWidget_Route0", profile), ProfileName.For("UpdateMgProfileWidget_Route1", profile),
+                ProfileName.For("UpdateMgProfileOrphanWidget_Route0", profile), ProfileName.For("UpdateMgDeviceManagementManagedDeviceHealthScriptStateIdidpolicyIdpolicyIddeviceIddeviceId", profile) })
             {
                 var source = files[name + ".g.cs"];
                 Assert.DoesNotContain(".GetAsync(", source);
                 Assert.DoesNotContain("if (result is null)", source);
                 Assert.Contains("AddRequestHeaders(requestConfiguration.Headers);", source);
                 Assert.Contains($"GetRequestAdapter(\"{profile}\")", source);
-                var requiredQueries = name == "UpdateMgAgreement" || name.Contains("HealthScriptState", StringComparison.Ordinal);
+                var requiredQueries = name == ProfileName.For("UpdateMgAgreement", profile) || name.Contains("HealthScriptState", StringComparison.Ordinal);
                 if (requiredQueries)
                 {
                     Assert.Contains("public string QueryTenantId ", source);
@@ -52,17 +52,17 @@ public sealed class PatchOperationTests
                 Assert.True(source.IndexOf("ShouldProcess(", StringComparison.Ordinal) < source.IndexOf("var body", StringComparison.Ordinal));
             }
             Assert.Contains("client.Profiles[ProfileId].Widgets[WidgetId].Widgets[ChildWidgetId].PatchAsync(",
-                files["UpdateMgProfileWidget_Route1.g.cs"]);
-            foreach (var name in new[] { "GetMgAgreement", "GetMgDeviceManagementManagedDeviceHealthScriptStateIdidpolicyIdpolicyIddeviceIddeviceId" })
+                files[ProfileName.For("UpdateMgProfileWidget_Route1.g.cs", profile)]);
+            foreach (var name in new[] { ProfileName.For("GetMgAgreement", profile), ProfileName.For("GetMgDeviceManagementManagedDeviceHealthScriptStateIdidpolicyIdpolicyIddeviceIddeviceId", profile) })
             {
                 Assert.Contains("public string QueryView ", files[name + ".g.cs"]);
                 Assert.Contains("QueryParameters.View = QueryView;", files[name + ".g.cs"]);
                 Assert.DoesNotContain("QueryTenantId", files[name + ".g.cs"]);
             }
-            foreach (var name in new[] { "UpdateMgPlace", "UpdateMgProfileOrphanWidget_Route1",
-                "SetMgAgreement", "SetMgProfileWidget_Route0", "SetMgProfileWidget_Route1" })
+            foreach (var name in new[] { ProfileName.For("UpdateMgPlace", profile), ProfileName.For("UpdateMgProfileOrphanWidget_Route1", profile),
+                ProfileName.For("SetMgAgreement", profile), ProfileName.For("SetMgProfileWidget_Route0", profile), ProfileName.For("SetMgProfileWidget_Route1", profile) })
                 Assert.DoesNotContain(".GetAsync(", files[name + ".g.cs"]);
-            foreach (var name in new[] { "UpdateMgProfileWidget", "UpdateMgProfileOrphanWidget", "SetMgProfileWidget" })
+            foreach (var name in new[] { ProfileName.For("UpdateMgProfileWidget", profile), ProfileName.For("UpdateMgProfileOrphanWidget", profile), ProfileName.For("SetMgProfileWidget", profile) })
             {
                 Assert.DoesNotContain("ShouldProcess(", files[name + ".g.cs"]);
                 Assert.Contains("MyInvocation.BoundParameters, internalCmdletName", files[name + ".g.cs"]);

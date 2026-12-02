@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AuthenticationMethodDevice : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class AuthenticationMethodDevice : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Optional name given to the hardware OATH device.</summary>
@@ -23,24 +23,24 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Exposes the hardware OATH method in the directory.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.HardwareOathTokenAuthenticationMethodDevice>? HardwareOathDevices { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.HardwareOathTokenAuthenticationMethodDevice>? HardwareOathDevices { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.HardwareOathTokenAuthenticationMethodDevice> HardwareOathDevices { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.HardwareOathTokenAuthenticationMethodDevice> HardwareOathDevices { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationMethodDevice"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationMethodDevice"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationMethodDevice CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationMethodDevice CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.hardwareOathTokenAuthenticationMethodDevice" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.HardwareOathTokenAuthenticationMethodDevice(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationMethodDevice(),
+                "#microsoft.graph.hardwareOathTokenAuthenticationMethodDevice" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.HardwareOathTokenAuthenticationMethodDevice(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationMethodDevice(),
             };
         }
         /// <summary>
@@ -52,7 +52,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "hardwareOathDevices", n => { HardwareOathDevices = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.HardwareOathTokenAuthenticationMethodDevice>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.HardwareOathTokenAuthenticationMethodDevice.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "hardwareOathDevices", n => { HardwareOathDevices = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.HardwareOathTokenAuthenticationMethodDevice>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.HardwareOathTokenAuthenticationMethodDevice.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -64,7 +64,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.HardwareOathTokenAuthenticationMethodDevice>("hardwareOathDevices", HardwareOathDevices);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.HardwareOathTokenAuthenticationMethodDevice>("hardwareOathDevices", HardwareOathDevices);
         }
     }
 }

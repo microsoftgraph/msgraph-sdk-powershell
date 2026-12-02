@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TeamworkTag : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Entity, IParsable
+    public partial class TeamworkTag : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Tag description as it appears to the user in Microsoft Teams. A teamworkTag can&apos;t have more than 200 teamworkTagMembers.</summary>
@@ -33,13 +33,13 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>Users assigned to the tag.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkTagMember>? Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.TeamworkTagMember>? Members { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkTagMember> Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.TeamworkTagMember> Members { get; set; }
 #endif
         /// <summary>The type of tag. The possible values are: standard, unknownFutureValue. The default value is standard.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkTagType? TagType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.TeamworkTagType? TagType { get; set; }
         /// <summary>ID of the team in which the tag is defined.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -51,16 +51,16 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkTag"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.TeamworkTag"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkTag CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.TeamworkTag CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.teamworkChannelTag" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkChannelTag(),
-                _ => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkTag(),
+                "#microsoft.graph.teamworkChannelTag" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.TeamworkChannelTag(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.TeamworkTag(),
             };
         }
         /// <summary>
@@ -74,8 +74,8 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "memberCount", n => { MemberCount = n.GetIntValue(); } },
-                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkTagMember>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkTagMember.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "tagType", n => { TagType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkTagType>(); } },
+                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.TeamworkTagMember>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.TeamworkTagMember.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "tagType", n => { TagType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.TeamworkTagType>(); } },
                 { "teamId", n => { TeamId = n.GetStringValue(); } },
             };
         }
@@ -90,8 +90,8 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteIntValue("memberCount", MemberCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkTagMember>("members", Members);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.TeamworkTagType>("tagType", TagType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.TeamworkTagMember>("members", Members);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.TeamworkTagType>("tagType", TagType);
             writer.WriteStringValue("teamId", TeamId);
         }
     }

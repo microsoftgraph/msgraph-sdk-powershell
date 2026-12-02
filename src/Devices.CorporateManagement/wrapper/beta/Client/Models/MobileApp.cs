@@ -5,29 +5,29 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     /// <summary>
     /// An abstract class containing the base properties for Intune mobile apps. Note: Listing mobile apps with `$expand=assignments` has been deprecated. Instead get the list of apps without the `$expand` query on `assignments`. Then, perform the expansion on individual applications.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class MobileApp : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Entity, IParsable
+    public partial class MobileApp : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The list of group assignments for this mobile app.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppAssignment>? Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppAssignment>? Assignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppAssignment> Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppAssignment> Assignments { get; set; }
 #endif
         /// <summary>The list of categories for this app.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppCategory>? Categories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppCategory>? Categories { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppCategory> Categories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppCategory> Categories { get; set; }
 #endif
         /// <summary>The date and time the app was created. This property is read-only.</summary>
         public DateTimeOffset? CreatedDateTime { get; private set; }
@@ -72,10 +72,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The large icon, to be displayed in the app details and used for upload of the icon.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MimeContent? LargeIcon { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MimeContent? LargeIcon { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MimeContent LargeIcon { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MimeContent LargeIcon { get; set; }
 #endif
         /// <summary>The date and time the app was last modified. This property is read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
@@ -112,14 +112,14 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public string Publisher { get; set; }
 #endif
         /// <summary>Indicates the publishing state of an app.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppPublishingState? PublishingState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppPublishingState? PublishingState { get; set; }
         /// <summary>The set of direct relationships for this app.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppRelationship>? Relationships { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppRelationship>? Relationships { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppRelationship> Relationships { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppRelationship> Relationships { get; set; }
 #endif
         /// <summary>List of scope tag ids for this mobile app.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -138,38 +138,38 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileApp"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileApp"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileApp CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileApp CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.androidForWorkApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.AndroidForWorkApp(),
-                "#microsoft.graph.androidLobApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.AndroidLobApp(),
-                "#microsoft.graph.androidManagedStoreApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.AndroidManagedStoreApp(),
-                "#microsoft.graph.androidStoreApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.AndroidStoreApp(),
-                "#microsoft.graph.iosLobApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosLobApp(),
-                "#microsoft.graph.iosStoreApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosStoreApp(),
-                "#microsoft.graph.iosVppApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosVppApp(),
-                "#microsoft.graph.macOSDmgApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSDmgApp(),
-                "#microsoft.graph.macOSLobApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSLobApp(),
-                "#microsoft.graph.macOSPkgApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSPkgApp(),
-                "#microsoft.graph.managedAndroidLobApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAndroidLobApp(),
-                "#microsoft.graph.managedApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedApp(),
-                "#microsoft.graph.managedIOSLobApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedIOSLobApp(),
-                "#microsoft.graph.managedMobileLobApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedMobileLobApp(),
-                "#microsoft.graph.microsoftStoreForBusinessApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessApp(),
-                "#microsoft.graph.mobileLobApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileLobApp(),
-                "#microsoft.graph.win32LobApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Win32LobApp(),
-                "#microsoft.graph.windowsAppX" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WindowsAppX(),
-                "#microsoft.graph.windowsMobileMSI" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WindowsMobileMSI(),
-                "#microsoft.graph.windowsStoreApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WindowsStoreApp(),
-                "#microsoft.graph.windowsUniversalAppX" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WindowsUniversalAppX(),
-                "#microsoft.graph.windowsWebApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WindowsWebApp(),
-                "#microsoft.graph.winGetApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WinGetApp(),
-                _ => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileApp(),
+                "#microsoft.graph.androidForWorkApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.AndroidForWorkApp(),
+                "#microsoft.graph.androidLobApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.AndroidLobApp(),
+                "#microsoft.graph.androidManagedStoreApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.AndroidManagedStoreApp(),
+                "#microsoft.graph.androidStoreApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.AndroidStoreApp(),
+                "#microsoft.graph.iosLobApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosLobApp(),
+                "#microsoft.graph.iosStoreApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosStoreApp(),
+                "#microsoft.graph.iosVppApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosVppApp(),
+                "#microsoft.graph.macOSDmgApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSDmgApp(),
+                "#microsoft.graph.macOSLobApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSLobApp(),
+                "#microsoft.graph.macOSPkgApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSPkgApp(),
+                "#microsoft.graph.managedAndroidLobApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAndroidLobApp(),
+                "#microsoft.graph.managedApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedApp(),
+                "#microsoft.graph.managedIOSLobApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedIOSLobApp(),
+                "#microsoft.graph.managedMobileLobApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedMobileLobApp(),
+                "#microsoft.graph.microsoftStoreForBusinessApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessApp(),
+                "#microsoft.graph.mobileLobApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileLobApp(),
+                "#microsoft.graph.win32LobApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Win32LobApp(),
+                "#microsoft.graph.windowsAppX" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WindowsAppX(),
+                "#microsoft.graph.windowsMobileMSI" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WindowsMobileMSI(),
+                "#microsoft.graph.windowsStoreApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WindowsStoreApp(),
+                "#microsoft.graph.windowsUniversalAppX" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WindowsUniversalAppX(),
+                "#microsoft.graph.windowsWebApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WindowsWebApp(),
+                "#microsoft.graph.winGetApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WinGetApp(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileApp(),
             };
         }
         /// <summary>
@@ -180,8 +180,8 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppAssignment>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "categories", n => { Categories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppCategory>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppCategory.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppAssignment>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "categories", n => { Categories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppCategory>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppCategory.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "dependentAppCount", n => { DependentAppCount = n.GetIntValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
@@ -190,14 +190,14 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
                 { "informationUrl", n => { InformationUrl = n.GetStringValue(); } },
                 { "isAssigned", n => { IsAssigned = n.GetBoolValue(); } },
                 { "isFeatured", n => { IsFeatured = n.GetBoolValue(); } },
-                { "largeIcon", n => { LargeIcon = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MimeContent>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MimeContent.CreateFromDiscriminatorValue); } },
+                { "largeIcon", n => { LargeIcon = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MimeContent>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MimeContent.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "notes", n => { Notes = n.GetStringValue(); } },
                 { "owner", n => { Owner = n.GetStringValue(); } },
                 { "privacyInformationUrl", n => { PrivacyInformationUrl = n.GetStringValue(); } },
                 { "publisher", n => { Publisher = n.GetStringValue(); } },
-                { "publishingState", n => { PublishingState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppPublishingState>(); } },
-                { "relationships", n => { Relationships = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppRelationship>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppRelationship.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "publishingState", n => { PublishingState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppPublishingState>(); } },
+                { "relationships", n => { Relationships = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppRelationship>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppRelationship.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "roleScopeTagIds", n => { RoleScopeTagIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "supersededAppCount", n => { SupersededAppCount = n.GetIntValue(); } },
                 { "supersedingAppCount", n => { SupersedingAppCount = n.GetIntValue(); } },
@@ -212,20 +212,20 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppAssignment>("assignments", Assignments);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppCategory>("categories", Categories);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppAssignment>("assignments", Assignments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppCategory>("categories", Categories);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("developer", Developer);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("informationUrl", InformationUrl);
             writer.WriteBoolValue("isFeatured", IsFeatured);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MimeContent>("largeIcon", LargeIcon);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MimeContent>("largeIcon", LargeIcon);
             writer.WriteStringValue("notes", Notes);
             writer.WriteStringValue("owner", Owner);
             writer.WriteStringValue("privacyInformationUrl", PrivacyInformationUrl);
             writer.WriteStringValue("publisher", Publisher);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppPublishingState>("publishingState", PublishingState);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppRelationship>("relationships", Relationships);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppPublishingState>("publishingState", PublishingState);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppRelationship>("relationships", Relationships);
             writer.WriteCollectionOfPrimitiveValues<string>("roleScopeTagIds", RoleScopeTagIds);
         }
     }

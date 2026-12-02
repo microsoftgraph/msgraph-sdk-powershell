@@ -5,31 +5,31 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     /// <summary>
     /// Microsoft Store for Business Apps. This class does not support Create, Delete, or Update.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class MicrosoftStoreForBusinessApp : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileApp, IParsable
+    public partial class MicrosoftStoreForBusinessApp : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileApp, IParsable
     {
         /// <summary>The collection of contained apps in a mobileApp acting as a package.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileContainedApp>? ContainedApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileContainedApp>? ContainedApps { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileContainedApp> ContainedApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileContainedApp> ContainedApps { get; set; }
 #endif
         /// <summary>The licenseType property</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessLicenseType? LicenseType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessLicenseType? LicenseType { get; set; }
         /// <summary>The supported License Type.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.VppLicensingType? LicensingType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.VppLicensingType? LicensingType { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.VppLicensingType LicensingType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.VppLicensingType LicensingType { get; set; }
 #endif
         /// <summary>The app package identifier</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -52,7 +52,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The number of Microsoft Store for Business licenses in use.</summary>
         public int? UsedLicenseCount { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessApp"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessApp"/> and sets the default values.
         /// </summary>
         public MicrosoftStoreForBusinessApp() : base()
         {
@@ -61,12 +61,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessApp"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessApp"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessApp CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessApp CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessApp();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessApp();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,9 +76,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "containedApps", n => { ContainedApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileContainedApp>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileContainedApp.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "licenseType", n => { LicenseType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessLicenseType>(); } },
-                { "licensingType", n => { LicensingType = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.VppLicensingType>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.VppLicensingType.CreateFromDiscriminatorValue); } },
+                { "containedApps", n => { ContainedApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileContainedApp>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileContainedApp.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "licenseType", n => { LicenseType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessLicenseType>(); } },
+                { "licensingType", n => { LicensingType = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.VppLicensingType>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.VppLicensingType.CreateFromDiscriminatorValue); } },
                 { "packageIdentityName", n => { PackageIdentityName = n.GetStringValue(); } },
                 { "productKey", n => { ProductKey = n.GetStringValue(); } },
                 { "totalLicenseCount", n => { TotalLicenseCount = n.GetIntValue(); } },
@@ -93,9 +93,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileContainedApp>("containedApps", ContainedApps);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessLicenseType>("licenseType", LicenseType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.VppLicensingType>("licensingType", LicensingType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileContainedApp>("containedApps", ContainedApps);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MicrosoftStoreForBusinessLicenseType>("licenseType", LicenseType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.VppLicensingType>("licensingType", LicensingType);
             writer.WriteStringValue("packageIdentityName", PackageIdentityName);
             writer.WriteStringValue("productKey", ProductKey);
             writer.WriteIntValue("totalLicenseCount", TotalLicenseCount);

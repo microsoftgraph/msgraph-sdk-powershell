@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,36 +17,36 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>Identity of the user, device, and application which created the item. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.IdentitySet? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.IdentitySet? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.IdentitySet CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.IdentitySet CreatedBy { get; set; }
 #endif
         /// <summary>Date and time of item creation. Read-only.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>Indicates that the remote item is a file. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.FileObject? File { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.FileObject? File { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.FileObject File { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.FileObject File { get; set; }
 #endif
         /// <summary>Information about the remote item from the local file system. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.FileSystemInfo? FileSystemInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.FileSystemInfo? FileSystemInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.FileSystemInfo FileSystemInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.FileSystemInfo FileSystemInfo { get; set; }
 #endif
         /// <summary>Indicates that the remote item is a folder. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Folder? Folder { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Folder? Folder { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Folder Folder { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Folder Folder { get; set; }
 #endif
         /// <summary>Unique identifier for the remote item in its drive. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -59,18 +59,18 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>Image metadata, if the item is an image. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Image? Image { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Image? Image { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Image Image { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Image Image { get; set; }
 #endif
         /// <summary>Identity of the user, device, and application which last modified the item. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>Date and time the item was last modified. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -93,52 +93,52 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>If present, indicates that this item is a package instead of a folder or file. Packages are treated like files in some contexts and folders in others. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Package? Package { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Package? Package { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Package Package { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Package Package { get; set; }
 #endif
         /// <summary>Properties of the parent of the remote item. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ItemReference? ParentReference { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ItemReference? ParentReference { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ItemReference ParentReference { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ItemReference ParentReference { get; set; }
 #endif
         /// <summary>Indicates that the item has been shared with others and provides information about the shared state of the item. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Shared? Shared { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Shared? Shared { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Shared Shared { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Shared Shared { get; set; }
 #endif
         /// <summary>Provides interop between items in OneDrive for Business and SharePoint with the full set of item identifiers. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SharepointIds? SharepointIds { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SharepointIds? SharepointIds { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SharepointIds SharepointIds { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SharepointIds SharepointIds { get; set; }
 #endif
         /// <summary>Size of the remote item. Read-only.</summary>
         public long? Size { get; set; }
         /// <summary>The specialFolder property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SpecialFolder? SpecialFolder { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SpecialFolder? SpecialFolder { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SpecialFolder SpecialFolder { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SpecialFolder SpecialFolder { get; set; }
 #endif
         /// <summary>Video metadata, if the item is a video. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Video? Video { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Video? Video { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Video Video { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Video Video { get; set; }
 #endif
         /// <summary>DAV compatible URL for the item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -157,7 +157,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         public string WebUrl { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.RemoteItem"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.RemoteItem"/> and sets the default values.
         /// </summary>
         public RemoteItem()
         {
@@ -166,12 +166,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.RemoteItem"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.RemoteItem"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.RemoteItem CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.RemoteItem CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.RemoteItem();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.RemoteItem();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -181,24 +181,24 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "file", n => { File = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.FileObject>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.FileObject.CreateFromDiscriminatorValue); } },
-                { "fileSystemInfo", n => { FileSystemInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.FileSystemInfo>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.FileSystemInfo.CreateFromDiscriminatorValue); } },
-                { "folder", n => { Folder = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Folder>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Folder.CreateFromDiscriminatorValue); } },
+                { "file", n => { File = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.FileObject>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.FileObject.CreateFromDiscriminatorValue); } },
+                { "fileSystemInfo", n => { FileSystemInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.FileSystemInfo>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.FileSystemInfo.CreateFromDiscriminatorValue); } },
+                { "folder", n => { Folder = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Folder>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Folder.CreateFromDiscriminatorValue); } },
                 { "id", n => { Id = n.GetStringValue(); } },
-                { "image", n => { Image = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Image>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Image.CreateFromDiscriminatorValue); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "image", n => { Image = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Image>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Image.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "package", n => { Package = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Package>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Package.CreateFromDiscriminatorValue); } },
-                { "parentReference", n => { ParentReference = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ItemReference>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ItemReference.CreateFromDiscriminatorValue); } },
-                { "shared", n => { Shared = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Shared>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Shared.CreateFromDiscriminatorValue); } },
-                { "sharepointIds", n => { SharepointIds = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SharepointIds>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SharepointIds.CreateFromDiscriminatorValue); } },
+                { "package", n => { Package = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Package>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Package.CreateFromDiscriminatorValue); } },
+                { "parentReference", n => { ParentReference = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ItemReference>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ItemReference.CreateFromDiscriminatorValue); } },
+                { "shared", n => { Shared = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Shared>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Shared.CreateFromDiscriminatorValue); } },
+                { "sharepointIds", n => { SharepointIds = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SharepointIds>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SharepointIds.CreateFromDiscriminatorValue); } },
                 { "size", n => { Size = n.GetLongValue(); } },
-                { "specialFolder", n => { SpecialFolder = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SpecialFolder>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SpecialFolder.CreateFromDiscriminatorValue); } },
-                { "video", n => { Video = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Video>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Video.CreateFromDiscriminatorValue); } },
+                { "specialFolder", n => { SpecialFolder = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SpecialFolder>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SpecialFolder.CreateFromDiscriminatorValue); } },
+                { "video", n => { Video = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Video>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Video.CreateFromDiscriminatorValue); } },
                 { "webDavUrl", n => { WebDavUrl = n.GetStringValue(); } },
                 { "webUrl", n => { WebUrl = n.GetStringValue(); } },
             };
@@ -210,24 +210,24 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.IdentitySet>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.FileObject>("file", File);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.FileSystemInfo>("fileSystemInfo", FileSystemInfo);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Folder>("folder", Folder);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.FileObject>("file", File);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.FileSystemInfo>("fileSystemInfo", FileSystemInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Folder>("folder", Folder);
             writer.WriteStringValue("id", Id);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Image>("image", Image);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Image>("image", Image);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Package>("package", Package);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ItemReference>("parentReference", ParentReference);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Shared>("shared", Shared);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SharepointIds>("sharepointIds", SharepointIds);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Package>("package", Package);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ItemReference>("parentReference", ParentReference);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Shared>("shared", Shared);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SharepointIds>("sharepointIds", SharepointIds);
             writer.WriteLongValue("size", Size);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SpecialFolder>("specialFolder", SpecialFolder);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Video>("video", Video);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SpecialFolder>("specialFolder", SpecialFolder);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Video>("video", Video);
             writer.WriteStringValue("webDavUrl", WebDavUrl);
             writer.WriteStringValue("webUrl", WebUrl);
             writer.WriteAdditionalData(AdditionalData);

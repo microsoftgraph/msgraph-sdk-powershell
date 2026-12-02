@@ -5,48 +5,48 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Relation : global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Entity, IParsable
+    public partial class Relation : global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The from [term] of the relation. The term from which the relationship is defined. A null value would indicate the relation is directly with the [set].</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Term? FromTerm { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Term? FromTerm { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Term FromTerm { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Term FromTerm { get; set; }
 #endif
         /// <summary>The type of relation. The possible values are: pin, reuse.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.RelationType? Relationship { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.RelationType? Relationship { get; set; }
         /// <summary>The [set] in which the relation is relevant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Set? Set { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Set? Set { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Set Set { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Set Set { get; set; }
 #endif
         /// <summary>The to [term] of the relation. The term to which the relationship is defined.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Term? ToTerm { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Term? ToTerm { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Term ToTerm { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Term ToTerm { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Relation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Relation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Relation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Relation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Relation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Relation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,10 +56,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "fromTerm", n => { FromTerm = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Term>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Term.CreateFromDiscriminatorValue); } },
-                { "relationship", n => { Relationship = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.RelationType>(); } },
-                { "set", n => { Set = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Set>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Set.CreateFromDiscriminatorValue); } },
-                { "toTerm", n => { ToTerm = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Term>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Term.CreateFromDiscriminatorValue); } },
+                { "fromTerm", n => { FromTerm = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Term>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Term.CreateFromDiscriminatorValue); } },
+                { "relationship", n => { Relationship = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.RelationType>(); } },
+                { "set", n => { Set = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Set>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Set.CreateFromDiscriminatorValue); } },
+                { "toTerm", n => { ToTerm = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Term>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Term.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -70,10 +70,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Term>("fromTerm", FromTerm);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.RelationType>("relationship", Relationship);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Set>("set", Set);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TermStore.Term>("toTerm", ToTerm);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Term>("fromTerm", FromTerm);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.RelationType>("relationship", Relationship);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Set>("set", Set);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TermStore.Term>("toTerm", ToTerm);
         }
     }
 }

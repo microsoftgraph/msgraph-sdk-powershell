@@ -5,86 +5,86 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ConditionalAccessRoot : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class ConditionalAccessRoot : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Read-only. Nullable. Returns a collection of the specified authentication context class references.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationContextClassReference>? AuthenticationContextClassReferences { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationContextClassReference>? AuthenticationContextClassReferences { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationContextClassReference> AuthenticationContextClassReferences { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationContextClassReference> AuthenticationContextClassReferences { get; set; }
 #endif
         /// <summary>Defines the authentication strength policies, valid authentication method combinations, and authentication method mode details that can be required by a conditional access policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthRoot? AuthenticationStrength { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthRoot? AuthenticationStrength { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthRoot AuthenticationStrength { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthRoot AuthenticationStrength { get; set; }
 #endif
         /// <summary>DEPRECATED. See the authenticationStrength relationship instead.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthRoot? AuthenticationStrengths { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthRoot? AuthenticationStrengths { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthRoot AuthenticationStrengths { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthRoot AuthenticationStrengths { get; set; }
 #endif
         /// <summary>Read-only. Nullable. Returns a collection of the deleted Conditional Access objects.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CaPoliciesDeletableRoot? DeletedItems { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CaPoliciesDeletableRoot? DeletedItems { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CaPoliciesDeletableRoot DeletedItems { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CaPoliciesDeletableRoot DeletedItems { get; set; }
 #endif
         /// <summary>Read-only. Nullable. Returns a collection of the specified named locations.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.NamedLocation>? NamedLocations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.NamedLocation>? NamedLocations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.NamedLocation> NamedLocations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.NamedLocation> NamedLocations { get; set; }
 #endif
         /// <summary>Read-only. Nullable. Returns a collection of the specified Conditional Access policies.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPolicy>? Policies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPolicy>? Policies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPolicy> Policies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPolicy> Policies { get; set; }
 #endif
         /// <summary>The tenant-wide Conditional Access settings, including user-action exclusions.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessSettings? Settings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessSettings? Settings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessSettings Settings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessSettings Settings { get; set; }
 #endif
         /// <summary>Read-only. Nullable. Returns a collection of the specified Conditional Access templates.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessTemplate>? Templates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessTemplate>? Templates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessTemplate> Templates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessTemplate> Templates { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessRoot"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessRoot"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessRoot CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessRoot CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessRoot();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessRoot();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -94,14 +94,14 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "authenticationContextClassReferences", n => { AuthenticationContextClassReferences = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationContextClassReference>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationContextClassReference.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "authenticationStrength", n => { AuthenticationStrength = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthRoot>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthRoot.CreateFromDiscriminatorValue); } },
-                { "authenticationStrengths", n => { AuthenticationStrengths = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthRoot>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthRoot.CreateFromDiscriminatorValue); } },
-                { "deletedItems", n => { DeletedItems = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CaPoliciesDeletableRoot>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CaPoliciesDeletableRoot.CreateFromDiscriminatorValue); } },
-                { "namedLocations", n => { NamedLocations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.NamedLocation>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.NamedLocation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "policies", n => { Policies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPolicy>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessSettings>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessSettings.CreateFromDiscriminatorValue); } },
-                { "templates", n => { Templates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessTemplate>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessTemplate.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "authenticationContextClassReferences", n => { AuthenticationContextClassReferences = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationContextClassReference>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationContextClassReference.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "authenticationStrength", n => { AuthenticationStrength = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthRoot>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthRoot.CreateFromDiscriminatorValue); } },
+                { "authenticationStrengths", n => { AuthenticationStrengths = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthRoot>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthRoot.CreateFromDiscriminatorValue); } },
+                { "deletedItems", n => { DeletedItems = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CaPoliciesDeletableRoot>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CaPoliciesDeletableRoot.CreateFromDiscriminatorValue); } },
+                { "namedLocations", n => { NamedLocations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.NamedLocation>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.NamedLocation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "policies", n => { Policies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPolicy>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessSettings>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessSettings.CreateFromDiscriminatorValue); } },
+                { "templates", n => { Templates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessTemplate>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessTemplate.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -112,14 +112,14 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationContextClassReference>("authenticationContextClassReferences", AuthenticationContextClassReferences);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthRoot>("authenticationStrength", AuthenticationStrength);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthRoot>("authenticationStrengths", AuthenticationStrengths);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CaPoliciesDeletableRoot>("deletedItems", DeletedItems);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.NamedLocation>("namedLocations", NamedLocations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPolicy>("policies", Policies);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessSettings>("settings", Settings);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessTemplate>("templates", Templates);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationContextClassReference>("authenticationContextClassReferences", AuthenticationContextClassReferences);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthRoot>("authenticationStrength", AuthenticationStrength);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthRoot>("authenticationStrengths", AuthenticationStrengths);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CaPoliciesDeletableRoot>("deletedItems", DeletedItems);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.NamedLocation>("namedLocations", NamedLocations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPolicy>("policies", Policies);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessSettings>("settings", Settings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessTemplate>("templates", Templates);
         }
     }
 }

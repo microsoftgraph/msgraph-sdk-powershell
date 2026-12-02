@@ -5,38 +5,38 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ChecklistItemV4 : global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerDelta, IParsable
+    public partial class ChecklistItemV4 : global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerDelta, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Server-computed, read-only capability flags indicating which optional features are enabled for the entity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ChecklistCapability? Capabilities { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ChecklistCapability? Capabilities { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ChecklistCapability Capabilities { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ChecklistCapability Capabilities { get; private set; }
 #endif
         /// <summary>Identity of the user who checked the checklist item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet? CompletedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet? CompletedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet CompletedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet CompletedBy { get; set; }
 #endif
         /// <summary>Date and time the checklist item was checked.</summary>
         public DateTimeOffset? CompletedDateTime { get; set; }
         /// <summary>Identity of the user (or application) who created the entity. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet? CreatedBy { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet? CreatedBy { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet CreatedBy { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet CreatedBy { get; private set; }
 #endif
         /// <summary>Title of the checklist item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,32 +49,32 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>Custom extension field values set on the entity. Supports $select.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ExtensionFieldCollection? Extensions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ExtensionFieldCollection? Extensions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ExtensionFieldCollection Extensions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ExtensionFieldCollection Extensions { get; set; }
 #endif
         /// <summary>Indicates whether the checklist item is checked (completed).</summary>
         public bool? IsChecked { get; set; }
         /// <summary>Identity of the user (or application) who last modified the entity. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>Date and time the entity was last modified. The value is represented in ISO 8601 format and is always in UTC time. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.ChecklistItemV4"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ChecklistItemV4"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Client.Models.ChecklistItemV4 CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ChecklistItemV4 CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.ChecklistItemV4();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ChecklistItemV4();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -84,14 +84,14 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "capabilities", n => { Capabilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ChecklistCapability>(global::Microsoft.Graph.PowerShell.Users.Client.Models.ChecklistCapability.CreateFromDiscriminatorValue); } },
-                { "completedBy", n => { CompletedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "capabilities", n => { Capabilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ChecklistCapability>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ChecklistCapability.CreateFromDiscriminatorValue); } },
+                { "completedBy", n => { CompletedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "completedDateTime", n => { CompletedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "extensions", n => { Extensions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ExtensionFieldCollection>(global::Microsoft.Graph.PowerShell.Users.Client.Models.ExtensionFieldCollection.CreateFromDiscriminatorValue); } },
+                { "extensions", n => { Extensions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ExtensionFieldCollection>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ExtensionFieldCollection.CreateFromDiscriminatorValue); } },
                 { "isChecked", n => { IsChecked = n.GetBoolValue(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
             };
         }
@@ -103,12 +103,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet>("completedBy", CompletedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet>("completedBy", CompletedBy);
             writer.WriteDateTimeOffsetValue("completedDateTime", CompletedDateTime);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ExtensionFieldCollection>("extensions", Extensions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ExtensionFieldCollection>("extensions", Extensions);
             writer.WriteBoolValue("isChecked", IsChecked);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
         }
     }

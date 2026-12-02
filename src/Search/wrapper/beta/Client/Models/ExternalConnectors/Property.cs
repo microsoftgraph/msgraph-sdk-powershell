@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -43,10 +43,10 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         /// <summary>Specifies one or more well-known tags added against a property. Labels help Microsoft Search understand the semantics of the data in the connection. Adding appropriate labels would result in an enhanced search experience (for example, better relevance). Optional.. The possible values are: title, url, createdBy, lastModifiedBy, authors, createdDateTime, lastModifiedDateTime, fileName, fileExtension, unknownFutureValue, containerName, containerUrl, iconUrl, assignedTo, dueDate, closedDate, closedBy, reportedBy, sprintName, severity, state, priority, secondaryId, itemParentId, parentUrl, tags, itemType, itemPath, numReactions. Use the Prefer: include-unknown-enum-members request header to retrieve additional values defined in this evolvable enum.For people connectors you can include : personEmails, personAddresses, personAnniversaries, personName, personNote, personPhones, personCurrentPosition, personWebAccounts, personWebSite, personSkills, personProjects, personAccount, personAwards, personCertifications, personAssistants, personColleagues, personManager, personAlternateContacts, personEmergencyContacts.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Label?>? Labels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Label?>? Labels { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Label?> Labels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Label?> Labels { get; set; }
 #endif
         /// <summary>The name of the property. Maximum 32 characters. Only alphanumeric characters allowed. For example, the property name may not contain control characters, whitespace, or any of the following special characters: :, ;, ,, (, ), [, ], {, }, %, $, +, !, *, =, &amp;, ?, @, #, /, ~, &apos;, &apos;, &lt;, &gt;, `, ^.  Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -67,15 +67,15 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         /// <summary>Specifies the property ranking hint. Developers can specify which properties are most important, allowing Microsoft Search to determine the search relevance of the content.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.RankingHint? RankingHint { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.RankingHint? RankingHint { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.RankingHint RankingHint { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.RankingHint RankingHint { get; set; }
 #endif
         /// <summary>The type property</summary>
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.PropertyType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.PropertyType? Type { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Property"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Property"/> and sets the default values.
         /// </summary>
         public Property()
         {
@@ -84,12 +84,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Property"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Property"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Property CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Property CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Property();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Property();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -106,11 +106,11 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
                 { "isRefinable", n => { IsRefinable = n.GetBoolValue(); } },
                 { "isRetrievable", n => { IsRetrievable = n.GetBoolValue(); } },
                 { "isSearchable", n => { IsSearchable = n.GetBoolValue(); } },
-                { "labels", n => { Labels = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Label>()?.AsList(); } },
+                { "labels", n => { Labels = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Label>()?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "rankingHint", n => { RankingHint = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.RankingHint>(global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.RankingHint.CreateFromDiscriminatorValue); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.PropertyType>(); } },
+                { "rankingHint", n => { RankingHint = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.RankingHint>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.RankingHint.CreateFromDiscriminatorValue); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.PropertyType>(); } },
             };
         }
         /// <summary>
@@ -127,11 +127,11 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
             writer.WriteBoolValue("isRefinable", IsRefinable);
             writer.WriteBoolValue("isRetrievable", IsRetrievable);
             writer.WriteBoolValue("isSearchable", IsSearchable);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Label>("labels", Labels);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Label>("labels", Labels);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.RankingHint>("rankingHint", RankingHint);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.PropertyType>("type", Type);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.RankingHint>("rankingHint", RankingHint);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.PropertyType>("type", Type);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

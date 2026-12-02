@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,18 +17,18 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>The classes property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass>? Classes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass>? Classes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass> Classes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass> Classes { get; set; }
 #endif
         /// <summary>The me property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser? Me { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser? Me { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser Me { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser Me { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,29 +41,29 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>The reports property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.ReportsRoot? Reports { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReportsRoot? Reports { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.ReportsRoot Reports { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReportsRoot Reports { get; set; }
 #endif
         /// <summary>The schools property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool>? Schools { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool>? Schools { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool> Schools { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool> Schools { get; set; }
 #endif
         /// <summary>The users property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser>? Users { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser>? Users { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser> Users { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser> Users { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationRoot"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationRoot"/> and sets the default values.
         /// </summary>
         public EducationRoot()
         {
@@ -72,12 +72,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationRoot"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationRoot"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationRoot CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationRoot CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationRoot();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationRoot();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -87,12 +87,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "classes", n => { Classes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "me", n => { Me = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser.CreateFromDiscriminatorValue); } },
+                { "classes", n => { Classes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "me", n => { Me = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "reports", n => { Reports = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReportsRoot>(global::Microsoft.Graph.PowerShell.Education.Client.Models.ReportsRoot.CreateFromDiscriminatorValue); } },
-                { "schools", n => { Schools = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "users", n => { Users = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "reports", n => { Reports = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReportsRoot>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReportsRoot.CreateFromDiscriminatorValue); } },
+                { "schools", n => { Schools = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "users", n => { Users = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -102,12 +102,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass>("classes", Classes);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser>("me", Me);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass>("classes", Classes);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser>("me", Me);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReportsRoot>("reports", Reports);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool>("schools", Schools);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser>("users", Users);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReportsRoot>("reports", Reports);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool>("schools", Schools);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser>("users", Users);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

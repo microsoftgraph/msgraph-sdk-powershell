@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DriverUpdateDeviceStatus : global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity, IParsable
+    public partial class DriverUpdateDeviceStatus : global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The Microsoft Entra identifier of the device. Read-only.</summary>
@@ -21,9 +21,9 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         public string AadDeviceId { get; private set; }
 #endif
         /// <summary>The clientState property</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceClientState? ClientState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceClientState? ClientState { get; set; }
         /// <summary>The clientSubstate property</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceClientSubstate? ClientSubstate { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceClientSubstate? ClientSubstate { get; set; }
         /// <summary>The device name. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -67,18 +67,18 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         public string RingName { get; private set; }
 #endif
         /// <summary>The serviceState property</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceServiceState? ServiceState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceServiceState? ServiceState { get; set; }
         /// <summary>The serviceSubstate property</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceServiceSubstate? ServiceSubstate { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceServiceSubstate? ServiceSubstate { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateDeviceStatus"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateDeviceStatus"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateDeviceStatus CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateDeviceStatus CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateDeviceStatus();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DriverUpdateDeviceStatus();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -89,16 +89,16 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "aadDeviceId", n => { AadDeviceId = n.GetStringValue(); } },
-                { "clientState", n => { ClientState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceClientState>(); } },
-                { "clientSubstate", n => { ClientSubstate = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceClientSubstate>(); } },
+                { "clientState", n => { ClientState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceClientState>(); } },
+                { "clientSubstate", n => { ClientSubstate = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceClientSubstate>(); } },
                 { "deviceName", n => { DeviceName = n.GetStringValue(); } },
                 { "lastEventDateTime", n => { LastEventDateTime = n.GetDateTimeOffsetValue(); } },
                 { "policyId", n => { PolicyId = n.GetStringValue(); } },
                 { "policyName", n => { PolicyName = n.GetStringValue(); } },
                 { "ringId", n => { RingId = n.GetStringValue(); } },
                 { "ringName", n => { RingName = n.GetStringValue(); } },
-                { "serviceState", n => { ServiceState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceServiceState>(); } },
-                { "serviceSubstate", n => { ServiceSubstate = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceServiceSubstate>(); } },
+                { "serviceState", n => { ServiceState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceServiceState>(); } },
+                { "serviceSubstate", n => { ServiceSubstate = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceServiceSubstate>(); } },
             };
         }
         /// <summary>
@@ -109,10 +109,10 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceClientState>("clientState", ClientState);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceClientSubstate>("clientSubstate", ClientSubstate);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceServiceState>("serviceState", ServiceState);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceServiceSubstate>("serviceSubstate", ServiceSubstate);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceClientState>("clientState", ClientState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceClientSubstate>("clientSubstate", ClientSubstate);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceServiceState>("serviceState", ServiceState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceServiceSubstate>("serviceSubstate", ServiceSubstate);
         }
     }
 }

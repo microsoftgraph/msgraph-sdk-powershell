@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,18 +17,18 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>Information of the meeting attendees.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo>? Attendees { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo>? Attendees { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo> Attendees { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo> Attendees { get; set; }
 #endif
         /// <summary>For broadcast meeting only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo>? Contributors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo>? Contributors { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo> Contributors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo> Contributors { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,21 +41,21 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>Information of the meeting organizer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo? Organizer { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo? Organizer { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo Organizer { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo Organizer { get; set; }
 #endif
         /// <summary>For broadcast meeting only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo>? Producers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo>? Producers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo> Producers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo> Producers { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipants"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipants"/> and sets the default values.
         /// </summary>
         public MeetingParticipants()
         {
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipants"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipants"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipants CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipants CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipants();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipants();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -79,11 +79,11 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "attendees", n => { Attendees = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo>(global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "contributors", n => { Contributors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo>(global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "attendees", n => { Attendees = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "contributors", n => { Contributors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "organizer", n => { Organizer = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo>(global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo.CreateFromDiscriminatorValue); } },
-                { "producers", n => { Producers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo>(global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "organizer", n => { Organizer = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo.CreateFromDiscriminatorValue); } },
+                { "producers", n => { Producers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -93,11 +93,11 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo>("attendees", Attendees);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo>("contributors", Contributors);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo>("attendees", Attendees);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo>("contributors", Contributors);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo>("organizer", Organizer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.MeetingParticipantInfo>("producers", Producers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo>("organizer", Organizer);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.MeetingParticipantInfo>("producers", Producers);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

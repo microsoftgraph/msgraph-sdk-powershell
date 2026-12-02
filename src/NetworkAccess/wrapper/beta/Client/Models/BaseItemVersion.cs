@@ -5,46 +5,46 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class BaseItemVersion : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Entity, IParsable
+    public partial class BaseItemVersion : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Identity of the user that last modified the version. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>Date and time when the version was last modified. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Indicates the publication status of this particular version. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PublicationFacet? Publication { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PublicationFacet? Publication { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PublicationFacet Publication { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PublicationFacet Publication { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.BaseItemVersion"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.BaseItemVersion"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.BaseItemVersion CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.BaseItemVersion CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.documentSetVersion" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DocumentSetVersion(),
-                "#microsoft.graph.driveItemVersion" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DriveItemVersion(),
-                "#microsoft.graph.listItemVersion" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ListItemVersion(),
-                _ => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.BaseItemVersion(),
+                "#microsoft.graph.documentSetVersion" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DocumentSetVersion(),
+                "#microsoft.graph.driveItemVersion" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DriveItemVersion(),
+                "#microsoft.graph.listItemVersion" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ListItemVersion(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.BaseItemVersion(),
             };
         }
         /// <summary>
@@ -55,9 +55,9 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "publication", n => { Publication = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PublicationFacet>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PublicationFacet.CreateFromDiscriminatorValue); } },
+                { "publication", n => { Publication = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PublicationFacet>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PublicationFacet.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -68,9 +68,9 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PublicationFacet>("publication", Publication);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PublicationFacet>("publication", Publication);
         }
     }
 }

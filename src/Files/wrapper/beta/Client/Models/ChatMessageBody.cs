@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,9 +23,9 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public string Content { get; set; }
 #endif
         /// <summary>The type of the content. The possible values are: text, html. The contentType property is deprecated. Going forward, use the messageBodyContentType property.</summary>
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.BodyType? ContentType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.BodyType? ContentType { get; set; }
         /// <summary>The type of the content, including support for additional Teams content types. The possible values are: text, html, markdown, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.ChatMessageBodyContentType? MessageBodyContentType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ChatMessageBodyContentType? MessageBodyContentType { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -35,7 +35,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.ChatMessageBody"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ChatMessageBody"/> and sets the default values.
         /// </summary>
         public ChatMessageBody()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.ChatMessageBody"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ChatMessageBody"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Files.Client.Models.ChatMessageBody CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ChatMessageBody CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.ChatMessageBody();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ChatMessageBody();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -60,8 +60,8 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "content", n => { Content = n.GetStringValue(); } },
-                { "contentType", n => { ContentType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.BodyType>(); } },
-                { "messageBodyContentType", n => { MessageBodyContentType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.ChatMessageBodyContentType>(); } },
+                { "contentType", n => { ContentType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.BodyType>(); } },
+                { "messageBodyContentType", n => { MessageBodyContentType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ChatMessageBodyContentType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
         }
@@ -73,8 +73,8 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("content", Content);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.BodyType>("contentType", ContentType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.ChatMessageBodyContentType>("messageBodyContentType", MessageBodyContentType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.BodyType>("contentType", ContentType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ChatMessageBodyContentType>("messageBodyContentType", MessageBodyContentType);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);
         }

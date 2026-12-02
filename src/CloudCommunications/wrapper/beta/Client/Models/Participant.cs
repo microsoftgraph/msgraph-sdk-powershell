@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Participant : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Entity, IParsable
+    public partial class Participant : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The info property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo? Info { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo? Info { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo Info { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo Info { get; set; }
 #endif
         /// <summary>The isIdentityAnonymized property</summary>
         public bool? IsIdentityAnonymized { get; set; }
@@ -29,10 +29,10 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>The list of media streams.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaStream>? MediaStreams { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaStream>? MediaStreams { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaStream> MediaStreams { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaStream> MediaStreams { get; set; }
 #endif
         /// <summary>A blob of data provided by the participant in the roster.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -53,46 +53,46 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>Information on whether the participant has recording capability.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RecordingInfo? RecordingInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RecordingInfo? RecordingInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RecordingInfo RecordingInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RecordingInfo RecordingInfo { get; set; }
 #endif
         /// <summary>Indicates the reason why the participant was removed from the roster.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RemovedState? RemovedState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RemovedState? RemovedState { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RemovedState RemovedState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RemovedState RemovedState { get; set; }
 #endif
         /// <summary>Indicates the reason or reasons why media content from this participant is restricted.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeetingRestricted? RestrictedExperience { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeetingRestricted? RestrictedExperience { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeetingRestricted RestrictedExperience { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeetingRestricted RestrictedExperience { get; set; }
 #endif
         /// <summary>Indicates the roster sequence number the participant was last updated in.</summary>
         public long? RosterSequenceNumber { get; set; }
         /// <summary>The latest synthetic media detection result reported for this participant by an in-call detection bot. Nullable. Set to null when no detection is reported. Populated asynchronously after a successful call to reportSyntheticMedia.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.SyntheticMediaDetectionInfo? SyntheticMediaDetection { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.SyntheticMediaDetectionInfo? SyntheticMediaDetection { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.SyntheticMediaDetectionInfo SyntheticMediaDetection { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.SyntheticMediaDetectionInfo SyntheticMediaDetection { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Participant"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Participant"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Participant CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Participant CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Participant();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Participant();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -102,18 +102,18 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "info", n => { Info = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo.CreateFromDiscriminatorValue); } },
+                { "info", n => { Info = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo.CreateFromDiscriminatorValue); } },
                 { "isIdentityAnonymized", n => { IsIdentityAnonymized = n.GetBoolValue(); } },
                 { "isInLobby", n => { IsInLobby = n.GetBoolValue(); } },
                 { "isMuted", n => { IsMuted = n.GetBoolValue(); } },
-                { "mediaStreams", n => { MediaStreams = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaStream>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaStream.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mediaStreams", n => { MediaStreams = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaStream>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaStream.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "metadata", n => { Metadata = n.GetStringValue(); } },
                 { "preferredDisplayName", n => { PreferredDisplayName = n.GetStringValue(); } },
-                { "recordingInfo", n => { RecordingInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RecordingInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RecordingInfo.CreateFromDiscriminatorValue); } },
-                { "removedState", n => { RemovedState = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RemovedState>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RemovedState.CreateFromDiscriminatorValue); } },
-                { "restrictedExperience", n => { RestrictedExperience = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeetingRestricted>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeetingRestricted.CreateFromDiscriminatorValue); } },
+                { "recordingInfo", n => { RecordingInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RecordingInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RecordingInfo.CreateFromDiscriminatorValue); } },
+                { "removedState", n => { RemovedState = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RemovedState>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RemovedState.CreateFromDiscriminatorValue); } },
+                { "restrictedExperience", n => { RestrictedExperience = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeetingRestricted>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeetingRestricted.CreateFromDiscriminatorValue); } },
                 { "rosterSequenceNumber", n => { RosterSequenceNumber = n.GetLongValue(); } },
-                { "syntheticMediaDetection", n => { SyntheticMediaDetection = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.SyntheticMediaDetectionInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.SyntheticMediaDetectionInfo.CreateFromDiscriminatorValue); } },
+                { "syntheticMediaDetection", n => { SyntheticMediaDetection = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.SyntheticMediaDetectionInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.SyntheticMediaDetectionInfo.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -124,18 +124,18 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo>("info", Info);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo>("info", Info);
             writer.WriteBoolValue("isIdentityAnonymized", IsIdentityAnonymized);
             writer.WriteBoolValue("isInLobby", IsInLobby);
             writer.WriteBoolValue("isMuted", IsMuted);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaStream>("mediaStreams", MediaStreams);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaStream>("mediaStreams", MediaStreams);
             writer.WriteStringValue("metadata", Metadata);
             writer.WriteStringValue("preferredDisplayName", PreferredDisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RecordingInfo>("recordingInfo", RecordingInfo);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RemovedState>("removedState", RemovedState);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeetingRestricted>("restrictedExperience", RestrictedExperience);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RecordingInfo>("recordingInfo", RecordingInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RemovedState>("removedState", RemovedState);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeetingRestricted>("restrictedExperience", RestrictedExperience);
             writer.WriteLongValue("rosterSequenceNumber", RosterSequenceNumber);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.SyntheticMediaDetectionInfo>("syntheticMediaDetection", SyntheticMediaDetection);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.SyntheticMediaDetectionInfo>("syntheticMediaDetection", SyntheticMediaDetection);
         }
     }
 }

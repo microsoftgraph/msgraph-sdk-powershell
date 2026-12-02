@@ -20,9 +20,11 @@ if ($PSEdition -ne 'Core') { throw 'This gate requires PowerShell 7.' }
 if (Get-Module Microsoft.Graph.Authentication) { throw 'Run this gate in a fresh process.' }
 $manifest = (Resolve-Path -LiteralPath $ManifestPath).Path
 $module = Import-Module $manifest -PassThru
+$nounPrefix = if ($ApiVersion -eq 'beta') { 'MgBeta' } else { 'Mg' }
+$getCommand = "Get-${nounPrefix}SchemaExtension_Get"
 $auth = Get-Module Microsoft.Graph.Authentication
 if (-not $auth -or $auth.Version -lt [version]'2.41.2') { throw 'The manifest must import Authentication 2.41.2 or newer.' }
-foreach ($name in 'New-MgSchemaExtension', 'Update-MgSchemaExtension', 'Remove-MgSchemaExtension', 'Get-MgSchemaExtension_Get') {
+foreach ($name in "New-${nounPrefix}SchemaExtension", "Update-${nounPrefix}SchemaExtension", "Remove-${nounPrefix}SchemaExtension", $getCommand) {
     if (-not $module.ExportedCmdlets.ContainsKey($name)) { throw "Missing compiled cmdlet: $name" }
 }
 
@@ -173,7 +175,7 @@ try {
     if ($engine.HadErrors) { throw ($engine.Streams.Error | Out-String) }
     $engine.Commands.Clear()
 
-    $result = Get-MgSchemaExtension_Get -SchemaExtensionId $id -Headers @{ 'x-offline-marker' = 'session-proof' }
+    $result = & $getCommand -SchemaExtensionId $id -Headers @{ 'x-offline-marker' = 'session-proof' }
     if ($result.Id -cne 'offline-proof' -or $handler.Requests.Count -ne 1 -or $handler.Requests[0].Marker -cne 'session-proof') {
         throw 'GET/session/header contract failed.'
     }
@@ -182,12 +184,12 @@ try {
     $runtime = [AppDomain]::CurrentDomain.GetAssemblies() | Where-Object { $_.GetName().Name -eq 'Microsoft.Graph.Wrapper.Runtime' }
     $cache = $runtime.GetType('Microsoft.Graph.Wrapper.Runtime.SessionAdapterCache', $true).GetField('_adapter', [Reflection.BindingFlags]'NonPublic,Static')
     $adapter = $cache.GetValue($null)
-    $null = Get-MgSchemaExtension_Get -SchemaExtensionId $id
+    $null = & $getCommand -SchemaExtensionId $id
     if (-not [object]::ReferenceEquals($adapter, $cache.GetValue($null))) { throw 'Session adapter was not reused.' }
     $checks.Add('Session adapter reuse')
 
     foreach ($verb in 'New', 'Update', 'Remove') {
-        $name = "$verb-MgSchemaExtension"
+        $name = "$verb-${nounPrefix}SchemaExtension"
         $arguments = @{}
         if ($verb -ne 'New') { $arguments.SchemaExtensionId = $id }
         if ($verb -ne 'Remove') {
@@ -238,7 +240,10 @@ try {
         $root = [Microsoft.Graph.PowerShell.Authentication.Helpers.HttpHelpers]::GetGraphServiceRoot($profile)
         $profileAdapter = $runtime.GetType('Microsoft.Graph.Wrapper.Runtime.SessionAdapterCache', $true).
             GetMethod('GetOrCreate').Invoke($null, @($sharedClient, $root))
-        $profileClient = [Microsoft.Graph.PowerShell.SchemaExtensions.Client.ApiClient]::new($profileAdapter)
+        $profileNamespace = if ($ApiVersion -eq 'beta') { 'Beta.' } else { '' }
+        $clientType = "Microsoft.Graph.PowerShell.${profileNamespace}SchemaExtensions.Client.ApiClient" -as [type]
+        if (-not $clientType) { throw 'The profile-specific client type was not loaded.' }
+        $profileClient = $clientType::new($profileAdapter)
         $before = $handler.Requests.Count
         $result = $profileClient.SchemaExtensions[$id].GetAsync().GetAwaiter().GetResult()
         if ($result.Id -cne 'offline-proof' -or $handler.Requests.Count -ne $before + 1) { throw 'Alternating profile GET failed.' }
@@ -253,7 +258,7 @@ try {
     Set-MgRequestContext -ClientTimeout 42
     if ($null -ne $session.GraphHttpClient) { throw 'Request-context change did not invalidate the client.' }
     $handler = Set-OfflineClient
-    $null = Get-MgSchemaExtension_Get -SchemaExtensionId $id
+    $null = & $getCommand -SchemaExtensionId $id
     Assert-Request $handler 0 'GET' $itemUri
     if ([object]::ReferenceEquals($adapter, $cache.GetValue($null)) -or $session.GraphHttpClient.Timeout.TotalSeconds -ne 42) {
         throw 'Request-context change did not rebuild the adapter with the new timeout.'
@@ -264,7 +269,7 @@ try {
     Connect-MgGraph -AccessToken (ConvertTo-SecureString $token -AsPlainText -Force) -Environment $Environment -NoWelcome
     if ($null -ne $session.GraphHttpClient) { throw 'Reconnect did not invalidate the client.' }
     $handler = Set-OfflineClient
-    $null = Get-MgSchemaExtension_Get -SchemaExtensionId $id
+    $null = & $getCommand -SchemaExtensionId $id
     Assert-Request $handler 0 'GET' $itemUri
     if ([object]::ReferenceEquals($adapter, $cache.GetValue($null))) { throw 'Reconnect reused a stale adapter.' }
     $checks.Add('Reconnect uses new token, client and adapter')
@@ -272,7 +277,7 @@ try {
     Disconnect-MgGraph | Out-Null
     if ($null -ne $session.GraphHttpClient -or $null -ne (Get-MgContext)) { throw 'Disconnect retained the active session.' }
     try {
-        $null = Get-MgSchemaExtension_Get -SchemaExtensionId $id
+        $null = & $getCommand -SchemaExtensionId $id
         throw 'Expected NoGraphSession.'
     }
     catch {
@@ -291,7 +296,7 @@ try {
     $originalTerminal = $terminalField.GetValue($tokenClient)
     $terminalField.SetValue($tokenClient, $explicitHandler)
     try {
-        $result = Get-MgSchemaExtension_Get -SchemaExtensionId $id -AccessToken 'explicit-offline-token'
+        $result = & $getCommand -SchemaExtensionId $id -AccessToken 'explicit-offline-token'
         $token = 'explicit-offline-token'
         if ($result.Id -cne 'offline-proof' -or $explicitHandler.Requests.Count -ne 1 -or $null -ne (Get-MgContext)) {
             throw 'Explicit-token invocation failed without a session.'

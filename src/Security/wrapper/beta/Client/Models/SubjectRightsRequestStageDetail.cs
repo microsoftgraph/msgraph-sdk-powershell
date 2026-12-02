@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Describes the error, if any, for the current stage.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.PublicError? Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PublicError? Error { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.PublicError Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PublicError Error { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -31,11 +31,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The stage of the subject rights request.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestStage? Stage { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestStage? Stage { get; set; }
         /// <summary>Status of the current stage. The possible values are: notStarted, current, completed, failed, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestStageStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestStageStatus? Status { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestStageDetail"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestStageDetail"/> and sets the default values.
         /// </summary>
         public SubjectRightsRequestStageDetail()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestStageDetail"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestStageDetail"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestStageDetail CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestStageDetail CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestStageDetail();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestStageDetail();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,10 +59,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Security.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
+                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "stage", n => { Stage = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestStage>(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestStageStatus>(); } },
+                { "stage", n => { Stage = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestStage>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestStageStatus>(); } },
             };
         }
         /// <summary>
@@ -72,10 +72,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.PublicError>("error", Error);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PublicError>("error", Error);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestStage>("stage", Stage);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SubjectRightsRequestStageStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestStage>("stage", Stage);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SubjectRightsRequestStageStatus>("status", Status);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Ring : global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity, IParsable
+    public partial class Ring : global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The date and time when the ring is created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Read-only</summary>
@@ -35,18 +35,18 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         /// <summary>The excludedGroupAssignment property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ExcludedGroupAssignment? ExcludedGroupAssignment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ExcludedGroupAssignment? ExcludedGroupAssignment { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ExcludedGroupAssignment ExcludedGroupAssignment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ExcludedGroupAssignment ExcludedGroupAssignment { get; set; }
 #endif
         /// <summary>The includedGroupAssignment property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.IncludedGroupAssignment? IncludedGroupAssignment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.IncludedGroupAssignment? IncludedGroupAssignment { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.IncludedGroupAssignment IncludedGroupAssignment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.IncludedGroupAssignment IncludedGroupAssignment { get; set; }
 #endif
         /// <summary>The pause action for the update ring. Required.</summary>
         public bool? IsPaused { get; set; }
@@ -55,12 +55,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Ring"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Ring"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Ring CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Ring CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Ring();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Ring();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,8 +74,8 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
                 { "deferralInDays", n => { DeferralInDays = n.GetIntValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "excludedGroupAssignment", n => { ExcludedGroupAssignment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ExcludedGroupAssignment>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ExcludedGroupAssignment.CreateFromDiscriminatorValue); } },
-                { "includedGroupAssignment", n => { IncludedGroupAssignment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.IncludedGroupAssignment>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.IncludedGroupAssignment.CreateFromDiscriminatorValue); } },
+                { "excludedGroupAssignment", n => { ExcludedGroupAssignment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ExcludedGroupAssignment>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ExcludedGroupAssignment.CreateFromDiscriminatorValue); } },
+                { "includedGroupAssignment", n => { IncludedGroupAssignment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.IncludedGroupAssignment>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.IncludedGroupAssignment.CreateFromDiscriminatorValue); } },
                 { "isPaused", n => { IsPaused = n.GetBoolValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
             };
@@ -92,8 +92,8 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
             writer.WriteIntValue("deferralInDays", DeferralInDays);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ExcludedGroupAssignment>("excludedGroupAssignment", ExcludedGroupAssignment);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.IncludedGroupAssignment>("includedGroupAssignment", IncludedGroupAssignment);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ExcludedGroupAssignment>("excludedGroupAssignment", ExcludedGroupAssignment);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.IncludedGroupAssignment>("includedGroupAssignment", IncludedGroupAssignment);
             writer.WriteBoolValue("isPaused", IsPaused);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
         }

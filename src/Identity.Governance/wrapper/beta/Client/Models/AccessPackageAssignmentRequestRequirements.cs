@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Answers that have already been provided.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageAnswer>? ExistingAnswers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageAnswer>? ExistingAnswers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageAnswer> ExistingAnswers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageAnswer> ExistingAnswers { get; set; }
 #endif
         /// <summary>Indicates whether a request must be approved by an approver.</summary>
         public bool? IsApprovalRequired { get; set; }
@@ -65,29 +65,29 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Questions that are configured on the policy. The questions can be required or optional; callers can determine whether a question is required or optional based on the isRequired property on accessPackageQuestion.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageQuestion>? Questions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageQuestion>? Questions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageQuestion> Questions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageQuestion> Questions { get; set; }
 #endif
         /// <summary>Schedule restrictions enforced, if any.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule? Schedule { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule? Schedule { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule Schedule { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule Schedule { get; set; }
 #endif
         /// <summary>The status of the process to process the verifiable credential, if any.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.VerifiableCredentialRequirementStatus? VerifiableCredentialRequirementStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.VerifiableCredentialRequirementStatus? VerifiableCredentialRequirementStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.VerifiableCredentialRequirementStatus VerifiableCredentialRequirementStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.VerifiableCredentialRequirementStatus VerifiableCredentialRequirementStatus { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageAssignmentRequestRequirements"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageAssignmentRequestRequirements"/> and sets the default values.
         /// </summary>
         public AccessPackageAssignmentRequestRequirements()
         {
@@ -96,12 +96,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageAssignmentRequestRequirements"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageAssignmentRequestRequirements"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageAssignmentRequestRequirements CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageAssignmentRequestRequirements CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageAssignmentRequestRequirements();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageAssignmentRequestRequirements();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -111,7 +111,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "existingAnswers", n => { ExistingAnswers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageAnswer>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageAnswer.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "existingAnswers", n => { ExistingAnswers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageAnswer>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageAnswer.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isApprovalRequired", n => { IsApprovalRequired = n.GetBoolValue(); } },
                 { "isApprovalRequiredForExtension", n => { IsApprovalRequiredForExtension = n.GetBoolValue(); } },
                 { "isCustomAssignmentScheduleAllowed", n => { IsCustomAssignmentScheduleAllowed = n.GetBoolValue(); } },
@@ -120,9 +120,9 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
                 { "policyDescription", n => { PolicyDescription = n.GetStringValue(); } },
                 { "policyDisplayName", n => { PolicyDisplayName = n.GetStringValue(); } },
                 { "policyId", n => { PolicyId = n.GetStringValue(); } },
-                { "questions", n => { Questions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageQuestion>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageQuestion.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "schedule", n => { Schedule = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule.CreateFromDiscriminatorValue); } },
-                { "verifiableCredentialRequirementStatus", n => { VerifiableCredentialRequirementStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.VerifiableCredentialRequirementStatus>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.VerifiableCredentialRequirementStatus.CreateFromDiscriminatorValue); } },
+                { "questions", n => { Questions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageQuestion>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageQuestion.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "schedule", n => { Schedule = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule.CreateFromDiscriminatorValue); } },
+                { "verifiableCredentialRequirementStatus", n => { VerifiableCredentialRequirementStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.VerifiableCredentialRequirementStatus>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.VerifiableCredentialRequirementStatus.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -132,7 +132,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageAnswer>("existingAnswers", ExistingAnswers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageAnswer>("existingAnswers", ExistingAnswers);
             writer.WriteBoolValue("isApprovalRequired", IsApprovalRequired);
             writer.WriteBoolValue("isApprovalRequiredForExtension", IsApprovalRequiredForExtension);
             writer.WriteBoolValue("isCustomAssignmentScheduleAllowed", IsCustomAssignmentScheduleAllowed);
@@ -141,9 +141,9 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             writer.WriteStringValue("policyDescription", PolicyDescription);
             writer.WriteStringValue("policyDisplayName", PolicyDisplayName);
             writer.WriteStringValue("policyId", PolicyId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageQuestion>("questions", Questions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule>("schedule", Schedule);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.VerifiableCredentialRequirementStatus>("verifiableCredentialRequirementStatus", VerifiableCredentialRequirementStatus);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageQuestion>("questions", Questions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule>("schedule", Schedule);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.VerifiableCredentialRequirementStatus>("verifiableCredentialRequirementStatus", VerifiableCredentialRequirementStatus);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

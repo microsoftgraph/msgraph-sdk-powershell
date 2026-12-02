@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -33,7 +33,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public string ImageWebUrl { get; set; }
 #endif
         /// <summary>Enumeration value that indicates the layout of the title area. The possible values are: imageAndTitle, plain, colorBlock, overlap, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.TitleAreaLayoutType? Layout { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TitleAreaLayoutType? Layout { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -45,10 +45,10 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>Contains collections of data that can be processed by server side services like search index and link fixup.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ServerProcessedContent? ServerProcessedContent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ServerProcessedContent? ServerProcessedContent { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ServerProcessedContent ServerProcessedContent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ServerProcessedContent ServerProcessedContent { get; set; }
 #endif
         /// <summary>Indicates whether the author should be shown in title area.</summary>
         public bool? ShowAuthor { get; set; }
@@ -65,9 +65,9 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public string TextAboveTitle { get; set; }
 #endif
         /// <summary>Enumeration value that indicates the text alignment of the title area. The possible values are: left, center, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.TitleAreaTextAlignmentType? TextAlignment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TitleAreaTextAlignmentType? TextAlignment { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.TitleArea"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TitleArea"/> and sets the default values.
         /// </summary>
         public TitleArea()
         {
@@ -76,12 +76,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.TitleArea"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TitleArea"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Applications.Client.Models.TitleArea CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TitleArea CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.TitleArea();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TitleArea();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -94,14 +94,14 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
                 { "alternativeText", n => { AlternativeText = n.GetStringValue(); } },
                 { "enableGradientEffect", n => { EnableGradientEffect = n.GetBoolValue(); } },
                 { "imageWebUrl", n => { ImageWebUrl = n.GetStringValue(); } },
-                { "layout", n => { Layout = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.TitleAreaLayoutType>(); } },
+                { "layout", n => { Layout = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TitleAreaLayoutType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "serverProcessedContent", n => { ServerProcessedContent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ServerProcessedContent>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.ServerProcessedContent.CreateFromDiscriminatorValue); } },
+                { "serverProcessedContent", n => { ServerProcessedContent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ServerProcessedContent>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ServerProcessedContent.CreateFromDiscriminatorValue); } },
                 { "showAuthor", n => { ShowAuthor = n.GetBoolValue(); } },
                 { "showPublishedDate", n => { ShowPublishedDate = n.GetBoolValue(); } },
                 { "showTextBlockAboveTitle", n => { ShowTextBlockAboveTitle = n.GetBoolValue(); } },
                 { "textAboveTitle", n => { TextAboveTitle = n.GetStringValue(); } },
-                { "textAlignment", n => { TextAlignment = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.TitleAreaTextAlignmentType>(); } },
+                { "textAlignment", n => { TextAlignment = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TitleAreaTextAlignmentType>(); } },
             };
         }
         /// <summary>
@@ -114,14 +114,14 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             writer.WriteStringValue("alternativeText", AlternativeText);
             writer.WriteBoolValue("enableGradientEffect", EnableGradientEffect);
             writer.WriteStringValue("imageWebUrl", ImageWebUrl);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.TitleAreaLayoutType>("layout", Layout);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TitleAreaLayoutType>("layout", Layout);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ServerProcessedContent>("serverProcessedContent", ServerProcessedContent);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ServerProcessedContent>("serverProcessedContent", ServerProcessedContent);
             writer.WriteBoolValue("showAuthor", ShowAuthor);
             writer.WriteBoolValue("showPublishedDate", ShowPublishedDate);
             writer.WriteBoolValue("showTextBlockAboveTitle", ShowTextBlockAboveTitle);
             writer.WriteStringValue("textAboveTitle", TextAboveTitle);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.TitleAreaTextAlignmentType>("textAlignment", TextAlignment);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TitleAreaTextAlignmentType>("textAlignment", TextAlignment);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

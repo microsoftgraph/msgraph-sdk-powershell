@@ -5,36 +5,36 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ChatMessage : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Entity, IParsable
+    public partial class ChatMessage : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>References to attached objects like files, tabs, meetings etc.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageAttachment>? Attachments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageAttachment>? Attachments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageAttachment> Attachments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageAttachment> Attachments { get; set; }
 #endif
         /// <summary>The body property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageBody? Body { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageBody? Body { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageBody Body { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageBody Body { get; set; }
 #endif
         /// <summary>If the message was sent in a channel, represents identity of the channel.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChannelIdentity? ChannelIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChannelIdentity? ChannelIdentity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChannelIdentity ChannelIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChannelIdentity ChannelIdentity { get; set; }
 #endif
         /// <summary>If the message was sent in a chat, represents the identity of the chat.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,10 +47,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Read-only. Inline citations that reference external sources cited in the message. Citations are system-generated for bot messages and appear as a typed collection.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageCitation>? Citations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageCitation>? Citations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageCitation> Citations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageCitation> Citations { get; set; }
 #endif
         /// <summary>Timestamp of when the chat message was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -67,31 +67,31 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Read-only.  If present, represents details of an event that happened in a chat, a channel, or a team, for example, adding new members. For event messages, the messageType property will be set to systemEventMessage.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EventMessageDetail? EventDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EventMessageDetail? EventDetail { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EventMessageDetail EventDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EventMessageDetail EventDetail { get; set; }
 #endif
         /// <summary>Details of the sender of the chat message. Can only be set during migration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet? From { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet? From { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet From { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet From { get; set; }
 #endif
         /// <summary>The hasReplies property</summary>
         public bool? HasReplies { get; set; }
         /// <summary>Content in a message hosted by Microsoft Teams - for example, images or code snippets.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageHostedContent>? HostedContents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageHostedContent>? HostedContents { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageHostedContent> HostedContents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageHostedContent> HostedContents { get; set; }
 #endif
         /// <summary>The importance property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageImportance? Importance { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageImportance? Importance { get; set; }
         /// <summary>Read-only. Timestamp when edits to the chat message were made. Triggers an &apos;Edited&apos; flag in the Teams UI. If no edits are made the value is null.</summary>
         public DateTimeOffset? LastEditedDateTime { get; set; }
         /// <summary>Read-only. Timestamp when the chat message is created (initial setting) or modified, including when a reaction is added or removed.</summary>
@@ -107,52 +107,52 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>List of entities mentioned in the chat message. Supported entities are: user, bot, team, channel, chat, and tag.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageMention>? Mentions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageMention>? Mentions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageMention> Mentions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageMention> Mentions { get; set; }
 #endif
         /// <summary>List of activity history of a message item, including modification time and actions, such as reactionAdded, reactionRemoved, or reaction changes, on the message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageHistoryItem>? MessageHistory { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageHistoryItem>? MessageHistory { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageHistoryItem> MessageHistory { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageHistoryItem> MessageHistory { get; set; }
 #endif
         /// <summary>The messageType property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageType? MessageType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageType? MessageType { get; set; }
         /// <summary>User attribution of the message when bot sends a message on behalf of a user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet? OnBehalfOf { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet? OnBehalfOf { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet OnBehalfOf { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet OnBehalfOf { get; set; }
 #endif
         /// <summary>Defines the properties of a policy violation set by a data loss prevention (DLP) application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessagePolicyViolation? PolicyViolation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessagePolicyViolation? PolicyViolation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessagePolicyViolation PolicyViolation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessagePolicyViolation PolicyViolation { get; set; }
 #endif
         /// <summary>Reactions for this chat message (for example, Like).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageReaction>? Reactions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageReaction>? Reactions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageReaction> Reactions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageReaction> Reactions { get; set; }
 #endif
         /// <summary>Replies for a specified message. Supports $expand for channel messages.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessage>? Replies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessage>? Replies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessage> Replies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessage> Replies { get; set; }
 #endif
         /// <summary>Read-only. ID of the parent chat message or root chat message of the thread. (Only applies to chat messages in channels, not chats.)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -189,16 +189,16 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessage"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessage"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessage CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessage CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.targetedChatMessage" => new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TargetedChatMessage(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessage(),
+                "#microsoft.graph.targetedChatMessage" => new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TargetedChatMessage(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessage(),
             };
         }
         /// <summary>
@@ -209,29 +209,29 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageAttachment>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageAttachment.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "body", n => { Body = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageBody>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageBody.CreateFromDiscriminatorValue); } },
-                { "channelIdentity", n => { ChannelIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChannelIdentity>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChannelIdentity.CreateFromDiscriminatorValue); } },
+                { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageAttachment>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageAttachment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "body", n => { Body = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageBody>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageBody.CreateFromDiscriminatorValue); } },
+                { "channelIdentity", n => { ChannelIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChannelIdentity>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChannelIdentity.CreateFromDiscriminatorValue); } },
                 { "chatId", n => { ChatId = n.GetStringValue(); } },
-                { "citations", n => { Citations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageCitation>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageCitation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "citations", n => { Citations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageCitation>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageCitation.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "deletedDateTime", n => { DeletedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "etag", n => { Etag = n.GetStringValue(); } },
-                { "eventDetail", n => { EventDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EventMessageDetail>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EventMessageDetail.CreateFromDiscriminatorValue); } },
-                { "from", n => { From = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet.CreateFromDiscriminatorValue); } },
+                { "eventDetail", n => { EventDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EventMessageDetail>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EventMessageDetail.CreateFromDiscriminatorValue); } },
+                { "from", n => { From = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet.CreateFromDiscriminatorValue); } },
                 { "hasReplies", n => { HasReplies = n.GetBoolValue(); } },
-                { "hostedContents", n => { HostedContents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageHostedContent>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageHostedContent.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "importance", n => { Importance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageImportance>(); } },
+                { "hostedContents", n => { HostedContents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageHostedContent>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageHostedContent.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "importance", n => { Importance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageImportance>(); } },
                 { "lastEditedDateTime", n => { LastEditedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "locale", n => { Locale = n.GetStringValue(); } },
-                { "mentions", n => { Mentions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageMention>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageMention.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "messageHistory", n => { MessageHistory = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageHistoryItem>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageHistoryItem.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "messageType", n => { MessageType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageType>(); } },
-                { "onBehalfOf", n => { OnBehalfOf = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet.CreateFromDiscriminatorValue); } },
-                { "policyViolation", n => { PolicyViolation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessagePolicyViolation>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessagePolicyViolation.CreateFromDiscriminatorValue); } },
-                { "reactions", n => { Reactions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageReaction>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageReaction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "replies", n => { Replies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessage>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessage.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mentions", n => { Mentions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageMention>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageMention.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "messageHistory", n => { MessageHistory = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageHistoryItem>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageHistoryItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "messageType", n => { MessageType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageType>(); } },
+                { "onBehalfOf", n => { OnBehalfOf = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet.CreateFromDiscriminatorValue); } },
+                { "policyViolation", n => { PolicyViolation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessagePolicyViolation>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessagePolicyViolation.CreateFromDiscriminatorValue); } },
+                { "reactions", n => { Reactions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageReaction>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageReaction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "replies", n => { Replies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessage>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessage.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "replyToId", n => { ReplyToId = n.GetStringValue(); } },
                 { "subject", n => { Subject = n.GetStringValue(); } },
                 { "summary", n => { Summary = n.GetStringValue(); } },
@@ -246,29 +246,29 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageAttachment>("attachments", Attachments);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageBody>("body", Body);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChannelIdentity>("channelIdentity", ChannelIdentity);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageAttachment>("attachments", Attachments);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageBody>("body", Body);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChannelIdentity>("channelIdentity", ChannelIdentity);
             writer.WriteStringValue("chatId", ChatId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageCitation>("citations", Citations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageCitation>("citations", Citations);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDateTimeOffsetValue("deletedDateTime", DeletedDateTime);
             writer.WriteStringValue("etag", Etag);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EventMessageDetail>("eventDetail", EventDetail);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet>("from", From);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EventMessageDetail>("eventDetail", EventDetail);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet>("from", From);
             writer.WriteBoolValue("hasReplies", HasReplies);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageHostedContent>("hostedContents", HostedContents);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageImportance>("importance", Importance);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageHostedContent>("hostedContents", HostedContents);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageImportance>("importance", Importance);
             writer.WriteDateTimeOffsetValue("lastEditedDateTime", LastEditedDateTime);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("locale", Locale);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageMention>("mentions", Mentions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageHistoryItem>("messageHistory", MessageHistory);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageType>("messageType", MessageType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet>("onBehalfOf", OnBehalfOf);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessagePolicyViolation>("policyViolation", PolicyViolation);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessageReaction>("reactions", Reactions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ChatMessage>("replies", Replies);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageMention>("mentions", Mentions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageHistoryItem>("messageHistory", MessageHistory);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageType>("messageType", MessageType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageFromIdentitySet>("onBehalfOf", OnBehalfOf);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessagePolicyViolation>("policyViolation", PolicyViolation);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessageReaction>("reactions", Reactions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ChatMessage>("replies", Replies);
             writer.WriteStringValue("replyToId", ReplyToId);
             writer.WriteStringValue("subject", Subject);
             writer.WriteStringValue("summary", Summary);

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,7 +15,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Codec name used to encode audio for transmission on the network. The possible values are: unknown, invalid, cn, pcma, pcmu, amrWide, g722, g7221, g7221c, g729, multiChannelAudio, muchv2, opus, satin, satinFullband, rtAudio8, rtAudio16, silk, silkNarrow, silkWide, siren, xmsRta, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.AudioCodec? AudioCodec { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.AudioCodec? AudioCodec { get; set; }
         /// <summary>Average Network Mean Opinion Score degradation for stream. Represents how much the network loss and jitter has impacted the quality of received audio.</summary>
         public float? AverageAudioDegradation { get; set; }
         /// <summary>Average jitter for the stream computed as specified in RFC 3550, denoted in ISO 8601 format. For example, 1 second is denoted as &apos;PT1S&apos;, where &apos;P&apos; is the duration designator, &apos;T&apos; is the time designator, and &apos;S&apos; is the second designator.</summary>
@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         /// <summary>UTC time when the stream started. The DateTimeOffset type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. This field is only available for streams that use the SIP protocol.</summary>
         public DateTimeOffset? StartDateTime { get; set; }
         /// <summary>The streamDirection property</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.MediaStreamDirection? StreamDirection { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.MediaStreamDirection? StreamDirection { get; set; }
         /// <summary>Unique identifier for the stream.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -85,11 +85,11 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         public string StreamId { get; set; }
 #endif
         /// <summary>Codec name used to encode video for transmission on the network. The possible values are: unknown, invalid, av1, h263, h264, h264s, h264uc, h265, rtvc1, rtVideo, xrtvc1, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.VideoCodec? VideoCodec { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.VideoCodec? VideoCodec { get; set; }
         /// <summary>True if the media stream bypassed the Mediation Server and went straight between client and PSTN Gateway/PBX, false otherwise.</summary>
         public bool? WasMediaBypassed { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.MediaStream"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.MediaStream"/> and sets the default values.
         /// </summary>
         public MediaStream()
         {
@@ -98,12 +98,12 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.MediaStream"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.MediaStream"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.MediaStream CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.MediaStream CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.MediaStream();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.MediaStream();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -113,7 +113,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "audioCodec", n => { AudioCodec = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.AudioCodec>(); } },
+                { "audioCodec", n => { AudioCodec = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.AudioCodec>(); } },
                 { "averageAudioDegradation", n => { AverageAudioDegradation = n.GetFloatValue(); } },
                 { "averageAudioNetworkJitter", n => { AverageAudioNetworkJitter = n.GetTimeSpanValue(); } },
                 { "averageBandwidthEstimate", n => { AverageBandwidthEstimate = n.GetLongValue(); } },
@@ -140,9 +140,9 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
                 { "postForwardErrorCorrectionPacketLossRate", n => { PostForwardErrorCorrectionPacketLossRate = n.GetFloatValue(); } },
                 { "rmsFreezeDuration", n => { RmsFreezeDuration = n.GetTimeSpanValue(); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
-                { "streamDirection", n => { StreamDirection = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.MediaStreamDirection>(); } },
+                { "streamDirection", n => { StreamDirection = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.MediaStreamDirection>(); } },
                 { "streamId", n => { StreamId = n.GetStringValue(); } },
-                { "videoCodec", n => { VideoCodec = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.VideoCodec>(); } },
+                { "videoCodec", n => { VideoCodec = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.VideoCodec>(); } },
                 { "wasMediaBypassed", n => { WasMediaBypassed = n.GetBoolValue(); } },
             };
         }
@@ -153,7 +153,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.AudioCodec>("audioCodec", AudioCodec);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.AudioCodec>("audioCodec", AudioCodec);
             writer.WriteFloatValue("averageAudioDegradation", AverageAudioDegradation);
             writer.WriteTimeSpanValue("averageAudioNetworkJitter", AverageAudioNetworkJitter);
             writer.WriteLongValue("averageBandwidthEstimate", AverageBandwidthEstimate);
@@ -180,9 +180,9 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
             writer.WriteFloatValue("postForwardErrorCorrectionPacketLossRate", PostForwardErrorCorrectionPacketLossRate);
             writer.WriteTimeSpanValue("rmsFreezeDuration", RmsFreezeDuration);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.MediaStreamDirection>("streamDirection", StreamDirection);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.MediaStreamDirection>("streamDirection", StreamDirection);
             writer.WriteStringValue("streamId", StreamId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.VideoCodec>("videoCodec", VideoCodec);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.VideoCodec>("videoCodec", VideoCodec);
             writer.WriteBoolValue("wasMediaBypassed", WasMediaBypassed);
             writer.WriteAdditionalData(AdditionalData);
         }

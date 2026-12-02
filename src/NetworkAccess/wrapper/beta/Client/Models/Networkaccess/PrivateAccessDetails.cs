@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -13,7 +13,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
     #pragma warning restore CS1591
     {
         /// <summary>Type of accessed application. Access type options: QuickAccess, PrivateAccess.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.AccessType? AccessType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.AccessType? AccessType { get; set; }
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The unique identifier for Application segment ID from Azure AD.</summary>
@@ -25,7 +25,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         public string AppSegmentId { get; set; }
 #endif
         /// <summary>Status of a connection. Status options: Open, Active, Closed.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ConnectionStatus? ConnectionStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ConnectionStatus? ConnectionStatus { get; set; }
         /// <summary>Private access connector ID.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -69,13 +69,13 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>Details about third-party tokens used in the transaction.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ThirdPartyTokenDetails? ThirdPartyTokenDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ThirdPartyTokenDetails? ThirdPartyTokenDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ThirdPartyTokenDetails ThirdPartyTokenDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ThirdPartyTokenDetails ThirdPartyTokenDetails { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails"/> and sets the default values.
         /// </summary>
         public PrivateAccessDetails()
         {
@@ -84,12 +84,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -99,15 +99,15 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "accessType", n => { AccessType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.AccessType>(); } },
+                { "accessType", n => { AccessType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.AccessType>(); } },
                 { "appSegmentId", n => { AppSegmentId = n.GetStringValue(); } },
-                { "connectionStatus", n => { ConnectionStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ConnectionStatus>(); } },
+                { "connectionStatus", n => { ConnectionStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ConnectionStatus>(); } },
                 { "connectorId", n => { ConnectorId = n.GetStringValue(); } },
                 { "connectorIp", n => { ConnectorIp = n.GetStringValue(); } },
                 { "connectorName", n => { ConnectorName = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "processingRegion", n => { ProcessingRegion = n.GetStringValue(); } },
-                { "thirdPartyTokenDetails", n => { ThirdPartyTokenDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ThirdPartyTokenDetails>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ThirdPartyTokenDetails.CreateFromDiscriminatorValue); } },
+                { "thirdPartyTokenDetails", n => { ThirdPartyTokenDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ThirdPartyTokenDetails>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ThirdPartyTokenDetails.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -117,15 +117,15 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.AccessType>("accessType", AccessType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.AccessType>("accessType", AccessType);
             writer.WriteStringValue("appSegmentId", AppSegmentId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ConnectionStatus>("connectionStatus", ConnectionStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ConnectionStatus>("connectionStatus", ConnectionStatus);
             writer.WriteStringValue("connectorId", ConnectorId);
             writer.WriteStringValue("connectorIp", ConnectorIp);
             writer.WriteStringValue("connectorName", ConnectorName);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("processingRegion", ProcessingRegion);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ThirdPartyTokenDetails>("thirdPartyTokenDetails", ThirdPartyTokenDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ThirdPartyTokenDetails>("thirdPartyTokenDetails", ThirdPartyTokenDetails);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

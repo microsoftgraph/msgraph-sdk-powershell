@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -33,10 +33,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Inline entity definitions that associate entities with the alert.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityDefinition>? EntityDefinitions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityDefinition>? EntityDefinitions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityDefinition> EntityDefinitions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityDefinition> EntityDefinitions { get; set; }
 #endif
         /// <summary>Whether the alert is excluded from automatic correlation. Defaults to false.</summary>
         public bool? IsExcludedFromCorrelation { get; set; }
@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string SentinelWorkspace { get; set; }
 #endif
         /// <summary>The severity property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertSeverity? Severity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertSeverity? Severity { get; set; }
         /// <summary>Short display name shown for the alert in the Defender portal.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -85,7 +85,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string Title { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CreateAlertInput"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CreateAlertInput"/> and sets the default values.
         /// </summary>
         public CreateAlertInput()
         {
@@ -94,12 +94,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CreateAlertInput"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CreateAlertInput"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CreateAlertInput CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CreateAlertInput CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CreateAlertInput();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CreateAlertInput();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -111,14 +111,14 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             {
                 { "category", n => { Category = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "entityDefinitions", n => { EntityDefinitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityDefinition>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "entityDefinitions", n => { EntityDefinitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityDefinition>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isExcludedFromCorrelation", n => { IsExcludedFromCorrelation = n.GetBoolValue(); } },
                 { "linkToIncident", n => { LinkToIncident = n.GetLongValue(); } },
                 { "mitreTechniques", n => { MitreTechniques = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "recommendedActions", n => { RecommendedActions = n.GetStringValue(); } },
                 { "sentinelWorkspace", n => { SentinelWorkspace = n.GetStringValue(); } },
-                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertSeverity>(); } },
+                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertSeverity>(); } },
                 { "title", n => { Title = n.GetStringValue(); } },
             };
         }
@@ -131,14 +131,14 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("category", Category);
             writer.WriteStringValue("description", Description);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityDefinition>("entityDefinitions", EntityDefinitions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityDefinition>("entityDefinitions", EntityDefinitions);
             writer.WriteBoolValue("isExcludedFromCorrelation", IsExcludedFromCorrelation);
             writer.WriteLongValue("linkToIncident", LinkToIncident);
             writer.WriteCollectionOfPrimitiveValues<string>("mitreTechniques", MitreTechniques);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("recommendedActions", RecommendedActions);
             writer.WriteStringValue("sentinelWorkspace", SentinelWorkspace);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertSeverity>("severity", Severity);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertSeverity>("severity", Severity);
             writer.WriteStringValue("title", Title);
             writer.WriteAdditionalData(AdditionalData);
         }

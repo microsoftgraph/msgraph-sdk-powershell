@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ConditionalAccessTemplate : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class ConditionalAccessTemplate : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The user-friendly name of the template.</summary>
@@ -23,10 +23,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The details property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPolicyDetail? Details { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPolicyDetail? Details { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPolicyDetail Details { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPolicyDetail Details { get; set; }
 #endif
         /// <summary>The user-friendly name of the template.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -37,16 +37,16 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public string Name { get; set; }
 #endif
         /// <summary>The scenarios property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TemplateScenarios? Scenarios { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TemplateScenarios? Scenarios { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessTemplate"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessTemplate"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessTemplate();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessTemplate();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -57,9 +57,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "details", n => { Details = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPolicyDetail>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPolicyDetail.CreateFromDiscriminatorValue); } },
+                { "details", n => { Details = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPolicyDetail>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPolicyDetail.CreateFromDiscriminatorValue); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "scenarios", n => { Scenarios = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TemplateScenarios>(); } },
+                { "scenarios", n => { Scenarios = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TemplateScenarios>(); } },
             };
         }
         /// <summary>
@@ -71,9 +71,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("description", Description);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPolicyDetail>("details", Details);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPolicyDetail>("details", Details);
             writer.WriteStringValue("name", Name);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TemplateScenarios>("scenarios", Scenarios);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TemplateScenarios>("scenarios", Scenarios);
         }
     }
 }

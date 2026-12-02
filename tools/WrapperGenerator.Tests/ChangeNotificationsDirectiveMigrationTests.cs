@@ -84,13 +84,13 @@ public sealed class ChangeNotificationsDirectiveMigrationTests
 
         var structuralNames = new Dictionary<string, (string Command, OperationKind Kind)>(StringComparer.Ordinal)
         {
-            ["subscription_ListSubscription"] = ("Get-MgSubscription", OperationKind.Resource),
-            ["subscription_CreateSubscription"] = ("New-MgSubscription", OperationKind.Resource),
-            ["subscription_GetSubscription"] = ("Get-MgSubscription", OperationKind.Resource),
-            ["subscription_UpdateSubscription"] = ("Update-MgSubscription", OperationKind.Resource),
-            ["subscription_DeleteSubscription"] = ("Remove-MgSubscription", OperationKind.Resource),
-            ["subscription_reauthorize"] = ("Invoke-MgSubscriptionReauthorize", OperationKind.Action),
-            ["subscription_getVapidPublicKey"] = ("Get-MgSubscriptionGetVapidPublicKey", OperationKind.Function),
+            ["subscription_ListSubscription"] = (ProfileName.For("Get-MgSubscription", profile), OperationKind.Resource),
+            ["subscription_CreateSubscription"] = (ProfileName.For("New-MgSubscription", profile), OperationKind.Resource),
+            ["subscription_GetSubscription"] = (ProfileName.For("Get-MgSubscription", profile), OperationKind.Resource),
+            ["subscription_UpdateSubscription"] = (ProfileName.For("Update-MgSubscription", profile), OperationKind.Resource),
+            ["subscription_DeleteSubscription"] = (ProfileName.For("Remove-MgSubscription", profile), OperationKind.Resource),
+            ["subscription_reauthorize"] = (ProfileName.For("Invoke-MgSubscriptionReauthorize", profile), OperationKind.Action),
+            ["subscription_getVapidPublicKey"] = (ProfileName.For("Get-MgSubscriptionGetVapidPublicKey", profile), OperationKind.Function),
         };
         var config = new GeneratorConfig("Microsoft.Graph.PowerShell.Test.Client", Path.GetTempPath(),
             UseCollisionData: useCollisionData);
@@ -120,7 +120,7 @@ public sealed class ChangeNotificationsDirectiveMigrationTests
             Assert.Equal(expected.Command, $"{structural.VerbName}-{structural.Noun}");
             var configured = Naming.Resolve(operationInfo, config, apiVersion: profile);
             var configuredName = useCollisionData && profile == "v1.0" && expected.Kind == OperationKind.Action
-                ? "Invoke-MgReauthorizeSubscription"
+                ? ProfileName.For("Invoke-MgReauthorizeSubscription", profile)
                 : expected.Command;
             Assert.Equal(configuredName, $"{configured.VerbName}-{configured.Noun}");
         }
@@ -149,7 +149,7 @@ public sealed class ChangeNotificationsDirectiveMigrationTests
             await new PowerShellWrapperGenerationService(document, config, NullLogger.Instance,
                 apiVersion: profile).GenerateAsync(TestContext.Current.CancellationToken);
 
-            var source = await File.ReadAllTextAsync(Path.Combine(output, "UpdateMgSubscription.g.cs"),
+            var source = await File.ReadAllTextAsync(Path.Combine(output, ProfileName.For("UpdateMgSubscription.g.cs", profile)),
                 TestContext.Current.CancellationToken);
             Assert.Single(Regex.Matches(source, @"\.PatchAsync\("));
             Assert.DoesNotContain(".GetAsync(", source);

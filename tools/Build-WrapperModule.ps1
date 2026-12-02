@@ -19,8 +19,9 @@ Writing to src/<Module>/wrapper/<ApiVersion>/:
 Both generators consume the SAME OpenAPI document, so the wrappers always match the client
 they compile against.
 
-The module is named Microsoft.Graph.Wrapper.<Module> so it imports side by side with an
-installed official Microsoft.Graph.<Module> without collision.
+Stable modules are named Microsoft.Graph.Wrapper.<Module>; beta modules are named
+Microsoft.Graph.Wrapper.Beta.<Module> and export MgBeta cmdlets. Their wrapper/client assemblies
+and namespaces are distinct, so both profiles can run in the same PowerShell process.
 
 The manifest exports EVERY cmdlet, including the internal *_Get/*_List and *_RouteN workers:
 public dispatchers forward to the workers by name via InvokeCommand.InvokeScript, so a
@@ -275,8 +276,9 @@ function Build-Module {
             else { $result.FailedAt = 'spec'; $result.Error = "no OpenAPI doc at $spec"; return $result }
         }
 
-        $moduleName = "Microsoft.Graph.Wrapper.$Name"
-        $clientNs = "Microsoft.Graph.PowerShell.$Name.Client"
+        $profilePrefix = if ($ApiVersion -eq 'beta') { 'Beta.' } else { '' }
+        $moduleName = "Microsoft.Graph.Wrapper.$profilePrefix$Name"
+        $clientNs = "Microsoft.Graph.PowerShell.$profilePrefix$Name.Client"
         # src/<Module>/wrapper/<ApiVersion>/ - NOT src/<Module>/<ApiVersion>/wrapper/.
         # AutoRest is configured with clear-output-folder: true and an output folder of
         # src/<Module>/<ApiVersion> (historical src/readme.graph.md:41-42), so
@@ -290,7 +292,10 @@ function Build-Module {
         $cmdletsDir = Join-Path $srcDir 'Cmdlets'
         New-Item -ItemType Directory -Force -Path $srcDir | Out-Null
 
-        if (-not $SkipKiota -or -not (Test-Path (Join-Path $clientDir 'ApiClient.cs'))) {
+        $clientLockPath = Join-Path $clientDir 'kiota-lock.json'
+        $clientNamespaceMatches = (Test-Path $clientLockPath) -and
+            ((Get-Content $clientLockPath -Raw | ConvertFrom-Json).clientNamespaceName -ceq $clientNs)
+        if (-not $SkipKiota -or -not (Test-Path (Join-Path $clientDir 'ApiClient.cs')) -or -not $clientNamespaceMatches) {
             # Run kiota with a hard timeout: it can hang silently on some specs (v1.0 Sites sat
             # idle for 35+ minutes with zero CPU), and a hung child must fail this module, not
             # stall the whole fan-out. Successful runs take seconds, so 5 minutes is generous.
@@ -382,6 +387,18 @@ function Build-Module {
             ClientProjectPath = $clientCsprojRelative
             AuthenticationProjectPath = $authCsprojRelative
             RuntimeProjectPath = $runtimeCsprojRelative
+        }
+
+        if ($ApiVersion -eq 'beta') {
+            # Retire the pre-coexistence identity, including stale package inputs in an incremental build.
+            $legacyName = "Microsoft.Graph.Wrapper.$Name"
+            $legacyProject = Join-Path $srcDir "$legacyName.csproj"
+            if (Test-Path $legacyProject) { Remove-Item -LiteralPath $legacyProject -Force }
+            $legacyBin = Join-Path $srcDir "bin\$Configuration\$targetFramework"
+            foreach ($suffix in '.dll', '.pdb', '.deps.json', '.psd1', '.nuspec', '.Client.dll', '.Client.pdb', '.Client.deps.json') {
+                $legacyFile = Join-Path $legacyBin "$legacyName$suffix"
+                if (Test-Path $legacyFile) { Remove-Item -LiteralPath $legacyFile -Force }
+            }
         }
 
         $buildOut = & dotnet build $csprojPath -c $Configuration --nologo -v minimal 2>&1

@@ -221,8 +221,8 @@ public sealed class UsersActionsDirectiveMigrationTests
             }
             foreach (var (stem, path) in new[]
             {
-                ("RemoveMgAllUserDeviceFromManagement", "/users/{user-id}/removeAllDevicesFromManagement"),
-                ("UpdateMgUserPassword", "/users/{user-id}/changePassword"),
+                (ProfileName.For("RemoveMgAllUserDeviceFromManagement", profile), "/users/{user-id}/removeAllDevicesFromManagement"),
+                (ProfileName.For("UpdateMgUserPassword", profile), "/users/{user-id}/changePassword"),
             })
             {
                 var source = File.ReadAllText(Path.Combine(output, stem + ".g.cs"));
@@ -233,16 +233,16 @@ public sealed class UsersActionsDirectiveMigrationTests
             }
             if (profile == "beta")
             {
-                Assert.True(File.Exists(Path.Combine(output, "GetMgUserOwnedObjectByType.g.cs")));
-                Assert.True(File.Exists(Path.Combine(output, "InvokeMgInvalidateAllUserRefreshToken.g.cs")));
+                Assert.True(File.Exists(Path.Combine(output, ProfileName.For("GetMgUserOwnedObjectByType.g.cs", profile))));
+                Assert.True(File.Exists(Path.Combine(output, ProfileName.For("InvokeMgInvalidateAllUserRefreshToken.g.cs", profile))));
                 foreach (var action in new[] { "AddSelfAsSponsor", "Attest", "RemoveSelfAsSponsor" })
                 {
-                    var source = File.ReadAllText(Path.Combine(output, "InvokeMgUser" + action + ".g.cs"));
+                    var source = File.ReadAllText(Path.Combine(output, ProfileName.For("InvokeMgUser", profile) + action + ".g.cs"));
                     Assert.Contains("microsoft.graph.identityGovernance.", source, StringComparison.Ordinal);
                     Assert.Contains("SupportsShouldProcess = true", source, StringComparison.Ordinal);
                 }
             }
-            var expectedNeighbor = profile == "v1.0" && derived ? "SendMgUserMail" : "InvokeMgUserSendMail";
+            var expectedNeighbor = profile == "v1.0" && derived ? ProfileName.For("SendMgUserMail", profile) : ProfileName.For("InvokeMgUserSendMail", profile);
             Assert.True(File.Exists(Path.Combine(output, expectedNeighbor + ".g.cs")));
         }
         finally
@@ -259,7 +259,7 @@ public sealed class UsersActionsDirectiveMigrationTests
     {
         var name = Naming.Resolve(new OperationInfo(HttpMethod.Post, path, Kind: OperationKind.Action), config, apiVersion: profile);
         Assert.Equal(verb, name.VerbName);
-        Assert.Equal("Mg" + noun, name.Noun);
+        Assert.Equal(ProfileName.For("Mg" + noun, profile), name.Noun);
         Assert.Equal(path, name.SourcePath);
         Assert.Equal("POST", name.SourceMethod);
     }

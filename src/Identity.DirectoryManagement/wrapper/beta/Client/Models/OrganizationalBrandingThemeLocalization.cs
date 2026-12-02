@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,10 +15,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Represents &apos;Can&apos;t access your account?&apos; and &apos;Reset it now&apos; hyperlinks of self-service password reset (SSPR) that can be customized on the sign-in page for a theme. A destination URL can be updated. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement? AccountResetCredentials { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement? AccountResetCredentials { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement AccountResetCredentials { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement AccountResetCredentials { get; set; }
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
@@ -57,10 +57,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Represents &apos;Can&apos;t access your account?&apos; hyperlink of self-service password reset (SSPR) that can be customized on the sign-in page for a theme. A display text can be updated. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement? CannotAccessYourAccount { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement? CannotAccessYourAccount { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement CannotAccessYourAccount { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement CannotAccessYourAccount { get; set; }
 #endif
         /// <summary>A list of available CDN base urls that are serving the assets of the current resource. There are several CDNs used to provide redundancy hence eliminating Single Point of Failure for blob properties of this resource. Read-only. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -73,10 +73,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Represents the various content options to be customized throughout the authentication flow for a tenant. NOTE: Supported by Microsoft Entra ID for customer tenants only. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ContentCustomization? ContentCustomization { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ContentCustomization? ContentCustomization { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ContentCustomization ContentCustomization { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ContentCustomization ContentCustomization { get; set; }
 #endif
         /// <summary>CSS styling that appears on the sign-in page. The allowed format is .css format only and not larger than 25KB. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -113,10 +113,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Represents &apos;Forgot my password&apos; hyperlink of self-service password reset (SSPR) that can be customized on the sign-in page for a theme. A display text can be updated. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement? ForgotMyPassword { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement? ForgotMyPassword { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement ForgotMyPassword { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement ForgotMyPassword { get; set; }
 #endif
         /// <summary>The RGB color to apply to customize the color of the header. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -153,10 +153,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Represents the layout configuration to be displayed on the login page for a tenant. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageLayoutConfiguration? LoginPageLayoutConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageLayoutConfiguration? LoginPageLayoutConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageLayoutConfiguration LoginPageLayoutConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageLayoutConfiguration LoginPageLayoutConfiguration { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -177,18 +177,18 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Represents &apos;Privacy &amp; cookies&apos; hyperlink in the footer of sign-in page that can be customized for a theme. A destination URL and a display text can be updated. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement? PrivacyAndCookies { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement? PrivacyAndCookies { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement PrivacyAndCookies { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement PrivacyAndCookies { get; set; }
 #endif
         /// <summary>Represents &apos;Reset it now&apos; hyperlink of self-service password reset (SSPR) that can be customized on the sign-in page for a theme. A display text can be updated. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement? ResetItNow { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement? ResetItNow { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement ResetItNow { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement ResetItNow { get; set; }
 #endif
         /// <summary>Text that appears at the bottom of the sign-in box. Use this to communicate additional information, such as the phone number to your help desk or a legal statement. This text must be in Unicode format and not exceed 1024 characters. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -233,10 +233,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Represents the Terms of Use hyperlink that can be customized in the footer of the login page for a theme. A destination URL and a display text can be updated. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement? TermsOfUse { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement? TermsOfUse { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement TermsOfUse { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement TermsOfUse { get; set; }
 #endif
         /// <summary>A string that appears as the hint in the username text box on the sign-in screen. This text must be Unicode, contain no links or code, and can&apos;t exceed 64 characters. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -247,7 +247,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public string UsernameHintText { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingThemeLocalization"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingThemeLocalization"/> and sets the default values.
         /// </summary>
         public OrganizationalBrandingThemeLocalization()
         {
@@ -256,12 +256,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingThemeLocalization"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingThemeLocalization"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingThemeLocalization CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingThemeLocalization CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingThemeLocalization();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingThemeLocalization();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -271,34 +271,34 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "accountResetCredentials", n => { AccountResetCredentials = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement.CreateFromDiscriminatorValue); } },
+                { "accountResetCredentials", n => { AccountResetCredentials = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement.CreateFromDiscriminatorValue); } },
                 { "backgroundImage", n => { BackgroundImage = n.GetByteArrayValue(); } },
                 { "backgroundImageRelativeUrl", n => { BackgroundImageRelativeUrl = n.GetStringValue(); } },
                 { "bannerLogo", n => { BannerLogo = n.GetByteArrayValue(); } },
                 { "bannerLogoRelativeUrl", n => { BannerLogoRelativeUrl = n.GetStringValue(); } },
-                { "cannotAccessYourAccount", n => { CannotAccessYourAccount = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement.CreateFromDiscriminatorValue); } },
+                { "cannotAccessYourAccount", n => { CannotAccessYourAccount = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement.CreateFromDiscriminatorValue); } },
                 { "cdnHosts", n => { CdnHosts = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "contentCustomization", n => { ContentCustomization = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ContentCustomization>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ContentCustomization.CreateFromDiscriminatorValue); } },
+                { "contentCustomization", n => { ContentCustomization = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ContentCustomization>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ContentCustomization.CreateFromDiscriminatorValue); } },
                 { "customCSS", n => { CustomCSS = n.GetByteArrayValue(); } },
                 { "customCSSRelativeUrl", n => { CustomCSSRelativeUrl = n.GetStringValue(); } },
                 { "favicon", n => { Favicon = n.GetByteArrayValue(); } },
                 { "faviconRelativeUrl", n => { FaviconRelativeUrl = n.GetStringValue(); } },
-                { "forgotMyPassword", n => { ForgotMyPassword = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement.CreateFromDiscriminatorValue); } },
+                { "forgotMyPassword", n => { ForgotMyPassword = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement.CreateFromDiscriminatorValue); } },
                 { "headerBackgroundColor", n => { HeaderBackgroundColor = n.GetStringValue(); } },
                 { "headerLogo", n => { HeaderLogo = n.GetByteArrayValue(); } },
                 { "headerLogoRelativeUrl", n => { HeaderLogoRelativeUrl = n.GetStringValue(); } },
                 { "locale", n => { Locale = n.GetStringValue(); } },
-                { "loginPageLayoutConfiguration", n => { LoginPageLayoutConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageLayoutConfiguration>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageLayoutConfiguration.CreateFromDiscriminatorValue); } },
+                { "loginPageLayoutConfiguration", n => { LoginPageLayoutConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageLayoutConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageLayoutConfiguration.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "pageBackgroundColor", n => { PageBackgroundColor = n.GetStringValue(); } },
-                { "privacyAndCookies", n => { PrivacyAndCookies = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement.CreateFromDiscriminatorValue); } },
-                { "resetItNow", n => { ResetItNow = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement.CreateFromDiscriminatorValue); } },
+                { "privacyAndCookies", n => { PrivacyAndCookies = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement.CreateFromDiscriminatorValue); } },
+                { "resetItNow", n => { ResetItNow = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement.CreateFromDiscriminatorValue); } },
                 { "signInPageText", n => { SignInPageText = n.GetStringValue(); } },
                 { "squareLogo", n => { SquareLogo = n.GetByteArrayValue(); } },
                 { "squareLogoDark", n => { SquareLogoDark = n.GetByteArrayValue(); } },
                 { "squareLogoDarkRelativeUrl", n => { SquareLogoDarkRelativeUrl = n.GetStringValue(); } },
                 { "squareLogoRelativeUrl", n => { SquareLogoRelativeUrl = n.GetStringValue(); } },
-                { "termsOfUse", n => { TermsOfUse = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement.CreateFromDiscriminatorValue); } },
+                { "termsOfUse", n => { TermsOfUse = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement.CreateFromDiscriminatorValue); } },
                 { "usernameHintText", n => { UsernameHintText = n.GetStringValue(); } },
             };
         }
@@ -309,34 +309,34 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>("accountResetCredentials", AccountResetCredentials);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>("accountResetCredentials", AccountResetCredentials);
             writer.WriteByteArrayValue("backgroundImage", BackgroundImage);
             writer.WriteStringValue("backgroundImageRelativeUrl", BackgroundImageRelativeUrl);
             writer.WriteByteArrayValue("bannerLogo", BannerLogo);
             writer.WriteStringValue("bannerLogoRelativeUrl", BannerLogoRelativeUrl);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>("cannotAccessYourAccount", CannotAccessYourAccount);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>("cannotAccessYourAccount", CannotAccessYourAccount);
             writer.WriteCollectionOfPrimitiveValues<string>("cdnHosts", CdnHosts);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ContentCustomization>("contentCustomization", ContentCustomization);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ContentCustomization>("contentCustomization", ContentCustomization);
             writer.WriteByteArrayValue("customCSS", CustomCSS);
             writer.WriteStringValue("customCSSRelativeUrl", CustomCSSRelativeUrl);
             writer.WriteByteArrayValue("favicon", Favicon);
             writer.WriteStringValue("faviconRelativeUrl", FaviconRelativeUrl);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>("forgotMyPassword", ForgotMyPassword);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>("forgotMyPassword", ForgotMyPassword);
             writer.WriteStringValue("headerBackgroundColor", HeaderBackgroundColor);
             writer.WriteByteArrayValue("headerLogo", HeaderLogo);
             writer.WriteStringValue("headerLogoRelativeUrl", HeaderLogoRelativeUrl);
             writer.WriteStringValue("locale", Locale);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageLayoutConfiguration>("loginPageLayoutConfiguration", LoginPageLayoutConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageLayoutConfiguration>("loginPageLayoutConfiguration", LoginPageLayoutConfiguration);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("pageBackgroundColor", PageBackgroundColor);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>("privacyAndCookies", PrivacyAndCookies);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>("resetItNow", ResetItNow);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>("privacyAndCookies", PrivacyAndCookies);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>("resetItNow", ResetItNow);
             writer.WriteStringValue("signInPageText", SignInPageText);
             writer.WriteByteArrayValue("squareLogo", SquareLogo);
             writer.WriteByteArrayValue("squareLogoDark", SquareLogoDark);
             writer.WriteStringValue("squareLogoDarkRelativeUrl", SquareLogoDarkRelativeUrl);
             writer.WriteStringValue("squareLogoRelativeUrl", SquareLogoRelativeUrl);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>("termsOfUse", TermsOfUse);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LoginPageBrandingVisualElement>("termsOfUse", TermsOfUse);
             writer.WriteStringValue("usernameHintText", UsernameHintText);
             writer.WriteAdditionalData(AdditionalData);
         }

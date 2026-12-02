@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CloudPC : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Entity, IParsable
+    public partial class CloudPC : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The Microsoft Entra device ID of the Cloud PC.</summary>
@@ -31,26 +31,26 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The connection setting of the Cloud PC. Possible values: enableSingleSignOn. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSetting? ConnectionSetting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSetting? ConnectionSetting { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSetting ConnectionSetting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSetting ConnectionSetting { get; set; }
 #endif
         /// <summary>The connection settings of the Cloud PC. Possible values: enableSingleSignOn. Read-only. This property is deprecated and stopped retuning data on August 31, 2024. Going forward, use the connectionSetting property.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSettings? ConnectionSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSettings? ConnectionSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSettings ConnectionSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSettings ConnectionSettings { get; set; }
 #endif
         /// <summary>The connectivity health check result of a Cloud PC, including the updated timestamp and whether the Cloud PC can be connected.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectivityResult? ConnectivityResult { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectivityResult? ConnectivityResult { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectivityResult ConnectivityResult { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectivityResult ConnectivityResult { get; set; }
 #endif
         /// <summary>The name of the geographical region where the Cloud PC is currently provisioned. For example, westus3, eastus2, and southeastasia. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -63,13 +63,13 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The disaster recovery status of the Cloud PC, including the primary region, secondary region, and capability type. The default value is null that indicates that the disaster recovery setting is disabled. To receive a response with the disasterRecoveryCapability property, $select and $filter it by disasterRecoveryCapability/{subProperty} in the request URL. For more information, see Example 3: List Cloud PCs filtered by disaster recovery capability type. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcDisasterRecoveryCapability? DisasterRecoveryCapability { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcDisasterRecoveryCapability? DisasterRecoveryCapability { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcDisasterRecoveryCapability DisasterRecoveryCapability { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcDisasterRecoveryCapability DisasterRecoveryCapability { get; set; }
 #endif
         /// <summary>The disk encryption applied to the Cloud PC. Possible values: notAvailable, notEncrypted, encryptedUsingPlatformManagedKey, encryptedUsingCustomerManagedKey, and unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcDiskEncryptionState? DiskEncryptionState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcDiskEncryptionState? DiskEncryptionState { get; set; }
         /// <summary>The display name of the Cloud PC.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -79,16 +79,16 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>The current availability of a frontline assigned Cloud PC. Possible values: notApplicable, available, notAvailable, and unknownFutureValue. Default value is notApplicable. Read-only. This property is deprecated and will stop returning data on October 30, 2025. Going forward use the retrieveFrontlineCloudPcDetail API.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FrontlineCloudPcAvailability? FrontlineCloudPcAvailability { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FrontlineCloudPcAvailability? FrontlineCloudPcAvailability { get; set; }
         /// <summary>The date and time when the grace period ends and reprovisioning or deprovisioning happens. Required only if the status is inGracePeriod. The timestamp is shown in ISO 8601 format and Coordinated Universal Time (UTC). For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? GracePeriodEndDateTime { get; set; }
         /// <summary>The Microsoft Entra group details (for example, ID and display name) for the Entra ID group associated with the user&apos;s Reserve Cloud PC assignment. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcEntraGroupDetail? GroupDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcEntraGroupDetail? GroupDetail { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcEntraGroupDetail GroupDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcEntraGroupDetail GroupDetail { get; set; }
 #endif
         /// <summary>Name of the OS image that&apos;s on the Cloud PC.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -103,10 +103,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The last login result of the Cloud PC. For example, { &apos;time&apos;: &apos;2014-01-01T00:00:00Z&apos;}.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcLoginResult? LastLoginResult { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcLoginResult? LastLoginResult { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcLoginResult LastLoginResult { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcLoginResult LastLoginResult { get; set; }
 #endif
         /// <summary>The date and time when the user last logged off from the Cloud PC session. Returns null if the user has never established a session or if a session is currently active. The timestamp is shown in ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Read-only. Returned only when explicitly selected with $select.</summary>
         public DateTimeOffset? LastLogoffDateTime { get; set; }
@@ -115,10 +115,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The last remote action result of the enterprise Cloud PCs. The supported remote actions are: Reboot, Rename, Reprovision, Restore, Troubleshoot.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcRemoteActionResult? LastRemoteActionResult { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcRemoteActionResult? LastRemoteActionResult { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcRemoteActionResult LastRemoteActionResult { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcRemoteActionResult LastRemoteActionResult { get; set; }
 #endif
         /// <summary>The Intune device ID of the Cloud PC.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -145,28 +145,28 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public string OnPremisesConnectionName { get; set; }
 #endif
         /// <summary>The version of the operating system (OS) to provision on Cloud PCs. The possible values are: windows10, windows11, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcOperatingSystem? OsVersion { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcOperatingSystem? OsVersion { get; set; }
         /// <summary>The results of every partner agent&apos;s installation status on Cloud PC.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPartnerAgentInstallResult>? PartnerAgentInstallResults { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPartnerAgentInstallResult>? PartnerAgentInstallResults { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPartnerAgentInstallResult> PartnerAgentInstallResults { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPartnerAgentInstallResult> PartnerAgentInstallResults { get; set; }
 #endif
         /// <summary>The power state of a Cloud PC. The possible values are: running, poweredOff, unknown. This property only supports shift work Cloud PCs.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPowerState? PowerState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPowerState? PowerState { get; set; }
         /// <summary>The product type of the Cloud PC. The possible values are: enterprise, frontline, devBox, powerAutomate, business, unknownFutureValue. For the available service plans and pricing for enterprise, frontline, and business, see Windows 365 for business. For pricing information for devBox, see Microsoft Dev Box pricing. For the available plans and pricing for powerAutomate, see Power Automate pricing. The default value is enterprise. Supports $filter and $select. For more information, see Example 4: List Cloud PCs filtered by product type. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcProductType? ProductType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcProductType? ProductType { get; set; }
         /// <summary>The latest provisioned date and time, automatically generated and assigned during the initial provisioning or any subsequent reprovisioning of the Cloud PC. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? ProvisionedDateTime { get; set; }
         /// <summary>The policy-derived configuration of the Cloud PC. Contains properties inherited from the provisioning policy that were applied during the most recent provisioning or reprovisioning. Returned only when explicitly selected with $select. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningConfiguration? ProvisioningConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningConfiguration? ProvisioningConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningConfiguration ProvisioningConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningConfiguration ProvisioningConfiguration { get; set; }
 #endif
         /// <summary>The provisioning policy ID of the Cloud PC.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -185,7 +185,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public string ProvisioningPolicyName { get; set; }
 #endif
         /// <summary>The type of licenses to be used when provisioning Cloud PCs using this policy. The possible values are: dedicated, shared, unknownFutureValue, sharedByUser, sharedByEntraGroup, reserve. Use the Prefer: include-unknown-enum-members request header to get the following values from this evolvable enum: sharedByUser, sharedByEntraGroup, reserve. The default value is dedicated. The shared member is deprecated and will stop returning on April 30, 2027; going forward, use the sharedByUser member.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningType? ProvisioningType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningType? ProvisioningType { get; set; }
         /// <summary>The scope IDs of the corresponding permission. Currently, it&apos;s the Intune scope tag ID. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -211,45 +211,45 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public string ServicePlanName { get; set; }
 #endif
         /// <summary>The service plan type of the Cloud PC.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcServicePlanType? ServicePlanType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcServicePlanType? ServicePlanType { get; set; }
         /// <summary>Indicates the Cloud PC device details associated with the frontline shared service plan, including the user&apos;s UPN and the session start date and time.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcFrontlineSharedDeviceDetail? SharedDeviceDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcFrontlineSharedDeviceDetail? SharedDeviceDetail { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcFrontlineSharedDeviceDetail SharedDeviceDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcFrontlineSharedDeviceDetail SharedDeviceDetail { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcStatus? Status { get; set; }
         /// <summary>Indicates the detailed status associated with Cloud PC, including error/warning code, error/warning message, additionalInformation. For example, { &apos;code&apos;: &apos;internalServerError&apos;, &apos;message&apos;: &apos;There was an error during the Cloud PC upgrade. Please contact support.&apos;, &apos;additionalInformation&apos;: null }.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetail? StatusDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetail? StatusDetail { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetail StatusDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetail StatusDetail { get; set; }
 #endif
         /// <summary>The details of the Cloud PC status. For example, { &apos;code&apos;: &apos;internalServerError&apos;, &apos;message&apos;: &apos;There was an error during the Cloud PC upgrade. Please contact support.&apos;, &apos;additionalInformation&apos;: null }. This property is deprecated and will no longer be supported effective August 31, 2024. Use statusDetail instead.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetails? StatusDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetails? StatusDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetails StatusDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetails StatusDetails { get; set; }
 #endif
         /// <summary>The account type of the user on provisioned Cloud PCs. The possible values are: standardUser, administrator, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcUserAccountType? UserAccountType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcUserAccountType? UserAccountType { get; set; }
         /// <summary>The user details (for example, ID and display name) for the user associated with a Reserve Cloud PC assignment. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcEntraUserDetail? UserDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcEntraUserDetail? UserDetail { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcEntraUserDetail UserDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcEntraUserDetail UserDetail { get; set; }
 #endif
         /// <summary>Specifies the type of cloud object the end user can access. The possible values are: cloudPc, cloudApp, unknownFutureValue. When set to cloudPc, it indicates that the end user can access the entire desktop. When set to cloudApp, it indicates that the end user can only access cloud apps published under the associated provisioning policy. Since the cloud app experience also creates Cloud PC devices that appear in the Cloud PC device list, this property helps differentiate them. The default value is cloudPc. This property is defined in the provisioning policy.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcUserExperienceType? UserExperienceType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcUserExperienceType? UserExperienceType { get; set; }
         /// <summary>The user principal name (UPN) of the user assigned to the Cloud PC.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -261,12 +261,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPC"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPC"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPC CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPC CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPC();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPC();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -278,45 +278,45 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
             {
                 { "aadDeviceId", n => { AadDeviceId = n.GetStringValue(); } },
                 { "allotmentDisplayName", n => { AllotmentDisplayName = n.GetStringValue(); } },
-                { "connectionSetting", n => { ConnectionSetting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSetting>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSetting.CreateFromDiscriminatorValue); } },
-                { "connectionSettings", n => { ConnectionSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSettings>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSettings.CreateFromDiscriminatorValue); } },
-                { "connectivityResult", n => { ConnectivityResult = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectivityResult>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectivityResult.CreateFromDiscriminatorValue); } },
+                { "connectionSetting", n => { ConnectionSetting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSetting>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSetting.CreateFromDiscriminatorValue); } },
+                { "connectionSettings", n => { ConnectionSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSettings>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSettings.CreateFromDiscriminatorValue); } },
+                { "connectivityResult", n => { ConnectivityResult = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectivityResult>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectivityResult.CreateFromDiscriminatorValue); } },
                 { "deviceRegionName", n => { DeviceRegionName = n.GetStringValue(); } },
-                { "disasterRecoveryCapability", n => { DisasterRecoveryCapability = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcDisasterRecoveryCapability>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcDisasterRecoveryCapability.CreateFromDiscriminatorValue); } },
-                { "diskEncryptionState", n => { DiskEncryptionState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcDiskEncryptionState>(); } },
+                { "disasterRecoveryCapability", n => { DisasterRecoveryCapability = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcDisasterRecoveryCapability>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcDisasterRecoveryCapability.CreateFromDiscriminatorValue); } },
+                { "diskEncryptionState", n => { DiskEncryptionState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcDiskEncryptionState>(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "frontlineCloudPcAvailability", n => { FrontlineCloudPcAvailability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FrontlineCloudPcAvailability>(); } },
+                { "frontlineCloudPcAvailability", n => { FrontlineCloudPcAvailability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FrontlineCloudPcAvailability>(); } },
                 { "gracePeriodEndDateTime", n => { GracePeriodEndDateTime = n.GetDateTimeOffsetValue(); } },
-                { "groupDetail", n => { GroupDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcEntraGroupDetail>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcEntraGroupDetail.CreateFromDiscriminatorValue); } },
+                { "groupDetail", n => { GroupDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcEntraGroupDetail>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcEntraGroupDetail.CreateFromDiscriminatorValue); } },
                 { "imageDisplayName", n => { ImageDisplayName = n.GetStringValue(); } },
                 { "isDisasterRecoveryActive", n => { IsDisasterRecoveryActive = n.GetBoolValue(); } },
-                { "lastLoginResult", n => { LastLoginResult = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcLoginResult>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcLoginResult.CreateFromDiscriminatorValue); } },
+                { "lastLoginResult", n => { LastLoginResult = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcLoginResult>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcLoginResult.CreateFromDiscriminatorValue); } },
                 { "lastLogoffDateTime", n => { LastLogoffDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "lastRemoteActionResult", n => { LastRemoteActionResult = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcRemoteActionResult>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcRemoteActionResult.CreateFromDiscriminatorValue); } },
+                { "lastRemoteActionResult", n => { LastRemoteActionResult = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcRemoteActionResult>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcRemoteActionResult.CreateFromDiscriminatorValue); } },
                 { "managedDeviceId", n => { ManagedDeviceId = n.GetStringValue(); } },
                 { "managedDeviceName", n => { ManagedDeviceName = n.GetStringValue(); } },
                 { "onPremisesConnectionName", n => { OnPremisesConnectionName = n.GetStringValue(); } },
-                { "osVersion", n => { OsVersion = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcOperatingSystem>(); } },
-                { "partnerAgentInstallResults", n => { PartnerAgentInstallResults = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPartnerAgentInstallResult>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPartnerAgentInstallResult.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "powerState", n => { PowerState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPowerState>(); } },
-                { "productType", n => { ProductType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcProductType>(); } },
+                { "osVersion", n => { OsVersion = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcOperatingSystem>(); } },
+                { "partnerAgentInstallResults", n => { PartnerAgentInstallResults = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPartnerAgentInstallResult>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPartnerAgentInstallResult.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "powerState", n => { PowerState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPowerState>(); } },
+                { "productType", n => { ProductType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcProductType>(); } },
                 { "provisionedDateTime", n => { ProvisionedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "provisioningConfiguration", n => { ProvisioningConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningConfiguration>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningConfiguration.CreateFromDiscriminatorValue); } },
+                { "provisioningConfiguration", n => { ProvisioningConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningConfiguration.CreateFromDiscriminatorValue); } },
                 { "provisioningPolicyId", n => { ProvisioningPolicyId = n.GetStringValue(); } },
                 { "provisioningPolicyName", n => { ProvisioningPolicyName = n.GetStringValue(); } },
-                { "provisioningType", n => { ProvisioningType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningType>(); } },
+                { "provisioningType", n => { ProvisioningType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningType>(); } },
                 { "scopeIds", n => { ScopeIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "servicePlanId", n => { ServicePlanId = n.GetStringValue(); } },
                 { "servicePlanName", n => { ServicePlanName = n.GetStringValue(); } },
-                { "servicePlanType", n => { ServicePlanType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcServicePlanType>(); } },
-                { "sharedDeviceDetail", n => { SharedDeviceDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcFrontlineSharedDeviceDetail>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcFrontlineSharedDeviceDetail.CreateFromDiscriminatorValue); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcStatus>(); } },
-                { "statusDetail", n => { StatusDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetail>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetail.CreateFromDiscriminatorValue); } },
-                { "statusDetails", n => { StatusDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetails>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetails.CreateFromDiscriminatorValue); } },
-                { "userAccountType", n => { UserAccountType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcUserAccountType>(); } },
-                { "userDetail", n => { UserDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcEntraUserDetail>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcEntraUserDetail.CreateFromDiscriminatorValue); } },
-                { "userExperienceType", n => { UserExperienceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcUserExperienceType>(); } },
+                { "servicePlanType", n => { ServicePlanType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcServicePlanType>(); } },
+                { "sharedDeviceDetail", n => { SharedDeviceDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcFrontlineSharedDeviceDetail>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcFrontlineSharedDeviceDetail.CreateFromDiscriminatorValue); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcStatus>(); } },
+                { "statusDetail", n => { StatusDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetail>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetail.CreateFromDiscriminatorValue); } },
+                { "statusDetails", n => { StatusDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetails>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetails.CreateFromDiscriminatorValue); } },
+                { "userAccountType", n => { UserAccountType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcUserAccountType>(); } },
+                { "userDetail", n => { UserDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcEntraUserDetail>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcEntraUserDetail.CreateFromDiscriminatorValue); } },
+                { "userExperienceType", n => { UserExperienceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcUserExperienceType>(); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
             };
         }
@@ -330,45 +330,45 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("aadDeviceId", AadDeviceId);
             writer.WriteStringValue("allotmentDisplayName", AllotmentDisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSetting>("connectionSetting", ConnectionSetting);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSettings>("connectionSettings", ConnectionSettings);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcConnectivityResult>("connectivityResult", ConnectivityResult);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSetting>("connectionSetting", ConnectionSetting);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectionSettings>("connectionSettings", ConnectionSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcConnectivityResult>("connectivityResult", ConnectivityResult);
             writer.WriteStringValue("deviceRegionName", DeviceRegionName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcDisasterRecoveryCapability>("disasterRecoveryCapability", DisasterRecoveryCapability);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcDiskEncryptionState>("diskEncryptionState", DiskEncryptionState);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcDisasterRecoveryCapability>("disasterRecoveryCapability", DisasterRecoveryCapability);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcDiskEncryptionState>("diskEncryptionState", DiskEncryptionState);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FrontlineCloudPcAvailability>("frontlineCloudPcAvailability", FrontlineCloudPcAvailability);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FrontlineCloudPcAvailability>("frontlineCloudPcAvailability", FrontlineCloudPcAvailability);
             writer.WriteDateTimeOffsetValue("gracePeriodEndDateTime", GracePeriodEndDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcEntraGroupDetail>("groupDetail", GroupDetail);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcEntraGroupDetail>("groupDetail", GroupDetail);
             writer.WriteStringValue("imageDisplayName", ImageDisplayName);
             writer.WriteBoolValue("isDisasterRecoveryActive", IsDisasterRecoveryActive);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcLoginResult>("lastLoginResult", LastLoginResult);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcLoginResult>("lastLoginResult", LastLoginResult);
             writer.WriteDateTimeOffsetValue("lastLogoffDateTime", LastLogoffDateTime);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcRemoteActionResult>("lastRemoteActionResult", LastRemoteActionResult);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcRemoteActionResult>("lastRemoteActionResult", LastRemoteActionResult);
             writer.WriteStringValue("managedDeviceId", ManagedDeviceId);
             writer.WriteStringValue("managedDeviceName", ManagedDeviceName);
             writer.WriteStringValue("onPremisesConnectionName", OnPremisesConnectionName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcOperatingSystem>("osVersion", OsVersion);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPartnerAgentInstallResult>("partnerAgentInstallResults", PartnerAgentInstallResults);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcPowerState>("powerState", PowerState);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcProductType>("productType", ProductType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcOperatingSystem>("osVersion", OsVersion);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPartnerAgentInstallResult>("partnerAgentInstallResults", PartnerAgentInstallResults);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcPowerState>("powerState", PowerState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcProductType>("productType", ProductType);
             writer.WriteDateTimeOffsetValue("provisionedDateTime", ProvisionedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningConfiguration>("provisioningConfiguration", ProvisioningConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningConfiguration>("provisioningConfiguration", ProvisioningConfiguration);
             writer.WriteStringValue("provisioningPolicyId", ProvisioningPolicyId);
             writer.WriteStringValue("provisioningPolicyName", ProvisioningPolicyName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningType>("provisioningType", ProvisioningType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcProvisioningType>("provisioningType", ProvisioningType);
             writer.WriteCollectionOfPrimitiveValues<string>("scopeIds", ScopeIds);
             writer.WriteStringValue("servicePlanId", ServicePlanId);
             writer.WriteStringValue("servicePlanName", ServicePlanName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcServicePlanType>("servicePlanType", ServicePlanType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcFrontlineSharedDeviceDetail>("sharedDeviceDetail", SharedDeviceDetail);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcStatus>("status", Status);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetail>("statusDetail", StatusDetail);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetails>("statusDetails", StatusDetails);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcUserAccountType>("userAccountType", UserAccountType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcEntraUserDetail>("userDetail", UserDetail);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CloudPcUserExperienceType>("userExperienceType", UserExperienceType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcServicePlanType>("servicePlanType", ServicePlanType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcFrontlineSharedDeviceDetail>("sharedDeviceDetail", SharedDeviceDetail);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetail>("statusDetail", StatusDetail);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcStatusDetails>("statusDetails", StatusDetails);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcUserAccountType>("userAccountType", UserAccountType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcEntraUserDetail>("userDetail", UserDetail);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CloudPcUserExperienceType>("userExperienceType", UserExperienceType);
             writer.WriteStringValue("userPrincipalName", UserPrincipalName);
         }
     }

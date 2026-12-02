@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PassiveDnsRecord : global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Artifact, IParsable
+    public partial class PassiveDnsRecord : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Artifact, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The artifact property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Artifact? Artifact { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Artifact? Artifact { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Artifact Artifact { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Artifact Artifact { get; set; }
 #endif
         /// <summary>The date and time that this passiveDnsRecord entry was collected by Microsoft. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CollectedDateTime { get; set; }
@@ -29,10 +29,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The parentHost property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host? ParentHost { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host? ParentHost { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host ParentHost { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host ParentHost { get; set; }
 #endif
         /// <summary>The DNS record type for this passiveDnsRecord entry.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -43,7 +43,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string RecordType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.PassiveDnsRecord"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.PassiveDnsRecord"/> and sets the default values.
         /// </summary>
         public PassiveDnsRecord() : base()
         {
@@ -52,12 +52,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.PassiveDnsRecord"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.PassiveDnsRecord"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.PassiveDnsRecord CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.PassiveDnsRecord CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.PassiveDnsRecord();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.PassiveDnsRecord();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,11 +67,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "artifact", n => { Artifact = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Artifact>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Artifact.CreateFromDiscriminatorValue); } },
+                { "artifact", n => { Artifact = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Artifact>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Artifact.CreateFromDiscriminatorValue); } },
                 { "collectedDateTime", n => { CollectedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "firstSeenDateTime", n => { FirstSeenDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastSeenDateTime", n => { LastSeenDateTime = n.GetDateTimeOffsetValue(); } },
-                { "parentHost", n => { ParentHost = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host.CreateFromDiscriminatorValue); } },
+                { "parentHost", n => { ParentHost = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host.CreateFromDiscriminatorValue); } },
                 { "recordType", n => { RecordType = n.GetStringValue(); } },
             };
         }
@@ -83,11 +83,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Artifact>("artifact", Artifact);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Artifact>("artifact", Artifact);
             writer.WriteDateTimeOffsetValue("collectedDateTime", CollectedDateTime);
             writer.WriteDateTimeOffsetValue("firstSeenDateTime", FirstSeenDateTime);
             writer.WriteDateTimeOffsetValue("lastSeenDateTime", LastSeenDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host>("parentHost", ParentHost);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host>("parentHost", ParentHost);
             writer.WriteStringValue("recordType", RecordType);
         }
     }

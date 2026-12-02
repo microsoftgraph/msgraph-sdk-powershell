@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class MultiTenantOrganization : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class MultiTenantOrganization : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Date when multitenant organization was created. Read-only.</summary>
@@ -33,30 +33,30 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Defines the status of a tenant joining a multitenant organization.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganizationJoinRequestRecord? JoinRequest { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganizationJoinRequestRecord? JoinRequest { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganizationJoinRequestRecord JoinRequest { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganizationJoinRequestRecord JoinRequest { get; set; }
 #endif
         /// <summary>State of the multitenant organization. The possible values are: active, inactive, unknownFutureValue. active indicates the multitenant organization is created. inactive indicates the multitenant organization isn&apos;t created. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganizationState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganizationState? State { get; set; }
         /// <summary>Defines tenants added to a multitenant organization.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganizationMember>? Tenants { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganizationMember>? Tenants { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganizationMember> Tenants { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganizationMember> Tenants { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganization"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganization"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganization CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganization CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganization();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganization();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -69,9 +69,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "joinRequest", n => { JoinRequest = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganizationJoinRequestRecord>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganizationJoinRequestRecord.CreateFromDiscriminatorValue); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganizationState>(); } },
-                { "tenants", n => { Tenants = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganizationMember>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganizationMember.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "joinRequest", n => { JoinRequest = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganizationJoinRequestRecord>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganizationJoinRequestRecord.CreateFromDiscriminatorValue); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganizationState>(); } },
+                { "tenants", n => { Tenants = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganizationMember>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganizationMember.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -85,9 +85,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganizationJoinRequestRecord>("joinRequest", JoinRequest);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganizationState>("state", State);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MultiTenantOrganizationMember>("tenants", Tenants);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganizationJoinRequestRecord>("joinRequest", JoinRequest);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganizationState>("state", State);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MultiTenantOrganizationMember>("tenants", Tenants);
         }
     }
 }

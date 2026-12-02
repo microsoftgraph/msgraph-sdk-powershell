@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,10 +15,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Contains the accidental deletion prevention configuration for a tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesAccidentalDeletionPrevention? AccidentalDeletionPrevention { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesAccidentalDeletionPrevention? AccidentalDeletionPrevention { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesAccidentalDeletionPrevention AccidentalDeletionPrevention { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesAccidentalDeletionPrevention AccidentalDeletionPrevention { get; set; }
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
@@ -41,10 +41,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Data for the current export run.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesCurrentExportData? CurrentExportData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesCurrentExportData? CurrentExportData { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesCurrentExportData CurrentExportData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesCurrentExportData CurrentExportData { get; set; }
 #endif
         /// <summary>Interval of time that the customer requested the sync client waits between sync cycles.</summary>
         public TimeSpan? CustomerRequestedSynchronizationInterval { get; set; }
@@ -69,13 +69,13 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Configuration to control how cloud created or owned objects are synchronized back to the on-premises directory.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesWritebackConfiguration? WritebackConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesWritebackConfiguration? WritebackConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesWritebackConfiguration WritebackConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesWritebackConfiguration WritebackConfiguration { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesDirectorySynchronizationConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesDirectorySynchronizationConfiguration"/> and sets the default values.
         /// </summary>
         public OnPremisesDirectorySynchronizationConfiguration()
         {
@@ -84,12 +84,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesDirectorySynchronizationConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesDirectorySynchronizationConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesDirectorySynchronizationConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesDirectorySynchronizationConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesDirectorySynchronizationConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesDirectorySynchronizationConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -99,15 +99,15 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "accidentalDeletionPrevention", n => { AccidentalDeletionPrevention = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesAccidentalDeletionPrevention>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesAccidentalDeletionPrevention.CreateFromDiscriminatorValue); } },
+                { "accidentalDeletionPrevention", n => { AccidentalDeletionPrevention = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesAccidentalDeletionPrevention>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesAccidentalDeletionPrevention.CreateFromDiscriminatorValue); } },
                 { "anchorAttribute", n => { AnchorAttribute = n.GetStringValue(); } },
                 { "applicationId", n => { ApplicationId = n.GetStringValue(); } },
-                { "currentExportData", n => { CurrentExportData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesCurrentExportData>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesCurrentExportData.CreateFromDiscriminatorValue); } },
+                { "currentExportData", n => { CurrentExportData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesCurrentExportData>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesCurrentExportData.CreateFromDiscriminatorValue); } },
                 { "customerRequestedSynchronizationInterval", n => { CustomerRequestedSynchronizationInterval = n.GetTimeSpanValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "synchronizationClientVersion", n => { SynchronizationClientVersion = n.GetStringValue(); } },
                 { "synchronizationInterval", n => { SynchronizationInterval = n.GetTimeSpanValue(); } },
-                { "writebackConfiguration", n => { WritebackConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesWritebackConfiguration>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesWritebackConfiguration.CreateFromDiscriminatorValue); } },
+                { "writebackConfiguration", n => { WritebackConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesWritebackConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesWritebackConfiguration.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -117,15 +117,15 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesAccidentalDeletionPrevention>("accidentalDeletionPrevention", AccidentalDeletionPrevention);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesAccidentalDeletionPrevention>("accidentalDeletionPrevention", AccidentalDeletionPrevention);
             writer.WriteStringValue("anchorAttribute", AnchorAttribute);
             writer.WriteStringValue("applicationId", ApplicationId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesCurrentExportData>("currentExportData", CurrentExportData);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesCurrentExportData>("currentExportData", CurrentExportData);
             writer.WriteTimeSpanValue("customerRequestedSynchronizationInterval", CustomerRequestedSynchronizationInterval);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("synchronizationClientVersion", SynchronizationClientVersion);
             writer.WriteTimeSpanValue("synchronizationInterval", SynchronizationInterval);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesWritebackConfiguration>("writebackConfiguration", WritebackConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesWritebackConfiguration>("writebackConfiguration", WritebackConfiguration);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

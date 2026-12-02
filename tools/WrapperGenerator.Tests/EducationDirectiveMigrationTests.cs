@@ -185,8 +185,8 @@ public sealed class EducationDirectiveMigrationTests
         {
             var config = new GeneratorConfig("Test.Client", output, useCollisionData);
             var expectedNoun = profile == "v1.0" && useCollisionData
-                ? "MgEducationClassMemberEducationUserByRef"
-                : "MgEducationClassMemberByRef";
+                ? ProfileName.For("MgEducationClassMemberEducationUserByRef", profile)
+                : ProfileName.For("MgEducationClassMemberByRef", profile);
             var naming = Naming.Resolve(new OperationInfo(HttpMethod.Delete, itemPath), config, apiVersion: profile);
             Assert.Equal(expectedNoun, naming.Noun);
             var service = new PowerShellWrapperGenerationService(document, config, NullLogger.Instance, apiVersion: profile);
@@ -262,7 +262,7 @@ public sealed class EducationDirectiveMigrationTests
             var service = new PowerShellWrapperGenerationService(document,
                 new GeneratorConfig("Test.Client", output, UseCollisionData: false), NullLogger.Instance, apiVersion: profile);
             await service.GenerateAsync(CancellationToken.None);
-            var source = File.ReadAllText(Path.Combine(output, "UpdateMgEducationClass.g.cs"));
+            var source = File.ReadAllText(Path.Combine(output, ProfileName.For("UpdateMgEducationClass.g.cs", profile)));
             Assert.DoesNotContain(".GetAsync(", source);
             Assert.DoesNotContain("if (result is null)", source);
             Assert.Contains("if (result is not null)", source);

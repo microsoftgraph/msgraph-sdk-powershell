@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CaseManagementEntity : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class CaseManagementEntity : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The user or service that created the resource.</summary>
@@ -35,21 +35,21 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CaseManagementEntity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.CaseManagementEntity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CaseManagementEntity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.CaseManagementEntity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.security.caseManagement.activity" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.Activity(),
-                "#microsoft.graph.security.caseManagement.attachment" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.Attachment(),
-                "#microsoft.graph.security.caseManagement.case" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.Case(),
-                "#microsoft.graph.security.caseManagement.relation" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.Relation(),
-                "#microsoft.graph.security.caseManagement.slaPolicyDefinition" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition(),
-                "#microsoft.graph.security.caseManagement.task" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.TaskObject(),
-                _ => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CaseManagementEntity(),
+                "#microsoft.graph.security.caseManagement.activity" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.Activity(),
+                "#microsoft.graph.security.caseManagement.attachment" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.Attachment(),
+                "#microsoft.graph.security.caseManagement.case" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.Case(),
+                "#microsoft.graph.security.caseManagement.relation" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.Relation(),
+                "#microsoft.graph.security.caseManagement.slaPolicyDefinition" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition(),
+                "#microsoft.graph.security.caseManagement.task" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.TaskObject(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.CaseManagementEntity(),
             };
         }
         /// <summary>

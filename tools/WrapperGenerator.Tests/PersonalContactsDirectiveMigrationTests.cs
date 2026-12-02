@@ -114,8 +114,8 @@ public sealed class PersonalContactsDirectiveMigrationTests
 
             var naming = Naming.Resolve(new OperationInfo(method, expected.Path), config, apiVersion: profile);
             Assert.Equal(expected.Verb, naming.VerbName);
-            Assert.Equal(expected.Noun, naming.Noun);
-            Assert.Equal($"{expected.Verb}{expected.Noun}Command", naming.ClassName);
+            Assert.Equal(ProfileName.For(expected.Noun, profile), naming.Noun);
+            Assert.Equal(ProfileName.For($"{expected.Verb}{expected.Noun}Command", profile), naming.ClassName);
             Assert.Equal(expected.Path, naming.SourcePath);
             Assert.Equal(expected.Method, naming.SourceMethod);
         }
@@ -129,7 +129,7 @@ public sealed class PersonalContactsDirectiveMigrationTests
         // Only v1.0 has a derived published-name override; beta must not use that default context.
         var usesPublishedName = useCollisionData && profile == "v1.0";
         Assert.Equal(usesPublishedName ? "Remove" : "Invoke", actionName.VerbName);
-        Assert.Equal(usesPublishedName ? "MgUserContactPermanent" : "MgUserContactPermanentDelete",
+        Assert.Equal(usesPublishedName ? ProfileName.For("MgUserContactPermanent", profile) : ProfileName.For("MgUserContactPermanentDelete", profile),
             actionName.Noun);
 
         if (useCollisionData)

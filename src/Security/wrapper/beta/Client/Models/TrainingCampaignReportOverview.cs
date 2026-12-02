@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,29 +25,29 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Aggregate data of training completion.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingEventsContent? TrainingModuleCompletion { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingEventsContent? TrainingModuleCompletion { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingEventsContent TrainingModuleCompletion { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingEventsContent TrainingModuleCompletion { get; set; }
 #endif
         /// <summary>Aggregate data of training mail delivery over the course of the training campaign.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingNotificationDelivery? TrainingNotificationDeliveryStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingNotificationDelivery? TrainingNotificationDeliveryStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingNotificationDelivery TrainingNotificationDeliveryStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingNotificationDelivery TrainingNotificationDeliveryStatus { get; set; }
 #endif
         /// <summary>Aggregate data of users training progress.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingCompletionSummary? UserCompletionStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingCompletionSummary? UserCompletionStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingCompletionSummary UserCompletionStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingCompletionSummary UserCompletionStatus { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingCampaignReportOverview"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingCampaignReportOverview"/> and sets the default values.
         /// </summary>
         public TrainingCampaignReportOverview()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingCampaignReportOverview"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingCampaignReportOverview"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingCampaignReportOverview CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingCampaignReportOverview CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingCampaignReportOverview();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingCampaignReportOverview();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -72,9 +72,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "trainingModuleCompletion", n => { TrainingModuleCompletion = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingEventsContent>(global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingEventsContent.CreateFromDiscriminatorValue); } },
-                { "trainingNotificationDeliveryStatus", n => { TrainingNotificationDeliveryStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingNotificationDelivery>(global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingNotificationDelivery.CreateFromDiscriminatorValue); } },
-                { "userCompletionStatus", n => { UserCompletionStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingCompletionSummary>(global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingCompletionSummary.CreateFromDiscriminatorValue); } },
+                { "trainingModuleCompletion", n => { TrainingModuleCompletion = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingEventsContent>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingEventsContent.CreateFromDiscriminatorValue); } },
+                { "trainingNotificationDeliveryStatus", n => { TrainingNotificationDeliveryStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingNotificationDelivery>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingNotificationDelivery.CreateFromDiscriminatorValue); } },
+                { "userCompletionStatus", n => { UserCompletionStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingCompletionSummary>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingCompletionSummary.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -85,9 +85,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingEventsContent>("trainingModuleCompletion", TrainingModuleCompletion);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingNotificationDelivery>("trainingNotificationDeliveryStatus", TrainingNotificationDeliveryStatus);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingCompletionSummary>("userCompletionStatus", UserCompletionStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingEventsContent>("trainingModuleCompletion", TrainingModuleCompletion);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingNotificationDelivery>("trainingNotificationDeliveryStatus", TrainingNotificationDeliveryStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingCompletionSummary>("userCompletionStatus", UserCompletionStatus);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

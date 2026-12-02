@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -41,10 +41,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Represents the specific sender email addresses of an incoming message in order for the condition or exception to apply.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Recipient>? FromAddresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Recipient>? FromAddresses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Recipient> FromAddresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Recipient> FromAddresses { get; set; }
 #endif
         /// <summary>Indicates whether an incoming message must have attachments in order for the condition or exception to apply.</summary>
         public bool? HasAttachments { get; set; }
@@ -57,7 +57,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         public List<string> HeaderContains { get; set; }
 #endif
         /// <summary>The importance that is stamped on an incoming message in order for the condition or exception to apply: low, normal, high.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Importance? Importance { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Importance? Importance { get; set; }
         /// <summary>Indicates whether an incoming message must be an approval request in order for the condition or exception to apply.</summary>
         public bool? IsApprovalRequest { get; set; }
         /// <summary>Indicates whether an incoming message must be automatically forwarded in order for the condition or exception to apply.</summary>
@@ -81,7 +81,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Indicates whether an incoming message must be a voice mail in order for the condition or exception to apply.</summary>
         public bool? IsVoicemail { get; set; }
         /// <summary>Represents the flag-for-action value that appears on an incoming message in order for the condition or exception to apply. The possible values are: any, call, doNotForward, followUp, fyi, forward, noResponseNecessary, read, reply, replyToAll, review.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageActionFlag? MessageActionFlag { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageActionFlag? MessageActionFlag { get; set; }
         /// <summary>Indicates whether the owner of the mailbox must not be a recipient of an incoming message in order for the condition or exception to apply.</summary>
         public bool? NotSentToMe { get; set; }
         /// <summary>The OdataType property</summary>
@@ -109,7 +109,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         public List<string> SenderContains { get; set; }
 #endif
         /// <summary>Represents the sensitivity level that must be stamped on an incoming message in order for the condition or exception to apply. The possible values are: normal, personal, private, confidential.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Sensitivity? Sensitivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Sensitivity? Sensitivity { get; set; }
         /// <summary>Indicates whether the owner of the mailbox must be in the ccRecipients property of an incoming message in order for the condition or exception to apply.</summary>
         public bool? SentCcMe { get; set; }
         /// <summary>Indicates whether the owner of the mailbox must be the only recipient in an incoming message in order for the condition or exception to apply.</summary>
@@ -117,10 +117,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Represents the email addresses that an incoming message must have been sent to in order for the condition or exception to apply.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Recipient>? SentToAddresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Recipient>? SentToAddresses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Recipient> SentToAddresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Recipient> SentToAddresses { get; set; }
 #endif
         /// <summary>Indicates whether the owner of the mailbox must be in the toRecipients property of an incoming message in order for the condition or exception to apply.</summary>
         public bool? SentToMe { get; set; }
@@ -137,13 +137,13 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Represents the minimum and maximum sizes (in kilobytes) that an incoming message must fall in between in order for the condition or exception to apply.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SizeRange? WithinSizeRange { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.SizeRange? WithinSizeRange { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SizeRange WithinSizeRange { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.SizeRange WithinSizeRange { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates"/> and sets the default values.
         /// </summary>
         public MessageRulePredicates()
         {
@@ -152,12 +152,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -170,10 +170,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
                 { "bodyContains", n => { BodyContains = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "bodyOrSubjectContains", n => { BodyOrSubjectContains = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "categories", n => { Categories = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "fromAddresses", n => { FromAddresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "fromAddresses", n => { FromAddresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "hasAttachments", n => { HasAttachments = n.GetBoolValue(); } },
                 { "headerContains", n => { HeaderContains = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "importance", n => { Importance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Importance>(); } },
+                { "importance", n => { Importance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Importance>(); } },
                 { "isApprovalRequest", n => { IsApprovalRequest = n.GetBoolValue(); } },
                 { "isAutomaticForward", n => { IsAutomaticForward = n.GetBoolValue(); } },
                 { "isAutomaticReply", n => { IsAutomaticReply = n.GetBoolValue(); } },
@@ -185,19 +185,19 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
                 { "isReadReceipt", n => { IsReadReceipt = n.GetBoolValue(); } },
                 { "isSigned", n => { IsSigned = n.GetBoolValue(); } },
                 { "isVoicemail", n => { IsVoicemail = n.GetBoolValue(); } },
-                { "messageActionFlag", n => { MessageActionFlag = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageActionFlag>(); } },
+                { "messageActionFlag", n => { MessageActionFlag = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageActionFlag>(); } },
                 { "notSentToMe", n => { NotSentToMe = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "recipientContains", n => { RecipientContains = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "senderContains", n => { SenderContains = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "sensitivity", n => { Sensitivity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Sensitivity>(); } },
+                { "sensitivity", n => { Sensitivity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Sensitivity>(); } },
                 { "sentCcMe", n => { SentCcMe = n.GetBoolValue(); } },
                 { "sentOnlyToMe", n => { SentOnlyToMe = n.GetBoolValue(); } },
-                { "sentToAddresses", n => { SentToAddresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sentToAddresses", n => { SentToAddresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "sentToMe", n => { SentToMe = n.GetBoolValue(); } },
                 { "sentToOrCcMe", n => { SentToOrCcMe = n.GetBoolValue(); } },
                 { "subjectContains", n => { SubjectContains = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "withinSizeRange", n => { WithinSizeRange = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SizeRange>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SizeRange.CreateFromDiscriminatorValue); } },
+                { "withinSizeRange", n => { WithinSizeRange = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.SizeRange>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.SizeRange.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -210,10 +210,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             writer.WriteCollectionOfPrimitiveValues<string>("bodyContains", BodyContains);
             writer.WriteCollectionOfPrimitiveValues<string>("bodyOrSubjectContains", BodyOrSubjectContains);
             writer.WriteCollectionOfPrimitiveValues<string>("categories", Categories);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Recipient>("fromAddresses", FromAddresses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Recipient>("fromAddresses", FromAddresses);
             writer.WriteBoolValue("hasAttachments", HasAttachments);
             writer.WriteCollectionOfPrimitiveValues<string>("headerContains", HeaderContains);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Importance>("importance", Importance);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Importance>("importance", Importance);
             writer.WriteBoolValue("isApprovalRequest", IsApprovalRequest);
             writer.WriteBoolValue("isAutomaticForward", IsAutomaticForward);
             writer.WriteBoolValue("isAutomaticReply", IsAutomaticReply);
@@ -225,19 +225,19 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             writer.WriteBoolValue("isReadReceipt", IsReadReceipt);
             writer.WriteBoolValue("isSigned", IsSigned);
             writer.WriteBoolValue("isVoicemail", IsVoicemail);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageActionFlag>("messageActionFlag", MessageActionFlag);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageActionFlag>("messageActionFlag", MessageActionFlag);
             writer.WriteBoolValue("notSentToMe", NotSentToMe);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteCollectionOfPrimitiveValues<string>("recipientContains", RecipientContains);
             writer.WriteCollectionOfPrimitiveValues<string>("senderContains", SenderContains);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Sensitivity>("sensitivity", Sensitivity);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Sensitivity>("sensitivity", Sensitivity);
             writer.WriteBoolValue("sentCcMe", SentCcMe);
             writer.WriteBoolValue("sentOnlyToMe", SentOnlyToMe);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Recipient>("sentToAddresses", SentToAddresses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Recipient>("sentToAddresses", SentToAddresses);
             writer.WriteBoolValue("sentToMe", SentToMe);
             writer.WriteBoolValue("sentToOrCcMe", SentToOrCcMe);
             writer.WriteCollectionOfPrimitiveValues<string>("subjectContains", SubjectContains);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SizeRange>("withinSizeRange", WithinSizeRange);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.SizeRange>("withinSizeRange", WithinSizeRange);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

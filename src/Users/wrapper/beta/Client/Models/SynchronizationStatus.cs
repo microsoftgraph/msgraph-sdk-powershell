@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,7 +15,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The code property</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationStatusCode? Code { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationStatusCode? Code { get; set; }
         /// <summary>Number of consecutive times this job failed.</summary>
         public long? CountSuccessiveCompleteFailures { get; set; }
         /// <summary>true if the job&apos;s escrows (object-level errors) were pruned during initial synchronization. Escrows can be pruned if during the initial synchronization, you reach the threshold of errors that would normally put the job in quarantine. Instead of going into quarantine, the synchronization process clears the job&apos;s errors and continues until the initial synchronization is completed. When the initial synchronization is completed, the job will pause and wait for the customer to clean up the errors.</summary>
@@ -23,26 +23,26 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>Details of the last execution of the job.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution? LastExecution { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution? LastExecution { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution LastExecution { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution LastExecution { get; set; }
 #endif
         /// <summary>Details of the last execution of this job, which didn&apos;t have any errors.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution? LastSuccessfulExecution { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution? LastSuccessfulExecution { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution LastSuccessfulExecution { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution LastSuccessfulExecution { get; set; }
 #endif
         /// <summary>Details of the last execution of the job, which exported objects into the target directory.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution? LastSuccessfulExecutionWithExports { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution? LastSuccessfulExecutionWithExports { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution LastSuccessfulExecutionWithExports { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution LastSuccessfulExecutionWithExports { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -55,18 +55,18 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>Details of the progress of a job toward completion.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationProgress>? Progress { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationProgress>? Progress { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationProgress> Progress { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationProgress> Progress { get; set; }
 #endif
         /// <summary>If job is in quarantine, quarantine details.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationQuarantine? Quarantine { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationQuarantine? Quarantine { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationQuarantine Quarantine { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationQuarantine Quarantine { get; set; }
 #endif
         /// <summary>The time when steady state (no more changes to the process) was first achieved. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? SteadyStateFirstAchievedTime { get; set; }
@@ -75,10 +75,10 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>Count of synchronized objects, listed by object type.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.StringKeyLongValuePair>? SynchronizedEntryCountByType { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.StringKeyLongValuePair>? SynchronizedEntryCountByType { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.StringKeyLongValuePair> SynchronizedEntryCountByType { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.StringKeyLongValuePair> SynchronizedEntryCountByType { get; set; }
 #endif
         /// <summary>In the event of an error, the URL with the troubleshooting steps for the issue.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -89,7 +89,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public string TroubleshootingUrl { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationStatus"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationStatus"/> and sets the default values.
         /// </summary>
         public SynchronizationStatus()
         {
@@ -98,12 +98,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationStatus"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationStatus"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationStatus CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationStatus CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationStatus();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationStatus();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -113,18 +113,18 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "code", n => { Code = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationStatusCode>(); } },
+                { "code", n => { Code = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationStatusCode>(); } },
                 { "countSuccessiveCompleteFailures", n => { CountSuccessiveCompleteFailures = n.GetLongValue(); } },
                 { "escrowsPruned", n => { EscrowsPruned = n.GetBoolValue(); } },
-                { "lastExecution", n => { LastExecution = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution>(global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution.CreateFromDiscriminatorValue); } },
-                { "lastSuccessfulExecution", n => { LastSuccessfulExecution = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution>(global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution.CreateFromDiscriminatorValue); } },
-                { "lastSuccessfulExecutionWithExports", n => { LastSuccessfulExecutionWithExports = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution>(global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution.CreateFromDiscriminatorValue); } },
+                { "lastExecution", n => { LastExecution = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution.CreateFromDiscriminatorValue); } },
+                { "lastSuccessfulExecution", n => { LastSuccessfulExecution = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution.CreateFromDiscriminatorValue); } },
+                { "lastSuccessfulExecutionWithExports", n => { LastSuccessfulExecutionWithExports = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "progress", n => { Progress = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationProgress>(global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationProgress.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "quarantine", n => { Quarantine = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationQuarantine>(global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationQuarantine.CreateFromDiscriminatorValue); } },
+                { "progress", n => { Progress = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationProgress>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationProgress.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "quarantine", n => { Quarantine = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationQuarantine>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationQuarantine.CreateFromDiscriminatorValue); } },
                 { "steadyStateFirstAchievedTime", n => { SteadyStateFirstAchievedTime = n.GetDateTimeOffsetValue(); } },
                 { "steadyStateLastAchievedTime", n => { SteadyStateLastAchievedTime = n.GetDateTimeOffsetValue(); } },
-                { "synchronizedEntryCountByType", n => { SynchronizedEntryCountByType = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.StringKeyLongValuePair>(global::Microsoft.Graph.PowerShell.Users.Client.Models.StringKeyLongValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "synchronizedEntryCountByType", n => { SynchronizedEntryCountByType = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.StringKeyLongValuePair>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.StringKeyLongValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "troubleshootingUrl", n => { TroubleshootingUrl = n.GetStringValue(); } },
             };
         }
@@ -135,18 +135,18 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationStatusCode>("code", Code);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationStatusCode>("code", Code);
             writer.WriteLongValue("countSuccessiveCompleteFailures", CountSuccessiveCompleteFailures);
             writer.WriteBoolValue("escrowsPruned", EscrowsPruned);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution>("lastExecution", LastExecution);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution>("lastSuccessfulExecution", LastSuccessfulExecution);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationTaskExecution>("lastSuccessfulExecutionWithExports", LastSuccessfulExecutionWithExports);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution>("lastExecution", LastExecution);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution>("lastSuccessfulExecution", LastSuccessfulExecution);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationTaskExecution>("lastSuccessfulExecutionWithExports", LastSuccessfulExecutionWithExports);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationProgress>("progress", Progress);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SynchronizationQuarantine>("quarantine", Quarantine);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationProgress>("progress", Progress);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SynchronizationQuarantine>("quarantine", Quarantine);
             writer.WriteDateTimeOffsetValue("steadyStateFirstAchievedTime", SteadyStateFirstAchievedTime);
             writer.WriteDateTimeOffsetValue("steadyStateLastAchievedTime", SteadyStateLastAchievedTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.StringKeyLongValuePair>("synchronizedEntryCountByType", SynchronizedEntryCountByType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.StringKeyLongValuePair>("synchronizedEntryCountByType", SynchronizedEntryCountByType);
             writer.WriteStringValue("troubleshootingUrl", TroubleshootingUrl);
             writer.WriteAdditionalData(AdditionalData);
         }

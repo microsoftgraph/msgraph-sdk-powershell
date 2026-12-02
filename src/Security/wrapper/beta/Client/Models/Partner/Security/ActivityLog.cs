@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,9 +23,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
         public string OdataType { get; set; }
 #endif
         /// <summary>The statusFrom property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityAlertStatus? StatusFrom { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityAlertStatus? StatusFrom { get; set; }
         /// <summary>The statusTo property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityAlertStatus? StatusTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityAlertStatus? StatusTo { get; set; }
         /// <summary>The UPN of the partner user who did the status update activity. This attribute is set by the system.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -37,7 +37,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
         /// <summary>The date and time for the status update activity. This attribute is set by the system. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? UpdatedDateTime { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.ActivityLog"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.ActivityLog"/> and sets the default values.
         /// </summary>
         public ActivityLog()
         {
@@ -46,12 +46,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.ActivityLog"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.ActivityLog"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.ActivityLog CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.ActivityLog CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.ActivityLog();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.ActivityLog();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,8 +62,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "statusFrom", n => { StatusFrom = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityAlertStatus>(); } },
-                { "statusTo", n => { StatusTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityAlertStatus>(); } },
+                { "statusFrom", n => { StatusFrom = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityAlertStatus>(); } },
+                { "statusTo", n => { StatusTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityAlertStatus>(); } },
                 { "updatedBy", n => { UpdatedBy = n.GetStringValue(); } },
                 { "updatedDateTime", n => { UpdatedDateTime = n.GetDateTimeOffsetValue(); } },
             };
@@ -76,8 +76,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityAlertStatus>("statusFrom", StatusFrom);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityAlertStatus>("statusTo", StatusTo);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityAlertStatus>("statusFrom", StatusFrom);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityAlertStatus>("statusTo", StatusTo);
             writer.WriteStringValue("updatedBy", UpdatedBy);
             writer.WriteDateTimeOffsetValue("updatedDateTime", UpdatedDateTime);
             writer.WriteAdditionalData(AdditionalData);

@@ -17,16 +17,16 @@ public sealed class BusinessScenarioDirectiveMigrationTests
     private static readonly Lazy<OpenApiDocument> BetaDocument = new(LoadBetaDocument);
 
     [Theory]
-    [InlineData("GET", "/solutions/businessScenarios", "solution_ListBusinessScenario", "Get", "MgBusinessScenario")]
-    [InlineData("POST", "/solutions/businessScenarios", "solution_CreateBusinessScenario", "New", "MgBusinessScenario")]
-    [InlineData("GET", "/solutions/businessScenarios/{businessScenario-id}", "solution_GetBusinessScenario", "Get", "MgBusinessScenario")]
-    [InlineData("PATCH", "/solutions/businessScenarios/{businessScenario-id}", "solution_UpdateBusinessScenario", "Update", "MgBusinessScenario")]
-    [InlineData("DELETE", "/solutions/businessScenarios/{businessScenario-id}", "solution_DeleteBusinessScenario", "Remove", "MgBusinessScenario")]
-    [InlineData("GET", "/solutions/businessScenarios/{businessScenario-id}/planner", "solution.businessScenario_GetPlanner", "Get", "MgBusinessScenarioPlanner")]
-    [InlineData("POST", "/solutions/businessScenarios/{businessScenario-id}/planner/getPlan", "solution.businessScenario.planner_getPlan", "Invoke", "MgBusinessScenarioPlannerGetPlan", OperationKind.Action)]
-    [InlineData("GET", "/solutions/businessScenarios/{businessScenario-id}/planner/tasks", "solution.businessScenario.planner_ListTask", "Get", "MgBusinessScenarioPlannerTask")]
-    [InlineData("GET", "/solutions/businessScenarios/{businessScenario-id}/planner/tasks/{businessScenarioTask-id}", "solution.businessScenario.planner_GetTask", "Get", "MgBusinessScenarioPlannerTask")]
-    [InlineData("GET", "/solutions/businessScenarios/$count", "solution.businessScenario_GetCount", "Get", "MgBusinessScenarioCount")]
+    [InlineData("GET", "/solutions/businessScenarios", "solution_ListBusinessScenario", "Get", "MgBetaBusinessScenario")]
+    [InlineData("POST", "/solutions/businessScenarios", "solution_CreateBusinessScenario", "New", "MgBetaBusinessScenario")]
+    [InlineData("GET", "/solutions/businessScenarios/{businessScenario-id}", "solution_GetBusinessScenario", "Get", "MgBetaBusinessScenario")]
+    [InlineData("PATCH", "/solutions/businessScenarios/{businessScenario-id}", "solution_UpdateBusinessScenario", "Update", "MgBetaBusinessScenario")]
+    [InlineData("DELETE", "/solutions/businessScenarios/{businessScenario-id}", "solution_DeleteBusinessScenario", "Remove", "MgBetaBusinessScenario")]
+    [InlineData("GET", "/solutions/businessScenarios/{businessScenario-id}/planner", "solution.businessScenario_GetPlanner", "Get", "MgBetaBusinessScenarioPlanner")]
+    [InlineData("POST", "/solutions/businessScenarios/{businessScenario-id}/planner/getPlan", "solution.businessScenario.planner_getPlan", "Invoke", "MgBetaBusinessScenarioPlannerGetPlan", OperationKind.Action)]
+    [InlineData("GET", "/solutions/businessScenarios/{businessScenario-id}/planner/tasks", "solution.businessScenario.planner_ListTask", "Get", "MgBetaBusinessScenarioPlannerTask")]
+    [InlineData("GET", "/solutions/businessScenarios/{businessScenario-id}/planner/tasks/{businessScenarioTask-id}", "solution.businessScenario.planner_GetTask", "Get", "MgBetaBusinessScenarioPlannerTask")]
+    [InlineData("GET", "/solutions/businessScenarios/$count", "solution.businessScenario_GetCount", "Get", "MgBetaBusinessScenarioCount")]
     public void RealBetaOperationsRetainExistingNames(
         string method, string path, string operationId, string expectedVerb, string expectedNoun,
         OperationKind kind = OperationKind.Resource)
@@ -50,7 +50,7 @@ public sealed class BusinessScenarioDirectiveMigrationTests
             Assert.False(CmdletConfigurator.IsSuppressed(httpMethod, path, config, apiVersion: "beta"));
             var naming = Naming.Resolve(new OperationInfo(httpMethod, path, Kind: kind), config, apiVersion: "beta");
             Assert.Equal(expectedVerb, naming.VerbName);
-            Assert.Equal(expectedNoun, naming.Noun);
+            Assert.Equal(ProfileName.For(expectedNoun, "beta"), naming.Noun);
         }
     }
 

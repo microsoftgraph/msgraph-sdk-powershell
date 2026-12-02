@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PlanContextLink : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PlannerDelta, IParsable
+    public partial class PlanContextLink : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PlannerDelta, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Describes how the plan is associated with the surface.</summary>
@@ -31,7 +31,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public string CustomLinkText { get; set; }
 #endif
         /// <summary>How the context link should be displayed. The possible values are: teamsTab, sharePointPage, meetingNotes, other, unknownFutureValue, loopPage, project. Use the Prefer: include-unknown-enum-members request header to get the following values from this evolvable enum: loopPage , project.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PlannerPlanContextType? DisplayAs { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PlannerPlanContextType? DisplayAs { get; set; }
         /// <summary>Display name segments used to render where the plan is surfaced.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -71,12 +71,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PlanContextLink"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PlanContextLink"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PlanContextLink CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PlanContextLink CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PlanContextLink();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PlanContextLink();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -89,7 +89,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
                 { "associationType", n => { AssociationType = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "customLinkText", n => { CustomLinkText = n.GetStringValue(); } },
-                { "displayAs", n => { DisplayAs = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PlannerPlanContextType>(); } },
+                { "displayAs", n => { DisplayAs = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PlannerPlanContextType>(); } },
                 { "displayNameSegments", n => { DisplayNameSegments = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "isActive", n => { IsActive = n.GetBoolValue(); } },
                 { "isCreation", n => { IsCreation = n.GetBoolValue(); } },
@@ -108,7 +108,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("associationType", AssociationType);
             writer.WriteStringValue("customLinkText", CustomLinkText);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PlannerPlanContextType>("displayAs", DisplayAs);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PlannerPlanContextType>("displayAs", DisplayAs);
             writer.WriteCollectionOfPrimitiveValues<string>("displayNameSegments", DisplayNameSegments);
             writer.WriteBoolValue("isActive", IsActive);
             writer.WriteBoolValue("isCreation", IsCreation);

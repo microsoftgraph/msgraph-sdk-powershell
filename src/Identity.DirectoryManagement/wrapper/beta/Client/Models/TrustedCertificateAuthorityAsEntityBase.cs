@@ -5,23 +5,23 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TrustedCertificateAuthorityAsEntityBase : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject, IParsable
+    public partial class TrustedCertificateAuthorityAsEntityBase : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Collection of trusted certificate authorities.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CertificateAuthorityAsEntity>? TrustedCertificateAuthorities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CertificateAuthorityAsEntity>? TrustedCertificateAuthorities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CertificateAuthorityAsEntity> TrustedCertificateAuthorities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CertificateAuthorityAsEntity> TrustedCertificateAuthorities { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TrustedCertificateAuthorityAsEntityBase"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TrustedCertificateAuthorityAsEntityBase"/> and sets the default values.
         /// </summary>
         public TrustedCertificateAuthorityAsEntityBase() : base()
         {
@@ -30,16 +30,16 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TrustedCertificateAuthorityAsEntityBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TrustedCertificateAuthorityAsEntityBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TrustedCertificateAuthorityAsEntityBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TrustedCertificateAuthorityAsEntityBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.certificateBasedApplicationConfiguration" => new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CertificateBasedApplicationConfiguration(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TrustedCertificateAuthorityAsEntityBase(),
+                "#microsoft.graph.certificateBasedApplicationConfiguration" => new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CertificateBasedApplicationConfiguration(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TrustedCertificateAuthorityAsEntityBase(),
             };
         }
         /// <summary>
@@ -50,7 +50,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "trustedCertificateAuthorities", n => { TrustedCertificateAuthorities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CertificateAuthorityAsEntity>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CertificateAuthorityAsEntity.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "trustedCertificateAuthorities", n => { TrustedCertificateAuthorities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CertificateAuthorityAsEntity>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CertificateAuthorityAsEntity.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CertificateAuthorityAsEntity>("trustedCertificateAuthorities", TrustedCertificateAuthorities);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CertificateAuthorityAsEntity>("trustedCertificateAuthorities", TrustedCertificateAuthorities);
         }
     }
 }

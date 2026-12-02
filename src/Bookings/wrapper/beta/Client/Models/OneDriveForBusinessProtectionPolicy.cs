@@ -5,55 +5,55 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class OneDriveForBusinessProtectionPolicy : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ProtectionPolicyBase, IParsable
+    public partial class OneDriveForBusinessProtectionPolicy : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ProtectionPolicyBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The drive exclusion units associated with the OneDrive for work or school protection policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveExclusionUnit>? DriveExclusionUnits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveExclusionUnit>? DriveExclusionUnits { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveExclusionUnit> DriveExclusionUnits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveExclusionUnit> DriveExclusionUnits { get; set; }
 #endif
         /// <summary>The list of bulk addition jobs for drive exclusion units associated with the OneDrive for work or school protection policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveExclusionUnitsBulkAdditionJob>? DriveExclusionUnitsBulkAdditionJobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveExclusionUnitsBulkAdditionJob>? DriveExclusionUnitsBulkAdditionJobs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveExclusionUnitsBulkAdditionJob> DriveExclusionUnitsBulkAdditionJobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveExclusionUnitsBulkAdditionJob> DriveExclusionUnitsBulkAdditionJobs { get; set; }
 #endif
         /// <summary>Contains the details of the OneDrive for Work or School protection rule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionRule>? DriveInclusionRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionRule>? DriveInclusionRules { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionRule> DriveInclusionRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionRule> DriveInclusionRules { get; set; }
 #endif
         /// <summary>Contains the protection units associated with a  OneDrive for Work or School protection policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionUnit>? DriveProtectionUnits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionUnit>? DriveProtectionUnits { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionUnit> DriveProtectionUnits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionUnit> DriveProtectionUnits { get; set; }
 #endif
         /// <summary>The driveProtectionUnitsBulkAdditionJobs property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionUnitsBulkAdditionJob>? DriveProtectionUnitsBulkAdditionJobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionUnitsBulkAdditionJob>? DriveProtectionUnitsBulkAdditionJobs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionUnitsBulkAdditionJob> DriveProtectionUnitsBulkAdditionJobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionUnitsBulkAdditionJob> DriveProtectionUnitsBulkAdditionJobs { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.OneDriveForBusinessProtectionPolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.OneDriveForBusinessProtectionPolicy"/> and sets the default values.
         /// </summary>
         public OneDriveForBusinessProtectionPolicy() : base()
         {
@@ -62,12 +62,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.OneDriveForBusinessProtectionPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.OneDriveForBusinessProtectionPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.OneDriveForBusinessProtectionPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.OneDriveForBusinessProtectionPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.OneDriveForBusinessProtectionPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.OneDriveForBusinessProtectionPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -77,11 +77,11 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "driveExclusionUnits", n => { DriveExclusionUnits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveExclusionUnit>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveExclusionUnit.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "driveExclusionUnitsBulkAdditionJobs", n => { DriveExclusionUnitsBulkAdditionJobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveExclusionUnitsBulkAdditionJob>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveExclusionUnitsBulkAdditionJob.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "driveInclusionRules", n => { DriveInclusionRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionRule>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionRule.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "driveProtectionUnits", n => { DriveProtectionUnits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionUnit>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionUnit.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "driveProtectionUnitsBulkAdditionJobs", n => { DriveProtectionUnitsBulkAdditionJobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionUnitsBulkAdditionJob>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionUnitsBulkAdditionJob.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "driveExclusionUnits", n => { DriveExclusionUnits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveExclusionUnit>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveExclusionUnit.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "driveExclusionUnitsBulkAdditionJobs", n => { DriveExclusionUnitsBulkAdditionJobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveExclusionUnitsBulkAdditionJob>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveExclusionUnitsBulkAdditionJob.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "driveInclusionRules", n => { DriveInclusionRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionRule>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionRule.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "driveProtectionUnits", n => { DriveProtectionUnits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionUnit>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionUnit.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "driveProtectionUnitsBulkAdditionJobs", n => { DriveProtectionUnitsBulkAdditionJobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionUnitsBulkAdditionJob>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionUnitsBulkAdditionJob.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -92,11 +92,11 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveExclusionUnit>("driveExclusionUnits", DriveExclusionUnits);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveExclusionUnitsBulkAdditionJob>("driveExclusionUnitsBulkAdditionJobs", DriveExclusionUnitsBulkAdditionJobs);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionRule>("driveInclusionRules", DriveInclusionRules);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionUnit>("driveProtectionUnits", DriveProtectionUnits);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionUnitsBulkAdditionJob>("driveProtectionUnitsBulkAdditionJobs", DriveProtectionUnitsBulkAdditionJobs);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveExclusionUnit>("driveExclusionUnits", DriveExclusionUnits);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveExclusionUnitsBulkAdditionJob>("driveExclusionUnitsBulkAdditionJobs", DriveExclusionUnitsBulkAdditionJobs);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionRule>("driveInclusionRules", DriveInclusionRules);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionUnit>("driveProtectionUnits", DriveProtectionUnits);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionUnitsBulkAdditionJob>("driveProtectionUnitsBulkAdditionJobs", DriveProtectionUnitsBulkAdditionJobs);
         }
     }
 }

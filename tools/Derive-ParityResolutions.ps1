@@ -61,6 +61,7 @@ param(
     [switch]$CaptureInput
 )
 $ErrorActionPreference = 'Stop'
+$nounPrefixPattern = if ($ApiVersion -eq 'beta') { '^MgBeta' } else { '^Mg' }
 
 # The frozen derivation input, like the collision pipeline's collision-inventory snapshot: the
 # parity gate's ledger captured from a tree generated with the derived data DISABLED
@@ -103,7 +104,7 @@ $shippedNames = [System.Collections.Generic.HashSet[string]]::new([System.String
 foreach ($e in $oracle) { if ($e.ApiVersion -eq $ApiVersion) { [void]$shippedNames.Add($e.Command) } }
 
 # ---- 3. derive one action per METHOD+URI ----------------------------------------------------
-function NounOf([string]$command) { ($command -split '-', 2)[1] -replace '^Mg', '' }
+function NounOf([string]$command) { ($command -split '-', 2)[1] -replace $nounPrefixPattern, '' }
 
 function VerbOf([string]$command) { ($command -split '-', 2)[0] }
 

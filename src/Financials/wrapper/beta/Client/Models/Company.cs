@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Financials.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Financials.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,28 +15,28 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The accounts property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Account>? Accounts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Account>? Accounts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Account> Accounts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Account> Accounts { get; set; }
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The agedAccountsPayable property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.AgedAccountsPayable>? AgedAccountsPayable { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.AgedAccountsPayable>? AgedAccountsPayable { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.AgedAccountsPayable> AgedAccountsPayable { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.AgedAccountsPayable> AgedAccountsPayable { get; set; }
 #endif
         /// <summary>The agedAccountsReceivable property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.AgedAccountsReceivable>? AgedAccountsReceivable { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.AgedAccountsReceivable>? AgedAccountsReceivable { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.AgedAccountsReceivable> AgedAccountsReceivable { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.AgedAccountsReceivable> AgedAccountsReceivable { get; set; }
 #endif
         /// <summary>The businessProfileId property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,66 +49,66 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The companyInformation property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CompanyInformation>? CompanyInformation { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CompanyInformation>? CompanyInformation { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CompanyInformation> CompanyInformation { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CompanyInformation> CompanyInformation { get; set; }
 #endif
         /// <summary>The countriesRegions property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CountryRegion>? CountriesRegions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CountryRegion>? CountriesRegions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CountryRegion> CountriesRegions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CountryRegion> CountriesRegions { get; set; }
 #endif
         /// <summary>The currencies property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Currency>? Currencies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Currency>? Currencies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Currency> Currencies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Currency> Currencies { get; set; }
 #endif
         /// <summary>The customerPaymentJournals property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CustomerPaymentJournal>? CustomerPaymentJournals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CustomerPaymentJournal>? CustomerPaymentJournals { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CustomerPaymentJournal> CustomerPaymentJournals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CustomerPaymentJournal> CustomerPaymentJournals { get; set; }
 #endif
         /// <summary>The customerPayments property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CustomerPayment>? CustomerPayments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CustomerPayment>? CustomerPayments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CustomerPayment> CustomerPayments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CustomerPayment> CustomerPayments { get; set; }
 #endif
         /// <summary>The customers property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Customer>? Customers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Customer>? Customers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Customer> Customers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Customer> Customers { get; set; }
 #endif
         /// <summary>The dimensions property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Dimension>? Dimensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Dimension>? Dimensions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Dimension> Dimensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Dimension> Dimensions { get; set; }
 #endif
         /// <summary>The dimensionValues property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.DimensionValue>? DimensionValues { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.DimensionValue>? DimensionValues { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.DimensionValue> DimensionValues { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.DimensionValue> DimensionValues { get; set; }
 #endif
         /// <summary>The displayName property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -121,52 +121,52 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The employees property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Employee>? Employees { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Employee>? Employees { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Employee> Employees { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Employee> Employees { get; set; }
 #endif
         /// <summary>The generalLedgerEntries property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.GeneralLedgerEntry>? GeneralLedgerEntries { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.GeneralLedgerEntry>? GeneralLedgerEntries { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.GeneralLedgerEntry> GeneralLedgerEntries { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.GeneralLedgerEntry> GeneralLedgerEntries { get; set; }
 #endif
         /// <summary>The id property</summary>
         public Guid? Id { get; set; }
         /// <summary>The itemCategories property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.ItemCategory>? ItemCategories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ItemCategory>? ItemCategories { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.ItemCategory> ItemCategories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ItemCategory> ItemCategories { get; set; }
 #endif
         /// <summary>The items property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item>? Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item>? Items { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item> Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item> Items { get; set; }
 #endif
         /// <summary>The journalLines property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.JournalLine>? JournalLines { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.JournalLine>? JournalLines { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.JournalLine> JournalLines { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.JournalLine> JournalLines { get; set; }
 #endif
         /// <summary>The journals property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Journal>? Journals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Journal>? Journals { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Journal> Journals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Journal> Journals { get; set; }
 #endif
         /// <summary>The name property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -187,114 +187,114 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The paymentMethods property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentMethod>? PaymentMethods { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentMethod>? PaymentMethods { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentMethod> PaymentMethods { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentMethod> PaymentMethods { get; set; }
 #endif
         /// <summary>The paymentTerms property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentTerm>? PaymentTerms { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentTerm>? PaymentTerms { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentTerm> PaymentTerms { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentTerm> PaymentTerms { get; set; }
 #endif
         /// <summary>The picture property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture>? Picture { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture>? Picture { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture> Picture { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture> Picture { get; set; }
 #endif
         /// <summary>The purchaseInvoiceLines property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PurchaseInvoiceLine>? PurchaseInvoiceLines { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PurchaseInvoiceLine>? PurchaseInvoiceLines { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PurchaseInvoiceLine> PurchaseInvoiceLines { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PurchaseInvoiceLine> PurchaseInvoiceLines { get; set; }
 #endif
         /// <summary>The purchaseInvoices property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PurchaseInvoice>? PurchaseInvoices { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PurchaseInvoice>? PurchaseInvoices { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PurchaseInvoice> PurchaseInvoices { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PurchaseInvoice> PurchaseInvoices { get; set; }
 #endif
         /// <summary>The salesCreditMemoLines property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesCreditMemoLine>? SalesCreditMemoLines { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesCreditMemoLine>? SalesCreditMemoLines { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesCreditMemoLine> SalesCreditMemoLines { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesCreditMemoLine> SalesCreditMemoLines { get; set; }
 #endif
         /// <summary>The salesCreditMemos property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesCreditMemo>? SalesCreditMemos { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesCreditMemo>? SalesCreditMemos { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesCreditMemo> SalesCreditMemos { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesCreditMemo> SalesCreditMemos { get; set; }
 #endif
         /// <summary>The salesInvoiceLines property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesInvoiceLine>? SalesInvoiceLines { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesInvoiceLine>? SalesInvoiceLines { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesInvoiceLine> SalesInvoiceLines { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesInvoiceLine> SalesInvoiceLines { get; set; }
 #endif
         /// <summary>The salesInvoices property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesInvoice>? SalesInvoices { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesInvoice>? SalesInvoices { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesInvoice> SalesInvoices { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesInvoice> SalesInvoices { get; set; }
 #endif
         /// <summary>The salesOrderLines property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesOrderLine>? SalesOrderLines { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesOrderLine>? SalesOrderLines { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesOrderLine> SalesOrderLines { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesOrderLine> SalesOrderLines { get; set; }
 #endif
         /// <summary>The salesOrders property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesOrder>? SalesOrders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesOrder>? SalesOrders { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesOrder> SalesOrders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesOrder> SalesOrders { get; set; }
 #endif
         /// <summary>The salesQuoteLines property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesQuoteLine>? SalesQuoteLines { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesQuoteLine>? SalesQuoteLines { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesQuoteLine> SalesQuoteLines { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesQuoteLine> SalesQuoteLines { get; set; }
 #endif
         /// <summary>The salesQuotes property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesQuote>? SalesQuotes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesQuote>? SalesQuotes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesQuote> SalesQuotes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesQuote> SalesQuotes { get; set; }
 #endif
         /// <summary>The shipmentMethods property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.ShipmentMethod>? ShipmentMethods { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ShipmentMethod>? ShipmentMethods { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.ShipmentMethod> ShipmentMethods { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ShipmentMethod> ShipmentMethods { get; set; }
 #endif
         /// <summary>The systemVersion property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -307,37 +307,37 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The taxAreas property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.TaxArea>? TaxAreas { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.TaxArea>? TaxAreas { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.TaxArea> TaxAreas { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.TaxArea> TaxAreas { get; set; }
 #endif
         /// <summary>The taxGroups property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.TaxGroup>? TaxGroups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.TaxGroup>? TaxGroups { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.TaxGroup> TaxGroups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.TaxGroup> TaxGroups { get; set; }
 #endif
         /// <summary>The unitsOfMeasure property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.UnitOfMeasure>? UnitsOfMeasure { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.UnitOfMeasure>? UnitsOfMeasure { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.UnitOfMeasure> UnitsOfMeasure { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.UnitOfMeasure> UnitsOfMeasure { get; set; }
 #endif
         /// <summary>The vendors property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Vendor>? Vendors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Vendor>? Vendors { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Vendor> Vendors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Vendor> Vendors { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Financials.Client.Models.Company"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Company"/> and sets the default values.
         /// </summary>
         public Company()
         {
@@ -346,12 +346,12 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Financials.Client.Models.Company"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Company"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Financials.Client.Models.Company CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Company CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Financials.Client.Models.Company();
+            return new global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Company();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -361,47 +361,47 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "accounts", n => { Accounts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Account>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Account.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "agedAccountsPayable", n => { AgedAccountsPayable = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.AgedAccountsPayable>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.AgedAccountsPayable.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "agedAccountsReceivable", n => { AgedAccountsReceivable = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.AgedAccountsReceivable>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.AgedAccountsReceivable.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "accounts", n => { Accounts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Account>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Account.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "agedAccountsPayable", n => { AgedAccountsPayable = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.AgedAccountsPayable>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.AgedAccountsPayable.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "agedAccountsReceivable", n => { AgedAccountsReceivable = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.AgedAccountsReceivable>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.AgedAccountsReceivable.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "businessProfileId", n => { BusinessProfileId = n.GetStringValue(); } },
-                { "companyInformation", n => { CompanyInformation = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CompanyInformation>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.CompanyInformation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "countriesRegions", n => { CountriesRegions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CountryRegion>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.CountryRegion.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "currencies", n => { Currencies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Currency>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Currency.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "customerPaymentJournals", n => { CustomerPaymentJournals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CustomerPaymentJournal>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.CustomerPaymentJournal.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "customerPayments", n => { CustomerPayments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CustomerPayment>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.CustomerPayment.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "customers", n => { Customers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Customer>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Customer.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "dimensionValues", n => { DimensionValues = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.DimensionValue>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.DimensionValue.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "dimensions", n => { Dimensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Dimension>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Dimension.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "companyInformation", n => { CompanyInformation = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CompanyInformation>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CompanyInformation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "countriesRegions", n => { CountriesRegions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CountryRegion>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CountryRegion.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "currencies", n => { Currencies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Currency>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Currency.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "customerPaymentJournals", n => { CustomerPaymentJournals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CustomerPaymentJournal>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CustomerPaymentJournal.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "customerPayments", n => { CustomerPayments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CustomerPayment>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CustomerPayment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "customers", n => { Customers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Customer>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Customer.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "dimensionValues", n => { DimensionValues = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.DimensionValue>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.DimensionValue.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "dimensions", n => { Dimensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Dimension>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Dimension.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "employees", n => { Employees = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Employee>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Employee.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "generalLedgerEntries", n => { GeneralLedgerEntries = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.GeneralLedgerEntry>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.GeneralLedgerEntry.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "employees", n => { Employees = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Employee>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Employee.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "generalLedgerEntries", n => { GeneralLedgerEntries = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.GeneralLedgerEntry>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.GeneralLedgerEntry.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "id", n => { Id = n.GetGuidValue(); } },
-                { "itemCategories", n => { ItemCategories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.ItemCategory>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.ItemCategory.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "journalLines", n => { JournalLines = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.JournalLine>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.JournalLine.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "journals", n => { Journals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Journal>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Journal.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "itemCategories", n => { ItemCategories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ItemCategory>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ItemCategory.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "journalLines", n => { JournalLines = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.JournalLine>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.JournalLine.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "journals", n => { Journals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Journal>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Journal.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "paymentMethods", n => { PaymentMethods = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentMethod>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentMethod.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "paymentTerms", n => { PaymentTerms = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentTerm>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentTerm.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "picture", n => { Picture = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "purchaseInvoiceLines", n => { PurchaseInvoiceLines = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PurchaseInvoiceLine>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.PurchaseInvoiceLine.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "purchaseInvoices", n => { PurchaseInvoices = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PurchaseInvoice>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.PurchaseInvoice.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "salesCreditMemoLines", n => { SalesCreditMemoLines = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesCreditMemoLine>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesCreditMemoLine.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "salesCreditMemos", n => { SalesCreditMemos = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesCreditMemo>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesCreditMemo.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "salesInvoiceLines", n => { SalesInvoiceLines = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesInvoiceLine>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesInvoiceLine.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "salesInvoices", n => { SalesInvoices = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesInvoice>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesInvoice.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "salesOrderLines", n => { SalesOrderLines = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesOrderLine>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesOrderLine.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "salesOrders", n => { SalesOrders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesOrder>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesOrder.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "salesQuoteLines", n => { SalesQuoteLines = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesQuoteLine>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesQuoteLine.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "salesQuotes", n => { SalesQuotes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesQuote>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesQuote.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "shipmentMethods", n => { ShipmentMethods = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.ShipmentMethod>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.ShipmentMethod.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "paymentMethods", n => { PaymentMethods = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentMethod>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentMethod.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "paymentTerms", n => { PaymentTerms = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentTerm>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentTerm.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "picture", n => { Picture = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "purchaseInvoiceLines", n => { PurchaseInvoiceLines = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PurchaseInvoiceLine>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PurchaseInvoiceLine.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "purchaseInvoices", n => { PurchaseInvoices = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PurchaseInvoice>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PurchaseInvoice.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "salesCreditMemoLines", n => { SalesCreditMemoLines = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesCreditMemoLine>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesCreditMemoLine.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "salesCreditMemos", n => { SalesCreditMemos = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesCreditMemo>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesCreditMemo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "salesInvoiceLines", n => { SalesInvoiceLines = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesInvoiceLine>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesInvoiceLine.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "salesInvoices", n => { SalesInvoices = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesInvoice>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesInvoice.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "salesOrderLines", n => { SalesOrderLines = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesOrderLine>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesOrderLine.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "salesOrders", n => { SalesOrders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesOrder>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesOrder.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "salesQuoteLines", n => { SalesQuoteLines = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesQuoteLine>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesQuoteLine.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "salesQuotes", n => { SalesQuotes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesQuote>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesQuote.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "shipmentMethods", n => { ShipmentMethods = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ShipmentMethod>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ShipmentMethod.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "systemVersion", n => { SystemVersion = n.GetStringValue(); } },
-                { "taxAreas", n => { TaxAreas = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.TaxArea>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.TaxArea.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "taxGroups", n => { TaxGroups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.TaxGroup>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.TaxGroup.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "unitsOfMeasure", n => { UnitsOfMeasure = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.UnitOfMeasure>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.UnitOfMeasure.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "vendors", n => { Vendors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Vendor>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Vendor.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "taxAreas", n => { TaxAreas = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.TaxArea>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.TaxArea.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "taxGroups", n => { TaxGroups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.TaxGroup>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.TaxGroup.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "unitsOfMeasure", n => { UnitsOfMeasure = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.UnitOfMeasure>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.UnitOfMeasure.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "vendors", n => { Vendors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Vendor>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Vendor.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -411,47 +411,47 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Account>("accounts", Accounts);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.AgedAccountsPayable>("agedAccountsPayable", AgedAccountsPayable);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.AgedAccountsReceivable>("agedAccountsReceivable", AgedAccountsReceivable);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Account>("accounts", Accounts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.AgedAccountsPayable>("agedAccountsPayable", AgedAccountsPayable);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.AgedAccountsReceivable>("agedAccountsReceivable", AgedAccountsReceivable);
             writer.WriteStringValue("businessProfileId", BusinessProfileId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CompanyInformation>("companyInformation", CompanyInformation);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CountryRegion>("countriesRegions", CountriesRegions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Currency>("currencies", Currencies);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CustomerPaymentJournal>("customerPaymentJournals", CustomerPaymentJournals);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.CustomerPayment>("customerPayments", CustomerPayments);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Customer>("customers", Customers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Dimension>("dimensions", Dimensions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.DimensionValue>("dimensionValues", DimensionValues);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CompanyInformation>("companyInformation", CompanyInformation);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CountryRegion>("countriesRegions", CountriesRegions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Currency>("currencies", Currencies);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CustomerPaymentJournal>("customerPaymentJournals", CustomerPaymentJournals);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.CustomerPayment>("customerPayments", CustomerPayments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Customer>("customers", Customers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Dimension>("dimensions", Dimensions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.DimensionValue>("dimensionValues", DimensionValues);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Employee>("employees", Employees);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.GeneralLedgerEntry>("generalLedgerEntries", GeneralLedgerEntries);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Employee>("employees", Employees);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.GeneralLedgerEntry>("generalLedgerEntries", GeneralLedgerEntries);
             writer.WriteGuidValue("id", Id);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.ItemCategory>("itemCategories", ItemCategories);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item>("items", Items);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.JournalLine>("journalLines", JournalLines);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Journal>("journals", Journals);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ItemCategory>("itemCategories", ItemCategories);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item>("items", Items);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.JournalLine>("journalLines", JournalLines);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Journal>("journals", Journals);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentMethod>("paymentMethods", PaymentMethods);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PaymentTerm>("paymentTerms", PaymentTerms);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture>("picture", Picture);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PurchaseInvoiceLine>("purchaseInvoiceLines", PurchaseInvoiceLines);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PurchaseInvoice>("purchaseInvoices", PurchaseInvoices);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesCreditMemoLine>("salesCreditMemoLines", SalesCreditMemoLines);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesCreditMemo>("salesCreditMemos", SalesCreditMemos);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesInvoiceLine>("salesInvoiceLines", SalesInvoiceLines);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesInvoice>("salesInvoices", SalesInvoices);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesOrderLine>("salesOrderLines", SalesOrderLines);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesOrder>("salesOrders", SalesOrders);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesQuoteLine>("salesQuoteLines", SalesQuoteLines);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.SalesQuote>("salesQuotes", SalesQuotes);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.ShipmentMethod>("shipmentMethods", ShipmentMethods);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentMethod>("paymentMethods", PaymentMethods);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PaymentTerm>("paymentTerms", PaymentTerms);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture>("picture", Picture);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PurchaseInvoiceLine>("purchaseInvoiceLines", PurchaseInvoiceLines);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PurchaseInvoice>("purchaseInvoices", PurchaseInvoices);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesCreditMemoLine>("salesCreditMemoLines", SalesCreditMemoLines);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesCreditMemo>("salesCreditMemos", SalesCreditMemos);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesInvoiceLine>("salesInvoiceLines", SalesInvoiceLines);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesInvoice>("salesInvoices", SalesInvoices);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesOrderLine>("salesOrderLines", SalesOrderLines);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesOrder>("salesOrders", SalesOrders);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesQuoteLine>("salesQuoteLines", SalesQuoteLines);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.SalesQuote>("salesQuotes", SalesQuotes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ShipmentMethod>("shipmentMethods", ShipmentMethods);
             writer.WriteStringValue("systemVersion", SystemVersion);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.TaxArea>("taxAreas", TaxAreas);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.TaxGroup>("taxGroups", TaxGroups);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.UnitOfMeasure>("unitsOfMeasure", UnitsOfMeasure);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Vendor>("vendors", Vendors);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.TaxArea>("taxAreas", TaxAreas);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.TaxGroup>("taxGroups", TaxGroups);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.UnitOfMeasure>("unitsOfMeasure", UnitsOfMeasure);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Vendor>("vendors", Vendors);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

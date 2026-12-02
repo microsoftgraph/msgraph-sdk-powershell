@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class FileSecurityProfile : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class FileSecurityProfile : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The activityGroupNames property</summary>
@@ -65,20 +65,20 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The hashes property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.FileHash>? Hashes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.FileHash>? Hashes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.FileHash> Hashes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.FileHash> Hashes { get; set; }
 #endif
         /// <summary>The lastSeenDateTime property</summary>
         public DateTimeOffset? LastSeenDateTime { get; set; }
         /// <summary>The malwareStates property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.MalwareState>? MalwareStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.MalwareState>? MalwareStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.MalwareState> MalwareStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.MalwareState> MalwareStates { get; set; }
 #endif
         /// <summary>The names property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -109,28 +109,28 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The vendorInformation property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
 #endif
         /// <summary>The vulnerabilityStates property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.VulnerabilityState>? VulnerabilityStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.VulnerabilityState>? VulnerabilityStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.VulnerabilityState> VulnerabilityStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.VulnerabilityState> VulnerabilityStates { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.FileSecurityProfile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.FileSecurityProfile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.FileSecurityProfile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.FileSecurityProfile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.FileSecurityProfile();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.FileSecurityProfile();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -147,15 +147,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "extensions", n => { Extensions = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "fileType", n => { FileType = n.GetStringValue(); } },
                 { "firstSeenDateTime", n => { FirstSeenDateTime = n.GetDateTimeOffsetValue(); } },
-                { "hashes", n => { Hashes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.FileHash>(global::Microsoft.Graph.PowerShell.Security.Client.Models.FileHash.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "hashes", n => { Hashes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.FileHash>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.FileHash.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "lastSeenDateTime", n => { LastSeenDateTime = n.GetDateTimeOffsetValue(); } },
-                { "malwareStates", n => { MalwareStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.MalwareState>(global::Microsoft.Graph.PowerShell.Security.Client.Models.MalwareState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "malwareStates", n => { MalwareStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.MalwareState>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.MalwareState.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "names", n => { Names = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "riskScore", n => { RiskScore = n.GetStringValue(); } },
                 { "size", n => { Size = n.GetLongValue(); } },
                 { "tags", n => { Tags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
-                { "vulnerabilityStates", n => { VulnerabilityStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.VulnerabilityState>(global::Microsoft.Graph.PowerShell.Security.Client.Models.VulnerabilityState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
+                { "vulnerabilityStates", n => { VulnerabilityStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.VulnerabilityState>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.VulnerabilityState.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -173,15 +173,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteCollectionOfPrimitiveValues<string>("extensions", Extensions);
             writer.WriteStringValue("fileType", FileType);
             writer.WriteDateTimeOffsetValue("firstSeenDateTime", FirstSeenDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.FileHash>("hashes", Hashes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.FileHash>("hashes", Hashes);
             writer.WriteDateTimeOffsetValue("lastSeenDateTime", LastSeenDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.MalwareState>("malwareStates", MalwareStates);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.MalwareState>("malwareStates", MalwareStates);
             writer.WriteCollectionOfPrimitiveValues<string>("names", Names);
             writer.WriteStringValue("riskScore", RiskScore);
             writer.WriteLongValue("size", Size);
             writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.VulnerabilityState>("vulnerabilityStates", VulnerabilityStates);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.VulnerabilityState>("vulnerabilityStates", VulnerabilityStates);
         }
     }
 }

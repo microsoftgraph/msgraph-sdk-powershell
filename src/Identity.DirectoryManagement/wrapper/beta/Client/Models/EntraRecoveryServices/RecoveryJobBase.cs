@@ -5,27 +5,27 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class RecoveryJobBase : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Entity, IParsable
+    public partial class RecoveryJobBase : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Optional filtering criteria used to scope the job to specific entity types or entity IDs.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobFilteringCriteriaBase? FilteringCriteria { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobFilteringCriteriaBase? FilteringCriteria { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobFilteringCriteriaBase FilteringCriteria { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobFilteringCriteriaBase FilteringCriteria { get; set; }
 #endif
         /// <summary>The date and time when the job completed. Null if the job is still running.</summary>
         public DateTimeOffset? JobCompletionDateTime { get; set; }
         /// <summary>The date and time when the job started.</summary>
         public DateTimeOffset? JobStartDateTime { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryStatus? Status { get; set; }
         /// <summary>The target snapshot timestamp to which the tenant is being restored. Supports $filter (eq, ne).</summary>
         public DateTimeOffset? TargetStateDateTime { get; set; }
         /// <summary>The total count of changed directory object links (relationships) calculated by the job. null until the job completes calculation. Not all calculated link changes may be successfully applied; see totalLinksModified on derived types for the count of links that were actually modified.</summary>
@@ -35,17 +35,17 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.entraRecoveryServices.recoveryJob" => new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJob(),
-                "#microsoft.graph.entraRecoveryServices.recoveryPreviewJob" => new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryPreviewJob(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobBase(),
+                "#microsoft.graph.entraRecoveryServices.recoveryJob" => new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJob(),
+                "#microsoft.graph.entraRecoveryServices.recoveryPreviewJob" => new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryPreviewJob(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobBase(),
             };
         }
         /// <summary>
@@ -56,10 +56,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "filteringCriteria", n => { FilteringCriteria = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobFilteringCriteriaBase>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobFilteringCriteriaBase.CreateFromDiscriminatorValue); } },
+                { "filteringCriteria", n => { FilteringCriteria = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobFilteringCriteriaBase>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobFilteringCriteriaBase.CreateFromDiscriminatorValue); } },
                 { "jobCompletionDateTime", n => { JobCompletionDateTime = n.GetDateTimeOffsetValue(); } },
                 { "jobStartDateTime", n => { JobStartDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryStatus>(); } },
                 { "targetStateDateTime", n => { TargetStateDateTime = n.GetDateTimeOffsetValue(); } },
                 { "totalChangedLinksCalculated", n => { TotalChangedLinksCalculated = n.GetIntValue(); } },
                 { "totalChangedObjectsCalculated", n => { TotalChangedObjectsCalculated = n.GetIntValue(); } },
@@ -73,10 +73,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobFilteringCriteriaBase>("filteringCriteria", FilteringCriteria);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryJobFilteringCriteriaBase>("filteringCriteria", FilteringCriteria);
             writer.WriteDateTimeOffsetValue("jobCompletionDateTime", JobCompletionDateTime);
             writer.WriteDateTimeOffsetValue("jobStartDateTime", JobStartDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EntraRecoveryServices.RecoveryStatus>("status", Status);
             writer.WriteDateTimeOffsetValue("targetStateDateTime", TargetStateDateTime);
             writer.WriteIntValue("totalChangedLinksCalculated", TotalChangedLinksCalculated);
             writer.WriteIntValue("totalChangedObjectsCalculated", TotalChangedObjectsCalculated);

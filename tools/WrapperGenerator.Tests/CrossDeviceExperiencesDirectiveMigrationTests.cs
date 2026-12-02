@@ -125,7 +125,7 @@ public sealed class CrossDeviceExperiencesDirectiveMigrationTests
         var activity = Naming.Resolve(new OperationInfo(HttpMethod.Delete,
             "/users/{user-id}/activities/{userActivity-id}"), config, apiVersion: profile);
         Assert.Equal("Remove", activity.VerbName);
-        Assert.Equal("MgUserActivity", activity.Noun);
+        Assert.Equal(ProfileName.For("MgUserActivity", profile), activity.Noun);
     }
 
     private static JsonDocument ReadLedger() => JsonDocument.Parse(File.ReadAllText(
@@ -150,8 +150,8 @@ public sealed class CrossDeviceExperiencesDirectiveMigrationTests
         var config = new GeneratorConfig("Test.Client", "unused", UseCollisionData: useCollisionData);
         var item = Naming.Resolve(new OperationInfo(HttpMethod.Delete, itemPath), config, apiVersion: "beta");
         var collection = Naming.Resolve(new OperationInfo(HttpMethod.Delete, collectionPath), config, apiVersion: "beta");
-        Assert.Equal($"MgUserDevice{noun}ByRef", item.Noun);
-        Assert.Equal($"MgUserDevice{noun}ByRef", collection.Noun);
+        Assert.Equal(ProfileName.For($"MgUserDevice{noun}ByRef", "beta"), item.Noun);
+        Assert.Equal(ProfileName.For($"MgUserDevice{noun}ByRef", "beta"), collection.Noun);
         Assert.Equal(item.ClassName, collection.ClassName);
         Assert.Equal("Remove", item.VerbName);
         Assert.Equal("Remove", collection.VerbName);
@@ -161,7 +161,7 @@ public sealed class CrossDeviceExperiencesDirectiveMigrationTests
         Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Get, collectionPath, config, apiVersion: "beta"));
         Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Post, collectionPath, config, apiVersion: "beta"));
         Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Delete, collectionPath + "/extra", config, apiVersion: "beta"));
-        Assert.Equal($"MgUserDevice{noun}ByRef",
+        Assert.Equal(ProfileName.For($"MgUserDevice{noun}ByRef", "beta"),
             Naming.Resolve(new OperationInfo(HttpMethod.Get, collectionPath), config, apiVersion: "beta").Noun);
     }
 
@@ -227,8 +227,8 @@ public sealed class CrossDeviceExperiencesDirectiveMigrationTests
             {
                 foreach (var noun in new[] { "RegisteredOwner", "RegisteredUser" })
                 {
-                    Assert.Contains(Path.Combine(output, $"RemoveMgUserDevice{noun}ByRef.g.cs"), files);
-                    Assert.DoesNotContain(Path.Combine(output, $"RemoveMgUserDevice{noun}DirectoryObjectByRef.g.cs"), files);
+                    Assert.Contains(Path.Combine(output, ProfileName.For($"RemoveMgUserDevice{noun}ByRef.g.cs", profile)), files);
+                    Assert.DoesNotContain(Path.Combine(output, ProfileName.For($"RemoveMgUserDevice{noun}DirectoryObjectByRef.g.cs", profile)), files);
                 }
             }
         }

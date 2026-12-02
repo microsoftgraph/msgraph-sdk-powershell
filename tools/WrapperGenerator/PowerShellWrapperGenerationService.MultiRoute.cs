@@ -17,7 +17,7 @@ public sealed partial class PowerShellWrapperGenerationService
 
     internal async Task ValidateRouteGroupsAsync(CancellationToken cancellationToken)
     {
-        var groups = PrepareRouteGroups(new EmitContext(config.ClientNamespaceName), cancellationToken, recordDiagnostics: false);
+        var groups = PrepareRouteGroups(new EmitContext(config.ClientNamespaceName, apiVersion), cancellationToken, recordDiagnostics: false);
         await ValidateRouteOutputNamesAsync(groups, cancellationToken).ConfigureAwait(false);
     }
 
@@ -48,7 +48,7 @@ public sealed partial class PowerShellWrapperGenerationService
 
         // Reuse actual eligibility, pairing and worker naming without writes or duplicated diagnostics.
         var probe = new PowerShellWrapperGenerationService(document, config, NullLogger.Instance, apiVersion, configurationEntries);
-        await probe.EmitOrdinaryOperationsAsync(new EmitContext(config.ClientNamespaceName), groups,
+        await probe.EmitOrdinaryOperationsAsync(new EmitContext(config.ClientNamespaceName, apiVersion), groups,
             CheckOrdinaryOutput, cancellationToken).ConfigureAwait(false);
     }
 

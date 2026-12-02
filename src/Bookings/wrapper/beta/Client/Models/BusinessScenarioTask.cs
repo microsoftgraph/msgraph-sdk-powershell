@@ -5,38 +5,38 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class BusinessScenarioTask : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerTask, IParsable
+    public partial class BusinessScenarioTask : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerTask, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Scenario-specific properties of the task. externalObjectId and externalBucketId properties must be specified when creating a task.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenarioProperties? BusinessScenarioProperties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenarioProperties? BusinessScenarioProperties { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenarioProperties BusinessScenarioProperties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenarioProperties BusinessScenarioProperties { get; set; }
 #endif
         /// <summary>Target of the task that specifies where the task should be placed. Must be specified when creating a task.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenarioTaskTargetBase? Target { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenarioTaskTargetBase? Target { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenarioTaskTargetBase Target { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenarioTaskTargetBase Target { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenarioTask"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenarioTask"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenarioTask CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenarioTask CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenarioTask();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenarioTask();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -46,8 +46,8 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "businessScenarioProperties", n => { BusinessScenarioProperties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenarioProperties>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenarioProperties.CreateFromDiscriminatorValue); } },
-                { "target", n => { Target = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenarioTaskTargetBase>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenarioTaskTargetBase.CreateFromDiscriminatorValue); } },
+                { "businessScenarioProperties", n => { BusinessScenarioProperties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenarioProperties>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenarioProperties.CreateFromDiscriminatorValue); } },
+                { "target", n => { Target = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenarioTaskTargetBase>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenarioTaskTargetBase.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -58,8 +58,8 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenarioProperties>("businessScenarioProperties", BusinessScenarioProperties);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenarioTaskTargetBase>("target", Target);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenarioProperties>("businessScenarioProperties", BusinessScenarioProperties);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenarioTaskTargetBase>("target", Target);
         }
     }
 }

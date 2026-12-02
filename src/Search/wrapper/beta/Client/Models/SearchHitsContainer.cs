@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,18 +17,18 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>Contains the collection of aggregations computed based on the provided aggregationOption specified in the request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAggregation>? Aggregations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAggregation>? Aggregations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAggregation> Aggregations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAggregation> Aggregations { get; set; }
 #endif
         /// <summary>A collection of the search results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchHit>? Hits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchHit>? Hits { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchHit> Hits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchHit> Hits { get; set; }
 #endif
         /// <summary>Provides information if more results are available. Based on this information, you can adjust the from and size properties of the searchRequest accordingly.</summary>
         public bool? MoreResultsAvailable { get; set; }
@@ -43,7 +43,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>The total number of results. Note this is not the number of results on the page, but the total number of results satisfying the query.</summary>
         public int? Total { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchHitsContainer"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchHitsContainer"/> and sets the default values.
         /// </summary>
         public SearchHitsContainer()
         {
@@ -52,12 +52,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchHitsContainer"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchHitsContainer"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchHitsContainer CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchHitsContainer CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchHitsContainer();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchHitsContainer();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,8 +67,8 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "aggregations", n => { Aggregations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAggregation>(global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAggregation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "hits", n => { Hits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchHit>(global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchHit.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "aggregations", n => { Aggregations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAggregation>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAggregation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "hits", n => { Hits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchHit>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchHit.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "moreResultsAvailable", n => { MoreResultsAvailable = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "total", n => { Total = n.GetIntValue(); } },
@@ -81,8 +81,8 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAggregation>("aggregations", Aggregations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchHit>("hits", Hits);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAggregation>("aggregations", Aggregations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchHit>("hits", Hits);
             writer.WriteBoolValue("moreResultsAvailable", MoreResultsAvailable);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteIntValue("total", Total);

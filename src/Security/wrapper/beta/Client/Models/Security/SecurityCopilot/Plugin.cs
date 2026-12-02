@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,15 +17,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         /// <summary>Authorization for the plugin.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginAuth? Authorization { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginAuth? Authorization { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginAuth Authorization { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginAuth Authorization { get; set; }
 #endif
         /// <summary>The catalogScope property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginCatalogScope? CatalogScope { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginCatalogScope? CatalogScope { get; set; }
         /// <summary>The category property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginCategory? Category { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginCategory? Category { get; set; }
         /// <summary>Brief description of the plugin.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -61,19 +61,19 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         public string OdataType { get; set; }
 #endif
         /// <summary>The previewState property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginPreviewStates? PreviewState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginPreviewStates? PreviewState { get; set; }
         /// <summary>Settings for the plugin.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSetting>? Settings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSetting>? Settings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSetting> Settings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSetting> Settings { get; set; }
 #endif
         /// <summary>The supportedAuthTypes property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginAuthTypes? SupportedAuthTypes { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginAuthTypes? SupportedAuthTypes { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Plugin"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Plugin"/> and sets the default values.
         /// </summary>
         public Plugin()
         {
@@ -82,12 +82,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Plugin"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Plugin"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Plugin CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Plugin CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Plugin();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Plugin();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -97,17 +97,17 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "authorization", n => { Authorization = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginAuth>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginAuth.CreateFromDiscriminatorValue); } },
-                { "catalogScope", n => { CatalogScope = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginCatalogScope>(); } },
-                { "category", n => { Category = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginCategory>(); } },
+                { "authorization", n => { Authorization = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginAuth>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginAuth.CreateFromDiscriminatorValue); } },
+                { "catalogScope", n => { CatalogScope = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginCatalogScope>(); } },
+                { "category", n => { Category = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginCategory>(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "previewState", n => { PreviewState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginPreviewStates>(); } },
-                { "settings", n => { Settings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSetting>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSetting.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "supportedAuthTypes", n => { SupportedAuthTypes = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginAuthTypes>(); } },
+                { "previewState", n => { PreviewState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginPreviewStates>(); } },
+                { "settings", n => { Settings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSetting>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSetting.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "supportedAuthTypes", n => { SupportedAuthTypes = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginAuthTypes>(); } },
             };
         }
         /// <summary>
@@ -117,17 +117,17 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginAuth>("authorization", Authorization);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginCatalogScope>("catalogScope", CatalogScope);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginCategory>("category", Category);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginAuth>("authorization", Authorization);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginCatalogScope>("catalogScope", CatalogScope);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginCategory>("category", Category);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteBoolValue("isEnabled", IsEnabled);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginPreviewStates>("previewState", PreviewState);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSetting>("settings", Settings);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginAuthTypes>("supportedAuthTypes", SupportedAuthTypes);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginPreviewStates>("previewState", PreviewState);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSetting>("settings", Settings);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginAuthTypes>("supportedAuthTypes", SupportedAuthTypes);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

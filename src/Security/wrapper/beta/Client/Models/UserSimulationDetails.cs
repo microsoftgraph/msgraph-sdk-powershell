@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -45,29 +45,29 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>List of simulation events of a user in the attack simulation and training campaign.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSimulationEventInfo>? SimulationEvents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSimulationEventInfo>? SimulationEvents { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSimulationEventInfo> SimulationEvents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSimulationEventInfo> SimulationEvents { get; set; }
 #endif
         /// <summary>The user in an attack simulation and training campaign.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.AttackSimulationUser? SimulationUser { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AttackSimulationUser? SimulationUser { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.AttackSimulationUser SimulationUser { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AttackSimulationUser SimulationUser { get; set; }
 #endif
         /// <summary>List of training events of a user in the attack simulation and training campaign.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingEventInfo>? TrainingEvents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingEventInfo>? TrainingEvents { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingEventInfo> TrainingEvents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingEventInfo> TrainingEvents { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSimulationDetails"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSimulationDetails"/> and sets the default values.
         /// </summary>
         public UserSimulationDetails()
         {
@@ -76,12 +76,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSimulationDetails"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSimulationDetails"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSimulationDetails CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSimulationDetails CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSimulationDetails();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSimulationDetails();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -99,9 +99,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "latestSimulationActivity", n => { LatestSimulationActivity = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "reportedPhishDateTime", n => { ReportedPhishDateTime = n.GetDateTimeOffsetValue(); } },
-                { "simulationEvents", n => { SimulationEvents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSimulationEventInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSimulationEventInfo.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "simulationUser", n => { SimulationUser = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.AttackSimulationUser>(global::Microsoft.Graph.PowerShell.Security.Client.Models.AttackSimulationUser.CreateFromDiscriminatorValue); } },
-                { "trainingEvents", n => { TrainingEvents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingEventInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingEventInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "simulationEvents", n => { SimulationEvents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSimulationEventInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSimulationEventInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "simulationUser", n => { SimulationUser = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AttackSimulationUser>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AttackSimulationUser.CreateFromDiscriminatorValue); } },
+                { "trainingEvents", n => { TrainingEvents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingEventInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingEventInfo.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -119,9 +119,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteStringValue("latestSimulationActivity", LatestSimulationActivity);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteDateTimeOffsetValue("reportedPhishDateTime", ReportedPhishDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSimulationEventInfo>("simulationEvents", SimulationEvents);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.AttackSimulationUser>("simulationUser", SimulationUser);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingEventInfo>("trainingEvents", TrainingEvents);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSimulationEventInfo>("simulationEvents", SimulationEvents);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AttackSimulationUser>("simulationUser", SimulationUser);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingEventInfo>("trainingEvents", TrainingEvents);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

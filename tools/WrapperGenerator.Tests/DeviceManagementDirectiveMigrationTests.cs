@@ -96,11 +96,11 @@ public sealed class DeviceManagementDirectiveMigrationTests
         var logRequest = Naming.Resolve(new OperationInfo(HttpMethod.Get,
             "/deviceManagement/managedDevices/{managedDevice-id}/logCollectionRequests"), config, apiVersion: profile);
         Assert.Equal("Get", logRequest.VerbName);
-        Assert.Equal("MgDeviceManagementManagedDeviceLogCollectionRequest", logRequest.Noun);
+        Assert.Equal(ProfileName.For("MgDeviceManagementManagedDeviceLogCollectionRequest", profile), logRequest.Noun);
         var comanagedDevice = Naming.Resolve(new OperationInfo(HttpMethod.Get,
             "/deviceManagement/comanagedDevices/{managedDevice-id}"), config, apiVersion: profile);
         Assert.Equal("Get", comanagedDevice.VerbName);
-        Assert.Equal("MgDeviceManagementComanagedDevice", comanagedDevice.Noun);
+        Assert.Equal(ProfileName.For("MgDeviceManagementComanagedDevice", profile), comanagedDevice.Noun);
     }
 
     [Theory]
@@ -309,7 +309,7 @@ public sealed class DeviceManagementDirectiveMigrationTests
                 foreach (var parent in new[] { "Managed", "Comanaged" })
                 {
                     var composite = Assert.Single(patches, source =>
-                        source.Contains($"class UpdateMgDeviceManagement{parent}DeviceHealthScriptState", StringComparison.Ordinal));
+                        source.Contains(ProfileName.For($"class UpdateMgDeviceManagement{parent}DeviceHealthScriptState", profile), StringComparison.Ordinal));
                     Assert.Contains("public string PolicyId ", composite);
                     Assert.Contains("public string DeviceId ", composite);
                     Assert.Contains("public string? PolicyId1 ", composite);

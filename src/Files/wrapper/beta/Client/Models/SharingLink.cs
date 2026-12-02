@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>The app the link is associated with.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.Identity? Application { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Identity? Application { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.Identity Application { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Identity Application { get; set; }
 #endif
         /// <summary>The configuratorUrl property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -73,7 +73,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public string WebUrl { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.SharingLink"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SharingLink"/> and sets the default values.
         /// </summary>
         public SharingLink()
         {
@@ -82,12 +82,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.SharingLink"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SharingLink"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Files.Client.Models.SharingLink CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SharingLink CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.SharingLink();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SharingLink();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -97,7 +97,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "application", n => { Application = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Files.Client.Models.Identity.CreateFromDiscriminatorValue); } },
+                { "application", n => { Application = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Identity.CreateFromDiscriminatorValue); } },
                 { "configuratorUrl", n => { ConfiguratorUrl = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "preventsDownload", n => { PreventsDownload = n.GetBoolValue(); } },
@@ -114,7 +114,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.Identity>("application", Application);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Identity>("application", Application);
             writer.WriteStringValue("configuratorUrl", ConfiguratorUrl);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteBoolValue("preventsDownload", PreventsDownload);

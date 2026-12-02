@@ -5,21 +5,21 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     /// <summary>
     /// The status of a long-running operation.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class RichLongRunningOperation : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.LongRunningOperation, IParsable
+    public partial class RichLongRunningOperation : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.LongRunningOperation, IParsable
     {
         /// <summary>Error due to which the operation failed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PublicError? Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PublicError? Error { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PublicError Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PublicError Error { get; set; }
 #endif
         /// <summary>A value between 0 and 100 that indicates the progress of the operation.</summary>
         public int? PercentageComplete { get; set; }
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RichLongRunningOperation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RichLongRunningOperation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RichLongRunningOperation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RichLongRunningOperation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RichLongRunningOperation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RichLongRunningOperation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -57,7 +57,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
+                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
                 { "percentageComplete", n => { PercentageComplete = n.GetIntValue(); } },
                 { "resourceId", n => { ResourceId = n.GetStringValue(); } },
                 { "type", n => { Type = n.GetStringValue(); } },
@@ -71,7 +71,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PublicError>("error", Error);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PublicError>("error", Error);
             writer.WriteIntValue("percentageComplete", PercentageComplete);
             writer.WriteStringValue("resourceId", ResourceId);
             writer.WriteStringValue("type", Type);

@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class LevelMap : global::Microsoft.Graph.PowerShell.Calendar.Client.Models.BaseMapFeature, IParsable
+    public partial class LevelMap : global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.BaseMapFeature, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Collection of fixtures (such as furniture or equipment) on this level. Supports upsert.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.FixtureMap>? Fixtures { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.FixtureMap>? Fixtures { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.FixtureMap> Fixtures { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.FixtureMap> Fixtures { get; set; }
 #endif
         /// <summary>Identifier of the floor to which this levelMap belongs.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -31,21 +31,21 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>Collection of sections (such as zones or partitions) on this level. Supports upsert.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.SectionMap>? Sections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.SectionMap>? Sections { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.SectionMap> Sections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.SectionMap> Sections { get; set; }
 #endif
         /// <summary>Collection of units (such as rooms or offices) on this level. Supports upsert.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.UnitMap>? Units { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.UnitMap>? Units { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.UnitMap> Units { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.UnitMap> Units { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.LevelMap"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.LevelMap"/> and sets the default values.
         /// </summary>
         public LevelMap() : base()
         {
@@ -54,12 +54,12 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.LevelMap"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.LevelMap"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.LevelMap CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.LevelMap CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.LevelMap();
+            return new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.LevelMap();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -69,10 +69,10 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "fixtures", n => { Fixtures = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.FixtureMap>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.FixtureMap.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "fixtures", n => { Fixtures = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.FixtureMap>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.FixtureMap.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "placeId", n => { PlaceId = n.GetStringValue(); } },
-                { "sections", n => { Sections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.SectionMap>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.SectionMap.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "units", n => { Units = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.UnitMap>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.UnitMap.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sections", n => { Sections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.SectionMap>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.SectionMap.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "units", n => { Units = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.UnitMap>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.UnitMap.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -83,10 +83,10 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.FixtureMap>("fixtures", Fixtures);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.FixtureMap>("fixtures", Fixtures);
             writer.WriteStringValue("placeId", PlaceId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.SectionMap>("sections", Sections);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.UnitMap>("units", Units);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.SectionMap>("sections", Sections);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.UnitMap>("units", Units);
         }
     }
 }

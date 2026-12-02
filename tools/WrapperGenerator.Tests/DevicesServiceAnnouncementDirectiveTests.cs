@@ -138,10 +138,10 @@ public sealed class DevicesServiceAnnouncementDirectiveTests
             Assert.DoesNotContain("Admin", naming.Noun);
         }
         var message = Naming.Resolve(new OperationInfo(HttpMethod.Get, "/admin/serviceAnnouncement/messages/{message-id}"), config, apiVersion: profile);
-        Assert.Equal("MgServiceAnnouncementMessage", message.Noun);
+        Assert.Equal(ProfileName.For("MgServiceAnnouncementMessage", profile), message.Noun);
         var archive = Naming.Resolve(new OperationInfo(HttpMethod.Post, "/admin/serviceAnnouncement/messages/archive",
             Kind: OperationKind.Action), config, apiVersion: profile);
-        Assert.Equal(profile == "v1.0" && useDerived ? "MgArchiveServiceAnnouncementMessage" : "MgServiceAnnouncementMessageArchive", archive.Noun);
+        Assert.Equal(profile == "v1.0" && useDerived ? ProfileName.For("MgArchiveServiceAnnouncementMessage", profile) : ProfileName.For("MgServiceAnnouncementMessageArchive", profile), archive.Noun);
         Assert.Equal("Invoke", archive.VerbName);
     }
 
@@ -161,7 +161,7 @@ public sealed class DevicesServiceAnnouncementDirectiveTests
                 var config = new GeneratorConfig("Test.Client", "unused", UseCollisionData: useDerived);
                 var httpMethod = new HttpMethod(method);
                 Assert.False(CmdletConfigurator.IsSuppressed(httpMethod, path, config, apiVersion: profile));
-                Assert.Equal(noun, Naming.Resolve(new OperationInfo(httpMethod, path), config, apiVersion: profile).Noun);
+                Assert.Equal(ProfileName.For(noun, profile), Naming.Resolve(new OperationInfo(httpMethod, path), config, apiVersion: profile).Noun);
             }
         }
     }

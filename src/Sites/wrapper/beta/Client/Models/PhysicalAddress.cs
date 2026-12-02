@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -71,9 +71,9 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string Street { get; set; }
 #endif
         /// <summary>The type of address. The possible values are: unknown, home, business, other.</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.PhysicalAddressType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PhysicalAddressType? Type { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.PhysicalAddress"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PhysicalAddress"/> and sets the default values.
         /// </summary>
         public PhysicalAddress()
         {
@@ -82,12 +82,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.PhysicalAddress"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PhysicalAddress"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Sites.Client.Models.PhysicalAddress CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PhysicalAddress CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.PhysicalAddress();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PhysicalAddress();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -104,7 +104,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
                 { "postalCode", n => { PostalCode = n.GetStringValue(); } },
                 { "state", n => { State = n.GetStringValue(); } },
                 { "street", n => { Street = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.PhysicalAddressType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PhysicalAddressType>(); } },
             };
         }
         /// <summary>
@@ -121,7 +121,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             writer.WriteStringValue("postOfficeBox", PostOfficeBox);
             writer.WriteStringValue("state", State);
             writer.WriteStringValue("street", Street);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.PhysicalAddressType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PhysicalAddressType>("type", Type);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

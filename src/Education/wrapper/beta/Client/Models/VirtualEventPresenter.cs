@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class VirtualEventPresenter : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class VirtualEventPresenter : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Email address of the presenter.</summary>
@@ -23,36 +23,36 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>Identity information of the presenter. The supported identities are: communicationsGuestIdentity and communicationsUserIdentity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.Identity? Identity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Identity? Identity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.Identity Identity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Identity Identity { get; set; }
 #endif
         /// <summary>Other detail information of the presenter. This property returns null when the virtual event type is virtualEventTownhall.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.VirtualEventPresenterDetails? PresenterDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.VirtualEventPresenterDetails? PresenterDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.VirtualEventPresenterDetails PresenterDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.VirtualEventPresenterDetails PresenterDetails { get; set; }
 #endif
         /// <summary>The sessions property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.VirtualEventSession>? Sessions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.VirtualEventSession>? Sessions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.VirtualEventSession> Sessions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.VirtualEventSession> Sessions { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.VirtualEventPresenter"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.VirtualEventPresenter"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.VirtualEventPresenter CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.VirtualEventPresenter CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.VirtualEventPresenter();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.VirtualEventPresenter();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,9 +63,9 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "email", n => { Email = n.GetStringValue(); } },
-                { "identity", n => { Identity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Education.Client.Models.Identity.CreateFromDiscriminatorValue); } },
-                { "presenterDetails", n => { PresenterDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.VirtualEventPresenterDetails>(global::Microsoft.Graph.PowerShell.Education.Client.Models.VirtualEventPresenterDetails.CreateFromDiscriminatorValue); } },
-                { "sessions", n => { Sessions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.VirtualEventSession>(global::Microsoft.Graph.PowerShell.Education.Client.Models.VirtualEventSession.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "identity", n => { Identity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Identity.CreateFromDiscriminatorValue); } },
+                { "presenterDetails", n => { PresenterDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.VirtualEventPresenterDetails>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.VirtualEventPresenterDetails.CreateFromDiscriminatorValue); } },
+                { "sessions", n => { Sessions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.VirtualEventSession>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.VirtualEventSession.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -77,9 +77,9 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("email", Email);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.Identity>("identity", Identity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.VirtualEventPresenterDetails>("presenterDetails", PresenterDetails);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.VirtualEventSession>("sessions", Sessions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Identity>("identity", Identity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.VirtualEventPresenterDetails>("presenterDetails", PresenterDetails);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.VirtualEventSession>("sessions", Sessions);
         }
     }
 }

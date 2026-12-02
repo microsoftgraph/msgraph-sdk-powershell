@@ -1,0 +1,83 @@
+#nullable enable
+
+using System;
+using System.Linq;
+using System.Management.Automation;
+using System.Net.Http;
+using Microsoft.Graph.Wrapper.Runtime;
+using Microsoft.Graph.PowerShell.Beta.Bookings.Client;
+using Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models;
+using Microsoft.Kiota.Abstractions.Authentication;
+using Microsoft.Kiota.Http.HttpClientLibrary;
+
+namespace Microsoft.Graph.PowerShell.Beta.Bookings
+{
+    [GraphRoute("POST", "/solutions/virtualEvents/events/{virtualEvent-id}/sessions/{virtualEventSession-id}/attendanceReports")]
+    [Cmdlet(VerbsCommon.New, "MgBetaVirtualEventSessionAttendanceReport", SupportsShouldProcess = true, ConfirmImpact = ConfirmImpact.Medium)]
+    [OutputType(typeof(Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MeetingAttendanceReport))]
+    public class NewMgBetaVirtualEventSessionAttendanceReportCommand : GraphClientCmdlet
+    {
+        [Parameter(Mandatory = true, Position = 0)]
+        public string VirtualEventId { get; set; } = string.Empty;
+        [Parameter(Mandatory = true, Position = 1)]
+        public string VirtualEventSessionId { get; set; } = string.Empty;
+
+        [Parameter(Mandatory = false)]
+        public global::System.DateTimeOffset? MeetingEndDateTime { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public global::System.DateTimeOffset? MeetingStartDateTime { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public int? TotalParticipantCount { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventExternalInformation[]? ExternalEventInformation { get; set; }
+
+
+
+
+
+
+        protected override void ProcessRecord()
+        {
+            if (!ShouldProcess(VirtualEventSessionId, "New"))
+                return;
+
+            var body = new Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MeetingAttendanceReport();
+
+    if (this.IsParameterBound(nameof(MeetingEndDateTime)))
+        body.MeetingEndDateTime = MeetingEndDateTime;
+
+    if (this.IsParameterBound(nameof(MeetingStartDateTime)))
+        body.MeetingStartDateTime = MeetingStartDateTime;
+
+    if (this.IsParameterBound(nameof(TotalParticipantCount)))
+        body.TotalParticipantCount = TotalParticipantCount;
+
+    if (this.IsParameterBound(nameof(ExternalEventInformation)))
+        body.ExternalEventInformation = ExternalEventInformation!.ToList();
+
+
+        var requestAdapter = GetRequestAdapter("beta");
+        var client = new ApiClient(requestAdapter);
+
+            Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MeetingAttendanceReport? result;
+            try
+            {
+                result = client.Solutions.VirtualEvents.Events[VirtualEventId].Sessions[VirtualEventSessionId].AttendanceReports.PostAsync(body, requestConfiguration =>
+                {
+
+                        AddRequestHeaders(requestConfiguration.Headers);
+                }).GetAwaiter().GetResult();
+            }
+            catch (Exception ex) when (ex is not PipelineStoppedException && ex is not OperationCanceledException)
+            {
+                ThrowGraphRequestFailed(ex, body);
+                return;
+            }
+
+            WriteObject(result);
+        }
+    }
+}

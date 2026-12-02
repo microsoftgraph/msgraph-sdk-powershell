@@ -64,7 +64,7 @@ public sealed class ApplicationsDirectiveMigrationTests
                     {
                         var expected = "MgOnPremisePublishingProfile" +
                             (path.EndsWith("/$count", StringComparison.Ordinal) ? "Count" : "");
-                        Assert.Equal(expected, Naming.Resolve(new OperationInfo(method, path), config, apiVersion: profile).Noun);
+                        Assert.Equal(ProfileName.For(expected, profile), Naming.Resolve(new OperationInfo(method, path), config, apiVersion: profile).Noun);
                         Assert.Equal(expected, Naming.Resolve(new OperationInfo(method, path)).Noun);
                     }
                 }
@@ -203,7 +203,7 @@ public sealed class ApplicationsDirectiveMigrationTests
             Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Post,
                 "/onPremisesPublishingProfiles/{onPremisesPublishingProfile-id}/connectors/{connector-id}/memberOf/$ref",
                 config, apiVersion: profile));
-            Assert.Equal("MgOnPremisePublishingProfileAgentGroup", Naming.Resolve(new OperationInfo(HttpMethod.Get,
+            Assert.Equal(ProfileName.For("MgOnPremisePublishingProfileAgentGroup", profile), Naming.Resolve(new OperationInfo(HttpMethod.Get,
                 "/onPremisesPublishingProfiles/{onPremisesPublishingProfile-id}/agentGroups"), config, apiVersion: profile).Noun);
         }
     }
@@ -227,8 +227,8 @@ public sealed class ApplicationsDirectiveMigrationTests
             Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Delete, collectionPath, config, apiVersion: "beta"));
             var item = Naming.Resolve(new OperationInfo(HttpMethod.Delete, itemPath), config, apiVersion: "beta");
             var collection = Naming.Resolve(new OperationInfo(HttpMethod.Delete, collectionPath), config, apiVersion: "beta");
-            Assert.Equal("Mg" + itemNoun, item.Noun);
-            Assert.Equal("Mg" + collectionNoun, collection.Noun);
+            Assert.Equal("MgBeta" + itemNoun, item.Noun);
+            Assert.Equal("MgBeta" + collectionNoun, collection.Noun);
             Assert.Equal("Remove", item.VerbName);
             Assert.Equal("Remove", collection.VerbName);
             Assert.NotEqual(item.ClassName, collection.ClassName);
@@ -238,11 +238,11 @@ public sealed class ApplicationsDirectiveMigrationTests
     }
 
     [Theory]
-    [InlineData("/onPremisesPublishingProfiles/{onPremisesPublishingProfile-id}/agentGroups", "MgOnPremisePublishingProfileAgentGroup", 1)]
-    [InlineData("/onPremisesPublishingProfiles/{onPremisesPublishingProfile-id}/agentGroups/{onPremisesAgentGroup-id}", "MgOnPremisePublishingProfileAgentGroup", 2)]
-    [InlineData("/onPremisesPublishingProfiles/{onPremisesPublishingProfile-id}/agents/{onPremisesAgent-id}/agentGroups", "MgOnPremisePublishingProfileAgentGroup", 2)]
-    [InlineData("/onPremisesPublishingProfiles/{onPremisesPublishingProfile-id}/agentGroups/$count", "MgOnPremisePublishingProfileAgentGroupCount", 1)]
-    [InlineData("/onPremisesPublishingProfiles/{onPremisesPublishingProfile-id}/agents/{onPremisesAgent-id}/agentGroups/$count", "MgOnPremisePublishingProfileAgentGroupCount", 2)]
+    [InlineData("/onPremisesPublishingProfiles/{onPremisesPublishingProfile-id}/agentGroups", "MgBetaOnPremisePublishingProfileAgentGroup", 1)]
+    [InlineData("/onPremisesPublishingProfiles/{onPremisesPublishingProfile-id}/agentGroups/{onPremisesAgentGroup-id}", "MgBetaOnPremisePublishingProfileAgentGroup", 2)]
+    [InlineData("/onPremisesPublishingProfiles/{onPremisesPublishingProfile-id}/agents/{onPremisesAgent-id}/agentGroups", "MgBetaOnPremisePublishingProfileAgentGroup", 2)]
+    [InlineData("/onPremisesPublishingProfiles/{onPremisesPublishingProfile-id}/agentGroups/$count", "MgBetaOnPremisePublishingProfileAgentGroupCount", 1)]
+    [InlineData("/onPremisesPublishingProfiles/{onPremisesPublishingProfile-id}/agents/{onPremisesAgent-id}/agentGroups/$count", "MgBetaOnPremisePublishingProfileAgentGroupCount", 2)]
     public void PublishedAgentGroupFamilyRemainsAvailableForReviewedDispatch(string path, string noun, int pathParameterCount)
     {
         foreach (var useCollisionData in new[] { false, true })
@@ -250,7 +250,7 @@ public sealed class ApplicationsDirectiveMigrationTests
             var config = new GeneratorConfig("Test.Client", "unused", useCollisionData);
             Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Get, path, config, apiVersion: "beta"));
             var naming = Naming.Resolve(new OperationInfo(HttpMethod.Get, path), config, apiVersion: "beta");
-            Assert.Equal(noun, naming.Noun);
+            Assert.Equal(ProfileName.For(noun, "beta"), naming.Noun);
             Assert.Equal("Get", naming.VerbName);
             Assert.Equal(pathParameterCount, naming.PathParamNames.Count);
         }
@@ -294,8 +294,8 @@ public sealed class ApplicationsDirectiveMigrationTests
             Assert.Equal(profile == "beta" ? 7 : 0, files.Length);
             if (profile == "beta")
             {
-                var resource = File.ReadAllText(Path.Combine(output, "GetMgOnPremisePublishingProfileAgentGroup.g.cs"));
-                var count = File.ReadAllText(Path.Combine(output, "GetMgOnPremisePublishingProfileAgentGroupCount.g.cs"));
+                var resource = File.ReadAllText(Path.Combine(output, ProfileName.For("GetMgOnPremisePublishingProfileAgentGroup.g.cs", profile)));
+                var count = File.ReadAllText(Path.Combine(output, ProfileName.For("GetMgOnPremisePublishingProfileAgentGroupCount.g.cs", profile)));
                 Assert.Contains("DefaultParameterSetName = \"RootList\"", resource);
                 Assert.Contains("DefaultParameterSetName = \"RootScalar\"", count);
                 Assert.Contains("ParameterSetName = \"RootGet\"", resource);
@@ -474,7 +474,7 @@ public sealed class ApplicationsDirectiveMigrationTests
             await new PowerShellWrapperGenerationService(document,
                 new GeneratorConfig("Microsoft.Graph.PowerShell.Applications.Client", output),
                 NullLogger.Instance, apiVersion: profile).GenerateAsync(TestContext.Current.CancellationToken);
-            var source = File.ReadAllText(Path.Combine(output, "UpdateMgApplication.g.cs"));
+            var source = File.ReadAllText(Path.Combine(output, ProfileName.For("UpdateMgApplication.g.cs", profile)));
             Assert.Contains("client.Applications[ApplicationId].PatchAsync(", source);
             Assert.DoesNotContain(".GetAsync(", source);
             Assert.DoesNotContain("if (result is null)", source);
@@ -498,7 +498,7 @@ public sealed class ApplicationsDirectiveMigrationTests
 
     [Theory]
     [InlineData("v1.0", "Test", "MgApplicationSynchronizationJobCredential")]
-    [InlineData("beta", "Invoke", "MgApplicationSynchronizationJobValidateCredentials")]
+    [InlineData("beta", "Invoke", "MgBetaApplicationSynchronizationJobValidateCredentials")]
     public void DerivedNamingUsesSeparateProfileContext(string profile, string verb, string noun)
     {
         var operation = new OperationInfo(HttpMethod.Post,

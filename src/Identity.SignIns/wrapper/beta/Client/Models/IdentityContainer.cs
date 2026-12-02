@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,74 +17,74 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Represents entry point for API connectors.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityApiConnector>? ApiConnectors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityApiConnector>? ApiConnectors { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityApiConnector> ApiConnectors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityApiConnector> ApiConnectors { get; set; }
 #endif
         /// <summary>The authenticationEventListeners property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationEventListener>? AuthenticationEventListeners { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationEventListener>? AuthenticationEventListeners { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationEventListener> AuthenticationEventListeners { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationEventListener> AuthenticationEventListeners { get; set; }
 #endif
         /// <summary>Represents the entry point for self-service sign-up and sign-in user flows in both Microsoft Entra workforce and external tenants.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationEventsFlow>? AuthenticationEventsFlows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationEventsFlow>? AuthenticationEventsFlows { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationEventsFlow> AuthenticationEventsFlows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationEventsFlow> AuthenticationEventsFlows { get; set; }
 #endif
         /// <summary>Represents entry point for B2C identity userflows.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2cIdentityUserFlow>? B2cUserFlows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2cIdentityUserFlow>? B2cUserFlows { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2cIdentityUserFlow> B2cUserFlows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2cIdentityUserFlow> B2cUserFlows { get; set; }
 #endif
         /// <summary>Represents entry point for B2X and self-service sign-up identity userflows.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2xIdentityUserFlow>? B2xUserFlows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2xIdentityUserFlow>? B2xUserFlows { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2xIdentityUserFlow> B2xUserFlows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2xIdentityUserFlow> B2xUserFlows { get; set; }
 #endif
         /// <summary>the entry point for the Conditional Access (CA) object model.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessRoot? ConditionalAccess { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessRoot? ConditionalAccess { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessRoot ConditionalAccess { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessRoot ConditionalAccess { get; set; }
 #endif
         /// <summary>Represents entry point for continuous access evaluation policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ContinuousAccessEvaluationPolicy? ContinuousAccessEvaluationPolicy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ContinuousAccessEvaluationPolicy? ContinuousAccessEvaluationPolicy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ContinuousAccessEvaluationPolicy ContinuousAccessEvaluationPolicy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ContinuousAccessEvaluationPolicy ContinuousAccessEvaluationPolicy { get; set; }
 #endif
         /// <summary>The customAuthenticationExtensions property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CustomAuthenticationExtension>? CustomAuthenticationExtensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CustomAuthenticationExtension>? CustomAuthenticationExtensions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CustomAuthenticationExtension> CustomAuthenticationExtensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CustomAuthenticationExtension> CustomAuthenticationExtensions { get; set; }
 #endif
         /// <summary>Represents entry point for identity provider base.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProviderBase>? IdentityProviders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProviderBase>? IdentityProviders { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProviderBase> IdentityProviders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProviderBase> IdentityProviders { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -97,45 +97,45 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Represents the entry point for fraud and risk prevention configurations in Microsoft Entra External ID, including third-party provider settings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskPreventionContainer? RiskPrevention { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskPreventionContainer? RiskPrevention { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskPreventionContainer RiskPrevention { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskPreventionContainer RiskPrevention { get; set; }
 #endif
         /// <summary>The signInIdentifiers property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInIdentifierBase>? SignInIdentifiers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInIdentifierBase>? SignInIdentifiers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInIdentifierBase> SignInIdentifiers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInIdentifierBase> SignInIdentifiers { get; set; }
 #endif
         /// <summary>Represents entry point for identity userflow attributes.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttribute>? UserFlowAttributes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttribute>? UserFlowAttributes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttribute> UserFlowAttributes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttribute> UserFlowAttributes { get; set; }
 #endif
         /// <summary>The userFlows property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlow>? UserFlows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlow>? UserFlows { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlow> UserFlows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlow> UserFlows { get; set; }
 #endif
         /// <summary>The verifiedId property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityVerifiedIdRoot? VerifiedId { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityVerifiedIdRoot? VerifiedId { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityVerifiedIdRoot VerifiedId { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityVerifiedIdRoot VerifiedId { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityContainer"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityContainer"/> and sets the default values.
         /// </summary>
         public IdentityContainer()
         {
@@ -144,12 +144,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityContainer"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityContainer"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityContainer CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityContainer CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityContainer();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityContainer();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -159,21 +159,21 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "apiConnectors", n => { ApiConnectors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityApiConnector>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityApiConnector.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "authenticationEventListeners", n => { AuthenticationEventListeners = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationEventListener>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationEventListener.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "authenticationEventsFlows", n => { AuthenticationEventsFlows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationEventsFlow>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationEventsFlow.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "b2cUserFlows", n => { B2cUserFlows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2cIdentityUserFlow>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2cIdentityUserFlow.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "b2xUserFlows", n => { B2xUserFlows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2xIdentityUserFlow>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2xIdentityUserFlow.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "conditionalAccess", n => { ConditionalAccess = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessRoot>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessRoot.CreateFromDiscriminatorValue); } },
-                { "continuousAccessEvaluationPolicy", n => { ContinuousAccessEvaluationPolicy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ContinuousAccessEvaluationPolicy>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ContinuousAccessEvaluationPolicy.CreateFromDiscriminatorValue); } },
-                { "customAuthenticationExtensions", n => { CustomAuthenticationExtensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CustomAuthenticationExtension>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CustomAuthenticationExtension.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "identityProviders", n => { IdentityProviders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProviderBase>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProviderBase.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "apiConnectors", n => { ApiConnectors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityApiConnector>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityApiConnector.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "authenticationEventListeners", n => { AuthenticationEventListeners = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationEventListener>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationEventListener.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "authenticationEventsFlows", n => { AuthenticationEventsFlows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationEventsFlow>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationEventsFlow.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "b2cUserFlows", n => { B2cUserFlows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2cIdentityUserFlow>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2cIdentityUserFlow.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "b2xUserFlows", n => { B2xUserFlows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2xIdentityUserFlow>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2xIdentityUserFlow.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "conditionalAccess", n => { ConditionalAccess = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessRoot>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessRoot.CreateFromDiscriminatorValue); } },
+                { "continuousAccessEvaluationPolicy", n => { ContinuousAccessEvaluationPolicy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ContinuousAccessEvaluationPolicy>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ContinuousAccessEvaluationPolicy.CreateFromDiscriminatorValue); } },
+                { "customAuthenticationExtensions", n => { CustomAuthenticationExtensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CustomAuthenticationExtension>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CustomAuthenticationExtension.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "identityProviders", n => { IdentityProviders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProviderBase>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProviderBase.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "riskPrevention", n => { RiskPrevention = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskPreventionContainer>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskPreventionContainer.CreateFromDiscriminatorValue); } },
-                { "signInIdentifiers", n => { SignInIdentifiers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInIdentifierBase>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInIdentifierBase.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "userFlowAttributes", n => { UserFlowAttributes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttribute>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttribute.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "userFlows", n => { UserFlows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlow>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlow.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "verifiedId", n => { VerifiedId = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityVerifiedIdRoot>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityVerifiedIdRoot.CreateFromDiscriminatorValue); } },
+                { "riskPrevention", n => { RiskPrevention = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskPreventionContainer>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskPreventionContainer.CreateFromDiscriminatorValue); } },
+                { "signInIdentifiers", n => { SignInIdentifiers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInIdentifierBase>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInIdentifierBase.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userFlowAttributes", n => { UserFlowAttributes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttribute>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttribute.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userFlows", n => { UserFlows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlow>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlow.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "verifiedId", n => { VerifiedId = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityVerifiedIdRoot>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityVerifiedIdRoot.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -183,21 +183,21 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityApiConnector>("apiConnectors", ApiConnectors);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationEventListener>("authenticationEventListeners", AuthenticationEventListeners);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationEventsFlow>("authenticationEventsFlows", AuthenticationEventsFlows);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2cIdentityUserFlow>("b2cUserFlows", B2cUserFlows);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2xIdentityUserFlow>("b2xUserFlows", B2xUserFlows);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessRoot>("conditionalAccess", ConditionalAccess);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ContinuousAccessEvaluationPolicy>("continuousAccessEvaluationPolicy", ContinuousAccessEvaluationPolicy);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CustomAuthenticationExtension>("customAuthenticationExtensions", CustomAuthenticationExtensions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProviderBase>("identityProviders", IdentityProviders);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityApiConnector>("apiConnectors", ApiConnectors);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationEventListener>("authenticationEventListeners", AuthenticationEventListeners);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationEventsFlow>("authenticationEventsFlows", AuthenticationEventsFlows);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2cIdentityUserFlow>("b2cUserFlows", B2cUserFlows);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2xIdentityUserFlow>("b2xUserFlows", B2xUserFlows);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessRoot>("conditionalAccess", ConditionalAccess);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ContinuousAccessEvaluationPolicy>("continuousAccessEvaluationPolicy", ContinuousAccessEvaluationPolicy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CustomAuthenticationExtension>("customAuthenticationExtensions", CustomAuthenticationExtensions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProviderBase>("identityProviders", IdentityProviders);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskPreventionContainer>("riskPrevention", RiskPrevention);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInIdentifierBase>("signInIdentifiers", SignInIdentifiers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttribute>("userFlowAttributes", UserFlowAttributes);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlow>("userFlows", UserFlows);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityVerifiedIdRoot>("verifiedId", VerifiedId);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskPreventionContainer>("riskPrevention", RiskPrevention);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInIdentifierBase>("signInIdentifiers", SignInIdentifiers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttribute>("userFlowAttributes", UserFlowAttributes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlow>("userFlows", UserFlows);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityVerifiedIdRoot>("verifiedId", VerifiedId);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

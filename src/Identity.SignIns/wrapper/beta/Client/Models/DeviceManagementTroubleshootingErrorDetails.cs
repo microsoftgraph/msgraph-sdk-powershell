@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     /// <summary>
     /// Object containing detailed information about the error and its remediation.
@@ -58,13 +58,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Links to helpful documentation about this failure.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorResource>? Resources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorResource>? Resources { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorResource> Resources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorResource> Resources { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorDetails"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorDetails"/> and sets the default values.
         /// </summary>
         public DeviceManagementTroubleshootingErrorDetails()
         {
@@ -73,12 +73,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorDetails"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorDetails"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorDetails CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorDetails CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorDetails();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorDetails();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -93,7 +93,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
                 { "failureDetails", n => { FailureDetails = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "remediation", n => { Remediation = n.GetStringValue(); } },
-                { "resources", n => { Resources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorResource>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorResource.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "resources", n => { Resources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorResource>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorResource.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -108,7 +108,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             writer.WriteStringValue("failureDetails", FailureDetails);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("remediation", Remediation);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorResource>("resources", Resources);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceManagementTroubleshootingErrorResource>("resources", Resources);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

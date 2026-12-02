@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string DomainName { get; set; }
 #endif
         /// <summary>For email-related alerts - user account&apos;s email &apos;role&apos;. The possible values are: unknown, sender, recipient.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailRole? EmailRole { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailRole? EmailRole { get; set; }
         /// <summary>Indicates whether the user logged on through a VPN.</summary>
         public bool? IsVpn { get; set; }
         /// <summary>Time at which the sign-in occurred. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string LogonLocation { get; set; }
 #endif
         /// <summary>Method of user sign in. The possible values are: unknown, interactive, remoteInteractive, network, batch, service.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonType? LogonType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonType? LogonType { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -95,7 +95,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string RiskScore { get; set; }
 #endif
         /// <summary>User account type (group membership), per Windows definition. The possible values are: unknown, standard, power, administrator.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.UserAccountSecurityType? UserAccountType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserAccountSecurityType? UserAccountType { get; set; }
         /// <summary>User sign-in name - internet format: (user account name)@(user account DNS domain name).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -105,7 +105,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string UserPrincipalName { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSecurityState"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSecurityState"/> and sets the default values.
         /// </summary>
         public UserSecurityState()
         {
@@ -114,12 +114,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSecurityState"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSecurityState"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSecurityState CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSecurityState CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSecurityState();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSecurityState();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -132,17 +132,17 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "aadUserId", n => { AadUserId = n.GetStringValue(); } },
                 { "accountName", n => { AccountName = n.GetStringValue(); } },
                 { "domainName", n => { DomainName = n.GetStringValue(); } },
-                { "emailRole", n => { EmailRole = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailRole>(); } },
+                { "emailRole", n => { EmailRole = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailRole>(); } },
                 { "isVpn", n => { IsVpn = n.GetBoolValue(); } },
                 { "logonDateTime", n => { LogonDateTime = n.GetDateTimeOffsetValue(); } },
                 { "logonId", n => { LogonId = n.GetStringValue(); } },
                 { "logonIp", n => { LogonIp = n.GetStringValue(); } },
                 { "logonLocation", n => { LogonLocation = n.GetStringValue(); } },
-                { "logonType", n => { LogonType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonType>(); } },
+                { "logonType", n => { LogonType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "onPremisesSecurityIdentifier", n => { OnPremisesSecurityIdentifier = n.GetStringValue(); } },
                 { "riskScore", n => { RiskScore = n.GetStringValue(); } },
-                { "userAccountType", n => { UserAccountType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserAccountSecurityType>(); } },
+                { "userAccountType", n => { UserAccountType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserAccountSecurityType>(); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
             };
         }
@@ -156,17 +156,17 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteStringValue("aadUserId", AadUserId);
             writer.WriteStringValue("accountName", AccountName);
             writer.WriteStringValue("domainName", DomainName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailRole>("emailRole", EmailRole);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailRole>("emailRole", EmailRole);
             writer.WriteBoolValue("isVpn", IsVpn);
             writer.WriteDateTimeOffsetValue("logonDateTime", LogonDateTime);
             writer.WriteStringValue("logonId", LogonId);
             writer.WriteStringValue("logonIp", LogonIp);
             writer.WriteStringValue("logonLocation", LogonLocation);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonType>("logonType", LogonType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonType>("logonType", LogonType);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("onPremisesSecurityIdentifier", OnPremisesSecurityIdentifier);
             writer.WriteStringValue("riskScore", RiskScore);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserAccountSecurityType>("userAccountType", UserAccountType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserAccountSecurityType>("userAccountType", UserAccountType);
             writer.WriteStringValue("userPrincipalName", UserPrincipalName);
             writer.WriteAdditionalData(AdditionalData);
         }

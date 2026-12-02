@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>Provides a detailed analysis of the membership evaluation result.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.ExpressionEvaluationDetails? MembershipRuleEvaluationDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ExpressionEvaluationDetails? MembershipRuleEvaluationDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.ExpressionEvaluationDetails MembershipRuleEvaluationDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ExpressionEvaluationDetails MembershipRuleEvaluationDetails { get; set; }
 #endif
         /// <summary>The value is true if the user or device is a member of the group. The value can also be true if a membership rule was provided and the user or device passes the rule evaluation; otherwise false.</summary>
         public bool? MembershipRuleEvaluationResult { get; set; }
@@ -41,7 +41,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.EvaluateDynamicMembershipResult"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.EvaluateDynamicMembershipResult"/> and sets the default values.
         /// </summary>
         public EvaluateDynamicMembershipResult()
         {
@@ -50,12 +50,12 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.EvaluateDynamicMembershipResult"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.EvaluateDynamicMembershipResult"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Groups.Client.Models.EvaluateDynamicMembershipResult CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.EvaluateDynamicMembershipResult CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Groups.Client.Models.EvaluateDynamicMembershipResult();
+            return new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.EvaluateDynamicMembershipResult();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -66,7 +66,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "membershipRule", n => { MembershipRule = n.GetStringValue(); } },
-                { "membershipRuleEvaluationDetails", n => { MembershipRuleEvaluationDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.ExpressionEvaluationDetails>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.ExpressionEvaluationDetails.CreateFromDiscriminatorValue); } },
+                { "membershipRuleEvaluationDetails", n => { MembershipRuleEvaluationDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ExpressionEvaluationDetails>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ExpressionEvaluationDetails.CreateFromDiscriminatorValue); } },
                 { "membershipRuleEvaluationResult", n => { MembershipRuleEvaluationResult = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
@@ -79,7 +79,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("membershipRule", MembershipRule);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.ExpressionEvaluationDetails>("membershipRuleEvaluationDetails", MembershipRuleEvaluationDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ExpressionEvaluationDetails>("membershipRuleEvaluationDetails", MembershipRuleEvaluationDetails);
             writer.WriteBoolValue("membershipRuleEvaluationResult", MembershipRuleEvaluationResult);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);

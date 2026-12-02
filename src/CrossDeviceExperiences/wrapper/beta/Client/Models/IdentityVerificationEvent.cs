@@ -5,47 +5,47 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models
 {
     /// <summary>
     /// A single identity verification event with its verification, lifecycle, and optional override details.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class IdentityVerificationEvent : global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Entity, IParsable
+    public partial class IdentityVerificationEvent : global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Entity, IParsable
     {
         /// <summary>The source and current lifecycle state of the event.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventLifecycle? Lifecycle { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventLifecycle? Lifecycle { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventLifecycle Lifecycle { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventLifecycle Lifecycle { get; set; }
 #endif
         /// <summary>The administrative or programmatic override applied to the event. null when no override was applied.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventOverride? OverrideDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventOverride? OverrideDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventOverride OverrideDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventOverride OverrideDetails { get; set; }
 #endif
         /// <summary>The verification state, provider, credential identifiers, and timestamps.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventDetail? Verification { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventDetail? Verification { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventDetail Verification { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventDetail Verification { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.IdentityVerificationEvent"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.IdentityVerificationEvent"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.IdentityVerificationEvent CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.IdentityVerificationEvent CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.IdentityVerificationEvent();
+            return new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.IdentityVerificationEvent();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -55,9 +55,9 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "lifecycle", n => { Lifecycle = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventLifecycle>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventLifecycle.CreateFromDiscriminatorValue); } },
-                { "overrideDetails", n => { OverrideDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventOverride>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventOverride.CreateFromDiscriminatorValue); } },
-                { "verification", n => { Verification = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventDetail>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventDetail.CreateFromDiscriminatorValue); } },
+                { "lifecycle", n => { Lifecycle = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventLifecycle>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventLifecycle.CreateFromDiscriminatorValue); } },
+                { "overrideDetails", n => { OverrideDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventOverride>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventOverride.CreateFromDiscriminatorValue); } },
+                { "verification", n => { Verification = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventDetail>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventDetail.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -68,9 +68,9 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventLifecycle>("lifecycle", Lifecycle);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventOverride>("overrideDetails", OverrideDetails);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VerificationEventDetail>("verification", Verification);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventLifecycle>("lifecycle", Lifecycle);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventOverride>("overrideDetails", OverrideDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VerificationEventDetail>("verification", Verification);
         }
     }
 }

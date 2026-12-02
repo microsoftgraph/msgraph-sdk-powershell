@@ -98,7 +98,7 @@ public sealed class PeopleDirectiveMigrationTests
             var config = Config(useCollisionData);
             Assert.False(CmdletConfigurator.IsSuppressed(new HttpMethod(method), path, config, apiVersion: "beta"));
             var naming = Naming.Resolve(new OperationInfo(new HttpMethod(method), path), config, apiVersion: "beta");
-            Assert.Equal("MgUserActivityStatistics", naming.Noun);
+            Assert.Equal("MgBetaUserActivityStatistics", naming.Noun);
             Assert.Equal(verb, naming.VerbName);
             Assert.Equal(path, naming.SourcePath);
             Assert.Contains(".Analytics.ActivityStatistics", naming.BuilderExpression);
@@ -109,13 +109,13 @@ public sealed class PeopleDirectiveMigrationTests
     [InlineData("v1.0", "GET", "/users/{user-id}/people", "MgUserPerson")]
     [InlineData("v1.0", "GET", "/users/{user-id}/people/{person-id}", "MgUserPerson")]
     [InlineData("v1.0", "GET", "/users/{user-id}/people/$count", "MgUserPersonCount")]
-    [InlineData("beta", "GET", "/users/{user-id}/people", "MgUserPerson")]
-    [InlineData("beta", "GET", "/users/{user-id}/people/{person-id}", "MgUserPerson")]
-    [InlineData("beta", "GET", "/users/{user-id}/people/$count", "MgUserPersonCount")]
-    [InlineData("beta", "GET", Statistics + "/$count", "MgUserAnalyticActivityStatisticsCount")]
-    [InlineData("beta", "GET", "/users/{user-id}/profile", "MgUserProfile")]
-    [InlineData("beta", "POST", "/users/{user-id}/profile/projects", "MgUserProfileProject")]
-    [InlineData("beta", "PATCH", "/users/{user-id}/profile/projects/{projectParticipation-id}", "MgUserProfileProject")]
+    [InlineData("beta", "GET", "/users/{user-id}/people", "MgBetaUserPerson")]
+    [InlineData("beta", "GET", "/users/{user-id}/people/{person-id}", "MgBetaUserPerson")]
+    [InlineData("beta", "GET", "/users/{user-id}/people/$count", "MgBetaUserPersonCount")]
+    [InlineData("beta", "GET", Statistics + "/$count", "MgBetaUserAnalyticActivityStatisticsCount")]
+    [InlineData("beta", "GET", "/users/{user-id}/profile", "MgBetaUserProfile")]
+    [InlineData("beta", "POST", "/users/{user-id}/profile/projects", "MgBetaUserProfileProject")]
+    [InlineData("beta", "PATCH", "/users/{user-id}/profile/projects/{projectParticipation-id}", "MgBetaUserProfileProject")]
     public void KeepsActualUnaffectedNeighborsAndOriginalRoutes(string profile, string method, string path, string noun)
     {
         Assert.Single(ReadOperations("openApiDocs_KiotaCompat", profile),

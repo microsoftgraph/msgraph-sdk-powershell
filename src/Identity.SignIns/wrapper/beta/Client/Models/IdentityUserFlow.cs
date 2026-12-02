@@ -5,31 +5,31 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class IdentityUserFlow : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class IdentityUserFlow : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The userFlowType property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowType? UserFlowType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowType? UserFlowType { get; set; }
         /// <summary>The userFlowTypeVersion property</summary>
         public float? UserFlowTypeVersion { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlow"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlow"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlow CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlow CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.b2cIdentityUserFlow" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2cIdentityUserFlow(),
-                "#microsoft.graph.b2xIdentityUserFlow" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2xIdentityUserFlow(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlow(),
+                "#microsoft.graph.b2cIdentityUserFlow" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2cIdentityUserFlow(),
+                "#microsoft.graph.b2xIdentityUserFlow" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2xIdentityUserFlow(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlow(),
             };
         }
         /// <summary>
@@ -40,7 +40,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "userFlowType", n => { UserFlowType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowType>(); } },
+                { "userFlowType", n => { UserFlowType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowType>(); } },
                 { "userFlowTypeVersion", n => { UserFlowTypeVersion = n.GetFloatValue(); } },
             };
         }
@@ -52,7 +52,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowType>("userFlowType", UserFlowType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowType>("userFlowType", UserFlowType);
             writer.WriteFloatValue("userFlowTypeVersion", UserFlowTypeVersion);
         }
     }

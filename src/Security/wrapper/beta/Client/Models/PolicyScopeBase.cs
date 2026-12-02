@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -13,26 +13,26 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
     #pragma warning restore CS1591
     {
         /// <summary>The activities property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.UserActivityTypes? Activities { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserActivityTypes? Activities { get; set; }
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The executionMode property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ExecutionMode? ExecutionMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ExecutionMode? ExecutionMode { get; set; }
         /// <summary>Locations excluded from the policy scope. When specified, the effective scope is the set of locations in locations minus the locations in locationExclusions. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyLocation>? LocationExclusions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyLocation>? LocationExclusions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyLocation> LocationExclusions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyLocation> LocationExclusions { get; set; }
 #endif
         /// <summary>The locations (like domains or URLs) to be protected. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyLocation>? Locations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyLocation>? Locations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyLocation> Locations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyLocation> Locations { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -45,21 +45,21 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The enforcement actions to take if the policy conditions are met within this scope. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.DlpActionInfo>? PolicyActions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DlpActionInfo>? PolicyActions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.DlpActionInfo> PolicyActions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DlpActionInfo> PolicyActions { get; set; }
 #endif
         /// <summary>The effective configuration for policy evaluation scenarios. This property can be omitted or null when no configuration is available or applicable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyConfiguration? PolicyConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyConfiguration? PolicyConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyConfiguration PolicyConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyConfiguration PolicyConfiguration { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyScopeBase"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyScopeBase"/> and sets the default values.
         /// </summary>
         public PolicyScopeBase()
         {
@@ -68,16 +68,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyScopeBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyScopeBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyScopeBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyScopeBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.policyTenantScope" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyTenantScope(),
-                _ => new global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyScopeBase(),
+                "#microsoft.graph.policyTenantScope" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyTenantScope(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyScopeBase(),
             };
         }
         /// <summary>
@@ -88,13 +88,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "activities", n => { Activities = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserActivityTypes>(); } },
-                { "executionMode", n => { ExecutionMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ExecutionMode>(); } },
-                { "locationExclusions", n => { LocationExclusions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyLocation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyLocation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "locations", n => { Locations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyLocation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyLocation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "activities", n => { Activities = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserActivityTypes>(); } },
+                { "executionMode", n => { ExecutionMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ExecutionMode>(); } },
+                { "locationExclusions", n => { LocationExclusions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyLocation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyLocation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "locations", n => { Locations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyLocation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyLocation.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "policyActions", n => { PolicyActions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.DlpActionInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.DlpActionInfo.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "policyConfiguration", n => { PolicyConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyConfiguration>(global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyConfiguration.CreateFromDiscriminatorValue); } },
+                { "policyActions", n => { PolicyActions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DlpActionInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DlpActionInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "policyConfiguration", n => { PolicyConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyConfiguration.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -104,13 +104,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserActivityTypes>("activities", Activities);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ExecutionMode>("executionMode", ExecutionMode);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyLocation>("locationExclusions", LocationExclusions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyLocation>("locations", Locations);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserActivityTypes>("activities", Activities);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ExecutionMode>("executionMode", ExecutionMode);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyLocation>("locationExclusions", LocationExclusions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyLocation>("locations", Locations);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.DlpActionInfo>("policyActions", PolicyActions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.PolicyConfiguration>("policyConfiguration", PolicyConfiguration);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DlpActionInfo>("policyActions", PolicyActions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PolicyConfiguration>("policyConfiguration", PolicyConfiguration);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

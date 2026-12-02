@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -29,7 +29,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string AccountName { get; set; }
 #endif
         /// <summary>User Account type, per Windows definition. The possible values are: unknown, standard, power, administrator.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.UserAccountSecurityType? AccountType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserAccountSecurityType? AccountType { get; set; }
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>DateTime at which the earliest logon by this user account occurred (provider-determined period). The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
@@ -47,10 +47,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Collection of the logon types observed for the logged on user from when first to last seen. The possible values are: unknown, interactive, remoteInteractive, network, batch, service.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonType?>? LogonTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonType?>? LogonTypes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonType?> LogonTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonType?> LogonTypes { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonUser"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonUser"/> and sets the default values.
         /// </summary>
         public LogonUser()
         {
@@ -70,12 +70,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonUser"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonUser"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonUser CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonUser CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonUser();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonUser();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -87,11 +87,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             {
                 { "accountDomain", n => { AccountDomain = n.GetStringValue(); } },
                 { "accountName", n => { AccountName = n.GetStringValue(); } },
-                { "accountType", n => { AccountType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserAccountSecurityType>(); } },
+                { "accountType", n => { AccountType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserAccountSecurityType>(); } },
                 { "firstSeenDateTime", n => { FirstSeenDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastSeenDateTime", n => { LastSeenDateTime = n.GetDateTimeOffsetValue(); } },
                 { "logonId", n => { LogonId = n.GetStringValue(); } },
-                { "logonTypes", n => { LogonTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonType>()?.AsList(); } },
+                { "logonTypes", n => { LogonTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonType>()?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
         }
@@ -104,11 +104,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("accountDomain", AccountDomain);
             writer.WriteStringValue("accountName", AccountName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserAccountSecurityType>("accountType", AccountType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserAccountSecurityType>("accountType", AccountType);
             writer.WriteDateTimeOffsetValue("firstSeenDateTime", FirstSeenDateTime);
             writer.WriteDateTimeOffsetValue("lastSeenDateTime", LastSeenDateTime);
             writer.WriteStringValue("logonId", LogonId);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonType>("logonTypes", LogonTypes);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonType>("logonTypes", LogonTypes);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);
         }

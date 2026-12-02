@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models
 {
     /// <summary>
     /// Mobile App Intent and Install State for a given device.
@@ -40,9 +40,9 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         public string DisplayVersion { get; set; }
 #endif
         /// <summary>A list of possible states for application status on an individual device. When devices contact the Intune service and find targeted application enforcement intent, the status of the enforcement is recorded and becomes accessible in the Graph API. Since the application status is identified during device interaction with the Intune service, status records do not immediately appear upon application group assignment; it is created only after the assignment is evaluated in the service and devices start receiving the policy during check-ins.</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ResultantAppState? InstallState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ResultantAppState? InstallState { get; set; }
         /// <summary>Indicates the status of the mobile app on the device.</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.MobileAppIntent? MobileAppIntent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.MobileAppIntent? MobileAppIntent { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -54,13 +54,13 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>The supported platforms for the app.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.MobileAppSupportedDeviceType>? SupportedDeviceTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.MobileAppSupportedDeviceType>? SupportedDeviceTypes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.MobileAppSupportedDeviceType> SupportedDeviceTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.MobileAppSupportedDeviceType> SupportedDeviceTypes { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.MobileAppIntentAndStateDetail"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.MobileAppIntentAndStateDetail"/> and sets the default values.
         /// </summary>
         public MobileAppIntentAndStateDetail()
         {
@@ -69,12 +69,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.MobileAppIntentAndStateDetail"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.MobileAppIntentAndStateDetail"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.MobileAppIntentAndStateDetail CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.MobileAppIntentAndStateDetail CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.MobileAppIntentAndStateDetail();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.MobileAppIntentAndStateDetail();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -87,10 +87,10 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
                 { "applicationId", n => { ApplicationId = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "displayVersion", n => { DisplayVersion = n.GetStringValue(); } },
-                { "installState", n => { InstallState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ResultantAppState>(); } },
-                { "mobileAppIntent", n => { MobileAppIntent = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.MobileAppIntent>(); } },
+                { "installState", n => { InstallState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ResultantAppState>(); } },
+                { "mobileAppIntent", n => { MobileAppIntent = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.MobileAppIntent>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "supportedDeviceTypes", n => { SupportedDeviceTypes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.MobileAppSupportedDeviceType>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.MobileAppSupportedDeviceType.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "supportedDeviceTypes", n => { SupportedDeviceTypes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.MobileAppSupportedDeviceType>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.MobileAppSupportedDeviceType.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -103,10 +103,10 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
             writer.WriteStringValue("applicationId", ApplicationId);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("displayVersion", DisplayVersion);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ResultantAppState>("installState", InstallState);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.MobileAppIntent>("mobileAppIntent", MobileAppIntent);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ResultantAppState>("installState", InstallState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.MobileAppIntent>("mobileAppIntent", MobileAppIntent);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.MobileAppSupportedDeviceType>("supportedDeviceTypes", SupportedDeviceTypes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.MobileAppSupportedDeviceType>("supportedDeviceTypes", SupportedDeviceTypes);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SecureScore : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class SecureScore : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Active user count of the given tenant.</summary>
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Average score by different scopes (for example, average by industry, average by seating) and control category (Identity, Data, Device, Apps, Infrastructure) within the scope.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.AverageComparativeScore>? AverageComparativeScores { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AverageComparativeScore>? AverageComparativeScores { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.AverageComparativeScore> AverageComparativeScores { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AverageComparativeScore> AverageComparativeScores { get; set; }
 #endif
         /// <summary>GUID string for tenant ID.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -33,10 +33,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Contains tenant scores for a set of controls.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.ControlScore>? ControlScores { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ControlScore>? ControlScores { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.ControlScore> ControlScores { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ControlScore> ControlScores { get; set; }
 #endif
         /// <summary>When the report was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -57,20 +57,20 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The vendorInformation property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScore"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecureScore"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScore CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecureScore CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScore();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecureScore();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -81,15 +81,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "activeUserCount", n => { ActiveUserCount = n.GetIntValue(); } },
-                { "averageComparativeScores", n => { AverageComparativeScores = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.AverageComparativeScore>(global::Microsoft.Graph.PowerShell.Security.Client.Models.AverageComparativeScore.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "averageComparativeScores", n => { AverageComparativeScores = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AverageComparativeScore>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AverageComparativeScore.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "azureTenantId", n => { AzureTenantId = n.GetStringValue(); } },
-                { "controlScores", n => { ControlScores = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.ControlScore>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ControlScore.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "controlScores", n => { ControlScores = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ControlScore>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ControlScore.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "currentScore", n => { CurrentScore = n.GetDoubleValue(); } },
                 { "enabledServices", n => { EnabledServices = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "licensedUserCount", n => { LicensedUserCount = n.GetIntValue(); } },
                 { "maxScore", n => { MaxScore = n.GetDoubleValue(); } },
-                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
+                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -101,15 +101,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteIntValue("activeUserCount", ActiveUserCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.AverageComparativeScore>("averageComparativeScores", AverageComparativeScores);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AverageComparativeScore>("averageComparativeScores", AverageComparativeScores);
             writer.WriteStringValue("azureTenantId", AzureTenantId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.ControlScore>("controlScores", ControlScores);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ControlScore>("controlScores", ControlScores);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDoubleValue("currentScore", CurrentScore);
             writer.WriteCollectionOfPrimitiveValues<string>("enabledServices", EnabledServices);
             writer.WriteIntValue("licensedUserCount", LicensedUserCount);
             writer.WriteDoubleValue("maxScore", MaxScore);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
         }
     }
 }

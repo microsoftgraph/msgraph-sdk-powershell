@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -33,13 +33,13 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>The identifiers of one or more objects to which a synchronizationJob is to be applied.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationJobSubject>? Subjects { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationJobSubject>? Subjects { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationJobSubject> Subjects { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationJobSubject> Subjects { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationJobApplicationParameters"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationJobApplicationParameters"/> and sets the default values.
         /// </summary>
         public SynchronizationJobApplicationParameters()
         {
@@ -48,12 +48,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationJobApplicationParameters"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationJobApplicationParameters"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationJobApplicationParameters CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationJobApplicationParameters CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationJobApplicationParameters();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationJobApplicationParameters();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -65,7 +65,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "ruleId", n => { RuleId = n.GetStringValue(); } },
-                { "subjects", n => { Subjects = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationJobSubject>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationJobSubject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "subjects", n => { Subjects = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationJobSubject>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationJobSubject.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -77,7 +77,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("ruleId", RuleId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationJobSubject>("subjects", Subjects);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationJobSubject>("subjects", Subjects);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

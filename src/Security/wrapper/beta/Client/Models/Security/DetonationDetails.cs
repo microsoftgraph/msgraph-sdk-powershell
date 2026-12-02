@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -19,18 +19,18 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Represents indicators and its associated verdict that suggests whether an email is compromised.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CompromiseIndicator>? CompromiseIndicators { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CompromiseIndicator>? CompromiseIndicators { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CompromiseIndicator> CompromiseIndicators { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CompromiseIndicator> CompromiseIndicators { get; set; }
 #endif
         /// <summary>Shows the exact events that took place during detonation, and problematic or benign observations that contain URLs, IPs, domains, and files that were found during detonation. This property is deprecated and still stop returning data in March 2026. Use the detonationBehaviourDetailsV2 property instead.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationBehaviourDetails? DetonationBehaviourDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationBehaviourDetails? DetonationBehaviourDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationBehaviourDetails DetonationBehaviourDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationBehaviourDetails DetonationBehaviourDetails { get; set; }
 #endif
         /// <summary>Shows the exact events that took place during detonation, and problematic or benign observations that contain URLs, IPs, domains, and files that were found during detonation in a JSON format.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -43,18 +43,18 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The chain of detonation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationChain? DetonationChain { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationChain? DetonationChain { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationChain DetonationChain { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationChain DetonationChain { get; set; }
 #endif
         /// <summary>All observables in the detonation tree.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationObservables? DetonationObservables { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationObservables? DetonationObservables { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationObservables DetonationObservables { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationObservables DetonationObservables { get; set; }
 #endif
         /// <summary>Show any screenshots that were captured during detonation. No screenshots are captured if the URL opens into a link that directly downloads a file. However, you see the downloaded file in the detonation chain.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -121,7 +121,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string SubmissionSource { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationDetails"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationDetails"/> and sets the default values.
         /// </summary>
         public DetonationDetails()
         {
@@ -130,12 +130,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationDetails"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationDetails"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationDetails CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationDetails CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationDetails();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationDetails();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -146,11 +146,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "analysisDateTime", n => { AnalysisDateTime = n.GetDateTimeOffsetValue(); } },
-                { "compromiseIndicators", n => { CompromiseIndicators = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CompromiseIndicator>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CompromiseIndicator.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "detonationBehaviourDetails", n => { DetonationBehaviourDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationBehaviourDetails>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationBehaviourDetails.CreateFromDiscriminatorValue); } },
+                { "compromiseIndicators", n => { CompromiseIndicators = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CompromiseIndicator>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CompromiseIndicator.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "detonationBehaviourDetails", n => { DetonationBehaviourDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationBehaviourDetails>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationBehaviourDetails.CreateFromDiscriminatorValue); } },
                 { "detonationBehaviourDetailsV2", n => { DetonationBehaviourDetailsV2 = n.GetStringValue(); } },
-                { "detonationChain", n => { DetonationChain = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationChain>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationChain.CreateFromDiscriminatorValue); } },
-                { "detonationObservables", n => { DetonationObservables = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationObservables>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationObservables.CreateFromDiscriminatorValue); } },
+                { "detonationChain", n => { DetonationChain = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationChain>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationChain.CreateFromDiscriminatorValue); } },
+                { "detonationObservables", n => { DetonationObservables = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationObservables>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationObservables.CreateFromDiscriminatorValue); } },
                 { "detonationScreenshotUri", n => { DetonationScreenshotUri = n.GetStringValue(); } },
                 { "detonationVerdict", n => { DetonationVerdict = n.GetStringValue(); } },
                 { "detonationVerdictReason", n => { DetonationVerdictReason = n.GetStringValue(); } },
@@ -169,11 +169,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDateTimeOffsetValue("analysisDateTime", AnalysisDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CompromiseIndicator>("compromiseIndicators", CompromiseIndicators);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationBehaviourDetails>("detonationBehaviourDetails", DetonationBehaviourDetails);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CompromiseIndicator>("compromiseIndicators", CompromiseIndicators);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationBehaviourDetails>("detonationBehaviourDetails", DetonationBehaviourDetails);
             writer.WriteStringValue("detonationBehaviourDetailsV2", DetonationBehaviourDetailsV2);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationChain>("detonationChain", DetonationChain);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationObservables>("detonationObservables", DetonationObservables);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationChain>("detonationChain", DetonationChain);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationObservables>("detonationObservables", DetonationObservables);
             writer.WriteStringValue("detonationScreenshotUri", DetonationScreenshotUri);
             writer.WriteStringValue("detonationVerdict", DetonationVerdict);
             writer.WriteStringValue("detonationVerdictReason", DetonationVerdictReason);

@@ -66,6 +66,23 @@ connect with the least privileges needed, and invoke a read-only command. Loadin
 wrapper workload modules together can create command-name conflicts, even though their module and
 package IDs differ.
 
+Stable and beta wrappers can be used together. Install the matching beta package from the same
+feed, then import both module identities; beta cmdlets retain their `MgBeta` prefix:
+
+```powershell
+Install-Module -Name Microsoft.Graph.Wrapper.Beta.Users `
+    -Repository MSGraphPowerShellV3Build -Credential $credential `
+    -AllowPrerelease -Scope CurrentUser -Force
+Import-Module Microsoft.Graph.Wrapper.Users
+Import-Module Microsoft.Graph.Wrapper.Beta.Users
+Connect-MgGraph -Scopes User.Read.All
+Get-MgUser -Top 1
+Get-MgBetaUser -Top 1
+```
+
+Both profiles use the same Authentication session but send requests to their respective
+`v1.0` and `beta` endpoints. They do not require switching a global profile.
+
 ## Find or update packages
 
 ```powershell

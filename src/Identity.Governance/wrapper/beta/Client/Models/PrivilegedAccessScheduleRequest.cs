@@ -5,15 +5,15 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PrivilegedAccessScheduleRequest : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Request, IParsable
+    public partial class PrivilegedAccessScheduleRequest : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Request, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Represents the type of operation on the group membership or ownership assignment request. The possible values are: adminAssign, adminUpdate, adminRemove, selfActivate, selfDeactivate, adminExtend, adminRenew. adminAssign: For administrators to assign group membership or ownership to principals.adminRemove: For administrators to remove principals from group membership or ownership. adminUpdate: For administrators to change existing group membership or ownership assignments.adminExtend: For administrators to extend expiring assignments.adminRenew: For administrators to renew expired assignments.selfActivate: For principals to activate their assignments.selfDeactivate: For principals to deactivate their active assignments.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ScheduleRequestActions? Action { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ScheduleRequestActions? Action { get; set; }
         /// <summary>Determines whether the call is a validation or an actual call. Only set this property if you want to check whether an activation is subject to additional rules like MFA before actually submitting the request.</summary>
         public bool? IsValidationOnly { get; set; }
         /// <summary>A message provided by users and administrators when create they create the privilegedAccessGroupAssignmentScheduleRequest object.</summary>
@@ -27,21 +27,21 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The period of the group membership or ownership assignment. Recurring schedules are currently unsupported.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule? ScheduleInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule? ScheduleInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule ScheduleInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule ScheduleInfo { get; set; }
 #endif
         /// <summary>Ticket details linked to the group membership or ownership assignment request including details of the ticket number and ticket system.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.TicketInfo? TicketInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.TicketInfo? TicketInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.TicketInfo TicketInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.TicketInfo TicketInfo { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedAccessScheduleRequest"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedAccessScheduleRequest"/> and sets the default values.
         /// </summary>
         public PrivilegedAccessScheduleRequest() : base()
         {
@@ -50,17 +50,17 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedAccessScheduleRequest"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedAccessScheduleRequest"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedAccessScheduleRequest CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedAccessScheduleRequest CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.privilegedAccessGroupAssignmentScheduleRequest" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedAccessGroupAssignmentScheduleRequest(),
-                "#microsoft.graph.privilegedAccessGroupEligibilityScheduleRequest" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedAccessGroupEligibilityScheduleRequest(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedAccessScheduleRequest(),
+                "#microsoft.graph.privilegedAccessGroupAssignmentScheduleRequest" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedAccessGroupAssignmentScheduleRequest(),
+                "#microsoft.graph.privilegedAccessGroupEligibilityScheduleRequest" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedAccessGroupEligibilityScheduleRequest(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedAccessScheduleRequest(),
             };
         }
         /// <summary>
@@ -71,11 +71,11 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "action", n => { Action = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ScheduleRequestActions>(); } },
+                { "action", n => { Action = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ScheduleRequestActions>(); } },
                 { "isValidationOnly", n => { IsValidationOnly = n.GetBoolValue(); } },
                 { "justification", n => { Justification = n.GetStringValue(); } },
-                { "scheduleInfo", n => { ScheduleInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule.CreateFromDiscriminatorValue); } },
-                { "ticketInfo", n => { TicketInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.TicketInfo>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.TicketInfo.CreateFromDiscriminatorValue); } },
+                { "scheduleInfo", n => { ScheduleInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule.CreateFromDiscriminatorValue); } },
+                { "ticketInfo", n => { TicketInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.TicketInfo>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.TicketInfo.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -86,11 +86,11 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ScheduleRequestActions>("action", Action);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ScheduleRequestActions>("action", Action);
             writer.WriteBoolValue("isValidationOnly", IsValidationOnly);
             writer.WriteStringValue("justification", Justification);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule>("scheduleInfo", ScheduleInfo);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.TicketInfo>("ticketInfo", TicketInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule>("scheduleInfo", ScheduleInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.TicketInfo>("ticketInfo", TicketInfo);
         }
     }
 }

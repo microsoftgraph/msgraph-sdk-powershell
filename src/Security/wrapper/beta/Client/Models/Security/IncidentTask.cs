@@ -5,17 +5,17 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class IncidentTask : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class IncidentTask : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The actionStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskActionStatus? ActionStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskActionStatus? ActionStatus { get; set; }
         /// <summary>The actionType property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskActionType? ActionType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskActionType? ActionType { get; set; }
         /// <summary>Name of the entity that created the task. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -45,10 +45,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Required. The incident that contains this task. Must contain a valid incident ID.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Incident? Incident { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Incident? Incident { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Incident Incident { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Incident Incident { get; set; }
 #endif
         /// <summary>Name of the entity that last updated the task. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -63,24 +63,24 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The reponse action.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskResponseAction? ResponseAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskResponseAction? ResponseAction { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskResponseAction ResponseAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskResponseAction ResponseAction { get; set; }
 #endif
         /// <summary>The source property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskSource? Source { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskSource? Source { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTask"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTask"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTask CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTask CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTask();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTask();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -90,18 +90,18 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "actionStatus", n => { ActionStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskActionStatus>(); } },
-                { "actionType", n => { ActionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskActionType>(); } },
+                { "actionStatus", n => { ActionStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskActionStatus>(); } },
+                { "actionType", n => { ActionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskActionType>(); } },
                 { "createdByDisplayName", n => { CreatedByDisplayName = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "incident", n => { Incident = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Incident>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Incident.CreateFromDiscriminatorValue); } },
+                { "incident", n => { Incident = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Incident>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Incident.CreateFromDiscriminatorValue); } },
                 { "lastModifiedByDisplayName", n => { LastModifiedByDisplayName = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "responseAction", n => { ResponseAction = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskResponseAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskResponseAction.CreateFromDiscriminatorValue); } },
-                { "source", n => { Source = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskSource>(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskStatus>(); } },
+                { "responseAction", n => { ResponseAction = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskResponseAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskResponseAction.CreateFromDiscriminatorValue); } },
+                { "source", n => { Source = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskSource>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskStatus>(); } },
             };
         }
         /// <summary>
@@ -112,18 +112,18 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskActionStatus>("actionStatus", ActionStatus);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskActionType>("actionType", ActionType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskActionStatus>("actionStatus", ActionStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskActionType>("actionType", ActionType);
             writer.WriteStringValue("createdByDisplayName", CreatedByDisplayName);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Incident>("incident", Incident);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Incident>("incident", Incident);
             writer.WriteStringValue("lastModifiedByDisplayName", LastModifiedByDisplayName);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskResponseAction>("responseAction", ResponseAction);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskSource>("source", Source);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IncidentTaskStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskResponseAction>("responseAction", ResponseAction);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskSource>("source", Source);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IncidentTaskStatus>("status", Status);
         }
     }
 }

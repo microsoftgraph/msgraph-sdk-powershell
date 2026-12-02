@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class StsPolicy : global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.PolicyBase, IParsable
+    public partial class StsPolicy : global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.PolicyBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The appliesTo property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject>? AppliesTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject>? AppliesTo { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject> AppliesTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject> AppliesTo { get; set; }
 #endif
         /// <summary>A string collection containing a JSON string that defines the rules and settings for a policy. The syntax for the definition differs for each derived policy type. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -31,7 +31,7 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>If set to true, activates this policy. There can be many policies for the same policy type, but only one can be activated as the organization default. Optional, default value is false.</summary>
         public bool? IsOrganizationDefault { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.StsPolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.StsPolicy"/> and sets the default values.
         /// </summary>
         public StsPolicy() : base()
         {
@@ -40,19 +40,19 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.StsPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.StsPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.StsPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.StsPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.claimsMappingPolicy" => new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.ClaimsMappingPolicy(),
-                "#microsoft.graph.homeRealmDiscoveryPolicy" => new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.HomeRealmDiscoveryPolicy(),
-                "#microsoft.graph.tokenIssuancePolicy" => new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.TokenIssuancePolicy(),
-                "#microsoft.graph.tokenLifetimePolicy" => new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.TokenLifetimePolicy(),
-                _ => new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.StsPolicy(),
+                "#microsoft.graph.claimsMappingPolicy" => new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.ClaimsMappingPolicy(),
+                "#microsoft.graph.homeRealmDiscoveryPolicy" => new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.HomeRealmDiscoveryPolicy(),
+                "#microsoft.graph.tokenIssuancePolicy" => new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.TokenIssuancePolicy(),
+                "#microsoft.graph.tokenLifetimePolicy" => new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.TokenLifetimePolicy(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.StsPolicy(),
             };
         }
         /// <summary>
@@ -63,7 +63,7 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "appliesTo", n => { AppliesTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "appliesTo", n => { AppliesTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "definition", n => { Definition = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "isOrganizationDefault", n => { IsOrganizationDefault = n.GetBoolValue(); } },
             };
@@ -76,7 +76,7 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject>("appliesTo", AppliesTo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject>("appliesTo", AppliesTo);
             writer.WriteCollectionOfPrimitiveValues<string>("definition", Definition);
             writer.WriteBoolValue("isOrganizationDefault", IsOrganizationDefault);
         }

@@ -5,38 +5,38 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TimeOff : global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ChangeTrackedEntity, IParsable
+    public partial class TimeOff : global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ChangeTrackedEntity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The draft version of this timeOff item that is viewable by managers. It must be shared before it is visible to team members. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOffItem? DraftTimeOff { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOffItem? DraftTimeOff { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOffItem DraftTimeOff { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOffItem DraftTimeOff { get; set; }
 #endif
         /// <summary>The timeOff is marked for deletion, a process that is finalized when the schedule is shared.</summary>
         public bool? IsStagedForDeletion { get; set; }
         /// <summary>The shared version of this timeOff that is viewable by both employees and managers. Updates to the sharedTimeOff property send notifications to users in the Teams client. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOffItem? SharedTimeOff { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOffItem? SharedTimeOff { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOffItem SharedTimeOff { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOffItem SharedTimeOff { get; set; }
 #endif
         /// <summary>Information of the team that the timeOff is in.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ShiftsTeamInfo? TeamInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ShiftsTeamInfo? TeamInfo { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ShiftsTeamInfo TeamInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ShiftsTeamInfo TeamInfo { get; private set; }
 #endif
         /// <summary>ID of the user assigned to the timeOff. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,13 +49,13 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>Information of the user assigned to the timeOff.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ShiftsUserInfo? UserInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ShiftsUserInfo? UserInfo { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ShiftsUserInfo UserInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ShiftsUserInfo UserInfo { get; private set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOff"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOff"/> and sets the default values.
         /// </summary>
         public TimeOff() : base()
         {
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOff"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOff"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOff CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOff CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOff();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOff();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -79,12 +79,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "draftTimeOff", n => { DraftTimeOff = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOffItem>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOffItem.CreateFromDiscriminatorValue); } },
+                { "draftTimeOff", n => { DraftTimeOff = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOffItem>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOffItem.CreateFromDiscriminatorValue); } },
                 { "isStagedForDeletion", n => { IsStagedForDeletion = n.GetBoolValue(); } },
-                { "sharedTimeOff", n => { SharedTimeOff = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOffItem>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOffItem.CreateFromDiscriminatorValue); } },
-                { "teamInfo", n => { TeamInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ShiftsTeamInfo>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ShiftsTeamInfo.CreateFromDiscriminatorValue); } },
+                { "sharedTimeOff", n => { SharedTimeOff = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOffItem>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOffItem.CreateFromDiscriminatorValue); } },
+                { "teamInfo", n => { TeamInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ShiftsTeamInfo>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ShiftsTeamInfo.CreateFromDiscriminatorValue); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
-                { "userInfo", n => { UserInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ShiftsUserInfo>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ShiftsUserInfo.CreateFromDiscriminatorValue); } },
+                { "userInfo", n => { UserInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ShiftsUserInfo>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ShiftsUserInfo.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -95,9 +95,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOffItem>("draftTimeOff", DraftTimeOff);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOffItem>("draftTimeOff", DraftTimeOff);
             writer.WriteBoolValue("isStagedForDeletion", IsStagedForDeletion);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TimeOffItem>("sharedTimeOff", SharedTimeOff);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TimeOffItem>("sharedTimeOff", SharedTimeOff);
             writer.WriteStringValue("userId", UserId);
         }
     }

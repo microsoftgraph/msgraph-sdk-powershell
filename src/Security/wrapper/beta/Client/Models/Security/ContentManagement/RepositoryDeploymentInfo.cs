@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement
 {
     /// <summary>
     /// Status fetch result and the most recent deployment, when available.
@@ -16,7 +16,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentMana
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Whether deployment status could be fetched.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentFetchStatus? DeploymentFetchStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentFetchStatus? DeploymentFetchStatus { get; set; }
         /// <summary>Human-readable status or error message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -36,13 +36,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentMana
         /// <summary>Deployment details; null when no run was fetched.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeployment? Run { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeployment? Run { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeployment Run { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeployment Run { get; private set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo"/> and sets the default values.
         /// </summary>
         public RepositoryDeploymentInfo()
         {
@@ -51,12 +51,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentMana
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -66,10 +66,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentMana
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "deploymentFetchStatus", n => { DeploymentFetchStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentFetchStatus>(); } },
+                { "deploymentFetchStatus", n => { DeploymentFetchStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentFetchStatus>(); } },
                 { "message", n => { Message = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "run", n => { Run = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeployment>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeployment.CreateFromDiscriminatorValue); } },
+                { "run", n => { Run = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeployment>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeployment.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -79,7 +79,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentMana
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentFetchStatus>("deploymentFetchStatus", DeploymentFetchStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentFetchStatus>("deploymentFetchStatus", DeploymentFetchStatus);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);
         }

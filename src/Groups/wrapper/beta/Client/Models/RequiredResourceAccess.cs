@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>The list of OAuth2.0 permission scopes and app roles that the application requires from the specified resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.ResourceAccess>? ResourceAccess { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ResourceAccess>? ResourceAccess { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.ResourceAccess> ResourceAccess { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ResourceAccess> ResourceAccess { get; set; }
 #endif
         /// <summary>The unique identifier for the resource that the application requires access to. This should be equal to the appId declared on the target resource application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         public string ResourceAppId { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.RequiredResourceAccess"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.RequiredResourceAccess"/> and sets the default values.
         /// </summary>
         public RequiredResourceAccess()
         {
@@ -48,12 +48,12 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.RequiredResourceAccess"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.RequiredResourceAccess"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Groups.Client.Models.RequiredResourceAccess CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.RequiredResourceAccess CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Groups.Client.Models.RequiredResourceAccess();
+            return new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.RequiredResourceAccess();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -64,7 +64,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "resourceAccess", n => { ResourceAccess = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.ResourceAccess>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.ResourceAccess.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "resourceAccess", n => { ResourceAccess = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ResourceAccess>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ResourceAccess.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "resourceAppId", n => { ResourceAppId = n.GetStringValue(); } },
             };
         }
@@ -76,7 +76,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.ResourceAccess>("resourceAccess", ResourceAccess);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ResourceAccess>("resourceAccess", ResourceAccess);
             writer.WriteStringValue("resourceAppId", ResourceAppId);
             writer.WriteAdditionalData(AdditionalData);
         }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -45,9 +45,9 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>The start date and time for the shiftActivity. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Required.</summary>
         public DateTimeOffset? StartDateTime { get; set; }
         /// <summary>The theme property</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.ScheduleEntityTheme? Theme { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ScheduleEntityTheme? Theme { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.ShiftActivity"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ShiftActivity"/> and sets the default values.
         /// </summary>
         public ShiftActivity()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.ShiftActivity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ShiftActivity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Sites.Client.Models.ShiftActivity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ShiftActivity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.ShiftActivity();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ShiftActivity();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -77,7 +77,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
                 { "isPaid", n => { IsPaid = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
-                { "theme", n => { Theme = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.ScheduleEntityTheme>(); } },
+                { "theme", n => { Theme = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ScheduleEntityTheme>(); } },
             };
         }
         /// <summary>
@@ -93,7 +93,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             writer.WriteBoolValue("isPaid", IsPaid);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.ScheduleEntityTheme>("theme", Theme);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ScheduleEntityTheme>("theme", Theme);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

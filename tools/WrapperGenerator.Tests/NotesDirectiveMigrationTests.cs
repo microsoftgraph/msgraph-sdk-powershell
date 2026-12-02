@@ -294,18 +294,18 @@ public sealed class NotesDirectiveMigrationTests
             Assert.Equal(18, files.Length);
             foreach (var subject in new[] { "Group", "Site", "User" })
             {
-                var ordinary = await File.ReadAllTextAsync(Path.Combine(output, $"GetMg{subject}OnenoteSectionGroup.g.cs"),
+                var ordinary = await File.ReadAllTextAsync(Path.Combine(output, ProfileName.For($"GetMg{subject}OnenoteSectionGroup.g.cs", profile)),
                     TestContext.Current.CancellationToken);
                 Assert.Contains("DefaultParameterSetName = \"List\"", ordinary);
                 var nested = await File.ReadAllTextAsync(Path.Combine(output,
-                    $"GetMg{subject}OnenoteSectionGroupNestedSectionGroup.g.cs"), TestContext.Current.CancellationToken);
+                    ProfileName.For($"GetMg{subject}OnenoteSectionGroupNestedSectionGroup.g.cs", profile)), TestContext.Current.CancellationToken);
                 Assert.Contains("sectionGroups/{sectionGroup-id}/sectionGroups", nested);
                 Assert.Contains($"GetRequestAdapter(\"{profile}\")", nested);
                 Assert.DoesNotContain("GetRequestAdapter()", nested);
                 var nestedCount = await File.ReadAllTextAsync(Path.Combine(output,
-                    $"GetMg{subject}OnenoteSectionGroupNestedSectionGroupCount.g.cs"), TestContext.Current.CancellationToken);
+                    ProfileName.For($"GetMg{subject}OnenoteSectionGroupNestedSectionGroupCount.g.cs", profile)), TestContext.Current.CancellationToken);
                 Assert.Contains("sectionGroups/{sectionGroup-id}/sectionGroups/$count", nestedCount);
-                Assert.True(File.Exists(Path.Combine(output, $"GetMg{subject}OnenoteSectionGroupCount.g.cs")));
+                Assert.True(File.Exists(Path.Combine(output, ProfileName.For($"GetMg{subject}OnenoteSectionGroupCount.g.cs", profile))));
                 Assert.DoesNotContain("ValidateSet(\"Root\"", ordinary + nested);
             }
         }
@@ -347,7 +347,7 @@ public sealed class NotesDirectiveMigrationTests
             var config = new GeneratorConfig("Notes.Client", output, UseCollisionData: derived);
             await new PowerShellWrapperGenerationService(document, config, NullLogger.Instance, apiVersion: profile)
                 .GenerateAsync(TestContext.Current.CancellationToken);
-            var patch = await File.ReadAllTextAsync(Path.Combine(output, "UpdateMgSiteOnenoteNotebookContent.g.cs"),
+            var patch = await File.ReadAllTextAsync(Path.Combine(output, ProfileName.For("UpdateMgSiteOnenoteNotebookContent.g.cs", profile)),
                 TestContext.Current.CancellationToken);
             Assert.Contains(".PatchAsync(", patch);
             Assert.DoesNotContain(".GetAsync(", patch);
@@ -362,7 +362,7 @@ public sealed class NotesDirectiveMigrationTests
             Assert.Equal(1, Regex.Matches(patch, @"ShouldProcess\(").Count);
             Assert.True(patch.IndexOf("ShouldProcess(", StringComparison.Ordinal) <
                 patch.IndexOf("var body", StringComparison.Ordinal));
-            var get = await File.ReadAllTextAsync(Path.Combine(output, "GetMgSiteOnenoteNotebook.g.cs"),
+            var get = await File.ReadAllTextAsync(Path.Combine(output, ProfileName.For("GetMgSiteOnenoteNotebook.g.cs", profile)),
                 TestContext.Current.CancellationToken);
             Assert.Contains(".GetAsync(", get);
             Assert.Contains("QueryParameters.Select", get);
@@ -513,11 +513,11 @@ public sealed class NotesDirectiveMigrationTests
 
     [Theory]
     [InlineData("v1.0", "/sites/{site-id}/onenote/notebooks/{notebook-id}", "MgSiteOnenoteNotebookContent")]
-    [InlineData("beta", "/sites/{site-id}/onenote/notebooks/{notebook-id}", "MgSiteOnenoteNotebookContent")]
+    [InlineData("beta", "/sites/{site-id}/onenote/notebooks/{notebook-id}", "MgBetaSiteOnenoteNotebookContent")]
     [InlineData("v1.0", "/sites/{site-id}/onenote/sectionGroups/{sectionGroup-id}", "MgSiteOnenoteSectionGroupContent")]
-    [InlineData("beta", "/sites/{site-id}/onenote/sectionGroups/{sectionGroup-id}", "MgSiteOnenoteSectionGroupContent")]
+    [InlineData("beta", "/sites/{site-id}/onenote/sectionGroups/{sectionGroup-id}", "MgBetaSiteOnenoteSectionGroupContent")]
     [InlineData("v1.0", "/sites/{site-id}/onenote/sections/{onenoteSection-id}", "MgSiteOnenoteSectionContent")]
-    [InlineData("beta", "/sites/{site-id}/onenote/sections/{onenoteSection-id}", "MgSiteOnenoteSectionContent")]
+    [InlineData("beta", "/sites/{site-id}/onenote/sections/{onenoteSection-id}", "MgBetaSiteOnenoteSectionContent")]
     public void SiteUpdateRenameDoesNotRenameReadNeighbor(string profile, string path, string expected)
     {
         var config = new GeneratorConfig("Notes", "");
@@ -530,9 +530,9 @@ public sealed class NotesDirectiveMigrationTests
 
     [Theory]
     [InlineData("v1.0", "/groups/{group-id}/onenote/pages/{onenotePage-id}/onenotePatchContent", "MgGroupOnenotePageContent")]
-    [InlineData("beta", "/groups/{group-id}/onenote/pages/{onenotePage-id}/onenotePatchContent", "MgGroupOnenotePageContent")]
+    [InlineData("beta", "/groups/{group-id}/onenote/pages/{onenotePage-id}/onenotePatchContent", "MgBetaGroupOnenotePageContent")]
     [InlineData("v1.0", "/sites/{site-id}/onenote/pages/{onenotePage-id}/onenotePatchContent", "MgSiteOnenotePageContent")]
-    [InlineData("beta", "/sites/{site-id}/onenote/pages/{onenotePage-id}/onenotePatchContent", "MgSiteOnenotePageContent")]
+    [InlineData("beta", "/sites/{site-id}/onenote/pages/{onenotePage-id}/onenotePatchContent", "MgBetaSiteOnenotePageContent")]
     public void RetainsPublishedContentActionName(string profile, string path, string expected)
     {
         var config = new GeneratorConfig("Notes", "");
@@ -550,9 +550,9 @@ public sealed class NotesDirectiveMigrationTests
         const string root = "/groups/{group-id}/onenote/notebooks";
         const string recent = root + "/getRecentNotebooks(includePersonalNotebooks={includePersonalNotebooks})";
         var config = new GeneratorConfig("Notes", "");
-        Assert.Equal("MgGroupOnenoteRecentNotebook",
+        Assert.Equal(ProfileName.For("MgGroupOnenoteRecentNotebook", profile),
             Naming.Resolve(new OperationInfo(HttpMethod.Get, recent, Kind: OperationKind.Function), config, apiVersion: profile).Noun);
-        Assert.Equal("MgGroupOnenoteNotebook",
+        Assert.Equal(ProfileName.For("MgGroupOnenoteNotebook", profile),
             Naming.Resolve(new OperationInfo(HttpMethod.Get, root), config, apiVersion: profile).Noun);
     }
 }

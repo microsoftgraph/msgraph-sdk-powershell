@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,22 +17,22 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Attribute mappings define which attributes to map from the source object into the target object and how they should flow. A number of functions are available to support the transformation of the original source values.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.AttributeMapping>? AttributeMappings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AttributeMapping>? AttributeMappings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.AttributeMapping> AttributeMappings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AttributeMapping> AttributeMappings { get; set; }
 #endif
         /// <summary>When true, this object mapping will be processed during synchronization. When false, this object mapping will be skipped.</summary>
         public bool? Enabled { get; set; }
         /// <summary>The flowTypes property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ObjectFlowTypes? FlowTypes { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ObjectFlowTypes? FlowTypes { get; set; }
         /// <summary>Additional extension properties. Unless mentioned explicitly, metadata values should not be changed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.ObjectMappingMetadataEntry>? Metadata { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ObjectMappingMetadataEntry>? Metadata { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.ObjectMappingMetadataEntry> Metadata { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ObjectMappingMetadataEntry> Metadata { get; set; }
 #endif
         /// <summary>Human-friendly name of the object mapping.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -53,10 +53,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Defines a filter to be used when deciding whether a given object should be provisioned. For example, you might want to only provision users that are located in the US.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Filter? Scope { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Filter? Scope { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Filter Scope { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Filter Scope { get; set; }
 #endif
         /// <summary>Name of the object in the source directory. Must match the object name from the source directory definition.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string TargetObjectName { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.ObjectMapping"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ObjectMapping"/> and sets the default values.
         /// </summary>
         public ObjectMapping()
         {
@@ -84,12 +84,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.ObjectMapping"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ObjectMapping"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.ObjectMapping CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ObjectMapping CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.ObjectMapping();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ObjectMapping();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -99,13 +99,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "attributeMappings", n => { AttributeMappings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.AttributeMapping>(global::Microsoft.Graph.PowerShell.Security.Client.Models.AttributeMapping.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "attributeMappings", n => { AttributeMappings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AttributeMapping>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AttributeMapping.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "enabled", n => { Enabled = n.GetBoolValue(); } },
-                { "flowTypes", n => { FlowTypes = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ObjectFlowTypes>(); } },
-                { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.ObjectMappingMetadataEntry>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ObjectMappingMetadataEntry.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "flowTypes", n => { FlowTypes = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ObjectFlowTypes>(); } },
+                { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ObjectMappingMetadataEntry>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ObjectMappingMetadataEntry.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "scope", n => { Scope = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Filter>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Filter.CreateFromDiscriminatorValue); } },
+                { "scope", n => { Scope = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Filter>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Filter.CreateFromDiscriminatorValue); } },
                 { "sourceObjectName", n => { SourceObjectName = n.GetStringValue(); } },
                 { "targetObjectName", n => { TargetObjectName = n.GetStringValue(); } },
             };
@@ -117,13 +117,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.AttributeMapping>("attributeMappings", AttributeMappings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AttributeMapping>("attributeMappings", AttributeMappings);
             writer.WriteBoolValue("enabled", Enabled);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ObjectFlowTypes>("flowTypes", FlowTypes);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.ObjectMappingMetadataEntry>("metadata", Metadata);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ObjectFlowTypes>("flowTypes", FlowTypes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ObjectMappingMetadataEntry>("metadata", Metadata);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Filter>("scope", Scope);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Filter>("scope", Scope);
             writer.WriteStringValue("sourceObjectName", SourceObjectName);
             writer.WriteStringValue("targetObjectName", TargetObjectName);
             writer.WriteAdditionalData(AdditionalData);

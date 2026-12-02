@@ -44,7 +44,7 @@ pwsh -NoProfile -File .\tools\Test-WrapperLive.ps1
 pwsh -NoProfile -File .\tools\Test-WrapperLive.ps1 -SkipReconnect -UseDeviceCode
 #>
 param(
-    [string]$ApiVersion = 'v1.0',
+    [ValidateSet('v1.0', 'beta')][string]$ApiVersion = 'v1.0',
     [string]$Configuration = 'Release',
     [string]$AccessToken,
     [switch]$SkipReconnect,
@@ -53,7 +53,11 @@ param(
 $ErrorActionPreference = 'Stop'
 $repoRoot = Split-Path $PSScriptRoot -Parent
 $binDir = Join-Path $repoRoot "src\Users\wrapper\$ApiVersion\bin\$Configuration\netstandard2.0"
-$wrapperPsd1 = Join-Path $binDir 'Microsoft.Graph.Wrapper.Users.psd1'
+$profilePrefix = if ($ApiVersion -eq 'beta') { 'Beta.' } else { '' }
+$nounPrefix = if ($ApiVersion -eq 'beta') { 'MgBeta' } else { 'Mg' }
+$getWorker = "Get-${nounPrefix}User_Get"
+$getDispatcher = "Get-${nounPrefix}User"
+$wrapperPsd1 = Join-Path $binDir "Microsoft.Graph.Wrapper.${profilePrefix}Users.psd1"
 if (-not (Test-Path $wrapperPsd1)) {
     throw "no built module manifest at $wrapperPsd1 - run tools\Build-WrapperModule.ps1 -Module Users -Configuration $Configuration first"
 }
@@ -83,16 +87,16 @@ $cacheField = $runtimeAsm.GetType('Microsoft.Graph.Wrapper.Runtime.SessionAdapte
     GetField('_adapter', [System.Reflection.BindingFlags]'NonPublic,Static')
 
 # --- 1. session path -----------------------------------------------------------------------
-$u1 = Get-MgUser_Get -UserId $me.id
+$u1 = & $getWorker -UserId $me.id
 Report 'session path (worker cmdlet)' ($u1.Id -eq $me.id) "returned $($u1.UserPrincipalName)"
 
 # --- 2. dispatcher path --------------------------------------------------------------------
-$u2 = Get-MgUser -UserId $me.id
+$u2 = & $getDispatcher -UserId $me.id
 Report 'dispatcher path (dispatcher -> worker)' ($u2.Id -eq $me.id)
 
 # --- 3a. adapter reuse across calls --------------------------------------------------------
 $a1 = $cacheField.GetValue($null)
-$null = Get-MgUser_Get -UserId $me.id
+$null = & $getWorker -UserId $me.id
 $a2 = $cacheField.GetValue($null)
 Report 'adapter reused across calls' ([object]::ReferenceEquals($a1, $a2))
 
@@ -102,7 +106,7 @@ if (-not $SkipReconnect) {
     $before = $cacheField.GetValue($null)
     Disconnect-MgGraph | Out-Null
     Connect-MgGraph @connectArgs
-    $u3 = Get-MgUser_Get -UserId $me.id
+    $u3 = & $getWorker -UserId $me.id
     $after = $cacheField.GetValue($null)
     Report 'reconnect -> call still works' ($u3.Id -eq $me.id)
     Report 'reconnect -> NEW adapter (cache rebuilt)' (-not [object]::ReferenceEquals($before, $after))
@@ -113,14 +117,14 @@ else { $results.Add('SKIP reconnect (requested)') }
 $burst = 1..16 | ForEach-Object -Parallel {
     Import-Module Microsoft.Graph.Authentication -ErrorAction Stop
     Import-Module $using:wrapperPsd1 -ErrorAction Stop
-    try { (Get-MgUser_Get -UserId $using:me.id).Id } catch { "ERR: $($_.Exception.Message)" }
+    try { (& $using:getWorker -UserId $using:me.id).Id } catch { "ERR: $($_.Exception.Message)" }
 } -ThrottleLimit 16
 $good = @($burst | Where-Object { $_ -eq $me.id }).Count
 Report 'parallel 16x through shared session' ($good -eq 16) "$good/16 returned the right object"
 
 # --- 5. token path (optional) --------------------------------------------------------------
 if ($AccessToken) {
-    $u4 = Get-MgUser_Get -UserId $me.id -AccessToken $AccessToken
+    $u4 = & $getWorker -UserId $me.id -AccessToken $AccessToken
     Report 'token path (-AccessToken, shared HttpClient)' ($u4.Id -eq $me.id)
 }
 else { $results.Add('SKIP token path (no -AccessToken supplied)') }

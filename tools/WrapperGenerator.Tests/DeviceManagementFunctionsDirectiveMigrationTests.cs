@@ -108,7 +108,7 @@ public sealed class DeviceManagementFunctionsDirectiveMigrationTests
             Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Get, route.Path, config, apiVersion: profile));
             var naming = Naming.Resolve(new OperationInfo(HttpMethod.Get, route.Path, null, OperationKind.Function),
                 config, apiVersion: profile);
-            Assert.Equal(ExpectedFileStem(route, profile, useCollisionData) + "Command", naming.ClassName);
+            Assert.Equal(ProfileName.For(ExpectedFileStem(route, profile, useCollisionData) + "Command", profile), naming.ClassName);
         }
     }
 
@@ -142,7 +142,7 @@ public sealed class DeviceManagementFunctionsDirectiveMigrationTests
             await new PowerShellWrapperGenerationService(LoadSpec(profile), config, NullLogger.Instance, apiVersion: profile)
                 .GenerateAsync(CancellationToken.None);
 
-            var expected = Routes(profile).Select(route => ExpectedFileStem(route, profile, useCollisionData) + ".g.cs")
+            var expected = Routes(profile).Select(route => ProfileName.For(ExpectedFileStem(route, profile, useCollisionData) + ".g.cs", profile))
                 .OrderBy(name => name, StringComparer.Ordinal).ToArray();
             var actual = Directory.GetFiles(output, "*.g.cs").Select(Path.GetFileName)
                 .OrderBy(name => name, StringComparer.Ordinal).ToArray();

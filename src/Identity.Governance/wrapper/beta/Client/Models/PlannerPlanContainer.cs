@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -31,7 +31,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The type of the resource that contains the plan. For supported types, see the previous table. The possible values are: group, unknownFutureValue, roster, project, driveItem, user, teamsChannel, and plannerTask. Use the Prefer: include-unknown-enum-members request header to get the following values in this evolvable enum: roster, project, driveItem, user, teamsChannel, and plannerTask. Optional.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PlannerContainerType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PlannerContainerType? Type { get; set; }
         /// <summary>The full canonical URL of the container. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -41,7 +41,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         public string Url { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PlannerPlanContainer"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PlannerPlanContainer"/> and sets the default values.
         /// </summary>
         public PlannerPlanContainer()
         {
@@ -50,16 +50,16 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PlannerPlanContainer"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PlannerPlanContainer"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PlannerPlanContainer CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PlannerPlanContainer CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.plannerSharedWithContainer" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PlannerSharedWithContainer(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PlannerPlanContainer(),
+                "#microsoft.graph.plannerSharedWithContainer" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PlannerSharedWithContainer(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PlannerPlanContainer(),
             };
         }
         /// <summary>
@@ -72,7 +72,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             {
                 { "containerId", n => { ContainerId = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PlannerContainerType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PlannerContainerType>(); } },
                 { "url", n => { Url = n.GetStringValue(); } },
             };
         }
@@ -85,7 +85,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("containerId", ContainerId);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PlannerContainerType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PlannerContainerType>("type", Type);
             writer.WriteStringValue("url", Url);
             writer.WriteAdditionalData(AdditionalData);
         }

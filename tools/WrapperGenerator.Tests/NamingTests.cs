@@ -78,6 +78,38 @@ public sealed class SingularizerTests
 
 public sealed class NamingTests
 {
+    [Theory]
+    [InlineData("v1.0", "Mg")]
+    [InlineData("beta", "MgBeta")]
+    public void ProfilePrefixAppliesToEveryResourceVerbAndWorkerSuffix(string profile, string prefix)
+    {
+        foreach (var (method, verb) in new[]
+        {
+            ("GET", "Get"), ("POST", "New"), ("PATCH", "Update"), ("PUT", "Set"), ("DELETE", "Remove"),
+        })
+        {
+            var name = Naming.Resolve(new OperationInfo(new HttpMethod(method), "/users/{user-id}"), apiVersion: profile);
+            Assert.Equal(verb, name.VerbName);
+            Assert.Equal(prefix + "User", name.Noun);
+            Assert.Equal(verb + prefix + "UserCommand", name.ClassName);
+            var worker = Naming.WithSuffix(name, "_Route0_Get");
+            Assert.Equal(prefix + "User_Route0_Get", worker.Noun);
+            Assert.Equal(verb + prefix + "User_Route0_GetCommand", worker.ClassName);
+        }
+    }
+
+    [Theory]
+    [InlineData("v1.0", "Mg")]
+    [InlineData("beta", "MgBeta")]
+    public void ProfilePrefixFollowsCuratedOverridesWithoutChangingTheirVerbOrSuffix(string profile, string prefix)
+    {
+        var name = Naming.Resolve(new OperationInfo(HttpMethod.Post, "/users/{user-id}/removeAllDevicesFromManagement",
+            Kind: OperationKind.Action), new GeneratorConfig("Test.Client", "", UseCollisionData: false), profile);
+        Assert.Equal("Remove", name.VerbName);
+        Assert.Equal(prefix + "AllUserDeviceFromManagement", name.Noun);
+        Assert.Equal("Remove" + prefix + "AllUserDeviceFromManagementCommand", name.ClassName);
+    }
+
     private static CmdletNaming Resolve(string method, string path) =>
         Naming.Resolve(new OperationInfo(new HttpMethod(method), path));
 

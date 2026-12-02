@@ -5,46 +5,46 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Synchronization : global::Microsoft.Graph.PowerShell.Files.Client.Models.Entity, IParsable
+    public partial class Synchronization : global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Performs synchronization by periodically running in the background, polling for changes in one directory, and pushing them to another directory.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationJob>? Jobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationJob>? Jobs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationJob> Jobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationJob> Jobs { get; set; }
 #endif
         /// <summary>Represents a collection of credentials to access provisioned cloud applications.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationSecretKeyStringValuePair>? Secrets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationSecretKeyStringValuePair>? Secrets { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationSecretKeyStringValuePair> Secrets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationSecretKeyStringValuePair> Secrets { get; set; }
 #endif
         /// <summary>Pre-configured synchronization settings for a particular application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationTemplate>? Templates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationTemplate>? Templates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationTemplate> Templates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationTemplate> Templates { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.Synchronization"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Synchronization"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Files.Client.Models.Synchronization CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Synchronization CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.Synchronization();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Synchronization();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -54,9 +54,9 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "jobs", n => { Jobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationJob>(global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationJob.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "secrets", n => { Secrets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationSecretKeyStringValuePair>(global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationSecretKeyStringValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "templates", n => { Templates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationTemplate>(global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationTemplate.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "jobs", n => { Jobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationJob>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationJob.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "secrets", n => { Secrets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationSecretKeyStringValuePair>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationSecretKeyStringValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "templates", n => { Templates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationTemplate>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationTemplate.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -67,9 +67,9 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationJob>("jobs", Jobs);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationSecretKeyStringValuePair>("secrets", Secrets);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.SynchronizationTemplate>("templates", Templates);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationJob>("jobs", Jobs);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationSecretKeyStringValuePair>("secrets", Secrets);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.SynchronizationTemplate>("templates", Templates);
         }
     }
 }

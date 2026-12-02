@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EdiscoveryHoldPolicy : global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.PolicyBase, IParsable
+    public partial class EdiscoveryHoldPolicy : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.PolicyBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>KQL query that specifies content to be held in the specified locations. To learn more, see Keyword queries and search conditions for Content Search and eDiscovery.  To hold all content in the specified locations, leave contentQuery blank.</summary>
@@ -33,21 +33,21 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Data sources that represent SharePoint sites.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SiteSource>? SiteSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SiteSource>? SiteSources { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SiteSource> SiteSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SiteSource> SiteSources { get; set; }
 #endif
         /// <summary>Data sources that represent Exchange mailboxes.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UserSource>? UserSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UserSource>? UserSources { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UserSource> UserSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UserSource> UserSources { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryHoldPolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryHoldPolicy"/> and sets the default values.
         /// </summary>
         public EdiscoveryHoldPolicy() : base()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryHoldPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryHoldPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryHoldPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryHoldPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryHoldPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryHoldPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,8 +74,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "contentQuery", n => { ContentQuery = n.GetStringValue(); } },
                 { "errors", n => { Errors = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
-                { "siteSources", n => { SiteSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SiteSource>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SiteSource.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "userSources", n => { UserSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UserSource>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UserSource.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "siteSources", n => { SiteSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SiteSource>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SiteSource.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userSources", n => { UserSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UserSource>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UserSource.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -89,8 +89,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteStringValue("contentQuery", ContentQuery);
             writer.WriteCollectionOfPrimitiveValues<string>("errors", Errors);
             writer.WriteBoolValue("isEnabled", IsEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SiteSource>("siteSources", SiteSources);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UserSource>("userSources", UserSources);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SiteSource>("siteSources", SiteSources);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UserSource>("userSources", UserSources);
         }
     }
 }

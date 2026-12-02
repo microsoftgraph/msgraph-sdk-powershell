@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class RecommendationBase : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Entity, IParsable
+    public partial class RecommendationBase : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>List of actions to take to complete a recommendation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ActionStep>? ActionSteps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ActionStep>? ActionSteps { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ActionStep> ActionSteps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ActionStep> ActionSteps { get; set; }
 #endif
         /// <summary>An explanation of why completing the recommendation will benefit you. Corresponds to the Value section of a recommendation shown in the Microsoft Entra admin center.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -29,9 +29,9 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public string Benefits { get; set; }
 #endif
         /// <summary>The category property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationCategory? Category { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationCategory? Category { get; set; }
         /// <summary>The categoryGroup property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationCategoryGroup? CategoryGroup { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationCategoryGroup? CategoryGroup { get; set; }
         /// <summary>The date and time when the recommendations service verified that the recommendation was fully remediated and set its status to completedBySystem. Is null if the recommendation wasn&apos;t completed by the system. Supports $filter.</summary>
         public DateTimeOffset? CompletedBySystemDateTime { get; set; }
         /// <summary>The date and time when the recommendation was marked as completed by the user for the current review cycle, including when the value is rolled up from all impacted resources being marked as completed by the user. Is null if the recommendation wasn&apos;t completed by a user in the current cycle. Supports $filter.</summary>
@@ -53,18 +53,18 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The directory feature that the recommendation is related to.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationFeatureAreas?>? FeatureAreas { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationFeatureAreas?>? FeatureAreas { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationFeatureAreas?> FeatureAreas { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationFeatureAreas?> FeatureAreas { get; set; }
 #endif
         /// <summary>The list of directory objects associated with the recommendation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ImpactedResource>? ImpactedResources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ImpactedResource>? ImpactedResources { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ImpactedResource> ImpactedResources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ImpactedResource> ImpactedResources { get; set; }
 #endif
         /// <summary>The future date and time when a recommendation should be completed.</summary>
         public DateTimeOffset? ImpactStartDateTime { get; set; }
@@ -103,17 +103,17 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The NIST Cybersecurity Framework (CSF) 2.0 categories that the recommendation maps to. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.NistClassification>? NistClassifications { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.NistClassification>? NistClassifications { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.NistClassification> NistClassifications { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.NistClassification> NistClassifications { get; set; }
 #endif
         /// <summary>The future date and time when the status of a postponed recommendation will be active again.</summary>
         public DateTimeOffset? PostponeUntilDateTime { get; set; }
         /// <summary>The priority property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationPriority? Priority { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationPriority? Priority { get; set; }
         /// <summary>Friendly shortname to identify the recommendation. The possible values are: adfsAppsMigration, enableDesktopSSO, enablePHS, enableProvisioning, switchFromPerUserMFA, tenantMFA, thirdPartyApps, turnOffPerUserMFA, useAuthenticatorApp, useMyApps, staleApps, staleAppCreds, applicationCredentialExpiry, servicePrincipalKeyExpiry, adminMFAV2, blockLegacyAuthentication, integratedApps, mfaRegistrationV2, pwagePolicyNew, passwordHashSync, oneAdmin, roleOverlap, selfServicePasswordReset, signinRiskPolicy, userRiskPolicy, verifyAppPublisher, privateLinkForAAD, appRoleAssignmentsGroups, appRoleAssignmentsUsers, managedIdentity, overprivilegedApps, unknownFutureValue, longLivedCredentials, aadConnectDeprecated, adalToMsalMigration, ownerlessApps, inactiveGuests, aadGraphDeprecationApplication, aadGraphDeprecationServicePrincipal, mfaServerDeprecation. Use the Prefer: include-unknown-enum-members request header to get the following members in this evolvable enum: longLivedCredentials , aadConnectDeprecated , adalToMsalMigration , ownerlessApps , inactiveGuests , aadGraphDeprecationApplication , aadGraphDeprecationServicePrincipal , mfaServerDeprecation.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationType? RecommendationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationType? RecommendationType { get; set; }
         /// <summary>The current release type of the recommendation. The possible values are: preview, generallyAvailable, unknownFutureValue.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -133,32 +133,32 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public string RemediationImpact { get; set; }
 #endif
         /// <summary>The required licenses to view the recommendation. The possible values are: notApplicable, microsoftEntraIdFree, microsoftEntraIdP1, microsoftEntraIdP2, microsoftEntraIdGovernance, microsoftEntraWorkloadId, unknownFutureValue, aatp, microsoftEntraSuite. Use the Prefer: include-unknown-enum-members request header to get the following values from this evolvable enum: aatp, microsoftEntraSuite.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RequiredLicenses? RequiredLicenses { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RequiredLicenses? RequiredLicenses { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationStatus? Status { get; set; }
         /// <summary>The date and time when the recommendation&apos;s status last changed, for example from active to completedByUser, dismissed, postponed, or needsMoreAction. Unlike lastModifiedDateTime, this value isn&apos;t updated when only the recommendation&apos;s insight data changes while the status stays the same. Is null until the recommendation&apos;s status changes for the first time. Supports $filter.</summary>
         public DateTimeOffset? StatusModifiedDateTime { get; set; }
         /// <summary>The user-defined free-form labels applied to the recommendation. The collection isn&apos;t directly writable; tags are created and removed through the addTag and removeTag actions.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationTag>? Tags { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationTag>? Tags { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationTag> Tags { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationTag> Tags { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.recommendation" => new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Recommendation(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationBase(),
+                "#microsoft.graph.recommendation" => new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Recommendation(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationBase(),
             };
         }
         /// <summary>
@@ -169,37 +169,37 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "actionSteps", n => { ActionSteps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ActionStep>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ActionStep.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "actionSteps", n => { ActionSteps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ActionStep>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ActionStep.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "benefits", n => { Benefits = n.GetStringValue(); } },
-                { "category", n => { Category = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationCategory>(); } },
-                { "categoryGroup", n => { CategoryGroup = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationCategoryGroup>(); } },
+                { "category", n => { Category = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationCategory>(); } },
+                { "categoryGroup", n => { CategoryGroup = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationCategoryGroup>(); } },
                 { "completedBySystemDateTime", n => { CompletedBySystemDateTime = n.GetDateTimeOffsetValue(); } },
                 { "completedByUserDateTime", n => { CompletedByUserDateTime = n.GetDateTimeOffsetValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "currentScore", n => { CurrentScore = n.GetDoubleValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "failedReviewDateTime", n => { FailedReviewDateTime = n.GetDateTimeOffsetValue(); } },
-                { "featureAreas", n => { FeatureAreas = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationFeatureAreas>()?.AsList(); } },
+                { "featureAreas", n => { FeatureAreas = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationFeatureAreas>()?.AsList(); } },
                 { "impactStartDateTime", n => { ImpactStartDateTime = n.GetDateTimeOffsetValue(); } },
                 { "impactType", n => { ImpactType = n.GetStringValue(); } },
-                { "impactedResources", n => { ImpactedResources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ImpactedResource>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ImpactedResource.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "impactedResources", n => { ImpactedResources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ImpactedResource>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ImpactedResource.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "insights", n => { Insights = n.GetStringValue(); } },
                 { "lastCheckedDateTime", n => { LastCheckedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastModifiedBy", n => { LastModifiedBy = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "maxScore", n => { MaxScore = n.GetDoubleValue(); } },
                 { "needsMoreActionResourceCount", n => { NeedsMoreActionResourceCount = n.GetIntValue(); } },
-                { "nistClassifications", n => { NistClassifications = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.NistClassification>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.NistClassification.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "nistClassifications", n => { NistClassifications = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.NistClassification>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.NistClassification.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "postponeUntilDateTime", n => { PostponeUntilDateTime = n.GetDateTimeOffsetValue(); } },
-                { "priority", n => { Priority = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationPriority>(); } },
-                { "recommendationType", n => { RecommendationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationType>(); } },
+                { "priority", n => { Priority = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationPriority>(); } },
+                { "recommendationType", n => { RecommendationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationType>(); } },
                 { "releaseType", n => { ReleaseType = n.GetStringValue(); } },
                 { "remediatedDateTime", n => { RemediatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "remediationImpact", n => { RemediationImpact = n.GetStringValue(); } },
-                { "requiredLicenses", n => { RequiredLicenses = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RequiredLicenses>(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationStatus>(); } },
+                { "requiredLicenses", n => { RequiredLicenses = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RequiredLicenses>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationStatus>(); } },
                 { "statusModifiedDateTime", n => { StatusModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "tags", n => { Tags = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationTag>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationTag.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "tags", n => { Tags = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationTag>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationTag.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -210,18 +210,18 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ActionStep>("actionSteps", ActionSteps);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ActionStep>("actionSteps", ActionSteps);
             writer.WriteStringValue("benefits", Benefits);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationCategory>("category", Category);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationCategoryGroup>("categoryGroup", CategoryGroup);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationCategory>("category", Category);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationCategoryGroup>("categoryGroup", CategoryGroup);
             writer.WriteDateTimeOffsetValue("completedBySystemDateTime", CompletedBySystemDateTime);
             writer.WriteDateTimeOffsetValue("completedByUserDateTime", CompletedByUserDateTime);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDoubleValue("currentScore", CurrentScore);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateTimeOffsetValue("failedReviewDateTime", FailedReviewDateTime);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationFeatureAreas>("featureAreas", FeatureAreas);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ImpactedResource>("impactedResources", ImpactedResources);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationFeatureAreas>("featureAreas", FeatureAreas);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ImpactedResource>("impactedResources", ImpactedResources);
             writer.WriteDateTimeOffsetValue("impactStartDateTime", ImpactStartDateTime);
             writer.WriteStringValue("impactType", ImpactType);
             writer.WriteStringValue("insights", Insights);
@@ -230,17 +230,17 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteDoubleValue("maxScore", MaxScore);
             writer.WriteIntValue("needsMoreActionResourceCount", NeedsMoreActionResourceCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.NistClassification>("nistClassifications", NistClassifications);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.NistClassification>("nistClassifications", NistClassifications);
             writer.WriteDateTimeOffsetValue("postponeUntilDateTime", PostponeUntilDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationPriority>("priority", Priority);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationType>("recommendationType", RecommendationType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationPriority>("priority", Priority);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationType>("recommendationType", RecommendationType);
             writer.WriteStringValue("releaseType", ReleaseType);
             writer.WriteDateTimeOffsetValue("remediatedDateTime", RemediatedDateTime);
             writer.WriteStringValue("remediationImpact", RemediationImpact);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RequiredLicenses>("requiredLicenses", RequiredLicenses);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RequiredLicenses>("requiredLicenses", RequiredLicenses);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationStatus>("status", Status);
             writer.WriteDateTimeOffsetValue("statusModifiedDateTime", StatusModifiedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecommendationTag>("tags", Tags);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecommendationTag>("tags", Tags);
         }
     }
 }

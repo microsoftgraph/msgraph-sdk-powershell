@@ -5,31 +5,31 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class OnAttributeCollectionExternalUsersSelfServiceSignUp : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.OnAttributeCollectionHandler, IParsable
+    public partial class OnAttributeCollectionExternalUsersSelfServiceSignUp : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.OnAttributeCollectionHandler, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Required. The configuration for how attributes are displayed in the sign-up experience defined by a user flow, like the externalUsersSelfServiceSignupEventsFlow, specifically on the attribute collection page.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionPage? AttributeCollectionPage { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionPage? AttributeCollectionPage { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionPage AttributeCollectionPage { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionPage AttributeCollectionPage { get; set; }
 #endif
         /// <summary>The attributes property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttribute>? Attributes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttribute>? Attributes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttribute> Attributes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttribute> Attributes { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.OnAttributeCollectionExternalUsersSelfServiceSignUp"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.OnAttributeCollectionExternalUsersSelfServiceSignUp"/> and sets the default values.
         /// </summary>
         public OnAttributeCollectionExternalUsersSelfServiceSignUp() : base()
         {
@@ -38,12 +38,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.OnAttributeCollectionExternalUsersSelfServiceSignUp"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.OnAttributeCollectionExternalUsersSelfServiceSignUp"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.OnAttributeCollectionExternalUsersSelfServiceSignUp CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.OnAttributeCollectionExternalUsersSelfServiceSignUp CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.OnAttributeCollectionExternalUsersSelfServiceSignUp();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.OnAttributeCollectionExternalUsersSelfServiceSignUp();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -53,8 +53,8 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "attributeCollectionPage", n => { AttributeCollectionPage = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionPage>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionPage.CreateFromDiscriminatorValue); } },
-                { "attributes", n => { Attributes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttribute>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttribute.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "attributeCollectionPage", n => { AttributeCollectionPage = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionPage>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionPage.CreateFromDiscriminatorValue); } },
+                { "attributes", n => { Attributes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttribute>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttribute.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -65,8 +65,8 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionPage>("attributeCollectionPage", AttributeCollectionPage);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttribute>("attributes", Attributes);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionPage>("attributeCollectionPage", AttributeCollectionPage);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttribute>("attributes", Attributes);
         }
     }
 }

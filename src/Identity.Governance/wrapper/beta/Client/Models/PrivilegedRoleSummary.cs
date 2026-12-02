@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PrivilegedRoleSummary : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class PrivilegedRoleSummary : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The elevatedCount property</summary>
@@ -19,18 +19,18 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The mfaEnabled property</summary>
         public bool? MfaEnabled { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleSummaryStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleSummaryStatus? Status { get; set; }
         /// <summary>The usersCount property</summary>
         public int? UsersCount { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedRoleSummary"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedRoleSummary"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedRoleSummary CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedRoleSummary CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedRoleSummary();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedRoleSummary();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -43,7 +43,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
                 { "elevatedCount", n => { ElevatedCount = n.GetIntValue(); } },
                 { "managedCount", n => { ManagedCount = n.GetIntValue(); } },
                 { "mfaEnabled", n => { MfaEnabled = n.GetBoolValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleSummaryStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleSummaryStatus>(); } },
                 { "usersCount", n => { UsersCount = n.GetIntValue(); } },
             };
         }
@@ -58,7 +58,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             writer.WriteIntValue("elevatedCount", ElevatedCount);
             writer.WriteIntValue("managedCount", ManagedCount);
             writer.WriteBoolValue("mfaEnabled", MfaEnabled);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleSummaryStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleSummaryStatus>("status", Status);
             writer.WriteIntValue("usersCount", UsersCount);
         }
     }

@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class OnlineMeeting : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeetingBase, IParsable
+    public partial class OnlineMeeting : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeetingBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The AI insights generated for an online meeting. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallAiInsight>? AiInsights { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallAiInsight>? AiInsights { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallAiInsight> AiInsights { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallAiInsight> AiInsights { get; set; }
 #endif
         /// <summary>The content stream of the alternative recording of a Microsoft Teams live event. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,18 +47,18 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>Settings related to a live event.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.BroadcastMeetingSettings? BroadcastSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.BroadcastMeetingSettings? BroadcastSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.BroadcastMeetingSettings BroadcastSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.BroadcastMeetingSettings BroadcastSettings { get; set; }
 #endif
         /// <summary>The list of meeting capabilities. The possible values are: questionAndAnswer,unknownFutureValue.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingCapabilities?>? Capabilities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingCapabilities?>? Capabilities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingCapabilities?> Capabilities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingCapabilities?> Capabilities { get; set; }
 #endif
         /// <summary>The meeting creation time in UTC. Read-only.</summary>
         public DateTimeOffset? CreationDateTime { get; set; }
@@ -85,10 +85,10 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>The attendance report of the latest online meeting session. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingAttendanceReport? MeetingAttendanceReport { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingAttendanceReport? MeetingAttendanceReport { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingAttendanceReport MeetingAttendanceReport { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingAttendanceReport MeetingAttendanceReport { get; set; }
 #endif
         /// <summary>The ID of the meeting template.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -101,10 +101,10 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>The participants associated with the online meeting, including the organizer and the attendees.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingParticipants? Participants { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingParticipants? Participants { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingParticipants Participants { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingParticipants Participants { get; set; }
 #endif
         /// <summary>The content stream of the recording of a Teams live event. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -117,31 +117,31 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>The recordings of an online meeting. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecording>? Recordings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecording>? Recordings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecording> Recordings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecording> Recordings { get; set; }
 #endif
         /// <summary>The registration that is enabled for an online meeting. One online meeting can only have one registration enabled.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingRegistration? Registration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingRegistration? Registration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingRegistration Registration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingRegistration Registration { get; set; }
 #endif
         /// <summary>The meeting start time in UTC. Required when you create an online meeting.</summary>
         public DateTimeOffset? StartDateTime { get; set; }
         /// <summary>The transcripts of an online meeting. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallTranscript>? Transcripts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallTranscript>? Transcripts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallTranscript> Transcripts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallTranscript> Transcripts { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeeting"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeeting"/> and sets the default values.
         /// </summary>
         public OnlineMeeting() : base()
         {
@@ -150,12 +150,12 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeeting"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeeting"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeeting CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeeting CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeeting();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeeting();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -165,25 +165,25 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "aiInsights", n => { AiInsights = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallAiInsight>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallAiInsight.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "aiInsights", n => { AiInsights = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallAiInsight>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallAiInsight.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "alternativeRecording", n => { AlternativeRecording = n.GetByteArrayValue(); } },
                 { "attendeeReport", n => { AttendeeReport = n.GetByteArrayValue(); } },
                 { "broadcastRecording", n => { BroadcastRecording = n.GetByteArrayValue(); } },
-                { "broadcastSettings", n => { BroadcastSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.BroadcastMeetingSettings>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.BroadcastMeetingSettings.CreateFromDiscriminatorValue); } },
-                { "capabilities", n => { Capabilities = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingCapabilities>()?.AsList(); } },
+                { "broadcastSettings", n => { BroadcastSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.BroadcastMeetingSettings>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.BroadcastMeetingSettings.CreateFromDiscriminatorValue); } },
+                { "capabilities", n => { Capabilities = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingCapabilities>()?.AsList(); } },
                 { "creationDateTime", n => { CreationDateTime = n.GetDateTimeOffsetValue(); } },
                 { "endDateTime", n => { EndDateTime = n.GetDateTimeOffsetValue(); } },
                 { "externalId", n => { ExternalId = n.GetStringValue(); } },
                 { "isBroadcast", n => { IsBroadcast = n.GetBoolValue(); } },
                 { "joinUrl", n => { JoinUrl = n.GetStringValue(); } },
-                { "meetingAttendanceReport", n => { MeetingAttendanceReport = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingAttendanceReport>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingAttendanceReport.CreateFromDiscriminatorValue); } },
+                { "meetingAttendanceReport", n => { MeetingAttendanceReport = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingAttendanceReport>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingAttendanceReport.CreateFromDiscriminatorValue); } },
                 { "meetingTemplateId", n => { MeetingTemplateId = n.GetStringValue(); } },
-                { "participants", n => { Participants = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingParticipants>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingParticipants.CreateFromDiscriminatorValue); } },
+                { "participants", n => { Participants = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingParticipants>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingParticipants.CreateFromDiscriminatorValue); } },
                 { "recording", n => { Recording = n.GetByteArrayValue(); } },
-                { "recordings", n => { Recordings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecording>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecording.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "registration", n => { Registration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingRegistration>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingRegistration.CreateFromDiscriminatorValue); } },
+                { "recordings", n => { Recordings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecording>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecording.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "registration", n => { Registration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingRegistration>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingRegistration.CreateFromDiscriminatorValue); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
-                { "transcripts", n => { Transcripts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallTranscript>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallTranscript.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "transcripts", n => { Transcripts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallTranscript>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallTranscript.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -194,25 +194,25 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallAiInsight>("aiInsights", AiInsights);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallAiInsight>("aiInsights", AiInsights);
             writer.WriteByteArrayValue("alternativeRecording", AlternativeRecording);
             writer.WriteByteArrayValue("attendeeReport", AttendeeReport);
             writer.WriteByteArrayValue("broadcastRecording", BroadcastRecording);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.BroadcastMeetingSettings>("broadcastSettings", BroadcastSettings);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingCapabilities>("capabilities", Capabilities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.BroadcastMeetingSettings>("broadcastSettings", BroadcastSettings);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingCapabilities>("capabilities", Capabilities);
             writer.WriteDateTimeOffsetValue("creationDateTime", CreationDateTime);
             writer.WriteDateTimeOffsetValue("endDateTime", EndDateTime);
             writer.WriteStringValue("externalId", ExternalId);
             writer.WriteBoolValue("isBroadcast", IsBroadcast);
             writer.WriteStringValue("joinUrl", JoinUrl);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingAttendanceReport>("meetingAttendanceReport", MeetingAttendanceReport);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingAttendanceReport>("meetingAttendanceReport", MeetingAttendanceReport);
             writer.WriteStringValue("meetingTemplateId", MeetingTemplateId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingParticipants>("participants", Participants);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingParticipants>("participants", Participants);
             writer.WriteByteArrayValue("recording", Recording);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecording>("recordings", Recordings);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingRegistration>("registration", Registration);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecording>("recordings", Recordings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingRegistration>("registration", Registration);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallTranscript>("transcripts", Transcripts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallTranscript>("transcripts", Transcripts);
         }
     }
 }

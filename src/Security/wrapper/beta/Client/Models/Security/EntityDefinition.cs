@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,7 +23,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string EntityIdentifier { get; set; }
 #endif
         /// <summary>The entityType property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ManualAlertEntityType? EntityType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ManualAlertEntityType? EntityType { get; set; }
         /// <summary>The value for the selected entity identifier.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -41,9 +41,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string OdataType { get; set; }
 #endif
         /// <summary>The role property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityDefinitionInputRole? Role { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityDefinitionInputRole? Role { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityDefinition"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityDefinition"/> and sets the default values.
         /// </summary>
         public EntityDefinition()
         {
@@ -52,12 +52,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityDefinition"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityDefinition"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityDefinition CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityDefinition CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityDefinition();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityDefinition();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -68,10 +68,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "entityIdentifier", n => { EntityIdentifier = n.GetStringValue(); } },
-                { "entityType", n => { EntityType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ManualAlertEntityType>(); } },
+                { "entityType", n => { EntityType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ManualAlertEntityType>(); } },
                 { "identifierValue", n => { IdentifierValue = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "role", n => { Role = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityDefinitionInputRole>(); } },
+                { "role", n => { Role = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityDefinitionInputRole>(); } },
             };
         }
         /// <summary>
@@ -82,10 +82,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("entityIdentifier", EntityIdentifier);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ManualAlertEntityType>("entityType", EntityType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ManualAlertEntityType>("entityType", EntityType);
             writer.WriteStringValue("identifierValue", IdentifierValue);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityDefinitionInputRole>("role", Role);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityDefinitionInputRole>("role", Role);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

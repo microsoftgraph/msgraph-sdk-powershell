@@ -85,7 +85,7 @@ public sealed class ConfigurationManagementDirectiveMigrationTests
             Assert.Equal("UnchangedNoun", CmdletConfigurator.ApplyNounOverrides(method, path, "UnchangedNoun", config, apiVersion: profile));
             var naming = Naming.Resolve(new OperationInfo(method, path), config, apiVersion: profile);
             Assert.Equal(operation.Verb, naming.VerbName);
-            Assert.Equal(NounPrefix + operation.Noun, naming.Noun);
+            Assert.Equal(ProfileName.For(NounPrefix + operation.Noun, profile), naming.Noun);
         }
 
         var output = Path.Combine(Path.GetTempPath(), "configurationmanagement-profile-tests", Guid.NewGuid().ToString("N"));
@@ -105,7 +105,7 @@ public sealed class ConfigurationManagementDirectiveMigrationTests
                 Assert.DoesNotContain("GetRequestAdapter()", source);
             }
             var update = File.ReadAllText(Path.Combine(output,
-                "UpdateMgAdminConfigurationManagementConfigurationMonitor.g.cs"));
+                ProfileName.For("UpdateMgAdminConfigurationManagementConfigurationMonitor.g.cs", profile)));
             Assert.Contains(".PatchAsync(", update);
             Assert.DoesNotContain(".GetAsync(", update);
             Assert.Contains("if (result is not null)", update);

@@ -45,13 +45,13 @@ public sealed class GroupsDirectiveMigrationTests
             var config = new GeneratorConfig("Test.Client", output, UseCollisionData: false);
             await new PowerShellWrapperGenerationService(document, config, NullLogger.Instance, apiVersion: profile)
                 .GenerateAsync(CancellationToken.None);
-            foreach (var file in new[] { "GetMgGroup.g.cs", "UpdateMgGroup.g.cs", "AddMgGroupToLifecyclePolicy.g.cs" })
+            foreach (var file in new[] { ProfileName.For("GetMgGroup.g.cs", profile), ProfileName.For("UpdateMgGroup.g.cs", profile), ProfileName.For("AddMgGroupToLifecyclePolicy.g.cs", profile) })
             {
                 var text = File.ReadAllText(Path.Combine(output, file));
                 Assert.Contains($"GetRequestAdapter(\"{profile}\")", text, StringComparison.Ordinal);
                 Assert.DoesNotContain("GetRequestAdapter()", text, StringComparison.Ordinal);
             }
-            var patch = File.ReadAllText(Path.Combine(output, "UpdateMgGroup.g.cs"));
+            var patch = File.ReadAllText(Path.Combine(output, ProfileName.For("UpdateMgGroup.g.cs", profile)));
             Assert.Contains("client.Groups[GroupId].PatchAsync", patch, StringComparison.Ordinal);
             Assert.Contains("if (result is not null)", patch, StringComparison.Ordinal);
             Assert.DoesNotContain(".GetAsync(", patch, StringComparison.Ordinal);
@@ -62,7 +62,7 @@ public sealed class GroupsDirectiveMigrationTests
             Assert.DoesNotContain("public int Top", patch, StringComparison.Ordinal);
             if (profile == "beta")
                 Assert.Contains("GetRequestAdapter(\"beta\")",
-                    File.ReadAllText(Path.Combine(output, "TestMgGroupDynamicMembershipRule.g.cs")), StringComparison.Ordinal);
+                    File.ReadAllText(Path.Combine(output, ProfileName.For("TestMgGroupDynamicMembershipRule.g.cs", profile))), StringComparison.Ordinal);
         }
         finally
         {
@@ -220,8 +220,8 @@ public sealed class GroupsDirectiveMigrationTests
                 var name = Naming.Resolve(new OperationInfo(method, path, Kind: kind), config, apiVersion: profile);
                 Assert.Equal(verb, name.VerbName);
                 Assert.Equal(PsVerb.FromApprovedName(verb).AttributeClass, name.VerbsClass);
-                Assert.Equal("Mg" + noun, name.Noun);
-                Assert.Equal($"{verb}Mg{noun}Command", name.ClassName);
+                Assert.Equal(ProfileName.For("Mg", profile) + noun, name.Noun);
+                Assert.Equal(ProfileName.For($"{verb}Mg{noun}Command", profile), name.ClassName);
             }
         }
     }
@@ -234,23 +234,23 @@ public sealed class GroupsDirectiveMigrationTests
     public void NeighboringRoutesKeepTheirExistingBehavior(string profile, bool useCollisionData)
     {
         var config = new GeneratorConfig("Test.Client", "unused", useCollisionData);
-        AssertRoute(profile, config, HttpMethod.Get, "/groupLifecyclePolicies/$count", "Get", "MgGroupLifecyclePolicyCount");
-        AssertRoute(profile, config, HttpMethod.Get, "/groups/{group-id}/photo", "Get", "MgGroupPhoto");
-        AssertRoute(profile, config, HttpMethod.Put, "/groups/{group-id}/photo/$value", "Set", "MgGroupPhotoContent");
-        AssertRoute(profile, config, HttpMethod.Get, "/groups/{group-id}", "Get", "MgGroup");
+        AssertRoute(profile, config, HttpMethod.Get, "/groupLifecyclePolicies/$count", "Get", ProfileName.For("MgGroupLifecyclePolicyCount", profile));
+        AssertRoute(profile, config, HttpMethod.Get, "/groups/{group-id}/photo", "Get", ProfileName.For("MgGroupPhoto", profile));
+        AssertRoute(profile, config, HttpMethod.Put, "/groups/{group-id}/photo/$value", "Set", ProfileName.For("MgGroupPhotoContent", profile));
+        AssertRoute(profile, config, HttpMethod.Get, "/groups/{group-id}", "Get", ProfileName.For("MgGroup", profile));
 
         var boundValidation = "/groups/{group-id}/validateProperties";
         AssertRoute(profile, config, HttpMethod.Post, boundValidation,
             profile == "v1.0" && useCollisionData ? "Test" : "Invoke",
-            profile == "v1.0" && useCollisionData ? "MgGroupProperty" : "MgGroupValidateProperties",
+            profile == "v1.0" && useCollisionData ? ProfileName.For("MgGroupProperty", profile) : ProfileName.For("MgGroupValidateProperties", profile),
             OperationKind.Action);
         AssertRoute(profile, config, HttpMethod.Post, "/groups/{group-id}/renew", "Invoke",
-            profile == "v1.0" && useCollisionData ? "MgRenewGroup" : "MgGroupRenew", OperationKind.Action);
+            profile == "v1.0" && useCollisionData ? ProfileName.For("MgRenewGroup", profile) : ProfileName.For("MgGroupRenew", profile), OperationKind.Action);
         if (profile == "beta")
         {
-            AssertRoute(profile, config, HttpMethod.Get, "/users/{user-id}/joinedGroups", "Get", "MgUserJoinedGroup");
+            AssertRoute(profile, config, HttpMethod.Get, "/users/{user-id}/joinedGroups", "Get", ProfileName.For("MgUserJoinedGroup", profile));
             AssertRoute(profile, config, HttpMethod.Post, "/groups/{group-id}/evaluateDynamicMembership",
-                "Invoke", "MgGroupEvaluateDynamicMembership", OperationKind.Action);
+                "Invoke", ProfileName.For("MgGroupEvaluateDynamicMembership", profile), OperationKind.Action);
         }
 
         foreach (var path in new[]
@@ -273,7 +273,7 @@ public sealed class GroupsDirectiveMigrationTests
                 Assert.False(CmdletConfigurator.IsSuppressed(operation.Key, path.Key, config, apiVersion: profile));
                 var kind = operation.Key == HttpMethod.Post ? OperationKind.Action : OperationKind.Function;
                 var name = Naming.Resolve(new OperationInfo(operation.Key, path.Key, Kind: kind), config, apiVersion: profile);
-                Assert.False(name.Noun.StartsWith("MgAllGroupSite", StringComparison.Ordinal));
+                Assert.False(name.Noun.StartsWith(ProfileName.For("MgAllGroupSite", profile), StringComparison.Ordinal));
             }
         }
     }
@@ -327,7 +327,7 @@ public sealed class GroupsDirectiveMigrationTests
             var disposition = repair.GetProperty("disposition").GetString();
             if (disposition == "ReplaceNoun")
             {
-                var noun = "Mg" + repair.GetProperty("noun").GetString();
+                var noun = ProfileName.For("Mg", profile) + repair.GetProperty("noun").GetString();
                 Assert.Contains("Remove-" + noun, published);
                 AssertRoute(profile, config, method, path, "Remove", noun);
                 var collection = Regex.Replace(path, @"/\{directoryObject-id\}", "");
@@ -348,7 +348,7 @@ public sealed class GroupsDirectiveMigrationTests
             var counterpartPath = counterpart.GetProperty("path").GetString()!;
             Assert.NotNull(SpecOperation(profile, counterpartMethod, counterpartPath));
             Assert.False(CmdletConfigurator.IsSuppressed(counterpartMethod, counterpartPath, config, apiVersion: profile));
-            var expected = counterpart.GetProperty("command").GetString();
+            var expected = ProfileName.For(counterpart.GetProperty("command").GetString()!, profile);
             Assert.Contains(expected, Commands(profile, counterpartMethod, counterpartPath));
             var name = Naming.Resolve(new OperationInfo(counterpartMethod, counterpartPath), config, apiVersion: profile);
             Assert.Equal(expected, $"{name.VerbName}-{name.Noun}");
@@ -373,7 +373,7 @@ public sealed class GroupsDirectiveMigrationTests
             .GroupBy(row => $"{row.GetProperty("ApiVersion").GetString()}|{row.GetProperty("Method").GetString()}|{row.GetProperty("Uri").GetString()}",
                 StringComparer.Ordinal)
             .ToDictionary(group => group.Key, group => group.Select(row =>
-                row.GetProperty("Command").GetString()!.Replace("-MgBeta", "-Mg", StringComparison.Ordinal)).Distinct().ToArray(),
+                row.GetProperty("Command").GetString()!).Distinct().ToArray(),
                 StringComparer.Ordinal);
     }
 

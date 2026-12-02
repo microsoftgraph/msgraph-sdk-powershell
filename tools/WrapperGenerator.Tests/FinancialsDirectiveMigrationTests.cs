@@ -52,15 +52,15 @@ public sealed class FinancialsDirectiveMigrationTests
     }
 
     [Theory]
-    [InlineData("GET", "/financials", "financial_GetFinancial", "Get", "MgFinancial")]
-    [InlineData("PATCH", "/financials", "financial_UpdateFinancial", "Update", "MgFinancial")]
-    [InlineData("GET", "/financials/companies", "financial_ListCompany", "Get", "MgFinancialCompany")]
-    [InlineData("GET", "/financials/companies/{company-id}", "financial_GetCompany", "Get", "MgFinancialCompany")]
-    [InlineData("GET", "/financials/companies/{company-id}/accounts", "financial.company_ListAccount", "Get", "MgFinancialCompanyAccount")]
-    [InlineData("GET", "/financials/companies/{company-id}/accounts/{account-id}", "financial.company_GetAccount", "Get", "MgFinancialCompanyAccount")]
-    [InlineData("POST", "/financials/companies/{company-id}/customers", "financial.company_CreateCustomer", "New", "MgFinancialCompanyCustomer")]
-    [InlineData("PATCH", "/financials/companies/{company-id}/customers/{customer-id}", "financial.company_UpdateCustomer", "Update", "MgFinancialCompanyCustomer")]
-    [InlineData("DELETE", "/financials/companies/{company-id}/customers/{customer-id}", "financial.company_DeleteCustomer", "Remove", "MgFinancialCompanyCustomer")]
+    [InlineData("GET", "/financials", "financial_GetFinancial", "Get", "MgBetaFinancial")]
+    [InlineData("PATCH", "/financials", "financial_UpdateFinancial", "Update", "MgBetaFinancial")]
+    [InlineData("GET", "/financials/companies", "financial_ListCompany", "Get", "MgBetaFinancialCompany")]
+    [InlineData("GET", "/financials/companies/{company-id}", "financial_GetCompany", "Get", "MgBetaFinancialCompany")]
+    [InlineData("GET", "/financials/companies/{company-id}/accounts", "financial.company_ListAccount", "Get", "MgBetaFinancialCompanyAccount")]
+    [InlineData("GET", "/financials/companies/{company-id}/accounts/{account-id}", "financial.company_GetAccount", "Get", "MgBetaFinancialCompanyAccount")]
+    [InlineData("POST", "/financials/companies/{company-id}/customers", "financial.company_CreateCustomer", "New", "MgBetaFinancialCompanyCustomer")]
+    [InlineData("PATCH", "/financials/companies/{company-id}/customers/{customer-id}", "financial.company_UpdateCustomer", "Update", "MgBetaFinancialCompanyCustomer")]
+    [InlineData("DELETE", "/financials/companies/{company-id}/customers/{customer-id}", "financial.company_DeleteCustomer", "Remove", "MgBetaFinancialCompanyCustomer")]
     public void NeighboringBetaRoutesKeepTheirOperationIdentityAndName(
         string method, string path, string operationId, string verb, string noun)
     {
@@ -73,7 +73,7 @@ public sealed class FinancialsDirectiveMigrationTests
             var config = new GeneratorConfig("Microsoft.Graph.PowerShell.Financials.Client", "", UseCollisionData: useCollisionData);
             var naming = Naming.Resolve(new OperationInfo(httpMethod, path, HeaderParams: null), config, apiVersion: "beta");
             Assert.Equal(verb, naming.VerbName);
-            Assert.Equal(noun, naming.Noun);
+            Assert.Equal(ProfileName.For(noun, "beta"), naming.Noun);
             Assert.Equal(path, naming.SourcePath);
             Assert.Equal(method, naming.SourceMethod);
         }
@@ -94,23 +94,23 @@ public sealed class FinancialsDirectiveMigrationTests
             Assert.Equal(
                 new[]
                 {
-                    "GetMgFinancial.g.cs",
-                    "GetMgFinancialCompany.g.cs",
-                    "GetMgFinancialCompanyCustomer.g.cs",
-                    "GetMgFinancialCompanyCustomer_Get.g.cs",
-                    "GetMgFinancialCompanyCustomer_List.g.cs",
-                    "GetMgFinancialCompany_Get.g.cs",
-                    "GetMgFinancialCompany_List.g.cs",
-                    "NewMgFinancialCompanyCustomer.g.cs",
-                    "RemoveMgFinancialCompanyCustomer.g.cs",
-                    "UpdateMgFinancial.g.cs",
-                    "UpdateMgFinancialCompanyCustomer.g.cs",
-                }.OrderBy(name => name, StringComparer.Ordinal),
+                    "GetMgBetaFinancial.g.cs",
+                    "GetMgBetaFinancialCompany.g.cs",
+                    "GetMgBetaFinancialCompanyCustomer.g.cs",
+                    "GetMgBetaFinancialCompanyCustomer_Get.g.cs",
+                    "GetMgBetaFinancialCompanyCustomer_List.g.cs",
+                    "GetMgBetaFinancialCompany_Get.g.cs",
+                    "GetMgBetaFinancialCompany_List.g.cs",
+                    "NewMgBetaFinancialCompanyCustomer.g.cs",
+                    "RemoveMgBetaFinancialCompanyCustomer.g.cs",
+                    "UpdateMgBetaFinancial.g.cs",
+                    "UpdateMgBetaFinancialCompanyCustomer.g.cs",
+                }.Select(name => ProfileName.For(name, "beta")).OrderBy(name => name, StringComparer.Ordinal),
                 Directory.GetFiles(output, "*.g.cs").Select(Path.GetFileName).OrderBy(name => name, StringComparer.Ordinal));
-            var item = File.ReadAllText(Path.Combine(output, "GetMgFinancialCompanyCustomer_Get.g.cs"));
+            var item = File.ReadAllText(Path.Combine(output, "GetMgBetaFinancialCompanyCustomer_Get.g.cs"));
             Assert.Contains("/financials/companies/{company-id}/customers/{customer-id}", item, StringComparison.Ordinal);
             Assert.Contains("Models.Customer", item, StringComparison.Ordinal);
-            var create = File.ReadAllText(Path.Combine(output, "NewMgFinancialCompanyCustomer.g.cs"));
+            var create = File.ReadAllText(Path.Combine(output, "NewMgBetaFinancialCompanyCustomer.g.cs"));
             Assert.Contains("CompanyId", create, StringComparison.Ordinal);
             Assert.Contains("DisplayName", create, StringComparison.Ordinal);
         });
@@ -118,7 +118,7 @@ public sealed class FinancialsDirectiveMigrationTests
 
     [Theory]
     [InlineData("/financials/companies/{company-id}/salesInvoices/{salesInvoice-id}/postAndSend",
-        "financial.company.salesInvoice_postAndSend", "InvokeMgFinancialCompanySaleInvoicePostAndSend.g.cs")]
+        "financial.company.salesInvoice_postAndSend", "InvokeMgBetaFinancialCompanySaleInvoicePostAndSend.g.cs")]
     public async Task RealBetaActionsRemainDistinctAndAreNotInventedCrudOverrides(
         string path, string operationId, string expectedFile)
     {
@@ -173,8 +173,8 @@ public sealed class FinancialsDirectiveMigrationTests
             }
             foreach (var verb in new[] { "Update", "Remove" })
             {
-                var root = File.ReadAllText(Path.Combine(output, $"{verb}MgFinancialCompanyItemCategory.g.cs"));
-                var nested = File.ReadAllText(Path.Combine(output, $"{verb}MgFinancialCompanyItemCategoryByItem.g.cs"));
+                var root = File.ReadAllText(Path.Combine(output, ProfileName.For($"{verb}MgFinancialCompanyItemCategory.g.cs", "beta")));
+                var nested = File.ReadAllText(Path.Combine(output, ProfileName.For($"{verb}MgFinancialCompanyItemCategoryByItem.g.cs", "beta")));
                 Assert.Contains("/financials/companies/{company-id}/itemCategories/{itemCategory-id}", root, StringComparison.Ordinal);
                 Assert.Contains("/financials/companies/{company-id}/items/{item-id}/itemCategory", nested, StringComparison.Ordinal);
                 Assert.Contains("public string ItemCategoryId", root, StringComparison.Ordinal);
@@ -203,7 +203,7 @@ public sealed class FinancialsDirectiveMigrationTests
             foreach (var path in ExcludedPostPaths)
                 Assert.DoesNotContain(sources, source => source.Contains($"[GraphRoute(\"POST\", \"{path}\"", StringComparison.Ordinal));
             foreach (var name in new[] { "JournalPost", "PurchaseInvoicePost", "SaleInvoicePost" })
-                Assert.False(File.Exists(Path.Combine(output, $"InvokeMgFinancialCompany{name}.g.cs")));
+                Assert.False(File.Exists(Path.Combine(output, $"InvokeMgBetaFinancialCompany{name}.g.cs")));
             var retained = BetaDocument.Value.Paths
                 .Where(path => path.Value.Operations!.ContainsKey(HttpMethod.Post) && !ExcludedPostPaths.Contains(path.Key))
                 .Select(path => path.Key).ToArray();

@@ -40,7 +40,7 @@ public sealed class SitesDirectiveMigrationTests
             var kind = path.EndsWith("()", StringComparison.Ordinal) ? OperationKind.Function : OperationKind.Resource;
             var naming = Naming.Resolve(new OperationInfo(HttpMethod.Get, path, Kind: kind), config, apiVersion: profile);
             Assert.Equal("Get", naming.VerbName);
-            Assert.Equal(noun, naming.Noun);
+            Assert.Equal(ProfileName.For(noun, profile), naming.Noun);
             Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Get, path, config, apiVersion: profile));
         }
     }
@@ -63,7 +63,7 @@ public sealed class SitesDirectiveMigrationTests
             var config = new GeneratorConfig("Test.Client", "unused", useCollisionData);
             var httpMethod = new HttpMethod(method);
             Assert.False(CmdletConfigurator.IsSuppressed(httpMethod, path, config, apiVersion: profile));
-            Assert.Equal(noun, Naming.Resolve(new OperationInfo(httpMethod, path), config, apiVersion: profile).Noun);
+            Assert.Equal(ProfileName.For(noun, profile), Naming.Resolve(new OperationInfo(httpMethod, path), config, apiVersion: profile).Noun);
         }
     }
 
@@ -235,14 +235,14 @@ public sealed class SitesDirectiveMigrationTests
                     Assert.False(CmdletConfigurator.IsSuppressed(method, path, config, apiVersion: profile));
                     var expected = index switch
                     {
-                        4 => "MgSubSite",
-                        5 => "MgSubSiteCount",
-                        6 => "MgSiteList",
-                        7 => "MgGroupSubSite",
-                        8 => "MgGroupSubSiteCount",
-                        9 => "MgGroupSiteList",
-                        10 => path.StartsWith("/groups/", StringComparison.Ordinal) ? "MgGroupSiteDefaultDrive" : "MgSiteDefaultDrive",
-                        12 => "MgAllSite",
+                        4 => ProfileName.For("MgSubSite", profile),
+                        5 => ProfileName.For("MgSubSiteCount", profile),
+                        6 => ProfileName.For("MgSiteList", profile),
+                        7 => ProfileName.For("MgGroupSubSite", profile),
+                        8 => ProfileName.For("MgGroupSubSiteCount", profile),
+                        9 => ProfileName.For("MgGroupSiteList", profile),
+                        10 => path.StartsWith("/groups/", StringComparison.Ordinal) ? ProfileName.For("MgGroupSiteDefaultDrive", profile) : ProfileName.For("MgSiteDefaultDrive", profile),
+                        12 => ProfileName.For("MgAllSite", profile),
                         _ => throw new InvalidOperationException($"Unexpected surviving directive {index}."),
                     };
                     var kind = index == 12 ? OperationKind.Function : OperationKind.Resource;
@@ -282,9 +282,9 @@ public sealed class SitesDirectiveMigrationTests
             {
                 var naming = Naming.Resolve(new OperationInfo(method, path), config with { UseCollisionData = useCollisionData }, apiVersion: "beta");
                 Assert.False(CmdletConfigurator.IsSuppressed(method, path, config with { UseCollisionData = useCollisionData }, apiVersion: "beta"));
-                Assert.Equal(route.GetProperty("currentPublicCommand").GetString(), $"{naming.VerbName}-{naming.Noun}");
+                Assert.Equal(ProfileName.For(route.GetProperty("currentPublicCommand").GetString()!, "beta"), $"{naming.VerbName}-{naming.Noun}");
                 if (route.GetProperty("name").GetString() == "Direct")
-                    Assert.Equal(group.GetProperty("publicCommand").GetString(), $"{naming.VerbName}-{naming.Noun}");
+                    Assert.Equal(ProfileName.For(group.GetProperty("publicCommand").GetString()!, "beta"), $"{naming.VerbName}-{naming.Noun}");
                 else
                     Assert.Contains("NestedChild", naming.Noun);
             }

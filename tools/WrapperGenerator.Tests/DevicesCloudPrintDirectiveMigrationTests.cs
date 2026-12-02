@@ -155,7 +155,7 @@ public sealed class DevicesCloudPrintDirectiveMigrationTests
             new OperationInfo(HttpMethod.Post, "/print/printers/create", Kind: OperationKind.Action),
             config, apiVersion: profile);
         Assert.Equal(profile == "v1.0" && useCollisionData ? "New" : "Invoke", naming.VerbName);
-        Assert.Equal(profile == "v1.0" && useCollisionData ? "MgPrintPrinter" : "MgPrinterCreate", naming.Noun);
+        Assert.Equal(profile == "v1.0" && useCollisionData ? ProfileName.For("MgPrintPrinter", profile) : ProfileName.For("MgPrinterCreate", profile), naming.Noun);
         if (profile == "v1.0" && useCollisionData)
         {
             Assert.True(DerivedCollisionResolutions.IsSuppressed(profile, HttpMethod.Post, "/print/printers"));
@@ -164,7 +164,7 @@ public sealed class DevicesCloudPrintDirectiveMigrationTests
 
     [Theory]
     [InlineData("v1.0", "NewMgPrintPrinter.g.cs")]
-    [InlineData("beta", "InvokeMgPrinterCreate.g.cs")]
+    [InlineData("beta", "InvokeMgBetaPrinterCreate.g.cs")]
     public async Task GeneratedTransportCarriesExplicitProfileWithoutChangingTheSharedClient(
         string profile, string actionFile)
     {
@@ -194,7 +194,7 @@ public sealed class DevicesCloudPrintDirectiveMigrationTests
                 action.IndexOf("GetRequestAdapter(", StringComparison.Ordinal));
             foreach (var noun in new[] { "Group", "User" })
             {
-                var deletion = File.ReadAllText(Path.Combine(output, $"RemoveMgPrintShareAllowed{noun}ByRef.g.cs"));
+                var deletion = File.ReadAllText(Path.Combine(output, ProfileName.For($"RemoveMgPrintShareAllowed{noun}ByRef.g.cs", profile)));
                 Assert.Contains("[Parameter(Mandatory = true, Position = 1,", deletion);
                 Assert.Contains("[ValidateNotNullOrEmpty]", deletion);
                 Assert.Contains("public string QueryId { get; set; }", deletion);

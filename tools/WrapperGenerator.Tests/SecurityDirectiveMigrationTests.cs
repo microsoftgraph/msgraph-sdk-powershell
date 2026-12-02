@@ -107,7 +107,7 @@ public sealed class SecurityDirectiveMigrationTests
         }
         var count = Naming.Resolve(new OperationInfo(HttpMethod.Get, "/security/alerts_v2/$count"), Config(useCollisionData), apiVersion: profile);
         Assert.Equal("Get", count.VerbName);
-        Assert.Equal("MgSecurityAlertV2Count", count.Noun);
+        Assert.Equal(ProfileName.For("MgSecurityAlertV2Count", profile), count.Noun);
     }
 
     [Theory]
@@ -156,12 +156,12 @@ public sealed class SecurityDirectiveMigrationTests
     {
         (string Method, string Path, string Noun)[] neighbors =
         [
-            ("GET", "/security/attackSimulation/simulations", "MgSecurityAttackSimulation"),
-            ("GET", NestedDataSource[..NestedDataSource.LastIndexOf('/')], "MgSecurityCaseEdiscoveryCaseNoncustodialDataSource"),
-            ("PATCH", NestedDataSource[..NestedDataSource.LastIndexOf('/')], "MgSecurityCaseEdiscoveryCaseNoncustodialDataSource"),
-            ("DELETE", NestedDataSource[..NestedDataSource.LastIndexOf('/')], "MgSecurityCaseEdiscoveryCaseNoncustodialDataSource"),
-            ("GET", "/security/alerts_v2", "MgSecurityAlertV2"),
-            ("PATCH", "/security/alerts_v2/{alert-id}", "MgSecurityAlertV2"),
+            ("GET", "/security/attackSimulation/simulations", ProfileName.For("MgSecurityAttackSimulation", profile)),
+            ("GET", NestedDataSource[..NestedDataSource.LastIndexOf('/')], ProfileName.For("MgSecurityCaseEdiscoveryCaseNoncustodialDataSource", profile)),
+            ("PATCH", NestedDataSource[..NestedDataSource.LastIndexOf('/')], ProfileName.For("MgSecurityCaseEdiscoveryCaseNoncustodialDataSource", profile)),
+            ("DELETE", NestedDataSource[..NestedDataSource.LastIndexOf('/')], ProfileName.For("MgSecurityCaseEdiscoveryCaseNoncustodialDataSource", profile)),
+            ("GET", "/security/alerts_v2", ProfileName.For("MgSecurityAlertV2", profile)),
+            ("PATCH", "/security/alerts_v2/{alert-id}", ProfileName.For("MgSecurityAlertV2", profile)),
         ];
         foreach (var (method, path, noun) in neighbors)
         {
@@ -306,7 +306,7 @@ public sealed class SecurityDirectiveMigrationTests
             var nestedPath = $"/security/threatIntelligence/{nested}/$count";
             var defaultPath = nestedDefault ? nestedPath : topPath;
             var alternatePath = nestedDefault ? topPath : nestedPath;
-            var publishedNoun = $"MgSecurityThreatIntelligence{noun}Count";
+            var publishedNoun = ProfileName.For($"MgSecurityThreatIntelligence{noun}Count", profile);
             var suffix = nestedDefault ? "AcrossHost" : top == "articleIndicators" ? "ByArticle" : "ByHost";
             Assert.True(document.Paths.ContainsKey(defaultPath));
             Assert.True(document.Paths.ContainsKey(alternatePath));
@@ -328,7 +328,7 @@ public sealed class SecurityDirectiveMigrationTests
             }
             var naming = Naming.Resolve(new OperationInfo(HttpMethod.Post, path, Kind: OperationKind.Action), Config(useCollisionData), profile);
             var actionNoun = char.ToUpperInvariant(action[0]) + action[1..];
-            Assert.Equal($"MgSecurityCaseEdiscoveryCase{noun}{actionNoun}Multiple", naming.Noun);
+            Assert.Equal(ProfileName.For($"MgSecurityCaseEdiscoveryCase{noun}{actionNoun}Multiple", profile), naming.Noun);
             Assert.Equal("Invoke", naming.VerbName);
             Assert.Equal(profile == "v1.0" && useCollisionData,
                 CmdletConfigurator.IsSuppressed(HttpMethod.Post, path, Config(useCollisionData), profile));
@@ -377,7 +377,7 @@ public sealed class SecurityDirectiveMigrationTests
             var config = new GeneratorConfig("SecurityPatch.Client", output, UseCollisionData: useCollisionData);
             await new PowerShellWrapperGenerationService(document, config, NullLogger.Instance, apiVersion: profile)
                 .GenerateAsync(CancellationToken.None);
-            var source = File.ReadAllText(Path.Combine(output, "UpdateMgSecurityAlertV2.g.cs"));
+            var source = File.ReadAllText(Path.Combine(output, ProfileName.For("UpdateMgSecurityAlertV2.g.cs", profile)));
             Assert.Contains(".PatchAsync(body, requestConfiguration =>", source);
             Assert.DoesNotContain(".GetAsync(", source);
             Assert.DoesNotContain("QueryParameters", source);

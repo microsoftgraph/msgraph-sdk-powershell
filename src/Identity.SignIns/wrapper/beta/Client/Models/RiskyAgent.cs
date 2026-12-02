@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class RiskyAgent : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class RiskyAgent : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The additionalInfo property</summary>
@@ -47,10 +47,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The blastRadiusRisk property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.BlastRadiusRisk? BlastRadiusRisk { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.BlastRadiusRisk? BlastRadiusRisk { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.BlastRadiusRisk BlastRadiusRisk { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.BlastRadiusRisk BlastRadiusRisk { get; set; }
 #endif
         /// <summary>The identifier of the blueprint associated with the agent. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -71,13 +71,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The exposureRisk property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ExposureRisk? ExposureRisk { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ExposureRisk? ExposureRisk { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ExposureRisk ExposureRisk { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ExposureRisk ExposureRisk { get; set; }
 #endif
         /// <summary>The identityType property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AgentIdentityType? IdentityType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AgentIdentityType? IdentityType { get; set; }
         /// <summary>Indicates whether the agent is deleted.</summary>
         public bool? IsDeleted { get; set; }
         /// <summary>Indicates whether the agent is enabled.</summary>
@@ -93,20 +93,20 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public string MachineId { get; set; }
 #endif
         /// <summary>The riskDetail property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskDetail? RiskDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskDetail? RiskDetail { get; set; }
         /// <summary>The date and time that the risky agent was last updated. The DateTimeOffset type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.  Supports $filter (eq, le, and ge).</summary>
         public DateTimeOffset? RiskLastModifiedDateTime { get; set; }
         /// <summary>The riskLevel property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel? RiskLevel { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel? RiskLevel { get; set; }
         /// <summary>The riskState property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskState? RiskState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskState? RiskState { get; set; }
         /// <summary>The runtimeRisk property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RuntimeRisk? RuntimeRisk { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RuntimeRisk? RuntimeRisk { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RuntimeRisk RuntimeRisk { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RuntimeRisk RuntimeRisk { get; set; }
 #endif
         /// <summary>The sources property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -119,12 +119,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyAgent"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyAgent"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyAgent CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyAgent CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyAgent();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyAgent();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -138,20 +138,20 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
                 { "agentDisplayName", n => { AgentDisplayName = n.GetStringValue(); } },
                 { "agentPlatform", n => { AgentPlatform = n.GetStringValue(); } },
                 { "associatedUserId", n => { AssociatedUserId = n.GetStringValue(); } },
-                { "blastRadiusRisk", n => { BlastRadiusRisk = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.BlastRadiusRisk>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.BlastRadiusRisk.CreateFromDiscriminatorValue); } },
+                { "blastRadiusRisk", n => { BlastRadiusRisk = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.BlastRadiusRisk>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.BlastRadiusRisk.CreateFromDiscriminatorValue); } },
                 { "blueprintId", n => { BlueprintId = n.GetStringValue(); } },
                 { "deviceId", n => { DeviceId = n.GetStringValue(); } },
-                { "exposureRisk", n => { ExposureRisk = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ExposureRisk>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ExposureRisk.CreateFromDiscriminatorValue); } },
-                { "identityType", n => { IdentityType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AgentIdentityType>(); } },
+                { "exposureRisk", n => { ExposureRisk = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ExposureRisk>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ExposureRisk.CreateFromDiscriminatorValue); } },
+                { "identityType", n => { IdentityType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AgentIdentityType>(); } },
                 { "isDeleted", n => { IsDeleted = n.GetBoolValue(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
                 { "isProcessing", n => { IsProcessing = n.GetBoolValue(); } },
                 { "machineId", n => { MachineId = n.GetStringValue(); } },
-                { "riskDetail", n => { RiskDetail = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskDetail>(); } },
+                { "riskDetail", n => { RiskDetail = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskDetail>(); } },
                 { "riskLastModifiedDateTime", n => { RiskLastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "riskLevel", n => { RiskLevel = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel>(); } },
-                { "riskState", n => { RiskState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskState>(); } },
-                { "runtimeRisk", n => { RuntimeRisk = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RuntimeRisk>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RuntimeRisk.CreateFromDiscriminatorValue); } },
+                { "riskLevel", n => { RiskLevel = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel>(); } },
+                { "riskState", n => { RiskState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskState>(); } },
+                { "runtimeRisk", n => { RuntimeRisk = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RuntimeRisk>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RuntimeRisk.CreateFromDiscriminatorValue); } },
                 { "sources", n => { Sources = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
@@ -167,20 +167,20 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             writer.WriteStringValue("agentDisplayName", AgentDisplayName);
             writer.WriteStringValue("agentPlatform", AgentPlatform);
             writer.WriteStringValue("associatedUserId", AssociatedUserId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.BlastRadiusRisk>("blastRadiusRisk", BlastRadiusRisk);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.BlastRadiusRisk>("blastRadiusRisk", BlastRadiusRisk);
             writer.WriteStringValue("blueprintId", BlueprintId);
             writer.WriteStringValue("deviceId", DeviceId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ExposureRisk>("exposureRisk", ExposureRisk);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AgentIdentityType>("identityType", IdentityType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ExposureRisk>("exposureRisk", ExposureRisk);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AgentIdentityType>("identityType", IdentityType);
             writer.WriteBoolValue("isDeleted", IsDeleted);
             writer.WriteBoolValue("isEnabled", IsEnabled);
             writer.WriteBoolValue("isProcessing", IsProcessing);
             writer.WriteStringValue("machineId", MachineId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskDetail>("riskDetail", RiskDetail);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskDetail>("riskDetail", RiskDetail);
             writer.WriteDateTimeOffsetValue("riskLastModifiedDateTime", RiskLastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel>("riskLevel", RiskLevel);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskState>("riskState", RiskState);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RuntimeRisk>("runtimeRisk", RuntimeRisk);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel>("riskLevel", RiskLevel);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskState>("riskState", RiskState);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RuntimeRisk>("runtimeRisk", RuntimeRisk);
             writer.WriteCollectionOfPrimitiveValues<string>("sources", Sources);
         }
     }

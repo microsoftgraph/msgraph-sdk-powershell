@@ -5,46 +5,46 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PageTemplate : global::Microsoft.Graph.PowerShell.Files.Client.Models.BaseSitePage, IParsable
+    public partial class PageTemplate : global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.BaseSitePage, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The layout of the content in a given SharePoint page template, including horizontal sections and vertical sections.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.CanvasLayout? CanvasLayout { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.CanvasLayout? CanvasLayout { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.CanvasLayout CanvasLayout { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.CanvasLayout CanvasLayout { get; set; }
 #endif
         /// <summary>The title area on the SharePoint page template.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.TitleArea? TitleArea { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TitleArea? TitleArea { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.TitleArea TitleArea { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TitleArea TitleArea { get; set; }
 #endif
         /// <summary>The collection of web parts on the SharePoint page.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.WebPart>? WebParts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WebPart>? WebParts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.WebPart> WebParts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WebPart> WebParts { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.PageTemplate"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PageTemplate"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Files.Client.Models.PageTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PageTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.PageTemplate();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PageTemplate();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -54,9 +54,9 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "canvasLayout", n => { CanvasLayout = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.CanvasLayout>(global::Microsoft.Graph.PowerShell.Files.Client.Models.CanvasLayout.CreateFromDiscriminatorValue); } },
-                { "titleArea", n => { TitleArea = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.TitleArea>(global::Microsoft.Graph.PowerShell.Files.Client.Models.TitleArea.CreateFromDiscriminatorValue); } },
-                { "webParts", n => { WebParts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.WebPart>(global::Microsoft.Graph.PowerShell.Files.Client.Models.WebPart.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "canvasLayout", n => { CanvasLayout = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.CanvasLayout>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.CanvasLayout.CreateFromDiscriminatorValue); } },
+                { "titleArea", n => { TitleArea = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TitleArea>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TitleArea.CreateFromDiscriminatorValue); } },
+                { "webParts", n => { WebParts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WebPart>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WebPart.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -67,9 +67,9 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.CanvasLayout>("canvasLayout", CanvasLayout);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.TitleArea>("titleArea", TitleArea);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.WebPart>("webParts", WebParts);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.CanvasLayout>("canvasLayout", CanvasLayout);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TitleArea>("titleArea", TitleArea);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WebPart>("webParts", WebParts);
         }
     }
 }

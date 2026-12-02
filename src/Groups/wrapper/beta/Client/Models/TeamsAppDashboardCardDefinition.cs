@@ -5,23 +5,23 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TeamsAppDashboardCardDefinition : global::Microsoft.Graph.PowerShell.Groups.Client.Models.Entity, IParsable
+    public partial class TeamsAppDashboardCardDefinition : global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The configuration for the source of the card content. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardContentSource? ContentSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardContentSource? ContentSource { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardContentSource ContentSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardContentSource ContentSource { get; set; }
 #endif
         /// <summary>The size of the card. The possible values are: medium, large, unknownFutureValue. Required.</summary>
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardSize? DefaultSize { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardSize? DefaultSize { get; set; }
         /// <summary>The description for the card. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -41,10 +41,10 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>Configuration for the display of the icon in the card picker. If neither this nor any of its properties (iconUrl and officeUIFabricIconName) are specified, the color icon of the app is used. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardIcon? Icon { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardIcon? Icon { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardIcon Icon { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardIcon Icon { get; set; }
 #endif
         /// <summary>ID for the group in the card picker. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -57,12 +57,12 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardDefinition"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardDefinition"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardDefinition CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardDefinition CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardDefinition();
+            return new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardDefinition();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -72,11 +72,11 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "contentSource", n => { ContentSource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardContentSource>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardContentSource.CreateFromDiscriminatorValue); } },
-                { "defaultSize", n => { DefaultSize = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardSize>(); } },
+                { "contentSource", n => { ContentSource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardContentSource>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardContentSource.CreateFromDiscriminatorValue); } },
+                { "defaultSize", n => { DefaultSize = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardSize>(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "icon", n => { Icon = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardIcon>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardIcon.CreateFromDiscriminatorValue); } },
+                { "icon", n => { Icon = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardIcon>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardIcon.CreateFromDiscriminatorValue); } },
                 { "pickerGroupId", n => { PickerGroupId = n.GetStringValue(); } },
             };
         }
@@ -88,11 +88,11 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardContentSource>("contentSource", ContentSource);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardSize>("defaultSize", DefaultSize);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardContentSource>("contentSource", ContentSource);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardSize>("defaultSize", DefaultSize);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TeamsAppDashboardCardIcon>("icon", Icon);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TeamsAppDashboardCardIcon>("icon", Icon);
             writer.WriteStringValue("pickerGroupId", PickerGroupId);
         }
     }

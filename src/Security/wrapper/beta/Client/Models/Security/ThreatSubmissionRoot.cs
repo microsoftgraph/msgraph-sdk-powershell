@@ -5,54 +5,54 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ThreatSubmissionRoot : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class ThreatSubmissionRoot : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The emailThreats property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmission>? EmailThreats { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmission>? EmailThreats { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmission> EmailThreats { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmission> EmailThreats { get; set; }
 #endif
         /// <summary>The emailThreatSubmissionPolicies property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmissionPolicy>? EmailThreatSubmissionPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmissionPolicy>? EmailThreatSubmissionPolicies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmissionPolicy> EmailThreatSubmissionPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmissionPolicy> EmailThreatSubmissionPolicies { get; set; }
 #endif
         /// <summary>The fileThreats property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileThreatSubmission>? FileThreats { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileThreatSubmission>? FileThreats { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileThreatSubmission> FileThreats { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileThreatSubmission> FileThreats { get; set; }
 #endif
         /// <summary>The urlThreats property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UrlThreatSubmission>? UrlThreats { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UrlThreatSubmission>? UrlThreats { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UrlThreatSubmission> UrlThreats { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UrlThreatSubmission> UrlThreats { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatSubmissionRoot"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatSubmissionRoot"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatSubmissionRoot CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatSubmissionRoot CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatSubmissionRoot();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatSubmissionRoot();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,10 +62,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "emailThreatSubmissionPolicies", n => { EmailThreatSubmissionPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmissionPolicy>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmissionPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "emailThreats", n => { EmailThreats = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmission>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmission.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "fileThreats", n => { FileThreats = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileThreatSubmission>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileThreatSubmission.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "urlThreats", n => { UrlThreats = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UrlThreatSubmission>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UrlThreatSubmission.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "emailThreatSubmissionPolicies", n => { EmailThreatSubmissionPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmissionPolicy>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmissionPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "emailThreats", n => { EmailThreats = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmission>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmission.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "fileThreats", n => { FileThreats = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileThreatSubmission>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileThreatSubmission.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "urlThreats", n => { UrlThreats = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UrlThreatSubmission>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UrlThreatSubmission.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -76,10 +76,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmission>("emailThreats", EmailThreats);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmissionPolicy>("emailThreatSubmissionPolicies", EmailThreatSubmissionPolicies);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileThreatSubmission>("fileThreats", FileThreats);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UrlThreatSubmission>("urlThreats", UrlThreats);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmission>("emailThreats", EmailThreats);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmissionPolicy>("emailThreatSubmissionPolicies", EmailThreatSubmissionPolicies);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileThreatSubmission>("fileThreats", FileThreats);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UrlThreatSubmission>("urlThreats", UrlThreats);
         }
     }
 }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -47,9 +47,9 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The skin tone variant applied to the icon. Read-only. The possible values are: light, mediumLight, medium, mediumDark, dark, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SectionIconSkinTone? SkinTone { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SectionIconSkinTone? SkinTone { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SectionDisplayIcon"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SectionDisplayIcon"/> and sets the default values.
         /// </summary>
         public SectionDisplayIcon()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SectionDisplayIcon"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SectionDisplayIcon"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SectionDisplayIcon CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SectionDisplayIcon CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SectionDisplayIcon();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SectionDisplayIcon();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -77,7 +77,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "iconType", n => { IconType = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "skinTone", n => { SkinTone = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SectionIconSkinTone>(); } },
+                { "skinTone", n => { SkinTone = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SectionIconSkinTone>(); } },
             };
         }
         /// <summary>
@@ -91,7 +91,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("iconType", IconType);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SectionIconSkinTone>("skinTone", SkinTone);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SectionIconSkinTone>("skinTone", SkinTone);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

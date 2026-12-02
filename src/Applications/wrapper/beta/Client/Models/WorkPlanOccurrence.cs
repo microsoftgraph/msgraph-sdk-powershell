@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WorkPlanOccurrence : global::Microsoft.Graph.PowerShell.Applications.Client.Models.Entity, IParsable
+    public partial class WorkPlanOccurrence : global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The end property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.DateTimeTimeZone? End { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DateTimeTimeZone? End { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.DateTimeTimeZone End { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DateTimeTimeZone End { get; set; }
 #endif
         /// <summary>Identifier of a place from the Microsoft Graph Places Directory API. Only applicable when workLocationType is set to office.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,30 +39,30 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>The start property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.DateTimeTimeZone? Start { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DateTimeTimeZone? Start { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.DateTimeTimeZone Start { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DateTimeTimeZone Start { get; set; }
 #endif
         /// <summary>The details about the time off. Only applicable when workLocationType is set to timeOff.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.TimeOffDetails? TimeOffDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TimeOffDetails? TimeOffDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.TimeOffDetails TimeOffDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TimeOffDetails TimeOffDetails { get; set; }
 #endif
         /// <summary>The workLocationType property</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkLocationType? WorkLocationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkLocationType? WorkLocationType { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkPlanOccurrence"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkPlanOccurrence"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkPlanOccurrence CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkPlanOccurrence CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkPlanOccurrence();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkPlanOccurrence();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -72,12 +72,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "end", n => { End = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "end", n => { End = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
                 { "placeId", n => { PlaceId = n.GetStringValue(); } },
                 { "recurrenceId", n => { RecurrenceId = n.GetStringValue(); } },
-                { "start", n => { Start = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
-                { "timeOffDetails", n => { TimeOffDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.TimeOffDetails>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.TimeOffDetails.CreateFromDiscriminatorValue); } },
-                { "workLocationType", n => { WorkLocationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkLocationType>(); } },
+                { "start", n => { Start = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "timeOffDetails", n => { TimeOffDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TimeOffDetails>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TimeOffDetails.CreateFromDiscriminatorValue); } },
+                { "workLocationType", n => { WorkLocationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkLocationType>(); } },
             };
         }
         /// <summary>
@@ -88,12 +88,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.DateTimeTimeZone>("end", End);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DateTimeTimeZone>("end", End);
             writer.WriteStringValue("placeId", PlaceId);
             writer.WriteStringValue("recurrenceId", RecurrenceId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.DateTimeTimeZone>("start", Start);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.TimeOffDetails>("timeOffDetails", TimeOffDetails);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkLocationType>("workLocationType", WorkLocationType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DateTimeTimeZone>("start", Start);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TimeOffDetails>("timeOffDetails", TimeOffDetails);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkLocationType>("workLocationType", WorkLocationType);
         }
     }
 }

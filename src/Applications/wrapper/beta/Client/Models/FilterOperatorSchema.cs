@@ -5,34 +5,34 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class FilterOperatorSchema : global::Microsoft.Graph.PowerShell.Applications.Client.Models.Entity, IParsable
+    public partial class FilterOperatorSchema : global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The arity property</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ScopeOperatorType? Arity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ScopeOperatorType? Arity { get; set; }
         /// <summary>The multivaluedComparisonType property</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ScopeOperatorMultiValuedComparisonType? MultivaluedComparisonType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ScopeOperatorMultiValuedComparisonType? MultivaluedComparisonType { get; set; }
         /// <summary>Attribute types supported by the operator. The possible values are: Boolean, Binary, Reference, Integer, String.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.AttributeType?>? SupportedAttributeTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.AttributeType?>? SupportedAttributeTypes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.AttributeType?> SupportedAttributeTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.AttributeType?> SupportedAttributeTypes { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.FilterOperatorSchema"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.FilterOperatorSchema"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Applications.Client.Models.FilterOperatorSchema CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.FilterOperatorSchema CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.FilterOperatorSchema();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.FilterOperatorSchema();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -42,9 +42,9 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "arity", n => { Arity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ScopeOperatorType>(); } },
-                { "multivaluedComparisonType", n => { MultivaluedComparisonType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ScopeOperatorMultiValuedComparisonType>(); } },
-                { "supportedAttributeTypes", n => { SupportedAttributeTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.AttributeType>()?.AsList(); } },
+                { "arity", n => { Arity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ScopeOperatorType>(); } },
+                { "multivaluedComparisonType", n => { MultivaluedComparisonType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ScopeOperatorMultiValuedComparisonType>(); } },
+                { "supportedAttributeTypes", n => { SupportedAttributeTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.AttributeType>()?.AsList(); } },
             };
         }
         /// <summary>
@@ -55,9 +55,9 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ScopeOperatorType>("arity", Arity);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ScopeOperatorMultiValuedComparisonType>("multivaluedComparisonType", MultivaluedComparisonType);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.AttributeType>("supportedAttributeTypes", SupportedAttributeTypes);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ScopeOperatorType>("arity", Arity);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ScopeOperatorMultiValuedComparisonType>("multivaluedComparisonType", MultivaluedComparisonType);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.AttributeType>("supportedAttributeTypes", SupportedAttributeTypes);
         }
     }
 }

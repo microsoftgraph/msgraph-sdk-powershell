@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Notes.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Notes.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -31,7 +31,7 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Notes.Client.Models.Entity"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.Entity"/> and sets the default values.
         /// </summary>
         public Entity()
         {
@@ -40,26 +40,26 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Notes.Client.Models.Entity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.Entity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Notes.Client.Models.Entity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.Entity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.notebook" => new global::Microsoft.Graph.PowerShell.Notes.Client.Models.Notebook(),
-                "#microsoft.graph.onenote" => new global::Microsoft.Graph.PowerShell.Notes.Client.Models.Onenote(),
-                "#microsoft.graph.onenoteEntityBaseModel" => new global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenoteEntityBaseModel(),
-                "#microsoft.graph.onenoteEntityHierarchyModel" => new global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenoteEntityHierarchyModel(),
-                "#microsoft.graph.onenoteEntitySchemaObjectModel" => new global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenoteEntitySchemaObjectModel(),
-                "#microsoft.graph.onenoteOperation" => new global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenoteOperation(),
-                "#microsoft.graph.onenotePage" => new global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenotePage(),
-                "#microsoft.graph.onenoteResource" => new global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenoteResource(),
-                "#microsoft.graph.onenoteSection" => new global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenoteSection(),
-                "#microsoft.graph.operation" => new global::Microsoft.Graph.PowerShell.Notes.Client.Models.Operation(),
-                "#microsoft.graph.sectionGroup" => new global::Microsoft.Graph.PowerShell.Notes.Client.Models.SectionGroup(),
-                _ => new global::Microsoft.Graph.PowerShell.Notes.Client.Models.Entity(),
+                "#microsoft.graph.notebook" => new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.Notebook(),
+                "#microsoft.graph.onenote" => new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.Onenote(),
+                "#microsoft.graph.onenoteEntityBaseModel" => new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenoteEntityBaseModel(),
+                "#microsoft.graph.onenoteEntityHierarchyModel" => new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenoteEntityHierarchyModel(),
+                "#microsoft.graph.onenoteEntitySchemaObjectModel" => new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenoteEntitySchemaObjectModel(),
+                "#microsoft.graph.onenoteOperation" => new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenoteOperation(),
+                "#microsoft.graph.onenotePage" => new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenotePage(),
+                "#microsoft.graph.onenoteResource" => new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenoteResource(),
+                "#microsoft.graph.onenoteSection" => new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenoteSection(),
+                "#microsoft.graph.operation" => new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.Operation(),
+                "#microsoft.graph.sectionGroup" => new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.SectionGroup(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.Entity(),
             };
         }
         /// <summary>

@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TextClassificationRequest : global::Microsoft.Graph.PowerShell.Sites.Client.Models.Entity, IParsable
+    public partial class TextClassificationRequest : global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Metadata that describes the content being classified.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.ClassificationRequestContentMetaData? ContentMetaData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ClassificationRequestContentMetaData? ContentMetaData { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.ClassificationRequestContentMetaData ContentMetaData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ClassificationRequestContentMetaData ContentMetaData { get; set; }
 #endif
         /// <summary>Optional caller-supplied precomputed embeddings for the text, so the service can skip recomputing them. Embeddings for models outside the allow-list are rejected with a 400.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.EmbeddingInput>? Embeddings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.EmbeddingInput>? Embeddings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.EmbeddingInput> Embeddings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.EmbeddingInput> Embeddings { get; set; }
 #endif
         /// <summary>The file extension of the content being classified.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -37,9 +37,9 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string FileExtension { get; set; }
 #endif
         /// <summary>The match tolerance levels to include in the classification results. The possible values are: exact, near.</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.MlClassificationMatchTolerance? MatchTolerancesToInclude { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MlClassificationMatchTolerance? MatchTolerancesToInclude { get; set; }
         /// <summary>The document scopes over which to run classification. The possible values are: fullDocument, partialDocument.</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.SensitiveTypeScope? ScopesToRun { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SensitiveTypeScope? ScopesToRun { get; set; }
         /// <summary>The identifiers of the sensitive information types to evaluate against the text.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -59,12 +59,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.TextClassificationRequest"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.TextClassificationRequest"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Sites.Client.Models.TextClassificationRequest CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.TextClassificationRequest CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.TextClassificationRequest();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.TextClassificationRequest();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,11 +74,11 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "contentMetaData", n => { ContentMetaData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.ClassificationRequestContentMetaData>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.ClassificationRequestContentMetaData.CreateFromDiscriminatorValue); } },
-                { "embeddings", n => { Embeddings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.EmbeddingInput>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.EmbeddingInput.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "contentMetaData", n => { ContentMetaData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ClassificationRequestContentMetaData>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ClassificationRequestContentMetaData.CreateFromDiscriminatorValue); } },
+                { "embeddings", n => { Embeddings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.EmbeddingInput>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.EmbeddingInput.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "fileExtension", n => { FileExtension = n.GetStringValue(); } },
-                { "matchTolerancesToInclude", n => { MatchTolerancesToInclude = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.MlClassificationMatchTolerance>(); } },
-                { "scopesToRun", n => { ScopesToRun = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SensitiveTypeScope>(); } },
+                { "matchTolerancesToInclude", n => { MatchTolerancesToInclude = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MlClassificationMatchTolerance>(); } },
+                { "scopesToRun", n => { ScopesToRun = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SensitiveTypeScope>(); } },
                 { "sensitiveTypeIds", n => { SensitiveTypeIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "text", n => { Text = n.GetStringValue(); } },
             };
@@ -91,11 +91,11 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.ClassificationRequestContentMetaData>("contentMetaData", ContentMetaData);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.EmbeddingInput>("embeddings", Embeddings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ClassificationRequestContentMetaData>("contentMetaData", ContentMetaData);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.EmbeddingInput>("embeddings", Embeddings);
             writer.WriteStringValue("fileExtension", FileExtension);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.MlClassificationMatchTolerance>("matchTolerancesToInclude", MatchTolerancesToInclude);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SensitiveTypeScope>("scopesToRun", ScopesToRun);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MlClassificationMatchTolerance>("matchTolerancesToInclude", MatchTolerancesToInclude);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SensitiveTypeScope>("scopesToRun", ScopesToRun);
             writer.WriteCollectionOfPrimitiveValues<string>("sensitiveTypeIds", SensitiveTypeIds);
             writer.WriteStringValue("text", Text);
         }

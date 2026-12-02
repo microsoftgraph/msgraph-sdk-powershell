@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public string ApplicationType { get; set; }
 #endif
         /// <summary>Details the pre-authentication setting for the application. Pre-authentication enforces that users must authenticate before accessing the app. Pass through doesn&apos;t require authentication. The possible values are: passthru, aadPreAuthentication.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ExternalAuthenticationType? ExternalAuthenticationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ExternalAuthenticationType? ExternalAuthenticationType { get; set; }
         /// <summary>The published external URL for the application. For example, https://intranet-contoso.msappproxy.net/.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -91,70 +91,70 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>Represents the application segment collection for an on-premises wildcard application. This property is deprecated and will stop returning data on June 1, 2023. Use segmentsConfiguration instead.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesApplicationSegment>? OnPremisesApplicationSegments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesApplicationSegment>? OnPremisesApplicationSegments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesApplicationSegment> OnPremisesApplicationSegments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesApplicationSegment> OnPremisesApplicationSegments { get; set; }
 #endif
         /// <summary>Represents the collection of application segments for an on-premises wildcard application that&apos;s published through Microsoft Entra application proxy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SegmentConfiguration? SegmentsConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SegmentConfiguration? SegmentsConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SegmentConfiguration SegmentsConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SegmentConfiguration SegmentsConfiguration { get; set; }
 #endif
         /// <summary>Represents the single sign-on configuration for the on-premises application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesPublishingSingleSignOn? SingleSignOnSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesPublishingSingleSignOn? SingleSignOnSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesPublishingSingleSignOn SingleSignOnSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesPublishingSingleSignOn SingleSignOnSettings { get; set; }
 #endif
         /// <summary>The trafficRoutingMethod property</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.TrafficRoutingMethod? TrafficRoutingMethod { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.TrafficRoutingMethod? TrafficRoutingMethod { get; set; }
         /// <summary>Indicates whether the application should use alternateUrl instead of externalUrl.</summary>
         public bool? UseAlternateUrlForTranslationAndRedirect { get; set; }
         /// <summary>Details of the certificate associated with the application when a custom domain is in use. null when using the default domain. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.VerifiedCustomDomainCertificatesMetadata? VerifiedCustomDomainCertificatesMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerifiedCustomDomainCertificatesMetadata? VerifiedCustomDomainCertificatesMetadata { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.VerifiedCustomDomainCertificatesMetadata VerifiedCustomDomainCertificatesMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerifiedCustomDomainCertificatesMetadata VerifiedCustomDomainCertificatesMetadata { get; set; }
 #endif
         /// <summary>The associated key credential for the custom domain used.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.KeyCredential? VerifiedCustomDomainKeyCredential { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.KeyCredential? VerifiedCustomDomainKeyCredential { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.KeyCredential VerifiedCustomDomainKeyCredential { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.KeyCredential VerifiedCustomDomainKeyCredential { get; set; }
 #endif
         /// <summary>The associated password credential for the custom domain used.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.PasswordCredential? VerifiedCustomDomainPasswordCredential { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PasswordCredential? VerifiedCustomDomainPasswordCredential { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.PasswordCredential VerifiedCustomDomainPasswordCredential { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PasswordCredential VerifiedCustomDomainPasswordCredential { get; set; }
 #endif
         /// <summary>The wafAllowedHeaders property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.WafAllowedHeadersDictionary? WafAllowedHeaders { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.WafAllowedHeadersDictionary? WafAllowedHeaders { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.WafAllowedHeadersDictionary WafAllowedHeaders { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.WafAllowedHeadersDictionary WafAllowedHeaders { get; set; }
 #endif
         /// <summary>The wafIpRanges property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.IpRange>? WafIpRanges { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IpRange>? WafIpRanges { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.IpRange> WafIpRanges { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IpRange> WafIpRanges { get; set; }
 #endif
         /// <summary>The wafProvider property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -165,7 +165,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public string WafProvider { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesPublishing"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesPublishing"/> and sets the default values.
         /// </summary>
         public OnPremisesPublishing()
         {
@@ -174,12 +174,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesPublishing"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesPublishing"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesPublishing CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesPublishing CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesPublishing();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesPublishing();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -192,7 +192,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
                 { "alternateUrl", n => { AlternateUrl = n.GetStringValue(); } },
                 { "applicationServerTimeout", n => { ApplicationServerTimeout = n.GetStringValue(); } },
                 { "applicationType", n => { ApplicationType = n.GetStringValue(); } },
-                { "externalAuthenticationType", n => { ExternalAuthenticationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ExternalAuthenticationType>(); } },
+                { "externalAuthenticationType", n => { ExternalAuthenticationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ExternalAuthenticationType>(); } },
                 { "externalUrl", n => { ExternalUrl = n.GetStringValue(); } },
                 { "internalUrl", n => { InternalUrl = n.GetStringValue(); } },
                 { "isAccessibleViaZTNAClient", n => { IsAccessibleViaZTNAClient = n.GetBoolValue(); } },
@@ -208,16 +208,16 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
                 { "isTranslateHostHeaderEnabled", n => { IsTranslateHostHeaderEnabled = n.GetBoolValue(); } },
                 { "isTranslateLinksInBodyEnabled", n => { IsTranslateLinksInBodyEnabled = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "onPremisesApplicationSegments", n => { OnPremisesApplicationSegments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesApplicationSegment>(global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesApplicationSegment.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "segmentsConfiguration", n => { SegmentsConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SegmentConfiguration>(global::Microsoft.Graph.PowerShell.Users.Client.Models.SegmentConfiguration.CreateFromDiscriminatorValue); } },
-                { "singleSignOnSettings", n => { SingleSignOnSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesPublishingSingleSignOn>(global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesPublishingSingleSignOn.CreateFromDiscriminatorValue); } },
-                { "trafficRoutingMethod", n => { TrafficRoutingMethod = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.TrafficRoutingMethod>(); } },
+                { "onPremisesApplicationSegments", n => { OnPremisesApplicationSegments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesApplicationSegment>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesApplicationSegment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "segmentsConfiguration", n => { SegmentsConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SegmentConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SegmentConfiguration.CreateFromDiscriminatorValue); } },
+                { "singleSignOnSettings", n => { SingleSignOnSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesPublishingSingleSignOn>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesPublishingSingleSignOn.CreateFromDiscriminatorValue); } },
+                { "trafficRoutingMethod", n => { TrafficRoutingMethod = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.TrafficRoutingMethod>(); } },
                 { "useAlternateUrlForTranslationAndRedirect", n => { UseAlternateUrlForTranslationAndRedirect = n.GetBoolValue(); } },
-                { "verifiedCustomDomainCertificatesMetadata", n => { VerifiedCustomDomainCertificatesMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.VerifiedCustomDomainCertificatesMetadata>(global::Microsoft.Graph.PowerShell.Users.Client.Models.VerifiedCustomDomainCertificatesMetadata.CreateFromDiscriminatorValue); } },
-                { "verifiedCustomDomainKeyCredential", n => { VerifiedCustomDomainKeyCredential = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.KeyCredential>(global::Microsoft.Graph.PowerShell.Users.Client.Models.KeyCredential.CreateFromDiscriminatorValue); } },
-                { "verifiedCustomDomainPasswordCredential", n => { VerifiedCustomDomainPasswordCredential = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.PasswordCredential>(global::Microsoft.Graph.PowerShell.Users.Client.Models.PasswordCredential.CreateFromDiscriminatorValue); } },
-                { "wafAllowedHeaders", n => { WafAllowedHeaders = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.WafAllowedHeadersDictionary>(global::Microsoft.Graph.PowerShell.Users.Client.Models.WafAllowedHeadersDictionary.CreateFromDiscriminatorValue); } },
-                { "wafIpRanges", n => { WafIpRanges = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.IpRange>(global::Microsoft.Graph.PowerShell.Users.Client.Models.IpRange.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "verifiedCustomDomainCertificatesMetadata", n => { VerifiedCustomDomainCertificatesMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerifiedCustomDomainCertificatesMetadata>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerifiedCustomDomainCertificatesMetadata.CreateFromDiscriminatorValue); } },
+                { "verifiedCustomDomainKeyCredential", n => { VerifiedCustomDomainKeyCredential = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.KeyCredential>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.KeyCredential.CreateFromDiscriminatorValue); } },
+                { "verifiedCustomDomainPasswordCredential", n => { VerifiedCustomDomainPasswordCredential = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PasswordCredential>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PasswordCredential.CreateFromDiscriminatorValue); } },
+                { "wafAllowedHeaders", n => { WafAllowedHeaders = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.WafAllowedHeadersDictionary>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.WafAllowedHeadersDictionary.CreateFromDiscriminatorValue); } },
+                { "wafIpRanges", n => { WafIpRanges = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IpRange>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IpRange.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "wafProvider", n => { WafProvider = n.GetStringValue(); } },
             };
         }
@@ -231,7 +231,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
             writer.WriteStringValue("alternateUrl", AlternateUrl);
             writer.WriteStringValue("applicationServerTimeout", ApplicationServerTimeout);
             writer.WriteStringValue("applicationType", ApplicationType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ExternalAuthenticationType>("externalAuthenticationType", ExternalAuthenticationType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ExternalAuthenticationType>("externalAuthenticationType", ExternalAuthenticationType);
             writer.WriteStringValue("externalUrl", ExternalUrl);
             writer.WriteStringValue("internalUrl", InternalUrl);
             writer.WriteBoolValue("isAccessibleViaZTNAClient", IsAccessibleViaZTNAClient);
@@ -247,16 +247,16 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
             writer.WriteBoolValue("isTranslateHostHeaderEnabled", IsTranslateHostHeaderEnabled);
             writer.WriteBoolValue("isTranslateLinksInBodyEnabled", IsTranslateLinksInBodyEnabled);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesApplicationSegment>("onPremisesApplicationSegments", OnPremisesApplicationSegments);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SegmentConfiguration>("segmentsConfiguration", SegmentsConfiguration);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.OnPremisesPublishingSingleSignOn>("singleSignOnSettings", SingleSignOnSettings);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.TrafficRoutingMethod>("trafficRoutingMethod", TrafficRoutingMethod);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesApplicationSegment>("onPremisesApplicationSegments", OnPremisesApplicationSegments);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SegmentConfiguration>("segmentsConfiguration", SegmentsConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.OnPremisesPublishingSingleSignOn>("singleSignOnSettings", SingleSignOnSettings);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.TrafficRoutingMethod>("trafficRoutingMethod", TrafficRoutingMethod);
             writer.WriteBoolValue("useAlternateUrlForTranslationAndRedirect", UseAlternateUrlForTranslationAndRedirect);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.VerifiedCustomDomainCertificatesMetadata>("verifiedCustomDomainCertificatesMetadata", VerifiedCustomDomainCertificatesMetadata);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.KeyCredential>("verifiedCustomDomainKeyCredential", VerifiedCustomDomainKeyCredential);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.PasswordCredential>("verifiedCustomDomainPasswordCredential", VerifiedCustomDomainPasswordCredential);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.WafAllowedHeadersDictionary>("wafAllowedHeaders", WafAllowedHeaders);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.IpRange>("wafIpRanges", WafIpRanges);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerifiedCustomDomainCertificatesMetadata>("verifiedCustomDomainCertificatesMetadata", VerifiedCustomDomainCertificatesMetadata);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.KeyCredential>("verifiedCustomDomainKeyCredential", VerifiedCustomDomainKeyCredential);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PasswordCredential>("verifiedCustomDomainPasswordCredential", VerifiedCustomDomainPasswordCredential);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.WafAllowedHeadersDictionary>("wafAllowedHeaders", WafAllowedHeaders);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IpRange>("wafIpRanges", WafIpRanges);
             writer.WriteStringValue("wafProvider", WafProvider);
             writer.WriteAdditionalData(AdditionalData);
         }

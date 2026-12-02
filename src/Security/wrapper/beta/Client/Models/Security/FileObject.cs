@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class FileObject : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class FileObject : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The content property</summary>
@@ -57,13 +57,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The otherProperties property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.StringValueDictionary? OtherProperties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.StringValueDictionary? OtherProperties { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.StringValueDictionary OtherProperties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.StringValueDictionary OtherProperties { get; set; }
 #endif
         /// <summary>The processingStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileProcessingStatus? ProcessingStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileProcessingStatus? ProcessingStatus { get; set; }
         /// <summary>The senderOrAuthors property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The size property</summary>
         public long? Size { get; set; }
         /// <summary>The sourceType property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SourceType? SourceType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SourceType? SourceType { get; set; }
         /// <summary>The subjectTitle property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -87,16 +87,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileObject"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileObject"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileObject CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileObject CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.security.ediscoveryFile" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryFile(),
-                _ => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileObject(),
+                "#microsoft.graph.security.ediscoveryFile" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryFile(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileObject(),
             };
         }
         /// <summary>
@@ -113,11 +113,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "extractedTextContent", n => { ExtractedTextContent = n.GetByteArrayValue(); } },
                 { "mediaType", n => { MediaType = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "otherProperties", n => { OtherProperties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.StringValueDictionary>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.StringValueDictionary.CreateFromDiscriminatorValue); } },
-                { "processingStatus", n => { ProcessingStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileProcessingStatus>(); } },
+                { "otherProperties", n => { OtherProperties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.StringValueDictionary>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.StringValueDictionary.CreateFromDiscriminatorValue); } },
+                { "processingStatus", n => { ProcessingStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileProcessingStatus>(); } },
                 { "senderOrAuthors", n => { SenderOrAuthors = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "size", n => { Size = n.GetLongValue(); } },
-                { "sourceType", n => { SourceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SourceType>(); } },
+                { "sourceType", n => { SourceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SourceType>(); } },
                 { "subjectTitle", n => { SubjectTitle = n.GetStringValue(); } },
             };
         }
@@ -135,11 +135,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteByteArrayValue("extractedTextContent", ExtractedTextContent);
             writer.WriteStringValue("mediaType", MediaType);
             writer.WriteStringValue("name", Name);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.StringValueDictionary>("otherProperties", OtherProperties);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileProcessingStatus>("processingStatus", ProcessingStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.StringValueDictionary>("otherProperties", OtherProperties);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileProcessingStatus>("processingStatus", ProcessingStatus);
             writer.WriteCollectionOfPrimitiveValues<string>("senderOrAuthors", SenderOrAuthors);
             writer.WriteLongValue("size", Size);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SourceType>("sourceType", SourceType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SourceType>("sourceType", SourceType);
             writer.WriteStringValue("subjectTitle", SubjectTitle);
         }
     }

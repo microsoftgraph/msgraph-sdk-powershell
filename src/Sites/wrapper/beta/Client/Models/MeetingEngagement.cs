@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,7 +25,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string EngagementSubType { get; set; }
 #endif
         /// <summary>The category of the engagement event. Required, non-nullable.</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.MeetingEngagementType? EngagementType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MeetingEngagementType? EngagementType { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -35,7 +35,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.MeetingEngagement"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MeetingEngagement"/> and sets the default values.
         /// </summary>
         public MeetingEngagement()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.MeetingEngagement"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MeetingEngagement"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Sites.Client.Models.MeetingEngagement CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MeetingEngagement CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.MeetingEngagement();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MeetingEngagement();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             {
                 { "dateTime", n => { DateTime = n.GetDateTimeOffsetValue(); } },
                 { "engagementSubType", n => { EngagementSubType = n.GetStringValue(); } },
-                { "engagementType", n => { EngagementType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.MeetingEngagementType>(); } },
+                { "engagementType", n => { EngagementType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MeetingEngagementType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
         }
@@ -74,7 +74,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDateTimeOffsetValue("dateTime", DateTime);
             writer.WriteStringValue("engagementSubType", EngagementSubType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.MeetingEngagementType>("engagementType", EngagementType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MeetingEngagementType>("engagementType", EngagementType);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);
         }

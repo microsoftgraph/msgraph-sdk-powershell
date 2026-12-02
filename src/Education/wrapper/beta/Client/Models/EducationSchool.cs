@@ -5,44 +5,44 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EducationSchool : global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationOrganization, IParsable
+    public partial class EducationSchool : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationOrganization, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Address of the school.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress? Address { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress? Address { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress Address { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress Address { get; set; }
 #endif
         /// <summary>The administrativeUnit property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.AdministrativeUnit? AdministrativeUnit { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AdministrativeUnit? AdministrativeUnit { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.AdministrativeUnit AdministrativeUnit { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AdministrativeUnit AdministrativeUnit { get; set; }
 #endif
         /// <summary>Classes taught at the school. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass>? Classes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass>? Classes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass> Classes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass> Classes { get; set; }
 #endif
         /// <summary>Entity who created the school.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.IdentitySet? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.IdentitySet? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.IdentitySet CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.IdentitySet CreatedBy { get; set; }
 #endif
         /// <summary>ID of school in syncing system.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -119,13 +119,13 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>Users in the school. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser>? Users { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser>? Users { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser> Users { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser> Users { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool"/> and sets the default values.
         /// </summary>
         public EducationSchool() : base()
         {
@@ -134,12 +134,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationSchool();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationSchool();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -149,10 +149,10 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "address", n => { Address = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress>(global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress.CreateFromDiscriminatorValue); } },
-                { "administrativeUnit", n => { AdministrativeUnit = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.AdministrativeUnit>(global::Microsoft.Graph.PowerShell.Education.Client.Models.AdministrativeUnit.CreateFromDiscriminatorValue); } },
-                { "classes", n => { Classes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Education.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "address", n => { Address = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress.CreateFromDiscriminatorValue); } },
+                { "administrativeUnit", n => { AdministrativeUnit = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AdministrativeUnit>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AdministrativeUnit.CreateFromDiscriminatorValue); } },
+                { "classes", n => { Classes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "externalId", n => { ExternalId = n.GetStringValue(); } },
                 { "externalPrincipalId", n => { ExternalPrincipalId = n.GetStringValue(); } },
                 { "fax", n => { Fax = n.GetStringValue(); } },
@@ -162,7 +162,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
                 { "principalEmail", n => { PrincipalEmail = n.GetStringValue(); } },
                 { "principalName", n => { PrincipalName = n.GetStringValue(); } },
                 { "schoolNumber", n => { SchoolNumber = n.GetStringValue(); } },
-                { "users", n => { Users = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "users", n => { Users = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -173,10 +173,10 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.PhysicalAddress>("address", Address);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.AdministrativeUnit>("administrativeUnit", AdministrativeUnit);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationClass>("classes", Classes);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.IdentitySet>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.PhysicalAddress>("address", Address);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AdministrativeUnit>("administrativeUnit", AdministrativeUnit);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationClass>("classes", Classes);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteStringValue("externalId", ExternalId);
             writer.WriteStringValue("externalPrincipalId", ExternalPrincipalId);
             writer.WriteStringValue("fax", Fax);
@@ -186,7 +186,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             writer.WriteStringValue("principalEmail", PrincipalEmail);
             writer.WriteStringValue("principalName", PrincipalName);
             writer.WriteStringValue("schoolNumber", SchoolNumber);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationUser>("users", Users);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationUser>("users", Users);
         }
     }
 }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Detailed settings for how the feature should set the review decision. For use when, auto-apply is enabled.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AutoReviewSettings? AutoReviewSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AutoReviewSettings? AutoReviewSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AutoReviewSettings AutoReviewSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AutoReviewSettings AutoReviewSettings { get; set; }
 #endif
         /// <summary>Indicates whether reviewers are required to provide a justification when reviewing access.</summary>
         public bool? JustificationRequiredOnApproval { get; set; }
@@ -45,15 +45,15 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Detailed settings for recurrence.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewRecurrenceSettings? RecurrenceSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewRecurrenceSettings? RecurrenceSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewRecurrenceSettings RecurrenceSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewRecurrenceSettings RecurrenceSettings { get; set; }
 #endif
         /// <summary>Indicates whether sending reminder emails to reviewers is enabled.</summary>
         public bool? RemindersEnabled { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSettings"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSettings"/> and sets the default values.
         /// </summary>
         public AccessReviewSettings()
         {
@@ -62,12 +62,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -81,11 +81,11 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
                 { "activityDurationInDays", n => { ActivityDurationInDays = n.GetIntValue(); } },
                 { "autoApplyReviewResultsEnabled", n => { AutoApplyReviewResultsEnabled = n.GetBoolValue(); } },
                 { "autoReviewEnabled", n => { AutoReviewEnabled = n.GetBoolValue(); } },
-                { "autoReviewSettings", n => { AutoReviewSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AutoReviewSettings>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AutoReviewSettings.CreateFromDiscriminatorValue); } },
+                { "autoReviewSettings", n => { AutoReviewSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AutoReviewSettings>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AutoReviewSettings.CreateFromDiscriminatorValue); } },
                 { "justificationRequiredOnApproval", n => { JustificationRequiredOnApproval = n.GetBoolValue(); } },
                 { "mailNotificationsEnabled", n => { MailNotificationsEnabled = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "recurrenceSettings", n => { RecurrenceSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewRecurrenceSettings>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewRecurrenceSettings.CreateFromDiscriminatorValue); } },
+                { "recurrenceSettings", n => { RecurrenceSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewRecurrenceSettings>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewRecurrenceSettings.CreateFromDiscriminatorValue); } },
                 { "remindersEnabled", n => { RemindersEnabled = n.GetBoolValue(); } },
             };
         }
@@ -100,11 +100,11 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             writer.WriteIntValue("activityDurationInDays", ActivityDurationInDays);
             writer.WriteBoolValue("autoApplyReviewResultsEnabled", AutoApplyReviewResultsEnabled);
             writer.WriteBoolValue("autoReviewEnabled", AutoReviewEnabled);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AutoReviewSettings>("autoReviewSettings", AutoReviewSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AutoReviewSettings>("autoReviewSettings", AutoReviewSettings);
             writer.WriteBoolValue("justificationRequiredOnApproval", JustificationRequiredOnApproval);
             writer.WriteBoolValue("mailNotificationsEnabled", MailNotificationsEnabled);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewRecurrenceSettings>("recurrenceSettings", RecurrenceSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewRecurrenceSettings>("recurrenceSettings", RecurrenceSettings);
             writer.WriteBoolValue("remindersEnabled", RemindersEnabled);
             writer.WriteAdditionalData(AdditionalData);
         }

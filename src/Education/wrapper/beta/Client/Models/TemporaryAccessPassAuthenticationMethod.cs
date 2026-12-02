@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TemporaryAccessPassAuthenticationMethod : global::Microsoft.Graph.PowerShell.Education.Client.Models.AuthenticationMethod, IParsable
+    public partial class TemporaryAccessPassAuthenticationMethod : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.AuthenticationMethod, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Determines whether the pass is limited to a one-time use. If true, the pass can be used once; if false, the pass can be used multiple times within the Temporary Access Pass lifetime.</summary>
@@ -27,7 +27,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         public string TemporaryAccessPass { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.TemporaryAccessPassAuthenticationMethod"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.TemporaryAccessPassAuthenticationMethod"/> and sets the default values.
         /// </summary>
         public TemporaryAccessPassAuthenticationMethod() : base()
         {
@@ -36,12 +36,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.TemporaryAccessPassAuthenticationMethod"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.TemporaryAccessPassAuthenticationMethod"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.TemporaryAccessPassAuthenticationMethod CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.TemporaryAccessPassAuthenticationMethod CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.TemporaryAccessPassAuthenticationMethod();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.TemporaryAccessPassAuthenticationMethod();
         }
         /// <summary>
         /// The deserialization information for the current model

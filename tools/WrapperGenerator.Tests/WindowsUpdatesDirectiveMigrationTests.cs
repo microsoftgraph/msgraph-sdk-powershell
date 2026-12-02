@@ -118,7 +118,7 @@ public sealed class WindowsUpdatesDirectiveMigrationTests
         Assert.Equal(228, survivors.Length);
         var names = survivors.Select(route => Naming.Resolve(
             new OperationInfo(new HttpMethod(route.Method), route.Path, Kind: route.Kind), config, apiVersion: "beta")).ToArray();
-        Assert.All(names, name => Assert.StartsWith("MgWindowsUpdates", name.Noun));
+        Assert.All(names, name => Assert.StartsWith("MgBetaWindowsUpdates", name.Noun));
         foreach (var group in names.GroupBy(name => (name.VerbName, name.Noun)))
         {
             if (group.Count() == 1)
@@ -131,28 +131,28 @@ public sealed class WindowsUpdatesDirectiveMigrationTests
     }
 
     [Theory]
-    [InlineData("GET", "/admin/windows/updates/catalog/entries", "Get", "MgWindowsUpdatesCatalogEntry")]
-    [InlineData("GET", "/admin/windows/updates/catalog/entries/{catalogEntry-id}", "Get", "MgWindowsUpdatesCatalogEntry")]
-    [InlineData("GET", "/admin/windows/updates/catalog/entries/$count", "Get", "MgWindowsUpdatesCatalogEntryCount")]
-    [InlineData("POST", "/admin/windows/updates/deployments", "New", "MgWindowsUpdatesDeployment")]
-    [InlineData("GET", "/admin/windows/updates/deployments/{deployment-id}/audience/applicableContent", "Get", "MgWindowsUpdatesDeploymentAudienceApplicableContent")]
-    [InlineData("GET", "/admin/windows/updates/deployments/{deployment-id}/audience/exclusions/$count", "Get", "MgWindowsUpdatesDeploymentAudienceExclusionCount")]
-    [InlineData("GET", "/admin/windows/updates/deployments/{deployment-id}/audience/members/{updatableAsset-id}", "Get", "MgWindowsUpdatesDeploymentAudienceMember")]
-    [InlineData("GET", "/admin/windows/updates/policies", "Get", "MgWindowsUpdatesPolicy")]
-    [InlineData("PATCH", "/admin/windows/updates/policies/{policy-id}", "Update", "MgWindowsUpdatesPolicy")]
-    [InlineData("GET", "/admin/windows/updates/policies/$count", "Get", "MgWindowsUpdatesPolicyCount")]
-    [InlineData("GET", "/admin/windows/updates/updatePolicies", "Get", "MgWindowsUpdatesUpdatePolicy")]
-    [InlineData("POST", "/admin/windows/updates/updatePolicies", "New", "MgWindowsUpdatesUpdatePolicy")]
-    [InlineData("PATCH", "/admin/windows/updates/updatePolicies/{updatePolicy-id}", "Update", "MgWindowsUpdatesUpdatePolicy")]
-    [InlineData("GET", "/admin/windows/updates/updatePolicies/$count", "Get", "MgWindowsUpdatesUpdatePolicyCount")]
-    [InlineData("GET", "/admin/windows/updates/updatePolicies/{updatePolicy-id}/audience", "Get", "MgWindowsUpdatesPolicyAudience")]
-    [InlineData("GET", "/admin/windows/updates/updatePolicies/{updatePolicy-id}/complianceChanges", "Get", "MgWindowsUpdatesPolicyComplianceChange")]
-    [InlineData("GET", "/admin/windows/updates/products/{product-id}/revisions/{productRevision-id}/catalogEntry", "Get", "MgWindowsUpdatesProductRevisionCatalogEntry")]
-    [InlineData("GET", "/admin/windows/updates/resourceConnections", "Get", "MgWindowsUpdatesResourceConnection")]
-    [InlineData("POST", "/admin/windows/updates/deployments/{deployment-id}/audience/microsoft.graph.windowsUpdates.updateAudienceById", "Invoke", "MgWindowsUpdatesDeploymentAudienceUpdateAudienceById")]
-    [InlineData("POST", "/admin/windows/updates/updatableAssets/{updatableAsset-id}/microsoft.graph.windowsUpdates.addMembers", "Invoke", "MgWindowsUpdatesUpdatableAssetAddMembers")]
-    [InlineData("GET", "/admin/windows/updates/products/microsoft.graph.windowsUpdates.findByCatalogId(catalogID='{catalogID}')", "Get", "MgWindowsUpdatesProductFindByCatalogIdWithCatalogID")]
-    [InlineData("GET", "/admin/windows/updates/products/{product-id}/microsoft.graph.windowsUpdates.getKnownIssuesByTimeRange(daysInPast={daysInPast},includeAllActive=@includeAllActive)", "Get", "MgWindowsUpdatesProductGetKnownIssuesByTimeRangeWithDaysInPastWithIncludeAllActive")]
+    [InlineData("GET", "/admin/windows/updates/catalog/entries", "Get", "MgBetaWindowsUpdatesCatalogEntry")]
+    [InlineData("GET", "/admin/windows/updates/catalog/entries/{catalogEntry-id}", "Get", "MgBetaWindowsUpdatesCatalogEntry")]
+    [InlineData("GET", "/admin/windows/updates/catalog/entries/$count", "Get", "MgBetaWindowsUpdatesCatalogEntryCount")]
+    [InlineData("POST", "/admin/windows/updates/deployments", "New", "MgBetaWindowsUpdatesDeployment")]
+    [InlineData("GET", "/admin/windows/updates/deployments/{deployment-id}/audience/applicableContent", "Get", "MgBetaWindowsUpdatesDeploymentAudienceApplicableContent")]
+    [InlineData("GET", "/admin/windows/updates/deployments/{deployment-id}/audience/exclusions/$count", "Get", "MgBetaWindowsUpdatesDeploymentAudienceExclusionCount")]
+    [InlineData("GET", "/admin/windows/updates/deployments/{deployment-id}/audience/members/{updatableAsset-id}", "Get", "MgBetaWindowsUpdatesDeploymentAudienceMember")]
+    [InlineData("GET", "/admin/windows/updates/policies", "Get", "MgBetaWindowsUpdatesPolicy")]
+    [InlineData("PATCH", "/admin/windows/updates/policies/{policy-id}", "Update", "MgBetaWindowsUpdatesPolicy")]
+    [InlineData("GET", "/admin/windows/updates/policies/$count", "Get", "MgBetaWindowsUpdatesPolicyCount")]
+    [InlineData("GET", "/admin/windows/updates/updatePolicies", "Get", "MgBetaWindowsUpdatesUpdatePolicy")]
+    [InlineData("POST", "/admin/windows/updates/updatePolicies", "New", "MgBetaWindowsUpdatesUpdatePolicy")]
+    [InlineData("PATCH", "/admin/windows/updates/updatePolicies/{updatePolicy-id}", "Update", "MgBetaWindowsUpdatesUpdatePolicy")]
+    [InlineData("GET", "/admin/windows/updates/updatePolicies/$count", "Get", "MgBetaWindowsUpdatesUpdatePolicyCount")]
+    [InlineData("GET", "/admin/windows/updates/updatePolicies/{updatePolicy-id}/audience", "Get", "MgBetaWindowsUpdatesPolicyAudience")]
+    [InlineData("GET", "/admin/windows/updates/updatePolicies/{updatePolicy-id}/complianceChanges", "Get", "MgBetaWindowsUpdatesPolicyComplianceChange")]
+    [InlineData("GET", "/admin/windows/updates/products/{product-id}/revisions/{productRevision-id}/catalogEntry", "Get", "MgBetaWindowsUpdatesProductRevisionCatalogEntry")]
+    [InlineData("GET", "/admin/windows/updates/resourceConnections", "Get", "MgBetaWindowsUpdatesResourceConnection")]
+    [InlineData("POST", "/admin/windows/updates/deployments/{deployment-id}/audience/microsoft.graph.windowsUpdates.updateAudienceById", "Invoke", "MgBetaWindowsUpdatesDeploymentAudienceUpdateAudienceById")]
+    [InlineData("POST", "/admin/windows/updates/updatableAssets/{updatableAsset-id}/microsoft.graph.windowsUpdates.addMembers", "Invoke", "MgBetaWindowsUpdatesUpdatableAssetAddMembers")]
+    [InlineData("GET", "/admin/windows/updates/products/microsoft.graph.windowsUpdates.findByCatalogId(catalogID='{catalogID}')", "Get", "MgBetaWindowsUpdatesProductFindByCatalogIdWithCatalogID")]
+    [InlineData("GET", "/admin/windows/updates/products/{product-id}/microsoft.graph.windowsUpdates.getKnownIssuesByTimeRange(daysInPast={daysInPast},includeAllActive=@includeAllActive)", "Get", "MgBetaWindowsUpdatesProductGetKnownIssuesByTimeRangeWithDaysInPastWithIncludeAllActive")]
     public void SharedSubjectRenamesPreserveSelectedAndNeighboringNames(
         string method, string path, string expectedVerb, string expectedNoun)
     {
@@ -161,7 +161,7 @@ public sealed class WindowsUpdatesDirectiveMigrationTests
         Assert.False(CmdletConfigurator.IsSuppressed(new HttpMethod(method), path, config, apiVersion: "beta"));
         var name = Naming.Resolve(new OperationInfo(new HttpMethod(method), path, Kind: route.Kind), config, apiVersion: "beta");
         Assert.Equal(expectedVerb, name.VerbName);
-        Assert.Equal(expectedNoun, name.Noun);
+        Assert.Equal(ProfileName.For(expectedNoun, "beta"), name.Noun);
     }
 
     [Theory]
@@ -174,7 +174,7 @@ public sealed class WindowsUpdatesDirectiveMigrationTests
         var config = new GeneratorConfig("Test.Client", "unused", useCollisionData);
         var name = Naming.Resolve(new OperationInfo(HttpMethod.Get,
             "/admin/windows/updates/futureItems/{futureItem-id}"), config, apiVersion: profile);
-        Assert.Equal("MgWindowsUpdatesFutureItem", name.Noun);
+        Assert.Equal(ProfileName.For("MgWindowsUpdatesFutureItem", profile), name.Noun);
         Assert.Equal("AdminWindowsUpdateFutureItem", CmdletConfigurator.ApplyNounOverrides(HttpMethod.Get,
             "/admin/windows/updateSettings/futureItems", "AdminWindowsUpdateFutureItem", config, profile));
     }

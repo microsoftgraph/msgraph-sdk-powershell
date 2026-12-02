@@ -5,48 +5,48 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EducationAssignmentSettings : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class EducationAssignmentSettings : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The default grading scheme for assignments created in this class.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingScheme? DefaultGradingScheme { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingScheme? DefaultGradingScheme { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingScheme DefaultGradingScheme { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingScheme DefaultGradingScheme { get; set; }
 #endif
         /// <summary>When set, enables users to weight assignments differently when computing a class average grade.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingCategory>? GradingCategories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingCategory>? GradingCategories { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingCategory> GradingCategories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingCategory> GradingCategories { get; set; }
 #endif
         /// <summary>The grading schemes that can be attached to assignments created in this class.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingScheme>? GradingSchemes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingScheme>? GradingSchemes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingScheme> GradingSchemes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingScheme> GradingSchemes { get; set; }
 #endif
         /// <summary>Indicates whether turn-in celebration animation is shown. If true, the animation doesn&apos;t show. The default value is false.</summary>
         public bool? SubmissionAnimationDisabled { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAssignmentSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAssignmentSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAssignmentSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAssignmentSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAssignmentSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAssignmentSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,9 +56,9 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "defaultGradingScheme", n => { DefaultGradingScheme = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingScheme>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingScheme.CreateFromDiscriminatorValue); } },
-                { "gradingCategories", n => { GradingCategories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingCategory>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingCategory.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "gradingSchemes", n => { GradingSchemes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingScheme>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingScheme.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "defaultGradingScheme", n => { DefaultGradingScheme = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingScheme>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingScheme.CreateFromDiscriminatorValue); } },
+                { "gradingCategories", n => { GradingCategories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingCategory>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingCategory.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "gradingSchemes", n => { GradingSchemes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingScheme>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingScheme.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "submissionAnimationDisabled", n => { SubmissionAnimationDisabled = n.GetBoolValue(); } },
             };
         }
@@ -70,9 +70,9 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingScheme>("defaultGradingScheme", DefaultGradingScheme);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingCategory>("gradingCategories", GradingCategories);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingScheme>("gradingSchemes", GradingSchemes);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingScheme>("defaultGradingScheme", DefaultGradingScheme);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingCategory>("gradingCategories", GradingCategories);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingScheme>("gradingSchemes", GradingSchemes);
             writer.WriteBoolValue("submissionAnimationDisabled", SubmissionAnimationDisabled);
         }
     }

@@ -5,25 +5,25 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SlaPolicyCriteriaBlock : global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyConditionBase, IParsable
+    public partial class SlaPolicyCriteriaBlock : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyConditionBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The leaf conditions or nested groups evaluated by this block. The maximum nesting depth is two.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyConditionBase>? Conditions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyConditionBase>? Conditions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyConditionBase> Conditions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyConditionBase> Conditions { get; set; }
 #endif
         /// <summary>The logicalOperator property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyLogicalOperator? LogicalOperator { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyLogicalOperator? LogicalOperator { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock"/> and sets the default values.
         /// </summary>
         public SlaPolicyCriteriaBlock() : base()
         {
@@ -32,12 +32,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -47,8 +47,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "conditions", n => { Conditions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyConditionBase>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyConditionBase.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "logicalOperator", n => { LogicalOperator = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyLogicalOperator>(); } },
+                { "conditions", n => { Conditions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyConditionBase>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyConditionBase.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "logicalOperator", n => { LogicalOperator = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyLogicalOperator>(); } },
             };
         }
         /// <summary>
@@ -59,8 +59,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyConditionBase>("conditions", Conditions);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyLogicalOperator>("logicalOperator", LogicalOperator);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyConditionBase>("conditions", Conditions);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyLogicalOperator>("logicalOperator", LogicalOperator);
         }
     }
 }

@@ -5,38 +5,38 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PartnerSecurity : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class PartnerSecurity : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The security alerts or a vulnerability of a Cloud Solution Provider (CSP) partner&apos;s customer that the partner must be made aware of for further action.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurityAlert>? SecurityAlerts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurityAlert>? SecurityAlerts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurityAlert> SecurityAlerts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurityAlert> SecurityAlerts { get; set; }
 #endif
         /// <summary>The security score calculated for the CSP partner and their customers.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurityScore? SecurityScore { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurityScore? SecurityScore { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurityScore SecurityScore { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurityScore SecurityScore { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurity();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurity();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -46,8 +46,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "securityAlerts", n => { SecurityAlerts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurityAlert>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurityAlert.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "securityScore", n => { SecurityScore = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurityScore>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurityScore.CreateFromDiscriminatorValue); } },
+                { "securityAlerts", n => { SecurityAlerts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurityAlert>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurityAlert.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "securityScore", n => { SecurityScore = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurityScore>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurityScore.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -58,8 +58,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurityAlert>("securityAlerts", SecurityAlerts);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PartnerSecurityScore>("securityScore", SecurityScore);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurityAlert>("securityAlerts", SecurityAlerts);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PartnerSecurityScore>("securityScore", SecurityScore);
         }
     }
 }

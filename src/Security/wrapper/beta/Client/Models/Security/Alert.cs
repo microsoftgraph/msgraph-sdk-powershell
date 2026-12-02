@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Alert : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class Alert : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The adversary or activity group that is associated with this alert.</summary>
@@ -23,10 +23,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>A collection of other alert properties, including user-defined properties. Any custom details defined in the alert, and any dynamic content in the alert details, are stored here.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Dictionary? AdditionalDataProperty { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Dictionary? AdditionalDataProperty { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Dictionary AdditionalDataProperty { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Dictionary AdditionalDataProperty { get; set; }
 #endif
         /// <summary>The ID of the policy that generated the alert, and populated when there is a specific policy that generated the alert, whether configured by a customer or a built-in policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -69,24 +69,24 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string Category { get; set; }
 #endif
         /// <summary>Specifies whether the alert represents a true threat. The possible values are: unknown, falsePositive, truePositive, informationalExpectedActivity, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertClassification? Classification { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertClassification? Classification { get; set; }
         /// <summary>Array of comments created by the Security Operations (SecOps) team during the alert management process.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertComment>? Comments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertComment>? Comments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertComment> Comments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertComment> Comments { get; set; }
 #endif
         /// <summary>Time when Microsoft 365 Defender created the alert.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>User defined custom fields with string values.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Dictionary? CustomDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Dictionary? CustomDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Dictionary CustomDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Dictionary CustomDetails { get; set; }
 #endif
         /// <summary>String value describing each alert.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -97,7 +97,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string Description { get; set; }
 #endif
         /// <summary>Detection technology or sensor that identified the notable component or activity.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionSource? DetectionSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionSource? DetectionSource { get; set; }
         /// <summary>The ID of the detector that triggered the alert.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -107,14 +107,14 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string DetectorId { get; set; }
 #endif
         /// <summary>Specifies the result of the investigation, whether the alert represents a true attack, and if so, the nature of the attack. The possible values are: unknown, apt, malware, securityPersonnel, securityTesting, unwantedSoftware, other, multiStagedAttack, compromisedAccount, phishing, maliciousUserActivity, notMalicious, notEnoughDataToValidate, confirmedActivity, lineOfBusinessApplication, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertDetermination? Determination { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertDetermination? Determination { get; set; }
         /// <summary>Collection of evidence related to the alert.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertEvidence>? Evidence { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertEvidence>? Evidence { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertEvidence> Evidence { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertEvidence> Evidence { get; set; }
 #endif
         /// <summary>The earliest activity associated with the alert.</summary>
         public DateTimeOffset? FirstActivityDateTime { get; set; }
@@ -135,7 +135,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string IncidentWebUrl { get; set; }
 #endif
         /// <summary>Information on the current status of the investigation. The possible values are: unknown, terminated, successfullyRemediated, benign, failed, partiallyRemediated, running, pendingApproval, pendingResource, queued, innerFailure, preexistingAlert, unsupportedOs, unsupportedAlertType, suppressedAlert, partiallyInvestigated, terminatedByUser, terminatedBySystem, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.InvestigationState? InvestigationState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.InvestigationState? InvestigationState { get; set; }
         /// <summary>The oldest activity associated with the alert.</summary>
         public DateTimeOffset? LastActivityDateTime { get; set; }
         /// <summary>Time when the alert was last updated at Microsoft 365 Defender.</summary>
@@ -175,11 +175,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Time when the alert was resolved.</summary>
         public DateTimeOffset? ResolvedDateTime { get; set; }
         /// <summary>The serviceSource property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ServiceSource? ServiceSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ServiceSource? ServiceSource { get; set; }
         /// <summary>The severity property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertSeverity? Severity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertSeverity? Severity { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertStatus? Status { get; set; }
         /// <summary>The system tags associated with the alert.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -223,12 +223,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Alert"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Alert"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Alert CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Alert CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Alert();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Alert();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -239,25 +239,25 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "actorDisplayName", n => { ActorDisplayName = n.GetStringValue(); } },
-                { "additionalData", n => { AdditionalDataProperty = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Dictionary>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Dictionary.CreateFromDiscriminatorValue); } },
+                { "additionalData", n => { AdditionalDataProperty = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Dictionary>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Dictionary.CreateFromDiscriminatorValue); } },
                 { "alertPolicyId", n => { AlertPolicyId = n.GetStringValue(); } },
                 { "alertWebUrl", n => { AlertWebUrl = n.GetStringValue(); } },
                 { "assignedTo", n => { AssignedTo = n.GetStringValue(); } },
                 { "categories", n => { Categories = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "category", n => { Category = n.GetStringValue(); } },
-                { "classification", n => { Classification = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertClassification>(); } },
-                { "comments", n => { Comments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertComment>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertComment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "classification", n => { Classification = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertClassification>(); } },
+                { "comments", n => { Comments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertComment>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertComment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "customDetails", n => { CustomDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Dictionary>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Dictionary.CreateFromDiscriminatorValue); } },
+                { "customDetails", n => { CustomDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Dictionary>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Dictionary.CreateFromDiscriminatorValue); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "detectionSource", n => { DetectionSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionSource>(); } },
+                { "detectionSource", n => { DetectionSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionSource>(); } },
                 { "detectorId", n => { DetectorId = n.GetStringValue(); } },
-                { "determination", n => { Determination = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertDetermination>(); } },
-                { "evidence", n => { Evidence = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertEvidence>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertEvidence.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "determination", n => { Determination = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertDetermination>(); } },
+                { "evidence", n => { Evidence = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertEvidence>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertEvidence.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "firstActivityDateTime", n => { FirstActivityDateTime = n.GetDateTimeOffsetValue(); } },
                 { "incidentId", n => { IncidentId = n.GetStringValue(); } },
                 { "incidentWebUrl", n => { IncidentWebUrl = n.GetStringValue(); } },
-                { "investigationState", n => { InvestigationState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.InvestigationState>(); } },
+                { "investigationState", n => { InvestigationState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.InvestigationState>(); } },
                 { "lastActivityDateTime", n => { LastActivityDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastUpdateDateTime", n => { LastUpdateDateTime = n.GetDateTimeOffsetValue(); } },
                 { "mitreTechniques", n => { MitreTechniques = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -265,9 +265,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "providerAlertId", n => { ProviderAlertId = n.GetStringValue(); } },
                 { "recommendedActions", n => { RecommendedActions = n.GetStringValue(); } },
                 { "resolvedDateTime", n => { ResolvedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "serviceSource", n => { ServiceSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ServiceSource>(); } },
-                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertSeverity>(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertStatus>(); } },
+                { "serviceSource", n => { ServiceSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ServiceSource>(); } },
+                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertSeverity>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertStatus>(); } },
                 { "systemTags", n => { SystemTags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
                 { "threatDisplayName", n => { ThreatDisplayName = n.GetStringValue(); } },
@@ -284,25 +284,25 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("actorDisplayName", ActorDisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Dictionary>("additionalData", AdditionalDataProperty);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Dictionary>("additionalData", AdditionalDataProperty);
             writer.WriteStringValue("alertPolicyId", AlertPolicyId);
             writer.WriteStringValue("alertWebUrl", AlertWebUrl);
             writer.WriteStringValue("assignedTo", AssignedTo);
             writer.WriteCollectionOfPrimitiveValues<string>("categories", Categories);
             writer.WriteStringValue("category", Category);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertClassification>("classification", Classification);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertComment>("comments", Comments);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertClassification>("classification", Classification);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertComment>("comments", Comments);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Dictionary>("customDetails", CustomDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Dictionary>("customDetails", CustomDetails);
             writer.WriteStringValue("description", Description);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionSource>("detectionSource", DetectionSource);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionSource>("detectionSource", DetectionSource);
             writer.WriteStringValue("detectorId", DetectorId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertDetermination>("determination", Determination);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertEvidence>("evidence", Evidence);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertDetermination>("determination", Determination);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertEvidence>("evidence", Evidence);
             writer.WriteDateTimeOffsetValue("firstActivityDateTime", FirstActivityDateTime);
             writer.WriteStringValue("incidentId", IncidentId);
             writer.WriteStringValue("incidentWebUrl", IncidentWebUrl);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.InvestigationState>("investigationState", InvestigationState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.InvestigationState>("investigationState", InvestigationState);
             writer.WriteDateTimeOffsetValue("lastActivityDateTime", LastActivityDateTime);
             writer.WriteDateTimeOffsetValue("lastUpdateDateTime", LastUpdateDateTime);
             writer.WriteCollectionOfPrimitiveValues<string>("mitreTechniques", MitreTechniques);
@@ -310,9 +310,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteStringValue("providerAlertId", ProviderAlertId);
             writer.WriteStringValue("recommendedActions", RecommendedActions);
             writer.WriteDateTimeOffsetValue("resolvedDateTime", ResolvedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ServiceSource>("serviceSource", ServiceSource);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertSeverity>("severity", Severity);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ServiceSource>("serviceSource", ServiceSource);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertSeverity>("severity", Severity);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertStatus>("status", Status);
             writer.WriteCollectionOfPrimitiveValues<string>("systemTags", SystemTags);
             writer.WriteStringValue("tenantId", TenantId);
             writer.WriteStringValue("threatDisplayName", ThreatDisplayName);

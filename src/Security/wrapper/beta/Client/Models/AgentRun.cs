@@ -5,21 +5,21 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     /// <summary>
     /// An agent&apos;s contribution to a session. Read this resource to observe the agent&apos;s processing status.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class AgentRun : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class AgentRun : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     {
         /// <summary>Embedded description of the agent that performed a run, without an independently addressable catalog.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.AgentInfo? Agent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgentInfo? Agent { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.AgentInfo Agent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgentInfo Agent { get; set; }
 #endif
         /// <summary>The UTC date and time when the run completed successfully, in ISO 8601 format. Absent otherwise. Read-only.</summary>
         public DateTimeOffset? CompletedDateTime { get; private set; }
@@ -30,33 +30,33 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The run-level failure details, when available. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.AgentRunFailureInfo? FailureInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgentRunFailureInfo? FailureInfo { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.AgentRunFailureInfo FailureInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgentRunFailureInfo FailureInfo { get; private set; }
 #endif
         /// <summary>The initiating principals recorded by the service, when available. Read-only. This property doesn&apos;t select an execution identity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationIdentitySet? InitiatedBy { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationIdentitySet? InitiatedBy { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationIdentitySet InitiatedBy { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationIdentitySet InitiatedBy { get; private set; }
 #endif
         /// <summary>The UTC date and time when the resource was last updated, in ISO 8601 format. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
         /// <summary>Read-only investigation messages contained by this run; id maps backend messageId. Supports collection and keyed reads. Message creation is not supported. Collection overflow requires an @odata.nextLink preserving tenant, caller, parent and query context; this schema requirement does not attest runtime implementation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessage>? Messages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessage>? Messages { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessage> Messages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessage> Messages { get; set; }
 #endif
         /// <summary>The UTC start timestamp, in ISO 8601 format. Currently reflects creation time, not a distinct execution-start measurement. Read-only.</summary>
         public DateTimeOffset? StartedDateTime { get; private set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.LongRunningOperationStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LongRunningOperationStatus? Status { get; set; }
         /// <summary>Additional processing detail, including pendingInput or canceled, when the status alone doesn&apos;t describe the source lifecycle. Read-only. Doesn&apos;t support $filter.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -68,12 +68,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.AgentRun"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgentRun"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.AgentRun CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgentRun CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.AgentRun();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgentRun();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -83,16 +83,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "agent", n => { Agent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.AgentInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.AgentInfo.CreateFromDiscriminatorValue); } },
+                { "agent", n => { Agent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgentInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgentInfo.CreateFromDiscriminatorValue); } },
                 { "completedDateTime", n => { CompletedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "durationInMilliseconds", n => { DurationInMilliseconds = n.GetLongValue(); } },
-                { "failureInfo", n => { FailureInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.AgentRunFailureInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.AgentRunFailureInfo.CreateFromDiscriminatorValue); } },
-                { "initiatedBy", n => { InitiatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationIdentitySet>(global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationIdentitySet.CreateFromDiscriminatorValue); } },
+                { "failureInfo", n => { FailureInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgentRunFailureInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgentRunFailureInfo.CreateFromDiscriminatorValue); } },
+                { "initiatedBy", n => { InitiatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationIdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationIdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "messages", n => { Messages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessage>(global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessage.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "messages", n => { Messages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessage>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessage.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "startedDateTime", n => { StartedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.LongRunningOperationStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LongRunningOperationStatus>(); } },
                 { "statusDetail", n => { StatusDetail = n.GetStringValue(); } },
             };
         }
@@ -104,9 +104,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.AgentInfo>("agent", Agent);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessage>("messages", Messages);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.LongRunningOperationStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgentInfo>("agent", Agent);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessage>("messages", Messages);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LongRunningOperationStatus>("status", Status);
         }
     }
 }

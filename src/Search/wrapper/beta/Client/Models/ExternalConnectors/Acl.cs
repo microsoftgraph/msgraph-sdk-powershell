@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -13,11 +13,11 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
     #pragma warning restore CS1591
     {
         /// <summary>The accessType property</summary>
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.AccessType? AccessType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.AccessType? AccessType { get; set; }
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The source of identity. Possible values are azureActiveDirectory or external.</summary>
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.IdentitySourceType? IdentitySource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.IdentitySourceType? IdentitySource { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -27,7 +27,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         public string OdataType { get; set; }
 #endif
         /// <summary>The type property</summary>
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.AclType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.AclType? Type { get; set; }
         /// <summary>The unique identifer of the identity. For Microsoft Entra identities, value is set to the object identifier of the user, group or tenant for types user, group and everyone (and everyoneExceptGuests) respectively. For external groups, value is set to the ID of the externalGroup.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -37,7 +37,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         public string Value { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Acl"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Acl"/> and sets the default values.
         /// </summary>
         public Acl()
         {
@@ -46,12 +46,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Acl"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Acl"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Acl CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Acl CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Acl();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Acl();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -61,10 +61,10 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "accessType", n => { AccessType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.AccessType>(); } },
-                { "identitySource", n => { IdentitySource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.IdentitySourceType>(); } },
+                { "accessType", n => { AccessType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.AccessType>(); } },
+                { "identitySource", n => { IdentitySource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.IdentitySourceType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.AclType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.AclType>(); } },
                 { "value", n => { Value = n.GetStringValue(); } },
             };
         }
@@ -75,10 +75,10 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.AccessType>("accessType", AccessType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.IdentitySourceType>("identitySource", IdentitySource);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.AccessType>("accessType", AccessType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.IdentitySourceType>("identitySource", IdentitySource);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.AclType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.AclType>("type", Type);
             writer.WriteStringValue("value", Value);
             writer.WriteAdditionalData(AdditionalData);
         }

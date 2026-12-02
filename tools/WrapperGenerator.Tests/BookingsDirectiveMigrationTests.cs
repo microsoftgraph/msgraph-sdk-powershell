@@ -112,13 +112,13 @@ public sealed class BookingsDirectiveMigrationTests
         var config = new GeneratorConfig("Test.Client", "unused");
         var expected = new[]
         {
-            ("GET", "/solutions/bookingBusinesses/{bookingBusiness-id}", "solution_GetBookingBusiness", "MgBookingBusiness"),
-            ("PATCH", "/solutions/bookingBusinesses/{bookingBusiness-id}", "solution_UpdateBookingBusiness", "MgBookingBusiness"),
-            ("POST", "/solutions/bookingCurrencies", "solution_CreateBookingCurrency", "MgBookingCurrency"),
-            ("GET", "/solutions/virtualEvents/events/{virtualEvent-id}", "solution.virtualEvent_GetEvent", "MgVirtualEvent"),
-            ("PATCH", "/solutions/virtualEvents/events/{virtualEvent-id}", "solution.virtualEvent_UpdateEvent", "MgVirtualEvent"),
-            ("DELETE", "/solutions/virtualEvents/events/{virtualEvent-id}", "solution.virtualEvent_DeleteEvent", "MgVirtualEvent"),
-            ("GET", "/solutions/virtualEvents/webinars/{virtualEventWebinar-id}", "solution.virtualEvent_GetWebinar", "MgVirtualEventWebinar"),
+            ("GET", "/solutions/bookingBusinesses/{bookingBusiness-id}", "solution_GetBookingBusiness", ProfileName.For("MgBookingBusiness", profile)),
+            ("PATCH", "/solutions/bookingBusinesses/{bookingBusiness-id}", "solution_UpdateBookingBusiness", ProfileName.For("MgBookingBusiness", profile)),
+            ("POST", "/solutions/bookingCurrencies", "solution_CreateBookingCurrency", ProfileName.For("MgBookingCurrency", profile)),
+            ("GET", "/solutions/virtualEvents/events/{virtualEvent-id}", "solution.virtualEvent_GetEvent", ProfileName.For("MgVirtualEvent", profile)),
+            ("PATCH", "/solutions/virtualEvents/events/{virtualEvent-id}", "solution.virtualEvent_UpdateEvent", ProfileName.For("MgVirtualEvent", profile)),
+            ("DELETE", "/solutions/virtualEvents/events/{virtualEvent-id}", "solution.virtualEvent_DeleteEvent", ProfileName.For("MgVirtualEvent", profile)),
+            ("GET", "/solutions/virtualEvents/webinars/{virtualEventWebinar-id}", "solution.virtualEvent_GetWebinar", ProfileName.For("MgVirtualEventWebinar", profile)),
         };
         foreach (var (method, path, operationId, noun) in expected)
         {
@@ -147,7 +147,7 @@ public sealed class BookingsDirectiveMigrationTests
             Assert.Equal("SolutionBackupRestore",
                 CmdletConfigurator.ApplyNounOverrides(HttpMethod.Get, path, "SolutionBackupRestore", config, profile));
         }
-        Assert.Equal("MgSolutionBackupRestore",
+        Assert.Equal(ProfileName.For("MgSolutionBackupRestore", profile),
             Naming.Resolve(new OperationInfo(HttpMethod.Get, "/solutions/backupRestore"), config, profile).Noun);
     }
 

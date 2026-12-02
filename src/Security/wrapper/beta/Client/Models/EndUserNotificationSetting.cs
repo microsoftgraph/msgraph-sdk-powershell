@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,7 +15,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Notification preference. The possible values are: unknown, microsoft, custom, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EndUserNotificationPreference? NotificationPreference { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EndUserNotificationPreference? NotificationPreference { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -27,15 +27,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Positive reinforcement detail.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.PositiveReinforcementNotification? PositiveReinforcement { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PositiveReinforcementNotification? PositiveReinforcement { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.PositiveReinforcementNotification PositiveReinforcement { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PositiveReinforcementNotification PositiveReinforcement { get; set; }
 #endif
         /// <summary>End user notification type. The possible values are: unknown, noTraining, trainingSelected, noNotification, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EndUserNotificationSettingType? SettingType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EndUserNotificationSettingType? SettingType { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.EndUserNotificationSetting"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EndUserNotificationSetting"/> and sets the default values.
         /// </summary>
         public EndUserNotificationSetting()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.EndUserNotificationSetting"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EndUserNotificationSetting"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.EndUserNotificationSetting CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EndUserNotificationSetting CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.EndUserNotificationSetting();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EndUserNotificationSetting();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,10 +59,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "notificationPreference", n => { NotificationPreference = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EndUserNotificationPreference>(); } },
+                { "notificationPreference", n => { NotificationPreference = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EndUserNotificationPreference>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "positiveReinforcement", n => { PositiveReinforcement = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.PositiveReinforcementNotification>(global::Microsoft.Graph.PowerShell.Security.Client.Models.PositiveReinforcementNotification.CreateFromDiscriminatorValue); } },
-                { "settingType", n => { SettingType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EndUserNotificationSettingType>(); } },
+                { "positiveReinforcement", n => { PositiveReinforcement = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PositiveReinforcementNotification>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PositiveReinforcementNotification.CreateFromDiscriminatorValue); } },
+                { "settingType", n => { SettingType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EndUserNotificationSettingType>(); } },
             };
         }
         /// <summary>
@@ -72,10 +72,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EndUserNotificationPreference>("notificationPreference", NotificationPreference);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EndUserNotificationPreference>("notificationPreference", NotificationPreference);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.PositiveReinforcementNotification>("positiveReinforcement", PositiveReinforcement);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EndUserNotificationSettingType>("settingType", SettingType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PositiveReinforcementNotification>("positiveReinforcement", PositiveReinforcement);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EndUserNotificationSettingType>("settingType", SettingType);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

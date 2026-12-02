@@ -5,43 +5,43 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ParticipantBase : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Entity, IParsable
+    public partial class ParticipantBase : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>List of administrativeUnitInfo of the call participant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo>? AdministrativeUnitInfos { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo>? AdministrativeUnitInfos { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo> AdministrativeUnitInfos { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo> AdministrativeUnitInfos { get; set; }
 #endif
         /// <summary>The identity of the call participant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommunicationsIdentitySet? Identity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommunicationsIdentitySet? Identity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommunicationsIdentitySet Identity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommunicationsIdentitySet Identity { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.ParticipantBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.ParticipantBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.ParticipantBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.ParticipantBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.callRecords.organizer" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Organizer(),
-                "#microsoft.graph.callRecords.participant" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Participant(),
-                _ => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.ParticipantBase(),
+                "#microsoft.graph.callRecords.organizer" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Organizer(),
+                "#microsoft.graph.callRecords.participant" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Participant(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.ParticipantBase(),
             };
         }
         /// <summary>
@@ -52,8 +52,8 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "administrativeUnitInfos", n => { AdministrativeUnitInfos = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "identity", n => { Identity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommunicationsIdentitySet>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommunicationsIdentitySet.CreateFromDiscriminatorValue); } },
+                { "administrativeUnitInfos", n => { AdministrativeUnitInfos = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "identity", n => { Identity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommunicationsIdentitySet>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommunicationsIdentitySet.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -64,8 +64,8 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo>("administrativeUnitInfos", AdministrativeUnitInfos);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommunicationsIdentitySet>("identity", Identity);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo>("administrativeUnitInfos", AdministrativeUnitInfos);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommunicationsIdentitySet>("identity", Identity);
         }
     }
 }

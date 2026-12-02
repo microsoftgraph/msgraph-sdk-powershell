@@ -5,67 +5,67 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models
 {
     /// <summary>
     /// A Viva Engage conversation message.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class EngagementConversationMessage : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Entity, IParsable
+    public partial class EngagementConversationMessage : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Entity, IParsable
     {
         /// <summary>The body property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ItemBody? Body { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ItemBody? Body { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ItemBody Body { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ItemBody Body { get; set; }
 #endif
         /// <summary>The conversation property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversation? Conversation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversation? Conversation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversation Conversation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversation Conversation { get; set; }
 #endif
         /// <summary>The date and time when the message was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CreatedDateTime { get; private set; }
         /// <summary>Indicates that the resource is in migration state and is currently being used for migration purposes.</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementCreationMode? CreationMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementCreationMode? CreationMode { get; set; }
         /// <summary>Identity of the sender of the message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet? From { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet? From { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet From { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet From { get; set; }
 #endif
         /// <summary>The date and time when message was last modified. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
         /// <summary>A collection of reactions (such as like and smile) that users have applied to this message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessageReaction>? Reactions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessageReaction>? Reactions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessageReaction> Reactions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessageReaction> Reactions { get; set; }
 #endif
         /// <summary>A collection of messages that are replies to this message and form a threaded discussion.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage>? Replies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage>? Replies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage> Replies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage> Replies { get; set; }
 #endif
         /// <summary>The parent message to which this message is a reply, if it is part of a reply chain.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage? ReplyTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage? ReplyTo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage ReplyTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage ReplyTo { get; set; }
 #endif
         /// <summary>The ID of the parent message to which this message is a reply, if applicable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -78,12 +78,12 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -93,15 +93,15 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "body", n => { Body = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
-                { "conversation", n => { Conversation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversation>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversation.CreateFromDiscriminatorValue); } },
+                { "body", n => { Body = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
+                { "conversation", n => { Conversation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversation>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversation.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "creationMode", n => { CreationMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementCreationMode>(); } },
-                { "from", n => { From = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet.CreateFromDiscriminatorValue); } },
+                { "creationMode", n => { CreationMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementCreationMode>(); } },
+                { "from", n => { From = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "reactions", n => { Reactions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessageReaction>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessageReaction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "replies", n => { Replies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "replyTo", n => { ReplyTo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage.CreateFromDiscriminatorValue); } },
+                { "reactions", n => { Reactions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessageReaction>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessageReaction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "replies", n => { Replies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "replyTo", n => { ReplyTo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage.CreateFromDiscriminatorValue); } },
                 { "replyToId", n => { ReplyToId = n.GetStringValue(); } },
             };
         }
@@ -113,13 +113,13 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ItemBody>("body", Body);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversation>("conversation", Conversation);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementCreationMode>("creationMode", CreationMode);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet>("from", From);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessageReaction>("reactions", Reactions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage>("replies", Replies);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage>("replyTo", ReplyTo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ItemBody>("body", Body);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversation>("conversation", Conversation);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementCreationMode>("creationMode", CreationMode);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet>("from", From);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessageReaction>("reactions", Reactions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage>("replies", Replies);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage>("replyTo", ReplyTo);
             writer.WriteStringValue("replyToId", ReplyToId);
         }
     }

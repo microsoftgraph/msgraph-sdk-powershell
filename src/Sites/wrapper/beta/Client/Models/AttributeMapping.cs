@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,9 +25,9 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>For internal use only.</summary>
         public bool? ExportMissingReferences { get; set; }
         /// <summary>The flowBehavior property</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeFlowBehavior? FlowBehavior { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeFlowBehavior? FlowBehavior { get; set; }
         /// <summary>The flowType property</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeFlowType? FlowType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeFlowType? FlowType { get; set; }
         /// <summary>If higher than 0, this attribute will be used to perform an initial match of the objects between source and target directories. The synchronization engine will try to find the matching object using attribute with lowest value of matching priority first. If not found, the attribute with the next matching priority will be used, and so on a until match is found or no more matching attributes are left. Only attributes that are expected to have unique values, such as email, should be used as matching attributes.</summary>
         public int? MatchingPriority { get; set; }
         /// <summary>The OdataType property</summary>
@@ -41,10 +41,10 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>Defines how a value should be extracted (or transformed) from the source object.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeMappingSource? Source { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeMappingSource? Source { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeMappingSource Source { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeMappingSource Source { get; set; }
 #endif
         /// <summary>Name of the attribute on the target object.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -55,7 +55,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string TargetAttributeName { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeMapping"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeMapping"/> and sets the default values.
         /// </summary>
         public AttributeMapping()
         {
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeMapping"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeMapping"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeMapping CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeMapping CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeMapping();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeMapping();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -81,11 +81,11 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             {
                 { "defaultValue", n => { DefaultValue = n.GetStringValue(); } },
                 { "exportMissingReferences", n => { ExportMissingReferences = n.GetBoolValue(); } },
-                { "flowBehavior", n => { FlowBehavior = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeFlowBehavior>(); } },
-                { "flowType", n => { FlowType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeFlowType>(); } },
+                { "flowBehavior", n => { FlowBehavior = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeFlowBehavior>(); } },
+                { "flowType", n => { FlowType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeFlowType>(); } },
                 { "matchingPriority", n => { MatchingPriority = n.GetIntValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "source", n => { Source = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeMappingSource>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeMappingSource.CreateFromDiscriminatorValue); } },
+                { "source", n => { Source = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeMappingSource>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeMappingSource.CreateFromDiscriminatorValue); } },
                 { "targetAttributeName", n => { TargetAttributeName = n.GetStringValue(); } },
             };
         }
@@ -98,11 +98,11 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("defaultValue", DefaultValue);
             writer.WriteBoolValue("exportMissingReferences", ExportMissingReferences);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeFlowBehavior>("flowBehavior", FlowBehavior);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeFlowType>("flowType", FlowType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeFlowBehavior>("flowBehavior", FlowBehavior);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeFlowType>("flowType", FlowType);
             writer.WriteIntValue("matchingPriority", MatchingPriority);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttributeMappingSource>("source", Source);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttributeMappingSource>("source", Source);
             writer.WriteStringValue("targetAttributeName", TargetAttributeName);
             writer.WriteAdditionalData(AdditionalData);
         }

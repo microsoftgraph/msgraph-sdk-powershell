@@ -37,9 +37,9 @@ public sealed class DirectoryManagementDirectiveMigrationTests
             Assert.False(Suppressed(HttpMethod.Get, list));
             Assert.False(Suppressed(HttpMethod.Get, item));
             Assert.False(Suppressed(HttpMethod.Get, list + "/$count"));
-            Assert.Equal("MgDirectoryDeletedItemAs" + suffix, Resolve(HttpMethod.Get, list).Noun);
-            Assert.Equal("MgDirectoryDeletedItemAs" + suffix, Resolve(HttpMethod.Get, item).Noun);
-            Assert.Equal("MgDirectoryDeletedItemCountAs" + suffix, Resolve(HttpMethod.Get, list + "/$count").Noun);
+            Assert.Equal(ProfileName.For("MgDirectoryDeletedItemAs", profile) + suffix, Resolve(HttpMethod.Get, list).Noun);
+            Assert.Equal(ProfileName.For("MgDirectoryDeletedItemAs", profile) + suffix, Resolve(HttpMethod.Get, item).Noun);
+            Assert.Equal(ProfileName.For("MgDirectoryDeletedItemCountAs", profile) + suffix, Resolve(HttpMethod.Get, list + "/$count").Noun);
         }
         foreach (var navigation in new[]
         {
@@ -57,19 +57,19 @@ public sealed class DirectoryManagementDirectiveMigrationTests
         }
         Assert.False(Suppressed(HttpMethod.Get, "/policies/featureRolloutPolicies/{featureRolloutPolicy-id}/appliesTo/$ref"));
         Assert.False(Suppressed(HttpMethod.Delete, "/administrativeUnits/{administrativeUnit-id}/members/$ref"));
-        AssertCrudNames("/directoryRoleTemplates", "{directoryRoleTemplate-id}", "MgDirectoryRoleTemplate");
-        AssertCrudNames("/contacts", "{orgContact-id}", "MgContact", create: false);
-        Assert.Equal("MgContactDirectReport", Resolve(HttpMethod.Get, "/contacts/{orgContact-id}/directReports").Noun);
-        Assert.Equal("MgDirectoryRoleTemplateCount", Resolve(HttpMethod.Get, "/directoryRoleTemplates/$count").Noun);
+        AssertCrudNames("/directoryRoleTemplates", "{directoryRoleTemplate-id}", ProfileName.For("MgDirectoryRoleTemplate", profile));
+        AssertCrudNames("/contacts", "{orgContact-id}", ProfileName.For("MgContact", profile), create: false);
+        Assert.Equal(ProfileName.For("MgContactDirectReport", profile), Resolve(HttpMethod.Get, "/contacts/{orgContact-id}/directReports").Noun);
+        Assert.Equal(ProfileName.For("MgDirectoryRoleTemplateCount", profile), Resolve(HttpMethod.Get, "/directoryRoleTemplates/$count").Noun);
         Assert.False(Suppressed(HttpMethod.Get, "/contacts/delta()"));
         Assert.False(Suppressed(HttpMethod.Get, "/directoryRoleTemplates/delta()"));
         if (profile == "beta")
         {
-            AssertCrudNames("/directorySettingTemplates", "{directorySettingTemplate-id}", "MgDirectorySettingTemplate");
-            AssertCrudNames("/settings", "{directorySetting-id}", "MgDirectorySetting");
-            Assert.Equal("MgSettingCount", Resolve(HttpMethod.Get, "/settings/$count").Noun);
-            Assert.Equal("MgSettingTemplate", Resolve(HttpMethod.Get, "/settings/{directorySetting-id}/template").Noun);
-            Assert.Equal("MgGroupSetting", Resolve(HttpMethod.Get, "/groups/{group-id}/settings").Noun);
+            AssertCrudNames("/directorySettingTemplates", "{directorySettingTemplate-id}", ProfileName.For("MgDirectorySettingTemplate", profile));
+            AssertCrudNames("/settings", "{directorySetting-id}", ProfileName.For("MgDirectorySetting", profile));
+            Assert.Equal(ProfileName.For("MgSettingCount", profile), Resolve(HttpMethod.Get, "/settings/$count").Noun);
+            Assert.Equal(ProfileName.For("MgSettingTemplate", profile), Resolve(HttpMethod.Get, "/settings/{directorySetting-id}/template").Noun);
+            Assert.Equal(ProfileName.For("MgGroupSetting", profile), Resolve(HttpMethod.Get, "/groups/{group-id}/settings").Noun);
         }
 
         bool Suppressed(HttpMethod method, string path) => CmdletConfigurator.IsSuppressed(method, path, config, apiVersion: profile);
@@ -90,8 +90,8 @@ public sealed class DirectoryManagementDirectiveMigrationTests
     [Theory]
     [InlineData("v1.0", true, "MgDeviceRegisteredOwnerDirectoryObjectByRef")]
     [InlineData("v1.0", false, "MgDeviceRegisteredOwnerByRef")]
-    [InlineData("beta", true, "MgDeviceRegisteredOwnerByRef")]
-    [InlineData("beta", false, "MgDeviceRegisteredOwnerByRef")]
+    [InlineData("beta", true, "MgBetaDeviceRegisteredOwnerByRef")]
+    [InlineData("beta", false, "MgBetaDeviceRegisteredOwnerByRef")]
     public void DerivedReferenceNamesUseTheSeparateRuntimeProfile(string profile, bool derived, string expected)
     {
         var naming = Naming.Resolve(new OperationInfo(HttpMethod.Delete,
@@ -231,9 +231,9 @@ public sealed class DirectoryManagementDirectiveMigrationTests
         var config = new GeneratorConfig("Test.Client", "unused", derived);
         Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Delete, collection, config, apiVersion: "beta"));
         Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Delete, item, config, apiVersion: "beta"));
-        Assert.Equal("MgAdministrativeUnitMemberReferenceByUri",
+        Assert.Equal("MgBetaAdministrativeUnitMemberReferenceByUri",
             Naming.Resolve(new OperationInfo(HttpMethod.Delete, collection), config, apiVersion: "beta").Noun);
-        Assert.Equal("MgAdministrativeUnitMemberByRef",
+        Assert.Equal("MgBetaAdministrativeUnitMemberByRef",
             Naming.Resolve(new OperationInfo(HttpMethod.Delete, item), config, apiVersion: "beta").Noun);
     }
 

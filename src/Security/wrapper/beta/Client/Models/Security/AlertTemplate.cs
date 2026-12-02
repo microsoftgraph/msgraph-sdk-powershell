@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Custom key-value detail pairs to include in the alert. Each value identifies the detection query column that supplies the corresponding custom detail.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertCustomDetails? CustomDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertCustomDetails? CustomDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertCustomDetails CustomDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertCustomDetails CustomDetails { get; set; }
 #endif
         /// <summary>Description of the alert triggered by the custom detection rule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,20 +41,20 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The entityMappings property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityMappingConfiguration? EntityMappings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityMappingConfiguration? EntityMappings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityMappingConfiguration EntityMappings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityMappingConfiguration EntityMappings { get; set; }
 #endif
         /// <summary>The eventGroupingKind property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EventGroupingKind? EventGroupingKind { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EventGroupingKind? EventGroupingKind { get; set; }
         /// <summary>Indicates the impacted assets for the alert triggered by the custom detection rule. Deprecated. Use entityMappings instead. This property will be removed from this resource on 2026-10-01.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ImpactedAsset>? ImpactedAssets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ImpactedAsset>? ImpactedAssets { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ImpactedAsset> ImpactedAssets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ImpactedAsset> ImpactedAssets { get; set; }
 #endif
         /// <summary>Indicates the MITRE techniques assigned to the alert triggered by the custom detection rule. Deprecated. Use tactics instead. This property will be removed from this resource on 2026-10-01.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -81,14 +81,14 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string RecommendedActions { get; set; }
 #endif
         /// <summary>The severity property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertSeverity? Severity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertSeverity? Severity { get; set; }
         /// <summary>The MITRE ATT&amp;CK tactics framing for this alert.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.MitreTactic>? Tactics { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.MitreTactic>? Tactics { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.MitreTactic> Tactics { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.MitreTactic> Tactics { get; set; }
 #endif
         /// <summary>Name of the alert triggered by the custom detection rule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -99,7 +99,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string Title { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertTemplate"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertTemplate"/> and sets the default values.
         /// </summary>
         public AlertTemplate()
         {
@@ -108,12 +108,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertTemplate"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertTemplate"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertTemplate();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertTemplate();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -124,16 +124,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "category", n => { Category = n.GetStringValue(); } },
-                { "customDetails", n => { CustomDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertCustomDetails>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertCustomDetails.CreateFromDiscriminatorValue); } },
+                { "customDetails", n => { CustomDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertCustomDetails>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertCustomDetails.CreateFromDiscriminatorValue); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "entityMappings", n => { EntityMappings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityMappingConfiguration>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityMappingConfiguration.CreateFromDiscriminatorValue); } },
-                { "eventGroupingKind", n => { EventGroupingKind = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EventGroupingKind>(); } },
-                { "impactedAssets", n => { ImpactedAssets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ImpactedAsset>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ImpactedAsset.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "entityMappings", n => { EntityMappings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityMappingConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityMappingConfiguration.CreateFromDiscriminatorValue); } },
+                { "eventGroupingKind", n => { EventGroupingKind = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EventGroupingKind>(); } },
+                { "impactedAssets", n => { ImpactedAssets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ImpactedAsset>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ImpactedAsset.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "mitreTechniques", n => { MitreTechniques = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "recommendedActions", n => { RecommendedActions = n.GetStringValue(); } },
-                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertSeverity>(); } },
-                { "tactics", n => { Tactics = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.MitreTactic>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.MitreTactic.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertSeverity>(); } },
+                { "tactics", n => { Tactics = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.MitreTactic>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.MitreTactic.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "title", n => { Title = n.GetStringValue(); } },
             };
         }
@@ -145,16 +145,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("category", Category);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertCustomDetails>("customDetails", CustomDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertCustomDetails>("customDetails", CustomDetails);
             writer.WriteStringValue("description", Description);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityMappingConfiguration>("entityMappings", EntityMappings);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EventGroupingKind>("eventGroupingKind", EventGroupingKind);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ImpactedAsset>("impactedAssets", ImpactedAssets);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityMappingConfiguration>("entityMappings", EntityMappings);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EventGroupingKind>("eventGroupingKind", EventGroupingKind);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ImpactedAsset>("impactedAssets", ImpactedAssets);
             writer.WriteCollectionOfPrimitiveValues<string>("mitreTechniques", MitreTechniques);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("recommendedActions", RecommendedActions);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AlertSeverity>("severity", Severity);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.MitreTactic>("tactics", Tactics);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AlertSeverity>("severity", Severity);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.MitreTactic>("tactics", Tactics);
             writer.WriteStringValue("title", Title);
             writer.WriteAdditionalData(AdditionalData);
         }

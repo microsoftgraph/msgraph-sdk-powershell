@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ReadingAssignmentSubmission : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class ReadingAssignmentSubmission : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Accuracy score of the reading progress.</summary>
@@ -33,10 +33,10 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>List of words that the student found challenging during the reading session.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.ChallengingWord>? ChallengingWords { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ChallengingWord>? ChallengingWords { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.ChallengingWord> ChallengingWords { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ChallengingWord> ChallengingWords { get; set; }
 #endif
         /// <summary>ID of the class this reading progress is associated with.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -93,12 +93,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingAssignmentSubmission"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingAssignmentSubmission"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingAssignmentSubmission CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingAssignmentSubmission CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingAssignmentSubmission();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingAssignmentSubmission();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -111,7 +111,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
                 { "accuracyScore", n => { AccuracyScore = n.GetDoubleValue(); } },
                 { "action", n => { Action = n.GetStringValue(); } },
                 { "assignmentId", n => { AssignmentId = n.GetStringValue(); } },
-                { "challengingWords", n => { ChallengingWords = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.ChallengingWord>(global::Microsoft.Graph.PowerShell.Education.Client.Models.ChallengingWord.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "challengingWords", n => { ChallengingWords = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ChallengingWord>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ChallengingWord.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "classId", n => { ClassId = n.GetStringValue(); } },
                 { "insertions", n => { Insertions = n.GetLongValue(); } },
                 { "mispronunciations", n => { Mispronunciations = n.GetLongValue(); } },
@@ -142,7 +142,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             writer.WriteDoubleValue("accuracyScore", AccuracyScore);
             writer.WriteStringValue("action", Action);
             writer.WriteStringValue("assignmentId", AssignmentId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.ChallengingWord>("challengingWords", ChallengingWords);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ChallengingWord>("challengingWords", ChallengingWords);
             writer.WriteStringValue("classId", ClassId);
             writer.WriteLongValue("insertions", Insertions);
             writer.WriteLongValue("mispronunciations", Mispronunciations);

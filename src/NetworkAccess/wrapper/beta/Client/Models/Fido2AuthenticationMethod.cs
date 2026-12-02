@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Fido2AuthenticationMethod : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.AuthenticationMethod, IParsable
+    public partial class Fido2AuthenticationMethod : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.AuthenticationMethod, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Authenticator Attestation GUID, an identifier that indicates the type (such as make and model) of the authenticator.</summary>
@@ -29,7 +29,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         public List<string> AttestationCertificates { get; set; }
 #endif
         /// <summary>The attestation level of this FIDO2 security key. The possible values are: attested, notAttested, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.AttestationLevel? AttestationLevel { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.AttestationLevel? AttestationLevel { get; set; }
         /// <summary>The display name of the key as given by the user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -47,17 +47,17 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         public string Model { get; set; }
 #endif
         /// <summary>The type of passkey allowed in the passkey profile. The possible values are: deviceBound, synced, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PasskeyType? PasskeyType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PasskeyType? PasskeyType { get; set; }
         /// <summary>Contains the WebAuthn public key credential information being registered. Only used for write requests. This property isn&apos;t returned on read operations.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WebauthnPublicKeyCredential? PublicKeyCredential { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WebauthnPublicKeyCredential? PublicKeyCredential { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WebauthnPublicKeyCredential PublicKeyCredential { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WebauthnPublicKeyCredential PublicKeyCredential { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Fido2AuthenticationMethod"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Fido2AuthenticationMethod"/> and sets the default values.
         /// </summary>
         public Fido2AuthenticationMethod() : base()
         {
@@ -66,12 +66,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Fido2AuthenticationMethod"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Fido2AuthenticationMethod"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Fido2AuthenticationMethod CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Fido2AuthenticationMethod CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Fido2AuthenticationMethod();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Fido2AuthenticationMethod();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -83,11 +83,11 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             {
                 { "aaGuid", n => { AaGuid = n.GetStringValue(); } },
                 { "attestationCertificates", n => { AttestationCertificates = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "attestationLevel", n => { AttestationLevel = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.AttestationLevel>(); } },
+                { "attestationLevel", n => { AttestationLevel = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.AttestationLevel>(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "model", n => { Model = n.GetStringValue(); } },
-                { "passkeyType", n => { PasskeyType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PasskeyType>(); } },
-                { "publicKeyCredential", n => { PublicKeyCredential = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WebauthnPublicKeyCredential>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WebauthnPublicKeyCredential.CreateFromDiscriminatorValue); } },
+                { "passkeyType", n => { PasskeyType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PasskeyType>(); } },
+                { "publicKeyCredential", n => { PublicKeyCredential = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WebauthnPublicKeyCredential>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WebauthnPublicKeyCredential.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -100,11 +100,11 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("aaGuid", AaGuid);
             writer.WriteCollectionOfPrimitiveValues<string>("attestationCertificates", AttestationCertificates);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.AttestationLevel>("attestationLevel", AttestationLevel);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.AttestationLevel>("attestationLevel", AttestationLevel);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("model", Model);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PasskeyType>("passkeyType", PasskeyType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WebauthnPublicKeyCredential>("publicKeyCredential", PublicKeyCredential);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PasskeyType>("passkeyType", PasskeyType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WebauthnPublicKeyCredential>("publicKeyCredential", PublicKeyCredential);
         }
     }
 }

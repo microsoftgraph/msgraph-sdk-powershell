@@ -5,60 +5,60 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ProtectionRuleBase : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Entity, IParsable
+    public partial class ProtectionRuleBase : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The identity of person who created the rule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet CreatedBy { get; set; }
 #endif
         /// <summary>The time of creation of the rule.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>Contains error details if an operation on a rule fails.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError? Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError? Error { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError Error { get; set; }
 #endif
         /// <summary>true indicates that the protection rule is dynamic; false that it&apos;s static.</summary>
         public bool? IsAutoApplyEnabled { get; set; }
         /// <summary>The identity of the person who last modified the rule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>Timestamp of the last modification made to the rule.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>The status of the protection rule. The possible values are: draft, active, completed, completedWithErrors, unknownFutureValue, updateRequested, deleteRequested. Use the Prefer: include-unknown-enum-members request header to get the following values in this evolvable enum: updateRequested , deleteRequested. The draft member is currently unsupported.</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ProtectionRuleStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ProtectionRuleStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ProtectionRuleBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ProtectionRuleBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ProtectionRuleBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ProtectionRuleBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.driveProtectionRule" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DriveProtectionRule(),
-                "#microsoft.graph.mailboxProtectionRule" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxProtectionRule(),
-                "#microsoft.graph.siteProtectionRule" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionRule(),
-                _ => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ProtectionRuleBase(),
+                "#microsoft.graph.driveProtectionRule" => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DriveProtectionRule(),
+                "#microsoft.graph.mailboxProtectionRule" => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxProtectionRule(),
+                "#microsoft.graph.siteProtectionRule" => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionRule(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ProtectionRuleBase(),
             };
         }
         /// <summary>
@@ -69,13 +69,13 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
+                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
                 { "isAutoApplyEnabled", n => { IsAutoApplyEnabled = n.GetBoolValue(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ProtectionRuleStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ProtectionRuleStatus>(); } },
             };
         }
         /// <summary>
@@ -86,13 +86,13 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError>("error", Error);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError>("error", Error);
             writer.WriteBoolValue("isAutoApplyEnabled", IsAutoApplyEnabled);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ProtectionRuleStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ProtectionRuleStatus>("status", Status);
         }
     }
 }

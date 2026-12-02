@@ -14,7 +14,7 @@
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <AssemblyName>Microsoft.Graph.Wrapper.Sites.Client</AssemblyName>
+    <AssemblyName>Microsoft.Graph.Wrapper.Beta.Sites.Client</AssemblyName>
     <NoWarn>$(NoWarn);CS1591</NoWarn>
   </PropertyGroup>
 

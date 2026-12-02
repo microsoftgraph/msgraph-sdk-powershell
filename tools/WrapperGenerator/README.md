@@ -23,7 +23,7 @@ Each cmdlet is a `PSCmdlet` subclass that authenticates, binds parameters, and c
 
 ## How a cmdlet name is built
 
-This is the core of the tool. A name has three parts: a **verb**, a **noun**, and the `Mg` prefix.
+This is the core of the tool. A name has three parts: a **verb**, a **noun**, and the `Mg` (stable) or `MgBeta` (beta) prefix.
 
 **Verb — from the HTTP method:**
 
@@ -37,7 +37,7 @@ This is the core of the tool. A name has three parts: a **verb**, a **noun**, an
 
 1. Drop the `{parameter}` segments. `/users/{user-id}/messages` → `users` `messages`.
 2. Pascal-case and **singularize each remaining segment**: `User`, `Message`.
-3. Collapse repeats and stitch together, prefix `Mg`: `MgUserMessage`.
+3. Collapse repeats and stitch together, prefix `Mg` or `MgBeta`: `MgUserMessage` or `MgBetaUserMessage`.
 
 Singularization runs per camel-case word (so `termsAndConditions` → `TermAndCondition`), through an ordered list of rules — first match wins:
 
@@ -178,8 +178,34 @@ compile against — that is the reason one script owns both rather than two run 
 Import-Module .\src\Mail\wrapper\v1.0\bin\Debug\netstandard2.0\Microsoft.Graph.Wrapper.Mail.psd1
 ```
 
-The module is named `Microsoft.Graph.Wrapper.{Module}`, so it imports side by side with an
-installed `Microsoft.Graph.{Module}` without colliding.
+Stable modules are named `Microsoft.Graph.Wrapper.{Module}` and export `Get-MgUser`,
+`New-MgUser`, etc. Beta modules are named `Microsoft.Graph.Wrapper.Beta.{Module}` and export
+`Get-MgBetaUser`, `New-MgBetaUser`, etc. The profile prefix is applied after curated and
+oracle-derived noun/verb resolution, preserving their suffixes and verbs.
+
+Both profiles can be loaded in either order in the same PowerShell 7 process:
+
+```powershell
+.\tools\Build-WrapperModule.ps1 -Module Users -ApiVersion v1.0
+.\tools\Build-WrapperModule.ps1 -Module Users -ApiVersion beta
+Import-Module .\src\Users\wrapper\v1.0\bin\Debug\netstandard2.0\Microsoft.Graph.Wrapper.Users.psd1
+Import-Module .\src\Users\wrapper\beta\bin\Debug\netstandard2.0\Microsoft.Graph.Wrapper.Beta.Users.psd1
+Connect-MgGraph -Scopes User.Read.All
+Get-MgUser -Top 1
+Get-MgBetaUser -Top 1
+```
+
+Beta wrapper/client assembly names include `.Beta.`, and their generated namespaces are
+`Microsoft.Graph.PowerShell.Beta.{Module}[.Client]`; stable identities remain unchanged.
+Manifest GUIDs are derived from these distinct module names. Both profiles intentionally share
+`Microsoft.Graph.Wrapper.Runtime` and Authentication's dependency closure and connected session;
+each invocation selects its own service root without mutating another profile's adapter.
+`-SkipKiota` regenerates a cached client if its namespace does not match the selected profile.
+The build removes the old unqualified beta project and stale binary/package inputs when migrating.
+
+The wrapper module names differ from the shipping `Microsoft.Graph[.Beta].{Module}` modules,
+but their command names intentionally match. Avoid importing the shipping workload module for
+the same profile alongside its wrapper, or qualify commands with the intended module name.
 
 **The switches you will actually reach for:**
 
@@ -219,6 +245,9 @@ to the generated modules. Wrapper packages must carry only their own assemblies,
 preloads of Authentication/Kiota dependencies. `tools/Test-WrapperAuthentication.ps1` verifies
 normally unpacked SchemaExtensions packages in both profiles using real offline Connect sessions,
 authenticated HTTP capture, typed JSON, session invalidation, and assembly-identity checks.
+`tools/Test-WrapperProfileCoexistence.ps1` exercises installed stable/beta Users packages
+together in both import orders, including alternating authenticated CRUD requests and dispatch,
+profile-specific model types, and reconnect/context invalidation.
 
 **Check it** — the smoke test reads the **package**, not `bin/`, in a fresh pwsh process per
 module. Importing build output proves the compiler ran; it does not prove the artifact a user

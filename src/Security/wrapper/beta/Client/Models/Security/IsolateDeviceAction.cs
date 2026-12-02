@@ -5,24 +5,24 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class IsolateDeviceAction : global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction, IParsable
+    public partial class IsolateDeviceAction : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The isolationType property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IsolationType? IsolationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IsolationType? IsolationType { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IsolateDeviceAction"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IsolateDeviceAction"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IsolateDeviceAction CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IsolateDeviceAction CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IsolateDeviceAction();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IsolateDeviceAction();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -32,7 +32,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "isolationType", n => { IsolationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IsolationType>(); } },
+                { "isolationType", n => { IsolationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IsolationType>(); } },
             };
         }
         /// <summary>
@@ -43,7 +43,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IsolationType>("isolationType", IsolationType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IsolationType>("isolationType", IsolationType);
         }
     }
 }

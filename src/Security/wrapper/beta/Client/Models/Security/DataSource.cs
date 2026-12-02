@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DataSource : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class DataSource : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The user who created the dataSource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentitySet? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IdentitySet? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentitySet CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IdentitySet CreatedBy { get; set; }
 #endif
         /// <summary>The date and time the dataSource was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -31,22 +31,22 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string DisplayName { get; set; }
 #endif
         /// <summary>The hold status of the dataSource.The possible values are: notApplied, applied, applying, removing, partial</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSourceHoldStatus? HoldStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSourceHoldStatus? HoldStatus { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSource"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSource"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSource CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSource CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.security.siteSource" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SiteSource(),
-                "#microsoft.graph.security.unifiedGroupSource" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UnifiedGroupSource(),
-                "#microsoft.graph.security.userSource" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UserSource(),
-                _ => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSource(),
+                "#microsoft.graph.security.siteSource" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SiteSource(),
+                "#microsoft.graph.security.unifiedGroupSource" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UnifiedGroupSource(),
+                "#microsoft.graph.security.userSource" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UserSource(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSource(),
             };
         }
         /// <summary>
@@ -57,10 +57,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "holdStatus", n => { HoldStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSourceHoldStatus>(); } },
+                { "holdStatus", n => { HoldStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSourceHoldStatus>(); } },
             };
         }
         /// <summary>
@@ -71,10 +71,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentitySet>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSourceHoldStatus>("holdStatus", HoldStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSourceHoldStatus>("holdStatus", HoldStatus);
         }
     }
 }

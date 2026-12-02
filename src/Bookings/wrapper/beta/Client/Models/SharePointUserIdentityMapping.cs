@@ -5,48 +5,48 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SharePointUserIdentityMapping : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMapping, IParsable
+    public partial class SharePointUserIdentityMapping : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMapping, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The identity information of the source user in the originating organization. Contains the source user&apos;s principal name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.UserIdentity? SourceUserIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.UserIdentity? SourceUserIdentity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.UserIdentity SourceUserIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.UserIdentity SourceUserIdentity { get; set; }
 #endif
         /// <summary>The identity information of the target user in the destination organization. Contains the target user&apos;s principal name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.UserIdentity? TargetUserIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.UserIdentity? TargetUserIdentity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.UserIdentity TargetUserIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.UserIdentity TargetUserIdentity { get; set; }
 #endif
         /// <summary>Additional migration-specific data for the target user. Contains the email address for the user in the destination organization.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingUserMigrationData? TargetUserMigrationData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingUserMigrationData? TargetUserMigrationData { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingUserMigrationData TargetUserMigrationData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingUserMigrationData TargetUserMigrationData { get; set; }
 #endif
         /// <summary>The userType property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingUserType? UserType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingUserType? UserType { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointUserIdentityMapping"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointUserIdentityMapping"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointUserIdentityMapping CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointUserIdentityMapping CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointUserIdentityMapping();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointUserIdentityMapping();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,10 +56,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "sourceUserIdentity", n => { SourceUserIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.UserIdentity>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.UserIdentity.CreateFromDiscriminatorValue); } },
-                { "targetUserIdentity", n => { TargetUserIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.UserIdentity>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.UserIdentity.CreateFromDiscriminatorValue); } },
-                { "targetUserMigrationData", n => { TargetUserMigrationData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingUserMigrationData>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingUserMigrationData.CreateFromDiscriminatorValue); } },
-                { "userType", n => { UserType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingUserType>(); } },
+                { "sourceUserIdentity", n => { SourceUserIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.UserIdentity>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.UserIdentity.CreateFromDiscriminatorValue); } },
+                { "targetUserIdentity", n => { TargetUserIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.UserIdentity>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.UserIdentity.CreateFromDiscriminatorValue); } },
+                { "targetUserMigrationData", n => { TargetUserMigrationData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingUserMigrationData>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingUserMigrationData.CreateFromDiscriminatorValue); } },
+                { "userType", n => { UserType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingUserType>(); } },
             };
         }
         /// <summary>
@@ -70,10 +70,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.UserIdentity>("sourceUserIdentity", SourceUserIdentity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.UserIdentity>("targetUserIdentity", TargetUserIdentity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingUserMigrationData>("targetUserMigrationData", TargetUserMigrationData);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingUserType>("userType", UserType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.UserIdentity>("sourceUserIdentity", SourceUserIdentity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.UserIdentity>("targetUserIdentity", TargetUserIdentity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingUserMigrationData>("targetUserMigrationData", TargetUserMigrationData);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingUserType>("userType", UserType);
         }
     }
 }

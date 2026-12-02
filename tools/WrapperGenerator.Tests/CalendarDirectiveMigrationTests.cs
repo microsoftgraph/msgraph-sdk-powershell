@@ -149,18 +149,18 @@ public sealed class CalendarDirectiveMigrationTests
     public void RenamesStayExactAndStructuralNeighborsNeedNoOverrides(string profile, bool useCollisionData)
     {
         var config = new GeneratorConfig("Test.Client", "", useCollisionData);
-        Assert.Equal("MgUserDefaultCalendar", Resolve(HttpMethod.Get, "/users/{user-id}/calendar", config, profile).Noun);
-        Assert.Equal("MgUserDefaultCalendarEvent", Resolve(HttpMethod.Get, "/users/{user-id}/calendar/events", config, profile).Noun);
-        Assert.Equal("MgUserDefaultCalendarEvent", Resolve(HttpMethod.Post, "/users/{user-id}/calendar/events", config, profile).Noun);
-        Assert.Equal("MgUserCalendar", Resolve(HttpMethod.Get, "/users/{user-id}/calendars", config, profile).Noun);
-        Assert.Equal("MgUserCalendar", Resolve(HttpMethod.Get, "/users/{user-id}/calendars/{calendar-id}", config, profile).Noun);
-        Assert.Equal("MgGroupCalendarEvent", Resolve(HttpMethod.Get, "/groups/{group-id}/calendar/events/{event-id}", config, profile).Noun);
-        Assert.Equal("MgUserEvent", Resolve(HttpMethod.Get, "/users/{user-id}/events/{event-id}", config, profile).Noun);
+        Assert.Equal(ProfileName.For("MgUserDefaultCalendar", profile), Resolve(HttpMethod.Get, "/users/{user-id}/calendar", config, profile).Noun);
+        Assert.Equal(ProfileName.For("MgUserDefaultCalendarEvent", profile), Resolve(HttpMethod.Get, "/users/{user-id}/calendar/events", config, profile).Noun);
+        Assert.Equal(ProfileName.For("MgUserDefaultCalendarEvent", profile), Resolve(HttpMethod.Post, "/users/{user-id}/calendar/events", config, profile).Noun);
+        Assert.Equal(ProfileName.For("MgUserCalendar", profile), Resolve(HttpMethod.Get, "/users/{user-id}/calendars", config, profile).Noun);
+        Assert.Equal(ProfileName.For("MgUserCalendar", profile), Resolve(HttpMethod.Get, "/users/{user-id}/calendars/{calendar-id}", config, profile).Noun);
+        Assert.Equal(ProfileName.For("MgGroupCalendarEvent", profile), Resolve(HttpMethod.Get, "/groups/{group-id}/calendar/events/{event-id}", config, profile).Noun);
+        Assert.Equal(ProfileName.For("MgUserEvent", profile), Resolve(HttpMethod.Get, "/users/{user-id}/events/{event-id}", config, profile).Noun);
 
         var sharing = Resolve(HttpMethod.Get, SharingPath, config, profile, OperationKind.Function);
-        Assert.Equal("MgCalendarUserCalendarAllowedCalendarSharingRoles", sharing.Noun);
+        Assert.Equal(ProfileName.For("MgCalendarUserCalendarAllowedCalendarSharingRoles", profile), sharing.Noun);
         Assert.Equal("Invoke", sharing.VerbName);
-        Assert.Equal("InvokeMgCalendarUserCalendarAllowedCalendarSharingRolesCommand", sharing.ClassName);
+        Assert.Equal(ProfileName.For("InvokeMgCalendarUserCalendarAllowedCalendarSharingRolesCommand", profile), sharing.ClassName);
         Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Get, SharingPath, config, apiVersion: profile));
         Assert.Equal(profile == "v1.0" && useCollisionData ? "Stop" : "Invoke",
             Resolve(HttpMethod.Post, "/users/{user-id}/events/{event-id}/cancel", config, profile, OperationKind.Action).VerbName);
@@ -173,8 +173,8 @@ public sealed class CalendarDirectiveMigrationTests
     {
         var naming = Naming.Resolve(new OperationInfo(HttpMethod.Get, SharingPath, Kind: OperationKind.Function), apiVersion: profile);
         Assert.Equal("Invoke", naming.VerbName);
-        Assert.Equal("MgCalendarUserCalendarAllowedCalendarSharingRoles", naming.Noun);
-        Assert.Equal("InvokeMgCalendarUserCalendarAllowedCalendarSharingRolesCommand", naming.ClassName);
+        Assert.Equal(ProfileName.For("MgCalendarUserCalendarAllowedCalendarSharingRoles", profile), naming.Noun);
+        Assert.Equal(ProfileName.For("InvokeMgCalendarUserCalendarAllowedCalendarSharingRolesCommand", profile), naming.ClassName);
         Assert.Null(CmdletConfigurator.TryGetOverriddenVerb(HttpMethod.Post, SharingPath, null, apiVersion: profile));
         Assert.Null(CmdletConfigurator.TryGetOverriddenVerb(HttpMethod.Get,
             "/users/{user-id}/events/{event-id}/calendar/allowedCalendarSharingRoles(User='{User}')", null, apiVersion: profile));
@@ -416,25 +416,25 @@ public sealed class CalendarDirectiveMigrationTests
             await new PowerShellWrapperGenerationService(subset, config, NullLogger.Instance, apiVersion: profile)
                 .GenerateAsync(CancellationToken.None);
             var files = Directory.GetFiles(output, "*.g.cs").Select(Path.GetFileName).ToArray();
-            Assert.Contains("GetMgUserDefaultCalendar.g.cs", files);
-            Assert.Contains("GetMgUserDefaultCalendarEvent.g.cs", files);
-            Assert.Contains("NewMgUserDefaultCalendarEvent.g.cs", files);
-            Assert.Contains("GetMgUserEventDelta.g.cs", files);
-            Assert.Contains(profile == "v1.0" ? "StopMgUserEvent.g.cs" : "InvokeMgUserEventCancel.g.cs", files);
-            Assert.Contains("GetMgGroupCalendarEvent.g.cs", files);
-            Assert.Contains("GetMgGroupCalendarView.g.cs", files);
-            Assert.Contains("GetMgUserCalendarView.g.cs", files);
-            Assert.Contains("GetMgUserCalendarGroupCalendar.g.cs", files);
-            Assert.Contains("NewMgUserCalendarGroupCalendar.g.cs", files);
-            Assert.DoesNotContain("GetMgUserCalendarGroupCalendar_Get.g.cs", files);
-            Assert.DoesNotContain("GetMgUserCalendarGroupCalendar_List.g.cs", files);
+            Assert.Contains(ProfileName.For("GetMgUserDefaultCalendar.g.cs", profile), files);
+            Assert.Contains(ProfileName.For("GetMgUserDefaultCalendarEvent.g.cs", profile), files);
+            Assert.Contains(ProfileName.For("NewMgUserDefaultCalendarEvent.g.cs", profile), files);
+            Assert.Contains(ProfileName.For("GetMgUserEventDelta.g.cs", profile), files);
+            Assert.Contains(profile == "v1.0" ? ProfileName.For("StopMgUserEvent.g.cs", profile) : ProfileName.For("InvokeMgUserEventCancel.g.cs", profile), files);
+            Assert.Contains(ProfileName.For("GetMgGroupCalendarEvent.g.cs", profile), files);
+            Assert.Contains(ProfileName.For("GetMgGroupCalendarView.g.cs", profile), files);
+            Assert.Contains(ProfileName.For("GetMgUserCalendarView.g.cs", profile), files);
+            Assert.Contains(ProfileName.For("GetMgUserCalendarGroupCalendar.g.cs", profile), files);
+            Assert.Contains(ProfileName.For("NewMgUserCalendarGroupCalendar.g.cs", profile), files);
+            Assert.DoesNotContain(ProfileName.For("GetMgUserCalendarGroupCalendar_Get.g.cs", profile), files);
+            Assert.DoesNotContain(ProfileName.For("GetMgUserCalendarGroupCalendar_List.g.cs", profile), files);
             Assert.DoesNotContain(files, f => f!.Contains("CalendarGroupCalendarAllowedCalendarSharingRoles", StringComparison.Ordinal));
-            Assert.Contains(profile == "v1.0" ? "RemoveMgUserCalendarPermanent.g.cs" : "InvokeMgUserCalendarPermanentDelete.g.cs", files);
-            Assert.DoesNotContain("GetMgUserCalendarEventCount.g.cs", files);
+            Assert.Contains(profile == "v1.0" ? ProfileName.For("RemoveMgUserCalendarPermanent.g.cs", profile) : ProfileName.For("InvokeMgUserCalendarPermanentDelete.g.cs", profile), files);
+            Assert.DoesNotContain(ProfileName.For("GetMgUserCalendarEventCount.g.cs", profile), files);
             Assert.DoesNotContain(files, f => f!.Contains("CalendarEventDelta", StringComparison.Ordinal));
             Assert.DoesNotContain(files, f => f!.Contains("CalendarGetSchedule", StringComparison.Ordinal));
             Assert.DoesNotContain(files, f => f!.Contains("CalendarEventCancel", StringComparison.Ordinal));
-            Assert.Contains("InvokeMgCalendarUserCalendarAllowedCalendarSharingRoles.g.cs", files);
+            Assert.Contains(ProfileName.For("InvokeMgCalendarUserCalendarAllowedCalendarSharingRoles.g.cs", profile), files);
             foreach (var file in files)
             {
                 var emitted = File.ReadAllText(Path.Combine(output, file!));
@@ -445,7 +445,7 @@ public sealed class CalendarDirectiveMigrationTests
                 }
             }
             Assert.Contains($"GetRequestAdapter(\"{profile}\")",
-                File.ReadAllText(Path.Combine(output, "GetMgUserDefaultCalendar.g.cs")));
+                File.ReadAllText(Path.Combine(output, ProfileName.For("GetMgUserDefaultCalendar.g.cs", profile))));
         }
         finally
         {

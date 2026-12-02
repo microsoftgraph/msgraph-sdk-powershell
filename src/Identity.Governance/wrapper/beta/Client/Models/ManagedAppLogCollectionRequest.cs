@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     /// <summary>
     /// The Managed App log collection response
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class ManagedAppLogCollectionRequest : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class ManagedAppLogCollectionRequest : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     {
         /// <summary>DateTime of when the log upload request was completed. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 would look like this: &apos;2014-01-01T00:00:00Z&apos;. Returned by default. Read-only.</summary>
         public DateTimeOffset? CompletedDateTime { get; set; }
@@ -36,13 +36,13 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The collection of log upload results as reported by each component on the device. Such components can be the application itself, the Mobile Application Management (MAM) SDK, and other on-device components that are requested to upload diagnostic logs. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ManagedAppLogUpload>? UploadedLogs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ManagedAppLogUpload>? UploadedLogs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ManagedAppLogUpload> UploadedLogs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ManagedAppLogUpload> UploadedLogs { get; set; }
 #endif
         /// <summary>Represents the current consent status of the associated `managedAppLogCollectionRequest`.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ManagedAppLogUploadConsent? UserLogUploadConsent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ManagedAppLogUploadConsent? UserLogUploadConsent { get; set; }
         /// <summary>Version of the entity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -54,12 +54,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ManagedAppLogCollectionRequest"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ManagedAppLogCollectionRequest"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ManagedAppLogCollectionRequest CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ManagedAppLogCollectionRequest CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ManagedAppLogCollectionRequest();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ManagedAppLogCollectionRequest();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,8 +73,8 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
                 { "managedAppRegistrationId", n => { ManagedAppRegistrationId = n.GetStringValue(); } },
                 { "requestedByUserPrincipalName", n => { RequestedByUserPrincipalName = n.GetStringValue(); } },
                 { "requestedDateTime", n => { RequestedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "uploadedLogs", n => { UploadedLogs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ManagedAppLogUpload>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ManagedAppLogUpload.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "userLogUploadConsent", n => { UserLogUploadConsent = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ManagedAppLogUploadConsent>(); } },
+                { "uploadedLogs", n => { UploadedLogs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ManagedAppLogUpload>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ManagedAppLogUpload.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userLogUploadConsent", n => { UserLogUploadConsent = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ManagedAppLogUploadConsent>(); } },
                 { "version", n => { Version = n.GetStringValue(); } },
             };
         }
@@ -90,8 +90,8 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             writer.WriteStringValue("managedAppRegistrationId", ManagedAppRegistrationId);
             writer.WriteStringValue("requestedByUserPrincipalName", RequestedByUserPrincipalName);
             writer.WriteDateTimeOffsetValue("requestedDateTime", RequestedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ManagedAppLogUpload>("uploadedLogs", UploadedLogs);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ManagedAppLogUploadConsent>("userLogUploadConsent", UserLogUploadConsent);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ManagedAppLogUpload>("uploadedLogs", UploadedLogs);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ManagedAppLogUploadConsent>("userLogUploadConsent", UserLogUploadConsent);
             writer.WriteStringValue("version", Version);
         }
     }

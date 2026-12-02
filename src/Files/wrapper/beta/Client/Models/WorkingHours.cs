@@ -6,7 +6,7 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -18,10 +18,10 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>The days of the week on which the user works.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.DayOfWeekObject?>? DaysOfWeek { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DayOfWeekObject?>? DaysOfWeek { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.DayOfWeekObject?> DaysOfWeek { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DayOfWeekObject?> DaysOfWeek { get; set; }
 #endif
         /// <summary>The time of the day that the user stops working.</summary>
         public Time? EndTime { get; set; }
@@ -38,13 +38,13 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>The time zone to which the working hours apply.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.TimeZoneBase? TimeZone { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TimeZoneBase? TimeZone { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.TimeZoneBase TimeZone { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TimeZoneBase TimeZone { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkingHours"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkingHours"/> and sets the default values.
         /// </summary>
         public WorkingHours()
         {
@@ -53,12 +53,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkingHours"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkingHours"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkingHours CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkingHours CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkingHours();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkingHours();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -68,11 +68,11 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "daysOfWeek", n => { DaysOfWeek = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.DayOfWeekObject>()?.AsList(); } },
+                { "daysOfWeek", n => { DaysOfWeek = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DayOfWeekObject>()?.AsList(); } },
                 { "endTime", n => { EndTime = n.GetTimeValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "startTime", n => { StartTime = n.GetTimeValue(); } },
-                { "timeZone", n => { TimeZone = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.TimeZoneBase>(global::Microsoft.Graph.PowerShell.Files.Client.Models.TimeZoneBase.CreateFromDiscriminatorValue); } },
+                { "timeZone", n => { TimeZone = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TimeZoneBase>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TimeZoneBase.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -82,11 +82,11 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.DayOfWeekObject>("daysOfWeek", DaysOfWeek);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DayOfWeekObject>("daysOfWeek", DaysOfWeek);
             writer.WriteTimeValue("endTime", EndTime);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteTimeValue("startTime", StartTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.TimeZoneBase>("timeZone", TimeZone);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TimeZoneBase>("timeZone", TimeZone);
             writer.WriteAdditionalData(AdditionalData);
         }
     }
