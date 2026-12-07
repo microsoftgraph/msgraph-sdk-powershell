@@ -596,7 +596,6 @@ namespace Microsoft.Graph.Authentication.Test.Helpers
                 authContext, CancellationToken.None, capturingCredential);
 
             // Assert: GetTokenAsync must have been called and provided a context.
-            Assert.NotNull(capturedContext);
             Assert.NotNull(capturedContext.Scopes);
 
             // GetTokenAsync must receive isCaeEnabled: true so that MSAL caches
@@ -658,10 +657,10 @@ namespace Microsoft.Graph.Authentication.Test.Helpers
                 new Uri("https://graph.microsoft.com/v1.0/me"));
 
             // the cached token silently during API calls.
-            Assert.NotNull(signInContext);
+            Assert.NotNull(signInContext.Scopes);
             Assert.True(signInContext.IsCaeEnabled,
                 "SignInAsync must pass isCaeEnabled: true to GetTokenAsync.");
-            Assert.NotNull(providerContext);
+            Assert.NotNull(providerContext.Scopes);
             Assert.True(providerContext.IsCaeEnabled,
                 "AzureIdentityAccessTokenProvider must forward isCaeEnabled: true.");
 
@@ -704,6 +703,52 @@ namespace Microsoft.Graph.Authentication.Test.Helpers
 
             // reset static instance.
             GraphSession.Reset();
+        }
+
+        [Fact]
+        public async Task ShouldUseManagedIdentityCredentialWhenManagedIdentityContextIsProvidedAsync()
+        {
+            // Arrange
+            AuthContext managedIdentityAuthContext = new AuthContext
+            {
+                AuthType = AuthenticationType.ManagedIdentity,
+                TokenCredentialType = TokenCredentialType.ManagedIdentity,
+                ManagedIdentityId = "MSI@50342",
+                ContextScope = ContextScope.Process
+            };
+
+            // Act
+            TokenCredential tokenCredential = await AuthenticationHelpers.GetTokenCredentialAsync(managedIdentityAuthContext, default);
+
+            // Assert
+            _ = Assert.IsType<ManagedIdentityCredential>(tokenCredential);
+
+            // reset
+            GraphSession.Reset();
+        }
+
+        [Theory]
+        [InlineData("MSI@50342", "SystemAssigned")]
+        [InlineData("", "SystemAssigned")]
+        [InlineData("00000000-0000-0000-0000-000000000001", "ClientId 00000000-0000-0000-0000-000000000001")]
+        public void GetManagedIdentityIdShouldChooseSameIdentityAsClientIdConstructor(string managedIdentityId, string expectedIdentity)
+        {
+            // Arrange: Connect-MgGraph -Identity sets ManagedIdentityId to "MSI@50342",
+            // and Connect-MgGraph -Identity -ClientId sets it to the client ID.
+            AuthContext managedIdentityAuthContext = new AuthContext
+            {
+                AuthType = AuthenticationType.ManagedIdentity,
+                TokenCredentialType = TokenCredentialType.ManagedIdentity,
+                ManagedIdentityId = managedIdentityId,
+                ContextScope = ContextScope.Process
+            };
+
+            // Act
+            ManagedIdentityId identity = AuthenticationHelpers.GetManagedIdentityId(managedIdentityAuthContext);
+
+            // Assert: the obsolete ManagedIdentityCredential(string clientId) constructor used the
+            // system-assigned identity for a null or empty client ID, otherwise the user-assigned one.
+            Assert.Equal(expectedIdentity, identity.ToString());
         }
 
         /// <summary>

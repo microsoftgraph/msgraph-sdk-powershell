@@ -109,8 +109,22 @@ namespace Microsoft.Graph.PowerShell.Authentication.Core.Utilities
             if (authContext is null)
                 throw new AuthenticationException(ErrorConstants.Message.MissingAuthContext);
 
+            return await Task.FromResult(new ManagedIdentityCredential(GetManagedIdentityId(authContext))).ConfigureAwait(false);
+        }
+
+        /// <summary>
+        /// Gets the <see cref="ManagedIdentityId"/> of the managed identity to sign in with.
+        /// </summary>
+        /// <param name="authContext">The <see cref="IAuthContext"/> to get the managed identity for.</param>
+        /// <returns>The system-assigned managed identity when no client ID was provided, otherwise the user-assigned managed identity with that client ID.</returns>
+        internal static ManagedIdentityId GetManagedIdentityId(IAuthContext authContext)
+        {
+            if (authContext is null)
+                throw new AuthenticationException(ErrorConstants.Message.MissingAuthContext);
+
             var userAccountId = authContext.ManagedIdentityId.StartsWith(Constants.DefaultMsiIdPrefix) ? null : authContext.ManagedIdentityId;
-            return await Task.FromResult(new ManagedIdentityCredential(userAccountId)).ConfigureAwait(false);
+            // The same choice the obsolete ManagedIdentityCredential(string clientId) constructor makes.
+            return string.IsNullOrEmpty(userAccountId) ? ManagedIdentityId.SystemAssigned : ManagedIdentityId.FromUserAssignedClientId(userAccountId);
         }
 
         private static async Task<InteractiveBrowserCredential> GetInteractiveBrowserCredentialAsync(IAuthContext authContext, CancellationToken cancellationToken = default)
