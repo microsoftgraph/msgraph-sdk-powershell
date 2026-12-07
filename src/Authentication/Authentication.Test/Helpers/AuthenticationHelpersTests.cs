@@ -669,6 +669,43 @@ namespace Microsoft.Graph.Authentication.Test.Helpers
             GraphSession.Reset();
         }
 
+        [Fact]
+        public async Task SignInRequestAndSignInAsyncShouldUseSameCaeSettingAsync()
+        {
+            // Arrange: a capturing credential that records the TokenRequestContext SignInAsync
+            // uses for the token request that follows the interactive or device code sign-in.
+            TokenRequestContext signInAsyncContext = default;
+            var capturingCredential = new CapturingTokenCredential(
+                ctx => signInAsyncContext = ctx,
+                MockConstants.DummyAccessToken);
+
+            AuthContext authContext = new AuthContext
+            {
+                AuthType = AuthenticationType.Delegated,
+                Scopes = new[] { "User.Read" },
+                ContextScope = ContextScope.Process,
+                TokenCredentialType = TokenCredentialType.InteractiveBrowser
+            };
+
+            // Act — get the context the credential's Authenticate/AuthenticateAsync call receives,
+            // then exercise the production SignInAsync path.
+            TokenRequestContext signInRequestContext = AuthenticationHelpers.GetSignInRequestContext(authContext);
+            await AuthenticationHelpers.SignInAsync(
+                authContext, CancellationToken.None, capturingCredential);
+
+            // Assert: Azure.Identity keeps separate token caches for CAE-enabled and CAE-disabled
+            // requests. Both requests must use the same setting, otherwise the token cached by the
+            // sign-in is not found by SignInAsync and the user is prompted to sign in a second time.
+            Assert.True(signInRequestContext.IsCaeEnabled,
+                "The sign-in request must pass isCaeEnabled: true so the token is cached where " +
+                "SignInAsync and AzureIdentityAccessTokenProvider look for it.");
+            Assert.Equal(signInAsyncContext.IsCaeEnabled, signInRequestContext.IsCaeEnabled);
+            Assert.Equal(new[] { "User.Read" }, signInRequestContext.Scopes);
+
+            // reset static instance.
+            GraphSession.Reset();
+        }
+
         /// <summary>
         /// Minimal <see cref="TokenCredential"/> that captures the <see cref="TokenRequestContext"/>
         /// it receives and returns a fixed dummy token.
