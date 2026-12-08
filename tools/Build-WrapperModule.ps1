@@ -70,7 +70,7 @@ line, not a build of the v2 service-module release train whose version lives in
 config/ModuleMetadata.json.
 
 .PARAMETER Prerelease
-Prerelease label carried by every package (alphanumeric, never empty). Defaults to
+Prerelease label carried by every package (hyphen-separated alphanumeric identifiers, never empty). Defaults to
 alpha<BuildId> in CI and alpha<UTC timestamp> locally, so no two builds ever publish the same
 id and version with different contents. Wrapper packages stay prereleases until the quality
 bar for public distribution is agreed.
@@ -108,13 +108,8 @@ param(
     # two packages that share an id and version but not their contents are indistinguishable to
     # a feed and to anyone who already installed one. The build id supplies that distinctness in
     # CI; a UTC timestamp does locally, where no build id exists.
-    # The pattern is DELIBERATELY narrower than the PowerShellGet prerelease grammar rather than a
-    # restatement of it: PowerShellGet also accepts a hyphen, which this rejects. A label is joined
-    # to the version by a hyphen already, so one that itself begins with a hyphen reads as
-    # '3.0.0--label', and one containing a hyphen splits the label when a version string is parsed
-    # by eye. Alphanumeric-only keeps every generated label unambiguous, and both defaults above
-    # ('alpha' plus a build id or a UTC timestamp) satisfy it by construction.
-    [ValidatePattern('^[A-Za-z0-9]+$')]
+    # Release tags use <id>-beta; reject empty identifiers and leading/trailing hyphens.
+    [ValidatePattern('^[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*$')]
     [string]$Prerelease = "alpha$(if ($env:BUILD_BUILDID) { $env:BUILD_BUILDID } else { (Get-Date).ToUniversalTime().ToString('yyyyMMddHHmm') })",
     [switch]$SkipKiota,
     [switch]$NoCollisionData,
@@ -131,12 +126,19 @@ if (-not $SpecRoot) { $SpecRoot = Join-Path $repoRoot 'openApiDocs_KiotaCompat' 
 $generatorProject = Join-Path $repoRoot 'tools\WrapperGenerator'
 $authCsproj = Join-Path $repoRoot 'src\Authentication\Authentication\Microsoft.Graph.Authentication.csproj'
 $runtimeCsproj = Join-Path $repoRoot 'src\GraphWrapperRuntime\Runtime\Microsoft.Graph.Wrapper.Runtime.csproj'
-# The Authentication version the wrappers compile against, for the manifest's RequiredModules
-# minimum and the nuspec dependency floor. Read from the project, never written here.
-$authVersion = ([xml](Get-Content $authCsproj -Raw)).Project.PropertyGroup.Version |
+# Authentication builds express prereleases as VersionPrefix/VersionSuffix. The manifest needs
+# a numeric minimum, while NuGet needs the full prerelease floor to resolve the shipped package.
+$authProperties = ([xml](Get-Content $authCsproj -Raw)).Project.PropertyGroup
+$authPackageVersion = $authProperties.Version |
     Where-Object { $_ } | Select-Object -First 1
-if (-not $authVersion) { throw "no Version in $authCsproj" }
-$authVersion = "$authVersion".Trim()
+if (-not $authPackageVersion) {
+    $authPackageVersion = $authProperties.VersionPrefix | Where-Object { $_ } | Select-Object -First 1
+    $authSuffix = $authProperties.VersionSuffix | Where-Object { $_ } | Select-Object -First 1
+    if ($authPackageVersion -and $authSuffix) { $authPackageVersion = "$authPackageVersion-$authSuffix" }
+}
+if (-not $authPackageVersion) { throw "no Version or VersionPrefix in $authCsproj" }
+$authPackageVersion = "$authPackageVersion".Trim()
+$authVersion = ($authPackageVersion -split '-', 2)[0]
 $clientProjectTemplate = Join-Path $PSScriptRoot 'Templates\WrapperClient.csproj.template'
 $moduleProjectTemplate = Join-Path $PSScriptRoot 'Templates\WrapperModule.csproj.template'
 
@@ -441,7 +443,7 @@ function Build-Module {
             RequiredModules   = @(@{ ModuleName = 'Microsoft.Graph.Authentication'; ModuleVersion = $authVersion })
             Author            = 'Microsoft Graph'
             CompanyName       = 'Microsoft'
-            Description       = "Generated Kiota-based wrapper module for $Name ($ApiVersion). Test build - not for release."
+            Description       = "Generated Kiota-based Microsoft Graph PowerShell module for $Name ($ApiVersion)."
             CmdletsToExport   = $cmdlets
             FunctionsToExport = @()
             AliasesToExport   = @()
@@ -489,7 +491,7 @@ function Build-Module {
     <copyright>$($moduleMetadata['copyright'])</copyright>
     <tags>$tags</tags>
     <dependencies>
-      <dependency id="Microsoft.Graph.Authentication" version="$authVersion" />
+      <dependency id="Microsoft.Graph.Authentication" version="$authPackageVersion" />
     </dependencies>
   </metadata>
   <files>

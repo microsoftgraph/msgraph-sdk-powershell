@@ -93,7 +93,14 @@ else {
 }
 
 Write-Debug "Updating '$ModuleFullName' module manifest and nuspec..."
-Update-ModuleManifest @ModuleManifestSettings
+if ($Prerelease -like '*-*') {
+    # PowerShellGet 2.x rejects embedded hyphens even though PowerShell can load these manifests.
+    Import-Module Microsoft.PowerShell.PSResourceGet -MinimumVersion 1.1.1 -ErrorAction Stop
+    Update-PSModuleManifest @ModuleManifestSettings
+}
+else {
+    Update-ModuleManifest @ModuleManifestSettings
+}
 Set-NuSpecValues -NuSpecFilePath $ModuleNuspec -VersionNumber $FullVersionNumber -Dependencies $RequiredModules -IconUrl $ModuleMetadata["iconUri"] -ReleaseNotes $ReleaseNotes
 
 if ($ModuleFullName -eq "Microsoft.Graph.Authentication") {

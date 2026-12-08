@@ -5,6 +5,10 @@ Param(
   [string] $RepositoryName = "PSGallery",
   [string] $RepositoryApiKey,
   [string] $ArtifactsLocation = (Join-Path $PSScriptRoot "..\artifacts\"),
+  [ValidatePattern('^\d+\.\d+\.\d+$')]
+  [string] $ModuleVersion,
+  [ValidatePattern('^[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*$')]
+  [string] $Prerelease,
   [switch] $Build,
   [switch] $Pack,
   [switch] $Publish,
@@ -14,7 +18,7 @@ Param(
   [switch] $Run
 )
 $ErrorActionPreference = 'Stop'
-$LASTEXITCODE = 0
+$global:LASTEXITCODE = 0
 
 if ($PSEdition -ne 'Core') {
   Write-Error 'This script requires PowerShell Core to execute. [Note] Generated cmdlets will work in both PowerShell Core or Windows PowerShell.'
@@ -33,6 +37,12 @@ $RunModulePS1 = Join-Path $AuthModulePath ".\run-module.ps1" -Resolve
 $CSProjHelperPS1 = Join-Path $PSScriptRoot "./CSProjHelper.ps1"
 $ModuleMetadataPath = Join-Path $PSScriptRoot "..\config\ModuleMetadata.json"
 [HashTable] $ModuleMetadata = Get-Content $ModuleMetadataPath | ConvertFrom-Json -AsHashTable
+if ($PSBoundParameters.ContainsKey('ModuleVersion')) {
+  $ModuleMetadata.versions.authentication.version = $ModuleVersion
+}
+if ($PSBoundParameters.ContainsKey('Prerelease')) {
+  $ModuleMetadata.versions.authentication.prerelease = $Prerelease
+}
 
 # Import scripts
 . $CSProjHelperPS1
