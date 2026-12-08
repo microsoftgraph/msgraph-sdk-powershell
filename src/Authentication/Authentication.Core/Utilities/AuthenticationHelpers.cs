@@ -109,8 +109,22 @@ namespace Microsoft.Graph.PowerShell.Authentication.Core.Utilities
             if (authContext is null)
                 throw new AuthenticationException(ErrorConstants.Message.MissingAuthContext);
 
+            return await Task.FromResult(new ManagedIdentityCredential(GetManagedIdentityId(authContext))).ConfigureAwait(false);
+        }
+
+        /// <summary>
+        /// Gets the <see cref="ManagedIdentityId"/> of the managed identity to sign in with.
+        /// </summary>
+        /// <param name="authContext">The <see cref="IAuthContext"/> to get the managed identity for.</param>
+        /// <returns>The system-assigned managed identity when no client ID was provided, otherwise the user-assigned managed identity with that client ID.</returns>
+        internal static ManagedIdentityId GetManagedIdentityId(IAuthContext authContext)
+        {
+            if (authContext is null)
+                throw new AuthenticationException(ErrorConstants.Message.MissingAuthContext);
+
             var userAccountId = authContext.ManagedIdentityId.StartsWith(Constants.DefaultMsiIdPrefix) ? null : authContext.ManagedIdentityId;
-            return await Task.FromResult(new ManagedIdentityCredential(userAccountId)).ConfigureAwait(false);
+            // The same choice the obsolete ManagedIdentityCredential(string clientId) constructor makes.
+            return string.IsNullOrEmpty(userAccountId) ? ManagedIdentityId.SystemAssigned : ManagedIdentityId.FromUserAssignedClientId(userAccountId);
         }
 
         private static async Task<InteractiveBrowserCredential> GetInteractiveBrowserCredentialAsync(IAuthContext authContext, CancellationToken cancellationToken = default)
@@ -141,14 +155,14 @@ namespace Microsoft.Graph.PowerShell.Authentication.Core.Utilities
                     GraphSession.Instance.OutputWriter.WriteWarning("Note: Sign in by Web Account Manager (WAM) is enabled by default on Windows. If using an embedded terminal, the interactive browser window may be hidden behind other windows.");
                     authRecord = await Task.Run(() =>
                     {
-                        return interactiveBrowserCredential.Authenticate(new TokenRequestContext(authContext.Scopes), cancellationToken);
+                        return interactiveBrowserCredential.Authenticate(GetSignInRequestContext(authContext), cancellationToken);
                     });
                 }
                 else
                 {
                     authRecord = await Task.Run(() =>
                     {
-                        return interactiveBrowserCredential.AuthenticateAsync(new TokenRequestContext(authContext.Scopes), cancellationToken);
+                        return interactiveBrowserCredential.AuthenticateAsync(GetSignInRequestContext(authContext), cancellationToken);
                     });
                 }
                 await WriteAuthRecordAsync(authRecord, loginHint).ConfigureAwait(false);
@@ -276,7 +290,7 @@ namespace Microsoft.Graph.PowerShell.Authentication.Core.Utilities
             if (!File.Exists(Constants.AuthRecordPath))
             {
                 var deviceCodeCredential = new DeviceCodeCredential(deviceCodeOptions);
-                var authRecord = await deviceCodeCredential.AuthenticateAsync(new TokenRequestContext(authContext.Scopes), cancellationToken).ConfigureAwait(false);
+                var authRecord = await deviceCodeCredential.AuthenticateAsync(GetSignInRequestContext(authContext), cancellationToken).ConfigureAwait(false);
                 await WriteAuthRecordAsync(authRecord).ConfigureAwait(false);
                 authContext.HomeAccountId = TryGetHomeAccountId(authRecord);
                 return deviceCodeCredential;
@@ -394,6 +408,22 @@ namespace Microsoft.Graph.PowerShell.Authentication.Core.Utilities
             var token = await tokenCredential.GetTokenAsync(new TokenRequestContext(GetScopes(authContext), isCaeEnabled: true), cancellationToken).ConfigureAwait(false);
             JwtHelpers.DecodeJWT(token.Token, account: null, ref authContext);
             return authContext;
+        }
+
+        /// <summary>
+        /// Gets the <see cref="TokenRequestContext"/> used to sign in a delegated user.
+        /// </summary>
+        /// <param name="authContext">The <see cref="IAuthContext"/> to get a sign-in request context for.</param>
+        /// <returns>A <see cref="TokenRequestContext"/> for the scopes in the provided <see cref="IAuthContext"/>.</returns>
+        internal static TokenRequestContext GetSignInRequestContext(IAuthContext authContext)
+        {
+            if (authContext is null)
+                throw new AuthenticationException(ErrorConstants.Message.MissingAuthContext);
+
+            // Use isCaeEnabled: true to match the TokenRequestContext that SignInAsync and AzureIdentityAccessTokenProvider use.
+            // Azure.Identity keeps separate token caches for CAE-enabled and CAE-disabled requests, so a sign-in without it
+            // caches a token that is not found afterwards and the user is prompted to sign in a second time.
+            return new TokenRequestContext(authContext.Scopes, isCaeEnabled: true);
         }
 
         private static string[] GetScopes(IAuthContext authContext)
