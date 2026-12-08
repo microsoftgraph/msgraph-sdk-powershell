@@ -58,7 +58,7 @@ $profileSegment = if ($ApiVersion -eq 'beta') { 'Beta.' } else { '' }
 $prefix = if ($ApiVersion -eq 'beta') { 'MgBeta' } else { 'Mg' }
 $getUser = "Get-${prefix}User"
 $getUserWorker = "${getUser}_Get"
-$wrapperPsd1 = Join-Path $binDir "Microsoft.Graph.Wrapper.${profileSegment}Users.psd1"
+$wrapperPsd1 = Join-Path $binDir "Microsoft.Graph.${profileSegment}Users.psd1"
 if (-not (Test-Path $wrapperPsd1)) {
     throw "no built module manifest at $wrapperPsd1 - run tools\Build-WrapperModule.ps1 -Module Users -Configuration $Configuration first"
 }

@@ -204,7 +204,7 @@ Add-Gate 'runtime-binding' 'PowerShell converts each bound shape at runtime' {
     # and a hard-coded folder went silently blind the day that value changed.
     $mods = @(Get-ModuleCmdletDirs | Where-Object {
         $bin = Join-Path (Split-Path $_.Cmdlets -Parent) "bin\$Configuration"
-        (Test-Path $bin) -and @(Get-ChildItem $bin -Recurse -Filter 'Microsoft.Graph.Wrapper.*.psd1' -File -ErrorAction SilentlyContinue)
+        (Test-Path $bin) -and @(Get-ChildItem $bin -Recurse -Filter 'Microsoft.Graph.*.psd1' -File -ErrorAction SilentlyContinue)
     } | Select-Object -ExpandProperty Module | Sort-Object -Unique)
     if (-not $mods) { return [pscustomobject]@{ Status = 'FAIL'; Population = 'no manifests'; Detail = 'nothing built to test' } }
     # No -Configuration: this gate validates the PACKED module, not build output, and

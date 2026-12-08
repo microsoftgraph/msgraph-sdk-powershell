@@ -25,7 +25,7 @@ pwsh -NoProfile -File .\tools\Test-WrapperDelta.ps1
 param([string]$Configuration = 'Release')
 $ErrorActionPreference = 'Stop'
 $repoRoot = Split-Path $PSScriptRoot -Parent
-$psd1 = Join-Path $repoRoot "src\Files\wrapper\v1.0\bin\$Configuration\netstandard2.0\Microsoft.Graph.Wrapper.Files.psd1"
+$psd1 = Join-Path $repoRoot "src\Files\wrapper\v1.0\bin\$Configuration\netstandard2.0\Microsoft.Graph.Files.psd1"
 if (-not (Test-Path $psd1)) {
     throw "no built module at $psd1 - run tools\Build-WrapperModule.ps1 -Module Files -Configuration $Configuration first"
 }
@@ -117,7 +117,7 @@ if (-not `$adapter) { throw 'no 5-parameter HttpClientRequestAdapter constructor
 `$r3 = [pscustomobject]@{ Test='resume'; Items=`$res.Count; Requests=`$handler.Urls.Count; Warnings=`$w3.Count; Link="`$dl3"; FirstUrl=`$handler.Urls[0] }
 
 # --- 5. the token form is not a command ---
-`$tokenCmds = @(Get-Command -Module Microsoft.Graph.Wrapper.Files -Name '*DeltaWithToken*' -ErrorAction SilentlyContinue).Count
+`$tokenCmds = @(Get-Command -Module Microsoft.Graph.Files -Name '*DeltaWithToken*' -ErrorAction SilentlyContinue).Count
 `$r5 = [pscustomobject]@{ Test='notoken'; Count=`$tokenCmds }
 
 @(`$r1, `$r2, `$r3, `$r5) | ConvertTo-Json -Compress
