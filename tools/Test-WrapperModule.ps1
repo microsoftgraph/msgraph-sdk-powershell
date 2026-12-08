@@ -460,7 +460,7 @@ $targets = @(
     }
     foreach ($name in $Module) {
         $profileSegment = if ($ApiVersion -eq 'beta') { 'Beta.' } else { '' }
-        $found = @(Get-ChildItem (Join-Path $ArtifactsLocation $name) -Filter "Microsoft.Graph.Wrapper.$profileSegment$name.*.nupkg" -File -ErrorAction SilentlyContinue |
+        $found = @(Get-ChildItem (Join-Path $ArtifactsLocation $name) -Filter "Microsoft.Graph.$profileSegment$name.*.nupkg" -File -ErrorAction SilentlyContinue |
             Sort-Object LastWriteTimeUtc -Descending)
         [pscustomobject]@{ Name = $name; Path = if ($found) { $found[0].FullName } else { $null }; SkipStaleness = $false }
     }

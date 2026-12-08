@@ -1,7 +1,9 @@
 # Install wrapper modules from the internal feed
 
-The wrapper release pipeline publishes `Microsoft.Graph.Wrapper.*` prerelease packages to the
-`MSGraph_PowerShell_V3_Build` Azure Artifacts feed for team validation.
+The wrapper release pipeline publishes `Microsoft.Graph.<Module>` prerelease packages to the
+`MSGraph_PowerShell_V3_Build` Azure Artifacts feed for team validation. Beta modules use
+`Microsoft.Graph.Beta.<Module>`. `Wrapper` remains in the source layout and internal assembly
+names, not in the installed module or package name.
 
 ## Prerequisites
 
@@ -42,16 +44,16 @@ required.
 Install-Module Microsoft.Graph.Authentication -Scope CurrentUser -Force
 
 Install-Module `
-    -Name Microsoft.Graph.Wrapper.Users `
+    -Name Microsoft.Graph.Users `
     -Repository MSGraphPowerShellV3Build `
     -Credential $credential `
     -AllowPrerelease `
     -Scope CurrentUser `
     -Force
 
-Import-Module Microsoft.Graph.Wrapper.Users -Force
+Import-Module Microsoft.Graph.Users -RequiredVersion 3.0.0 -Force
 
-$module = Get-Module Microsoft.Graph.Wrapper.Users
+$module = Get-Module Microsoft.Graph.Users
 $commands = @(Get-Command -Module $module.Name)
 if (-not $module -or $commands.Count -eq 0) {
     throw 'The wrapper module did not import or export any commands.'
@@ -62,19 +64,20 @@ Write-Host "Exported commands: $($commands.Count)"
 ```
 
 For an operation test, start a clean PowerShell process, import only the wrapper module under test,
-connect with the least privileges needed, and invoke a read-only command. Loading the shipping and
-wrapper workload modules together can create command-name conflicts, even though their module and
-package IDs differ.
+connect with the least privileges needed, and invoke a read-only command. V2 and v3 workload
+modules share module and package IDs; use `-RequiredVersion` to select the installed v3 version
+and do not load both versions of the same workload in one process. Stable and beta v3 modules
+have distinct names and can coexist.
 
 ## Find or update packages
 
 ```powershell
-Find-Module Microsoft.Graph.Wrapper.* `
+Find-Module Microsoft.Graph.* `
     -Repository MSGraphPowerShellV3Build `
     -Credential $credential `
     -AllowPrerelease
 
-Update-Module Microsoft.Graph.Wrapper.Users -AllowPrerelease -Force
+Update-Module Microsoft.Graph.Users -AllowPrerelease -Force
 ```
 
 Remove the repository registration when testing is complete:

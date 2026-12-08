@@ -148,7 +148,7 @@ and `-SkipKiota` to reuse the client already on disk — kiota is only needed wh
 
 ```powershell
 .\tools\Build-WrapperModule.ps1 -Module Mail -Configuration Release
-Import-Module .\src\Mail\wrapper\v1.0\bin\Release\netstandard2.0\Microsoft.Graph.Wrapper.Mail.psd1
+Import-Module .\src\Mail\wrapper\v1.0\bin\Release\netstandard2.0\Microsoft.Graph.Mail.psd1
 ```
 
 ### I want a package a tester can install

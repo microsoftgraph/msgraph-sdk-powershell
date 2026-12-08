@@ -19,9 +19,10 @@ Writing to src/<Module>/wrapper/<ApiVersion>/:
 Both generators consume the SAME OpenAPI document, so the wrappers always match the client
 they compile against.
 
-Stable modules are named Microsoft.Graph.Wrapper.<Module>; beta modules are named
-Microsoft.Graph.Wrapper.Beta.<Module> and export MgBeta-prefixed commands. Their client
-and wrapper CLR identities are distinct, so both profiles can coexist in one process.
+Stable modules are named Microsoft.Graph.<Module>; beta modules are named
+Microsoft.Graph.Beta.<Module> and export MgBeta-prefixed commands. Existing wrapper project
+filenames and CLR identities are retained, so both profiles can coexist in one process
+without changing the source layout.
 
 The manifest exports EVERY cmdlet, including the internal *_Get/*_List and *_RouteN workers:
 public dispatchers forward to the workers by name via InvokeCommand.InvokeScript, so a
@@ -273,7 +274,8 @@ function Build-Module {
         }
 
         $profileSegment = if ($ApiVersion -eq 'beta') { 'Beta.' } else { '' }
-        $moduleName = "Microsoft.Graph.Wrapper.$profileSegment$Name"
+        $moduleName = "Microsoft.Graph.$profileSegment$Name"
+        $assemblyName = "Microsoft.Graph.Wrapper.$profileSegment$Name"
         $clientNs = "Microsoft.Graph.PowerShell.$profileSegment$Name.Client"
         # src/<Module>/wrapper/<ApiVersion>/ - NOT src/<Module>/<ApiVersion>/wrapper/.
         # AutoRest is configured with clear-output-folder: true and an output folder of
@@ -370,19 +372,19 @@ function Build-Module {
             return $result
         }
 
-        $clientAssemblyName = "$moduleName.Client"
+        $clientAssemblyName = "$assemblyName.Client"
         $clientCsprojPath = Join-Path $clientDir 'Client.csproj'
         New-ProjectFromTemplate -TemplatePath $clientProjectTemplate -DestinationPath $clientCsprojPath -Replacements @{
             ClientAssemblyName = $clientAssemblyName
         }
 
         # Project references are relative so the committed projects build from any clone path.
-        $csprojPath = Join-Path $srcDir "$moduleName.csproj"
+        $csprojPath = Join-Path $srcDir "$assemblyName.csproj"
         $authCsprojRelative = [System.IO.Path]::GetRelativePath($srcDir, $authCsproj) -replace '/', '\'
         $clientCsprojRelative = [System.IO.Path]::GetRelativePath($srcDir, $clientCsprojPath) -replace '/', '\'
         $runtimeCsprojRelative = [System.IO.Path]::GetRelativePath($srcDir, $runtimeCsproj) -replace '/', '\'
         New-ProjectFromTemplate -TemplatePath $moduleProjectTemplate -DestinationPath $csprojPath -Replacements @{
-            ModuleAssemblyName = $moduleName
+            ModuleAssemblyName = $assemblyName
             ClientProjectPath = $clientCsprojRelative
             AuthenticationProjectPath = $authCsprojRelative
             RuntimeProjectPath = $runtimeCsprojRelative
@@ -396,7 +398,7 @@ function Build-Module {
         }
 
         $binDir = Join-Path $srcDir "bin\$Configuration\$targetFramework"
-        $assemblyPath = Join-Path $binDir "$moduleName.dll"
+        $assemblyPath = Join-Path $binDir "$assemblyName.dll"
         $cmdlets = @(Get-CompiledCmdletNames -AssemblyPath $assemblyPath)
         if ($cmdlets.Count -eq 0) {
             # A terminal SUCCESS, not a failure. Some specs are entirely action/function shaped
@@ -432,7 +434,7 @@ function Build-Module {
         # fail to import. Prerelease is carried separately, as manifests require.
         $manifestArgs = @{
             Path              = $psd1Path
-            RootModule        = "$moduleName.dll"
+            RootModule        = "$assemblyName.dll"
             Guid              = Get-WrapperModuleGuid -ModuleName $moduleName
             ModuleVersion     = $ModuleVersion
             Prerelease        = $Prerelease

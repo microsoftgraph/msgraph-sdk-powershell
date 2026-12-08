@@ -166,8 +166,8 @@ Everything lands in `src/Mail/wrapper/v1.0/`. Per module the script runs:
 | 2. WrapperGenerator | `Cmdlets/` — one `*.g.cs` per cmdlet, plus `Shared.g.cs` |
 | 3–4. project files from `tools/Templates/` | `Client/Client.csproj` and `Microsoft.Graph.Wrapper.Mail.csproj` |
 | 5. `dotnet build` | `bin/{Configuration}/netstandard2.0/Microsoft.Graph.Wrapper.Mail.dll` |
-| 6. `New-ModuleManifest` | `Microsoft.Graph.Wrapper.Mail.psd1`, next to the dll |
-| 7. `dotnet pack` (only with `-Pack`) | `artifacts/Mail/Microsoft.Graph.Wrapper.Mail.{version}.nupkg` |
+| 6. `New-ModuleManifest` | `Microsoft.Graph.Mail.psd1`, next to the dll |
+| 7. `dotnet pack` (only with `-Pack`) | `artifacts/Mail/Microsoft.Graph.Mail.{version}.nupkg` |
 
 Steps 1 and 2 read the **same** OpenAPI document, so the wrappers always match the client they
 compile against — that is the reason one script owns both rather than two run in sequence.
@@ -175,14 +175,19 @@ compile against — that is the reason one script owns both rather than two run 
 **Import what you just built:**
 
 ```powershell
-Import-Module .\src\Mail\wrapper\v1.0\bin\Debug\netstandard2.0\Microsoft.Graph.Wrapper.Mail.psd1
+Import-Module .\src\Mail\wrapper\v1.0\bin\Debug\netstandard2.0\Microsoft.Graph.Mail.psd1
 ```
 
-Stable modules are named `Microsoft.Graph.Wrapper.{Module}` and keep commands such as
-`Get-MgUser`. Beta modules are named `Microsoft.Graph.Wrapper.Beta.{Module}` and export
+Stable modules are installed as `Microsoft.Graph.{Module}` and keep commands such as
+`Get-MgUser`. Beta modules are installed as `Microsoft.Graph.Beta.{Module}` and export
 `Get-MgBetaUser`, `New-MgBetaUser`, and the corresponding prefixed commands for every verb.
 The profile prefix is applied after curated and oracle-derived naming, preserving their
 verbs and noun suffixes.
+
+Only the public module identity (manifest name and package ID) omits `Wrapper`. Source
+directories remain under `src/{Module}/wrapper/{v1.0|beta}/`, and existing project filenames,
+assembly names and CLR namespaces are unchanged to keep the v2 and v3 sources separate.
+The manifest's `RootModule` still points to the corresponding wrapper DLL.
 
 Both profiles can be imported in either order in the same PowerShell 7 process. Beta wrapper
 and client namespaces start with `Microsoft.Graph.PowerShell.Beta.`, and their assembly names
@@ -360,7 +365,7 @@ kiota is needed to regenerate, never to compile:
 
 ```powershell
 dotnet build src/Mail/wrapper/v1.0                       # produces the dll + psd1 under bin/
-Import-Module src/Mail/wrapper/v1.0/bin/Release/netstandard2.0/Microsoft.Graph.Wrapper.Mail.psd1
+Import-Module .\src\Mail\wrapper\v1.0\bin\Release\netstandard2.0\Microsoft.Graph.Mail.psd1
 ```
 
 To regenerate it after a generator change — this rewrites the committed folder in place, so the

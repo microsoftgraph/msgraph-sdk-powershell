@@ -55,36 +55,41 @@ function Expand-WrapperPackage([string]$Path, [string]$Name) {
     [IO.Compression.ZipFile]::ExtractToDirectory((Resolve-Path -LiteralPath $Path).Path, $destination)
     $manifestPath = Join-Path $destination "$Name.psd1"
     $manifest = Import-PowerShellDataFile $manifestPath
-    if ($manifest.RootModule -cne "$Name.dll" -or $manifest.RequiredAssemblies) {
+    $nuspec = @(Get-ChildItem $destination -Filter '*.nuspec' -File)
+    if ($nuspec.Count -ne 1 -or ([xml](Get-Content $nuspec[0].FullName -Raw)).package.metadata.id -cne $Name) {
+        throw "Package ID must match its public module name: $Name"
+    }
+    $assemblyName = $Name -replace '^Microsoft\.Graph\.', 'Microsoft.Graph.Wrapper.'
+    if ($manifest.RootModule -cne "$assemblyName.dll" -or $manifest.RequiredAssemblies) {
         throw "Incorrect package module identity or dependency preloads: $Name"
     }
     if (@($manifest.RequiredModules | Where-Object ModuleName -eq 'Microsoft.Graph.Authentication').Count -ne 1) {
         throw "Package must require Authentication: $Name"
     }
-    $owned = @("$Name.dll", "$Name.Client.dll", 'Microsoft.Graph.Wrapper.Runtime.dll') | Sort-Object
+    $owned = @("$assemblyName.dll", "$assemblyName.Client.dll", 'Microsoft.Graph.Wrapper.Runtime.dll') | Sort-Object
     $actual = @(Get-ChildItem $destination -Recurse -Filter '*.dll' -File | ForEach-Object Name | Sort-Object)
     if (Compare-Object $owned $actual) { throw "Package contains missing or unowned assemblies: $Name" }
-    return [pscustomobject]@{ Name = $Name; Manifest = $manifestPath; Guid = $manifest.Guid }
+    return [pscustomobject]@{ Name = $Name; AssemblyName = $assemblyName; Manifest = $manifestPath; Guid = $manifest.Guid }
 }
 
 try {
-    $stable = Expand-WrapperPackage $StablePackagePath 'Microsoft.Graph.Wrapper.SchemaExtensions'
-    $beta = Expand-WrapperPackage $BetaPackagePath 'Microsoft.Graph.Wrapper.Beta.SchemaExtensions'
+    $stable = Expand-WrapperPackage $StablePackagePath 'Microsoft.Graph.SchemaExtensions'
+    $beta = Expand-WrapperPackage $BetaPackagePath 'Microsoft.Graph.Beta.SchemaExtensions'
     if ($stable.Guid -eq $beta.Guid) { throw 'Profiles share a manifest GUID.' }
     $stablePackages = @($stable)
     $betaPackages = @($beta)
     if ($StableUsersPackagePath) {
-        $stablePackages += Expand-WrapperPackage $StableUsersPackagePath 'Microsoft.Graph.Wrapper.Users'
-        $betaPackages += Expand-WrapperPackage $BetaUsersPackagePath 'Microsoft.Graph.Wrapper.Beta.Users'
+        $stablePackages += Expand-WrapperPackage $StableUsersPackagePath 'Microsoft.Graph.Users'
+        $betaPackages += Expand-WrapperPackage $BetaUsersPackagePath 'Microsoft.Graph.Beta.Users'
         if ($stablePackages[1].Guid -eq $betaPackages[1].Guid) { throw 'Users profiles share a manifest GUID.' }
     }
     $env:PSModulePath = "$staging$([IO.Path]::PathSeparator)$originalModulePath"
     $imports = if ($ImportOrder -eq 'StableFirst') { $stablePackages + $betaPackages } else { $betaPackages + $stablePackages }
-    foreach ($package in $imports) { Import-Module $package.Manifest }
+    foreach ($package in $imports) { Import-Module $package.Name }
     $auth = Get-Module Microsoft.Graph.Authentication
     if (-not $auth) { throw 'Normal wrapper imports did not load Authentication.' }
     foreach ($package in $imports) {
-        $prefix = if ($package.Name -like 'Microsoft.Graph.Wrapper.Beta.*') { 'MgBeta' } else { 'Mg' }
+        $prefix = if ($package.Name -like 'Microsoft.Graph.Beta.*') { 'MgBeta' } else { 'Mg' }
         $module = Get-Module $package.Name
         $manifest = Import-PowerShellDataFile $package.Manifest
         if ($module.ExportedCmdlets.Count -ne $manifest.CmdletsToExport.Count) { throw 'Manifest exports were shadowed.' }
@@ -173,7 +178,7 @@ namespace WrapperCoexistenceTest
         foreach ($profile in 'v1.0', 'beta', 'v1.0', 'beta') {
             $prefix = if ($profile -eq 'beta') { 'MgBeta' } else { 'Mg' }
             $namespace = if ($profile -eq 'beta') { 'Microsoft.Graph.PowerShell.Beta.SchemaExtensions' } else { 'Microsoft.Graph.PowerShell.SchemaExtensions' }
-            $assembly = if ($profile -eq 'beta') { $beta.Name } else { $stable.Name }
+            $assembly = if ($profile -eq 'beta') { $beta.AssemblyName } else { $stable.AssemblyName }
             $command = Get-Command "Get-${prefix}SchemaExtension"
             if ($command.ImplementingType.FullName -cne "$namespace.Get${prefix}SchemaExtensionCommand" -or
                 $command.ImplementingType.Assembly.GetName().Name -cne $assembly) { throw 'Wrong wrapper CLR identity.' }

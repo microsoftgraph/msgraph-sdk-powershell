@@ -146,7 +146,7 @@ extends:
             targetType: inline
             pwsh: true
             script: |
-              $packages = @(Get-ChildItem '$(Build.ArtifactStagingDirectory)' -Recurse -Filter 'Microsoft.Graph.Wrapper.*.nupkg')
+              $packages = @(Get-ChildItem '$(Build.ArtifactStagingDirectory)' -Recurse -Filter 'Microsoft.Graph.*.nupkg')
               Write-Host "Wrapper packages produced: $($packages.Count)"
               $packages | ForEach-Object { Write-Host "  $($_.FullName)" }
               if ($packages.Count -eq 0) { throw 'No wrapper packages were produced.' }
@@ -157,7 +157,7 @@ extends:
           - template: .azure-pipelines/common-templates/esrp/codesign-nuget.yml@self
             parameters:
               FolderPath: $(Build.ArtifactStagingDirectory)
-              Pattern: Microsoft.Graph.Wrapper.*.nupkg
+              Pattern: Microsoft.Graph.*.nupkg
 
         - template: .azure-pipelines/common-templates/security-post-checks.yml@self
 
@@ -185,7 +185,7 @@ extends:
                   inputs:
                     useDotNetTask: false
                     packageParentPath: $(System.DefaultWorkingDirectory)
-                    packagesToPush: $(System.DefaultWorkingDirectory)/**/drop/**/Microsoft.Graph.Wrapper.*.nupkg
+                    packagesToPush: $(System.DefaultWorkingDirectory)/**/drop/**/Microsoft.Graph.*.nupkg
                     publishVstsFeed: ${{ parameters.InternalFeed }}
                     nuGetFeedType: internal
                     allowPackageConflicts: false

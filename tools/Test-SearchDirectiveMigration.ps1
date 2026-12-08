@@ -21,9 +21,9 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $repoRoot = Split-Path $PSScriptRoot -Parent
-$manifest = Join-Path $repoRoot "src\Search\wrapper\$ApiVersion\bin\$Configuration\netstandard2.0\Microsoft.Graph.Wrapper.Search.psd1"
+$manifest = Join-Path $repoRoot "src\Search\wrapper\$ApiVersion\bin\$Configuration\netstandard2.0\Microsoft.Graph.Search.psd1"
 if (-not (Test-Path -LiteralPath $manifest)) { throw "Full Search build required: $manifest" }
-if (Get-Module Microsoft.Graph.Wrapper.Search) { throw 'Run this gate in a fresh pwsh process.' }
+if (Get-Module Microsoft.Graph.Search) { throw 'Run this gate in a fresh pwsh process.' }
 $module = Import-Module $manifest -PassThru
 $auth = Get-Module Microsoft.Graph.Authentication
 if ($auth.Version -ne [version]'2.41.2') {
