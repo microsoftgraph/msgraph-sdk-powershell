@@ -89,20 +89,20 @@ public sealed class NetworkAccessDirectiveMigrationTests
             await new PowerShellWrapperGenerationService(document, config, NullLogger.Instance, apiVersion: "beta")
                 .GenerateAsync(CancellationToken.None);
             var files = Directory.GetFiles(output, "*.g.cs").Select(Path.GetFileName).ToArray();
-            Assert.DoesNotContain("UpdateMgNetworkAccessForwardingPolicyRule.g.cs", files);
-            Assert.Contains("UpdateMgNetworkAccessForwardingPolicy.g.cs", files);
-            Assert.Contains("GetMgNetworkAccessForwardingPolicyRule.g.cs", files);
-            Assert.Contains("GetMgNetworkAccessForwardingPolicyRule_Get.g.cs", files);
-            Assert.Contains("GetMgNetworkAccessForwardingPolicyRule_List.g.cs", files);
-            Assert.Contains("NewMgNetworkAccessForwardingPolicyRule.g.cs", files);
-            Assert.Contains("RemoveMgNetworkAccessForwardingPolicyRule.g.cs", files);
+            Assert.DoesNotContain(ProfileNames.For("UpdateMgNetworkAccessForwardingPolicyRule.g.cs", "beta"), files);
+            Assert.Contains(ProfileNames.For("UpdateMgNetworkAccessForwardingPolicy.g.cs", "beta"), files);
+            Assert.Contains(ProfileNames.For("GetMgNetworkAccessForwardingPolicyRule.g.cs", "beta"), files);
+            Assert.Contains(ProfileNames.For("GetMgNetworkAccessForwardingPolicyRule_Get.g.cs", "beta"), files);
+            Assert.Contains(ProfileNames.For("GetMgNetworkAccessForwardingPolicyRule_List.g.cs", "beta"), files);
+            Assert.Contains(ProfileNames.For("NewMgNetworkAccessForwardingPolicyRule.g.cs", "beta"), files);
+            Assert.Contains(ProfileNames.For("RemoveMgNetworkAccessForwardingPolicyRule.g.cs", "beta"), files);
             var sources = Directory.GetFiles(output, "*.g.cs").Select(File.ReadAllText).ToArray();
             Assert.DoesNotContain(sources, source => source.Contains($"[GraphRoute(\"PATCH\", \"{Rule}\")]"));
             Assert.Contains(sources, source => source.Contains($"[GraphRoute(\"PATCH\", \"{Policy}\")]"));
             Assert.DoesNotContain(sources, source => source.Contains("GetRequestAdapter()"));
             Assert.Contains("GetRequestAdapter(\"beta\")",
-                File.ReadAllText(Path.Combine(output, "UpdateMgNetworkAccessForwardingPolicy.g.cs")));
-            var patch = File.ReadAllText(Path.Combine(output, "UpdateMgNetworkAccessForwardingPolicy.g.cs"));
+                File.ReadAllText(Path.Combine(output, ProfileNames.For("UpdateMgNetworkAccessForwardingPolicy.g.cs", "beta"))));
+            var patch = File.ReadAllText(Path.Combine(output, ProfileNames.For("UpdateMgNetworkAccessForwardingPolicy.g.cs", "beta")));
             Assert.Contains(".PatchAsync(body, requestConfiguration =>", patch);
             Assert.Contains("if (result is not null)", patch);
             Assert.Contains("WriteObject(result);", patch);
@@ -206,7 +206,7 @@ public sealed class NetworkAccessDirectiveMigrationTests
                 foreach (var route in new[] { path, itemPath, navigationPath })
                 {
                     Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Get, route, config, apiVersion: "beta"));
-                    Assert.Equal(route == navigationPath ? noun + "LinkPolicy" : noun,
+                    Assert.Equal(ProfileNames.For(route == navigationPath ? noun + "LinkPolicy" : noun, "beta"),
                         Naming.Resolve(new OperationInfo(HttpMethod.Get, route), config, apiVersion: "beta").Noun);
                 }
             }
@@ -216,11 +216,11 @@ public sealed class NetworkAccessDirectiveMigrationTests
             Assert.Equal(12, files.Length);
             foreach (var (path, noun) in LinkedPolicyFamilies)
             {
-                var dispatcher = File.ReadAllText(Path.Combine(output, $"Get{noun}.g.cs"));
+                var dispatcher = File.ReadAllText(Path.Combine(output, ProfileNames.For($"Get{noun}.g.cs", "beta")));
                 Assert.Contains("DefaultParameterSetName = \"List\"", dispatcher);
-                Assert.Contains($"[GraphRoute(\"GET\", \"{path}\")]", File.ReadAllText(Path.Combine(output, $"Get{noun}_List.g.cs")));
-                Assert.Contains($"[GraphRoute(\"GET\", \"{path}/{{policyLink-id}}\")]", File.ReadAllText(Path.Combine(output, $"Get{noun}_Get.g.cs")));
-                var navigation = File.ReadAllText(Path.Combine(output, $"Get{noun}LinkPolicy.g.cs"));
+                Assert.Contains($"[GraphRoute(\"GET\", \"{path}\")]", File.ReadAllText(Path.Combine(output, ProfileNames.For($"Get{noun}_List.g.cs", "beta"))));
+                Assert.Contains($"[GraphRoute(\"GET\", \"{path}/{{policyLink-id}}\")]", File.ReadAllText(Path.Combine(output, ProfileNames.For($"Get{noun}_Get.g.cs", "beta"))));
+                var navigation = File.ReadAllText(Path.Combine(output, ProfileNames.For($"Get{noun}LinkPolicy.g.cs", "beta")));
                 Assert.Contains($"[GraphRoute(\"GET\", \"{path}/{{policyLink-id}}/policy\")]", navigation);
                 Assert.Contains("GetRequestAdapter(\"beta\")", navigation);
                 Assert.Contains(".Policy.GetAsync(", navigation);

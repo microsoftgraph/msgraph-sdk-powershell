@@ -5,15 +5,15 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SensitivityPolicySettings : global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Entity, IParsable
+    public partial class SensitivityPolicySettings : global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The applicableTo property</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.SensitivityLabelTarget? ApplicableTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.SensitivityLabelTarget? ApplicableTo { get; set; }
         /// <summary>The downgradeSensitivityRequiresJustification property</summary>
         public bool? DowngradeSensitivityRequiresJustification { get; set; }
         /// <summary>The helpWebUrl property</summary>
@@ -29,12 +29,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.SensitivityPolicySettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.SensitivityPolicySettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.SensitivityPolicySettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.SensitivityPolicySettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.SensitivityPolicySettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.SensitivityPolicySettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -44,7 +44,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "applicableTo", n => { ApplicableTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.SensitivityLabelTarget>(); } },
+                { "applicableTo", n => { ApplicableTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.SensitivityLabelTarget>(); } },
                 { "downgradeSensitivityRequiresJustification", n => { DowngradeSensitivityRequiresJustification = n.GetBoolValue(); } },
                 { "helpWebUrl", n => { HelpWebUrl = n.GetStringValue(); } },
                 { "isMandatory", n => { IsMandatory = n.GetBoolValue(); } },
@@ -58,7 +58,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.SensitivityLabelTarget>("applicableTo", ApplicableTo);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.SensitivityLabelTarget>("applicableTo", ApplicableTo);
             writer.WriteBoolValue("downgradeSensitivityRequiresJustification", DowngradeSensitivityRequiresJustification);
             writer.WriteStringValue("helpWebUrl", HelpWebUrl);
             writer.WriteBoolValue("isMandatory", IsMandatory);

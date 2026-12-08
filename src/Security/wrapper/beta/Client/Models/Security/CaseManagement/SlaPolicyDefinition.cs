@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SlaPolicyDefinition : global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CaseManagementEntity, IParsable
+    public partial class SlaPolicyDefinition : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.CaseManagementEntity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The description of the policy. Maximum length: 5,000 characters.</summary>
@@ -31,47 +31,47 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         /// <summary>The condition that removes a case from the policy&apos;s scope.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock? ExitCriteria { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock? ExitCriteria { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock ExitCriteria { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock ExitCriteria { get; set; }
 #endif
         /// <summary>Whether the policy is actively evaluated. Inactive policies are excluded from new case evaluations. The default value on creation is true.</summary>
         public bool? IsActive { get; set; }
         /// <summary>The condition that pauses the timer while a case matches it.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock? PauseCriteria { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock? PauseCriteria { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock PauseCriteria { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock PauseCriteria { get; set; }
 #endif
         /// <summary>The settings that control whether elapsed time resets when the policy is recalculated.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyRecalculateCondition? RecalculateCondition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyRecalculateCondition? RecalculateCondition { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyRecalculateCondition RecalculateCondition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyRecalculateCondition RecalculateCondition { get; set; }
 #endif
         /// <summary>The condition a case must match to enter the policy&apos;s scope. When omitted, the policy applies to all cases of its owning case type. The maximum nesting depth is two.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock? SetCriteria { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock? SetCriteria { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock SetCriteria { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock SetCriteria { get; set; }
 #endif
         /// <summary>The embedded warning and breach timers, evaluated in order, lowest first. Maximum: 15 timers. Exactly one timer must have isDefault set to true. Updating this property replaces the entire collection.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer>? Timers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer>? Timers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer> Timers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer> Timers { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition"/> and sets the default values.
         /// </summary>
         public SlaPolicyDefinition() : base()
         {
@@ -80,12 +80,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -97,12 +97,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
             {
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "exitCriteria", n => { ExitCriteria = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock.CreateFromDiscriminatorValue); } },
+                { "exitCriteria", n => { ExitCriteria = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock.CreateFromDiscriminatorValue); } },
                 { "isActive", n => { IsActive = n.GetBoolValue(); } },
-                { "pauseCriteria", n => { PauseCriteria = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock.CreateFromDiscriminatorValue); } },
-                { "recalculateCondition", n => { RecalculateCondition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyRecalculateCondition>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyRecalculateCondition.CreateFromDiscriminatorValue); } },
-                { "setCriteria", n => { SetCriteria = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock.CreateFromDiscriminatorValue); } },
-                { "timers", n => { Timers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "pauseCriteria", n => { PauseCriteria = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock.CreateFromDiscriminatorValue); } },
+                { "recalculateCondition", n => { RecalculateCondition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyRecalculateCondition>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyRecalculateCondition.CreateFromDiscriminatorValue); } },
+                { "setCriteria", n => { SetCriteria = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock.CreateFromDiscriminatorValue); } },
+                { "timers", n => { Timers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -115,12 +115,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
             base.Serialize(writer);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>("exitCriteria", ExitCriteria);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>("exitCriteria", ExitCriteria);
             writer.WriteBoolValue("isActive", IsActive);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>("pauseCriteria", PauseCriteria);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyRecalculateCondition>("recalculateCondition", RecalculateCondition);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>("setCriteria", SetCriteria);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer>("timers", Timers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>("pauseCriteria", PauseCriteria);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyRecalculateCondition>("recalculateCondition", RecalculateCondition);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>("setCriteria", SetCriteria);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer>("timers", Timers);
         }
     }
 }

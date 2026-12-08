@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models
 {
     /// <summary>
     /// The DepMacOSEnrollmentProfile resource represents an Apple Device Enrollment Program (DEP) enrollment profile specific to macOS configuration. This type of profile must be assigned to Apple DEP serial numbers before the corresponding devices can enroll via DEP.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DepMacOSEnrollmentProfile : global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepEnrollmentBaseProfile, IParsable
+    public partial class DepMacOSEnrollmentProfile : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepEnrollmentBaseProfile, IParsable
     {
         /// <summary>Indicates if Accessibility screen is disabled</summary>
         public bool? AccessibilityScreenDisabled { get; set; }
@@ -48,10 +48,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         /// <summary>Settings for local admin account password automatic rotation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepProfileAdminAccountPasswordRotationSetting? DepProfileAdminAccountPasswordRotationSetting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepProfileAdminAccountPasswordRotationSetting? DepProfileAdminAccountPasswordRotationSetting { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepProfileAdminAccountPasswordRotationSetting DepProfileAdminAccountPasswordRotationSetting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepProfileAdminAccountPasswordRotationSetting DepProfileAdminAccountPasswordRotationSetting { get; set; }
 #endif
         /// <summary>Indicates whether Setup Assistant will auto populate the primary account information</summary>
         public bool? DontAutoPopulatePrimaryAccountInfo { get; set; }
@@ -96,7 +96,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         /// <summary>Indicates if zoom setup pane is disabled</summary>
         public bool? ZoomDisabled { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile"/> and sets the default values.
         /// </summary>
         public DepMacOSEnrollmentProfile() : base()
         {
@@ -105,12 +105,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -127,7 +127,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
                 { "autoAdvanceSetupEnabled", n => { AutoAdvanceSetupEnabled = n.GetBoolValue(); } },
                 { "autoUnlockWithWatchDisabled", n => { AutoUnlockWithWatchDisabled = n.GetBoolValue(); } },
                 { "chooseYourLockScreenDisabled", n => { ChooseYourLockScreenDisabled = n.GetBoolValue(); } },
-                { "depProfileAdminAccountPasswordRotationSetting", n => { DepProfileAdminAccountPasswordRotationSetting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepProfileAdminAccountPasswordRotationSetting>(global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepProfileAdminAccountPasswordRotationSetting.CreateFromDiscriminatorValue); } },
+                { "depProfileAdminAccountPasswordRotationSetting", n => { DepProfileAdminAccountPasswordRotationSetting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepProfileAdminAccountPasswordRotationSetting>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepProfileAdminAccountPasswordRotationSetting.CreateFromDiscriminatorValue); } },
                 { "dontAutoPopulatePrimaryAccountInfo", n => { DontAutoPopulatePrimaryAccountInfo = n.GetBoolValue(); } },
                 { "enableRestrictEditing", n => { EnableRestrictEditing = n.GetBoolValue(); } },
                 { "fileVaultDisabled", n => { FileVaultDisabled = n.GetBoolValue(); } },
@@ -160,7 +160,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
             writer.WriteBoolValue("autoAdvanceSetupEnabled", AutoAdvanceSetupEnabled);
             writer.WriteBoolValue("autoUnlockWithWatchDisabled", AutoUnlockWithWatchDisabled);
             writer.WriteBoolValue("chooseYourLockScreenDisabled", ChooseYourLockScreenDisabled);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepProfileAdminAccountPasswordRotationSetting>("depProfileAdminAccountPasswordRotationSetting", DepProfileAdminAccountPasswordRotationSetting);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepProfileAdminAccountPasswordRotationSetting>("depProfileAdminAccountPasswordRotationSetting", DepProfileAdminAccountPasswordRotationSetting);
             writer.WriteBoolValue("dontAutoPopulatePrimaryAccountInfo", DontAutoPopulatePrimaryAccountInfo);
             writer.WriteBoolValue("enableRestrictEditing", EnableRestrictEditing);
             writer.WriteBoolValue("fileVaultDisabled", FileVaultDisabled);

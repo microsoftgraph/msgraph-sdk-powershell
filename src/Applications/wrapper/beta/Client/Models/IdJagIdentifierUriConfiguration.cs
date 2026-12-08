@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     /// <summary>
     /// Identifier URIs classified for the ID-JAG protocol. Each value must also exist exactly in the application&apos;s top-level identifierUris. Clearing this classification doesn&apos;t remove top-level identifierUris; complete deletion requires removing the URI from identifierUris and every referencing protocol classification in the same Application PATCH. Must use HTTPS; api://, wildcards, query strings, fragments, and explicit ports 80 or 443 are not supported. Other explicit ports remain significant. Values are compared using Unicode code-point equality without URI normalization.
@@ -32,7 +32,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public List<string> Uris { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdJagIdentifierUriConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdJagIdentifierUriConfiguration"/> and sets the default values.
         /// </summary>
         public IdJagIdentifierUriConfiguration()
         {
@@ -41,12 +41,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdJagIdentifierUriConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdJagIdentifierUriConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdJagIdentifierUriConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdJagIdentifierUriConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdJagIdentifierUriConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdJagIdentifierUriConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model

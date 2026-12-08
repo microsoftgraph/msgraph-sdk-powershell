@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AccessPackageResourceRole : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class AccessPackageResourceRole : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The accessPackageResource property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResource? AccessPackageResource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResource? AccessPackageResource { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResource AccessPackageResource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResource AccessPackageResource { get; set; }
 #endif
         /// <summary>A description for the resource role.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -53,16 +53,16 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         public string OriginSystem { get; set; }
 #endif
         /// <summary>The role type for the Azure resource role. The possible values are: active, eligible, application, delegated, unknownFutureValue. The values active and eligible are only supported where originSystem is AzureResources while application and delegated aren&apos;t currently implemented.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleType? Type { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceRole"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceRole"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceRole CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceRole CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceRole();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceRole();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -72,12 +72,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "accessPackageResource", n => { AccessPackageResource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResource>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResource.CreateFromDiscriminatorValue); } },
+                { "accessPackageResource", n => { AccessPackageResource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResource>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResource.CreateFromDiscriminatorValue); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "originId", n => { OriginId = n.GetStringValue(); } },
                 { "originSystem", n => { OriginSystem = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleType>(); } },
             };
         }
         /// <summary>
@@ -88,12 +88,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResource>("accessPackageResource", AccessPackageResource);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResource>("accessPackageResource", AccessPackageResource);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("originId", OriginId);
             writer.WriteStringValue("originSystem", OriginSystem);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleType>("type", Type);
         }
     }
 }

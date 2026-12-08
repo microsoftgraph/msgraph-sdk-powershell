@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGovernance
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentityGovernance
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class LifecyclePolicyRule : global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Entity, IParsable
+    public partial class LifecyclePolicyRule : global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The optional grace period, in days, that starts when the rule violation is first detected. The allowed range is 0 through 30. If omitted or set to null, the gracePeriodInDays value of the containing lifecycle policy applies. A value of 0 means no additional grace period. If multiple rules remain violated, the earliest rule grace-period expiry starts the policy action sequence; the policy-level grace period isn&apos;t added again.</summary>
@@ -19,12 +19,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGoverna
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyRule"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyRule"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyRule CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyRule CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyRule();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyRule();
         }
         /// <summary>
         /// The deserialization information for the current model

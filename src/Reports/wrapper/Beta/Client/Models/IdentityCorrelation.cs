@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class IdentityCorrelation : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class IdentityCorrelation : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The date and time when the correlation process completed.</summary>
@@ -17,38 +17,38 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Error information if the correlation process failed. null if successful.  Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.CorrelationError? Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CorrelationError? Error { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.CorrelationError Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CorrelationError Error { get; set; }
 #endif
         /// <summary>The collection of correlated identity results for this correlation report.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.CorrelatedIdentity>? Identities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CorrelatedIdentity>? Identities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.CorrelatedIdentity> Identities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CorrelatedIdentity> Identities { get; set; }
 #endif
         /// <summary>The servicePrincipal property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipal? ServicePrincipal { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipal? ServicePrincipal { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipal ServicePrincipal { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipal ServicePrincipal { get; set; }
 #endif
         /// <summary>The date and time when the correlation process started.</summary>
         public DateTimeOffset? StartDateTime { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.IdentityCorrelation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.IdentityCorrelation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.IdentityCorrelation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.IdentityCorrelation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.IdentityCorrelation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.IdentityCorrelation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,9 +59,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "endDateTime", n => { EndDateTime = n.GetDateTimeOffsetValue(); } },
-                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.CorrelationError>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.CorrelationError.CreateFromDiscriminatorValue); } },
-                { "identities", n => { Identities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.CorrelatedIdentity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.CorrelatedIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "servicePrincipal", n => { ServicePrincipal = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipal>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipal.CreateFromDiscriminatorValue); } },
+                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CorrelationError>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CorrelationError.CreateFromDiscriminatorValue); } },
+                { "identities", n => { Identities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CorrelatedIdentity>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CorrelatedIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "servicePrincipal", n => { ServicePrincipal = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipal>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipal.CreateFromDiscriminatorValue); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
             };
         }
@@ -74,9 +74,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("endDateTime", EndDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.CorrelationError>("error", Error);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.CorrelatedIdentity>("identities", Identities);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipal>("servicePrincipal", ServicePrincipal);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CorrelationError>("error", Error);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CorrelatedIdentity>("identities", Identities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipal>("servicePrincipal", ServicePrincipal);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
         }
     }

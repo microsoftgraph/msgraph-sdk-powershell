@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,28 +15,28 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Indicates whether the current user can add existing guest recipients to this item using direct sharing.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus? AddExistingExternalUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus? AddExistingExternalUsers { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus AddExistingExternalUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus AddExistingExternalUsers { get; set; }
 #endif
         /// <summary>Indicates whether the current user can add internal recipients to this item using direct sharing.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus? AddInternalUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus? AddInternalUsers { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus AddInternalUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus AddInternalUsers { get; set; }
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Indicates whether the current user can add new guest recipients to this item using direct sharing.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus? AddNewExternalUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus? AddNewExternalUsers { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus AddNewExternalUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus AddNewExternalUsers { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,13 +49,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Indicates whether the user querying this endpoint can request access for the user or on behalf of other users, after which, site admins, can approve or deny the creation of a potential sharing link.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus? RequestGrantAccess { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus? RequestGrantAccess { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus RequestGrantAccess { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus RequestGrantAccess { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DirectSharingAbilities"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DirectSharingAbilities"/> and sets the default values.
         /// </summary>
         public DirectSharingAbilities()
         {
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DirectSharingAbilities"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DirectSharingAbilities"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DirectSharingAbilities CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DirectSharingAbilities CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DirectSharingAbilities();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DirectSharingAbilities();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -79,11 +79,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "addExistingExternalUsers", n => { AddExistingExternalUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
-                { "addInternalUsers", n => { AddInternalUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
-                { "addNewExternalUsers", n => { AddNewExternalUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
+                { "addExistingExternalUsers", n => { AddExistingExternalUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
+                { "addInternalUsers", n => { AddInternalUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
+                { "addNewExternalUsers", n => { AddNewExternalUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "requestGrantAccess", n => { RequestGrantAccess = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
+                { "requestGrantAccess", n => { RequestGrantAccess = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -93,11 +93,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>("addExistingExternalUsers", AddExistingExternalUsers);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>("addInternalUsers", AddInternalUsers);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>("addNewExternalUsers", AddNewExternalUsers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>("addExistingExternalUsers", AddExistingExternalUsers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>("addInternalUsers", AddInternalUsers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>("addNewExternalUsers", AddNewExternalUsers);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>("requestGrantAccess", RequestGrantAccess);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>("requestGrantAccess", RequestGrantAccess);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

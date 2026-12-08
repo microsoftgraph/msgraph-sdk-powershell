@@ -5,36 +5,36 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Message : global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.OutlookItem, IParsable
+    public partial class Message : global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.OutlookItem, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The fileAttachment and itemAttachment attachments for the message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Attachment>? Attachments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Attachment>? Attachments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Attachment> Attachments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Attachment> Attachments { get; set; }
 #endif
         /// <summary>The Bcc: recipients for the message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>? BccRecipients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>? BccRecipients { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient> BccRecipients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient> BccRecipients { get; set; }
 #endif
         /// <summary>The body of the message. It can be in HTML or text format. Find out about safe HTML in a message body.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody? Body { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody? Body { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody Body { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody Body { get; set; }
 #endif
         /// <summary>The first 255 characters of the message body. It is in text format. If the message contains instances of mention, this property would contain a concatenation of these mentions as well.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,10 +47,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>The Cc: recipients for the message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>? CcRecipients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>? CcRecipients { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient> CcRecipients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient> CcRecipients { get; set; }
 #endif
         /// <summary>The ID of the conversation the email belongs to.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -71,40 +71,40 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>The collection of open extensions defined for the message. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Extension>? Extensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Extension>? Extensions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Extension> Extensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Extension> Extensions { get; set; }
 #endif
         /// <summary>The flag value that indicates the status, start date, due date, or completion date for the message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.FollowupFlag? Flag { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.FollowupFlag? Flag { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.FollowupFlag Flag { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.FollowupFlag Flag { get; set; }
 #endif
         /// <summary>The owner of the mailbox from which the message is sent. In most cases, this value is the same as the sender property, except for sharing or delegation scenarios. The value must correspond to the actual mailbox used. Find out more about setting the from and sender properties of a message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient? From { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient? From { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient From { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient From { get; set; }
 #endif
         /// <summary>Indicates whether the message has attachments. This property doesn&apos;t include inline attachments, so if a message contains only inline attachments, this property is false. To verify the existence of inline attachments, parse the body property to look for a src attribute, such as &lt;IMG src=&apos;cid:image001.jpg@01D26CD8.6C05F070&apos;&gt;.</summary>
         public bool? HasAttachments { get; set; }
         /// <summary>The importance of the message. The possible values are: low, normal, and high.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Importance? Importance { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Importance? Importance { get; set; }
         /// <summary>The classification of the message for the user, based on inferred relevance or importance, or on an explicit override. The possible values are: focused, other.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.InferenceClassificationType? InferenceClassification { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.InferenceClassificationType? InferenceClassification { get; set; }
         /// <summary>A collection of message headers defined by RFC5322. The set includes message headers indicating the network path taken by a message from the sender to the recipient. It can also contain custom message headers that hold app data for the message.  Requires $select to retrieve. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.InternetMessageHeader>? InternetMessageHeaders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.InternetMessageHeader>? InternetMessageHeaders { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.InternetMessageHeader> InternetMessageHeaders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.InternetMessageHeader> InternetMessageHeaders { get; set; }
 #endif
         /// <summary>The message ID in the format specified by RFC5322. Updatable only if isDraft is true.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -125,26 +125,26 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>A collection of mentions in the message, ordered by the createdDateTime from the newest to the oldest. By default, a GET /messages does not return this property unless you apply $expand on the property.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Mention>? Mentions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Mention>? Mentions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Mention> Mentions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Mention> Mentions { get; set; }
 #endif
         /// <summary>Information about mentions in the message. When processing a GET /messages request, the server sets this property and includes it in the response by default. The server returns null if there are no mentions in the message. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MentionsPreview? MentionsPreview { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MentionsPreview? MentionsPreview { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MentionsPreview MentionsPreview { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MentionsPreview MentionsPreview { get; set; }
 #endif
         /// <summary>The collection of multi-value extended properties defined for the message. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
 #endif
         /// <summary>The unique identifier for the message&apos;s parent mailFolder.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -159,28 +159,28 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>The email addresses to use when replying.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>? ReplyTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>? ReplyTo { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient> ReplyTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient> ReplyTo { get; set; }
 #endif
         /// <summary>The account that is actually used to generate the message. In most cases, this value is the same as the from property. You can set this property to a different value when sending a message from a shared mailbox, for a shared calendar, or as a delegate. In any case, the value must correspond to the actual mailbox used. Find out more about setting the from and sender properties of a message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient? Sender { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient? Sender { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient Sender { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient Sender { get; set; }
 #endif
         /// <summary>The date and time the message was sent.  The date and time information uses ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? SentDateTime { get; set; }
         /// <summary>The collection of single-value extended properties defined for the message. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
 #endif
         /// <summary>The subject of the message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -193,18 +193,18 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>The To: recipients for the message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>? ToRecipients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>? ToRecipients { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient> ToRecipients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient> ToRecipients { get; set; }
 #endif
         /// <summary>The part of the body of the message that is unique to the current message. uniqueBody is not returned by default but can be retrieved for a given message by use of the ?$select=uniqueBody query. It can be in HTML or text format.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody? UniqueBody { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody? UniqueBody { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody UniqueBody { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody UniqueBody { get; set; }
 #endif
         /// <summary>The valid entries parsed from the List-Unsubscribe header.  This is the data for the mail command in the List-Unsubscribe header if UnsubscribeEnabled property is true.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -225,7 +225,7 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         public string WebLink { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Message"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Message"/> and sets the default values.
         /// </summary>
         public Message() : base()
         {
@@ -234,12 +234,12 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Message"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Message"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Message CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Message CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Message();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Message();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -249,37 +249,37 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Attachment>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Attachment.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "bccRecipients", n => { BccRecipients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "body", n => { Body = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
+                { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Attachment>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Attachment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "bccRecipients", n => { BccRecipients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "body", n => { Body = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
                 { "bodyPreview", n => { BodyPreview = n.GetStringValue(); } },
-                { "ccRecipients", n => { CcRecipients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "ccRecipients", n => { CcRecipients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "conversationId", n => { ConversationId = n.GetStringValue(); } },
                 { "conversationIndex", n => { ConversationIndex = n.GetByteArrayValue(); } },
-                { "extensions", n => { Extensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Extension>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Extension.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "flag", n => { Flag = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.FollowupFlag>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.FollowupFlag.CreateFromDiscriminatorValue); } },
-                { "from", n => { From = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient.CreateFromDiscriminatorValue); } },
+                { "extensions", n => { Extensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Extension>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Extension.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "flag", n => { Flag = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.FollowupFlag>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.FollowupFlag.CreateFromDiscriminatorValue); } },
+                { "from", n => { From = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient.CreateFromDiscriminatorValue); } },
                 { "hasAttachments", n => { HasAttachments = n.GetBoolValue(); } },
-                { "importance", n => { Importance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Importance>(); } },
-                { "inferenceClassification", n => { InferenceClassification = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.InferenceClassificationType>(); } },
-                { "internetMessageHeaders", n => { InternetMessageHeaders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.InternetMessageHeader>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.InternetMessageHeader.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "importance", n => { Importance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Importance>(); } },
+                { "inferenceClassification", n => { InferenceClassification = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.InferenceClassificationType>(); } },
+                { "internetMessageHeaders", n => { InternetMessageHeaders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.InternetMessageHeader>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.InternetMessageHeader.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "internetMessageId", n => { InternetMessageId = n.GetStringValue(); } },
                 { "isDeliveryReceiptRequested", n => { IsDeliveryReceiptRequested = n.GetBoolValue(); } },
                 { "isDraft", n => { IsDraft = n.GetBoolValue(); } },
                 { "isRead", n => { IsRead = n.GetBoolValue(); } },
                 { "isReadReceiptRequested", n => { IsReadReceiptRequested = n.GetBoolValue(); } },
-                { "mentions", n => { Mentions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Mention>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Mention.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "mentionsPreview", n => { MentionsPreview = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MentionsPreview>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MentionsPreview.CreateFromDiscriminatorValue); } },
-                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mentions", n => { Mentions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Mention>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Mention.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mentionsPreview", n => { MentionsPreview = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MentionsPreview>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MentionsPreview.CreateFromDiscriminatorValue); } },
+                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "parentFolderId", n => { ParentFolderId = n.GetStringValue(); } },
                 { "receivedDateTime", n => { ReceivedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "replyTo", n => { ReplyTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "sender", n => { Sender = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient.CreateFromDiscriminatorValue); } },
+                { "replyTo", n => { ReplyTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sender", n => { Sender = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient.CreateFromDiscriminatorValue); } },
                 { "sentDateTime", n => { SentDateTime = n.GetDateTimeOffsetValue(); } },
-                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "subject", n => { Subject = n.GetStringValue(); } },
-                { "toRecipients", n => { ToRecipients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "uniqueBody", n => { UniqueBody = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
+                { "toRecipients", n => { ToRecipients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "uniqueBody", n => { UniqueBody = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
                 { "unsubscribeData", n => { UnsubscribeData = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "unsubscribeEnabled", n => { UnsubscribeEnabled = n.GetBoolValue(); } },
                 { "webLink", n => { WebLink = n.GetStringValue(); } },
@@ -293,37 +293,37 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Attachment>("attachments", Attachments);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>("bccRecipients", BccRecipients);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody>("body", Body);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Attachment>("attachments", Attachments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>("bccRecipients", BccRecipients);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody>("body", Body);
             writer.WriteStringValue("bodyPreview", BodyPreview);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>("ccRecipients", CcRecipients);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>("ccRecipients", CcRecipients);
             writer.WriteStringValue("conversationId", ConversationId);
             writer.WriteByteArrayValue("conversationIndex", ConversationIndex);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Extension>("extensions", Extensions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.FollowupFlag>("flag", Flag);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>("from", From);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Extension>("extensions", Extensions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.FollowupFlag>("flag", Flag);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>("from", From);
             writer.WriteBoolValue("hasAttachments", HasAttachments);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Importance>("importance", Importance);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.InferenceClassificationType>("inferenceClassification", InferenceClassification);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.InternetMessageHeader>("internetMessageHeaders", InternetMessageHeaders);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Importance>("importance", Importance);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.InferenceClassificationType>("inferenceClassification", InferenceClassification);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.InternetMessageHeader>("internetMessageHeaders", InternetMessageHeaders);
             writer.WriteStringValue("internetMessageId", InternetMessageId);
             writer.WriteBoolValue("isDeliveryReceiptRequested", IsDeliveryReceiptRequested);
             writer.WriteBoolValue("isDraft", IsDraft);
             writer.WriteBoolValue("isRead", IsRead);
             writer.WriteBoolValue("isReadReceiptRequested", IsReadReceiptRequested);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Mention>("mentions", Mentions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MentionsPreview>("mentionsPreview", MentionsPreview);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Mention>("mentions", Mentions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MentionsPreview>("mentionsPreview", MentionsPreview);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
             writer.WriteStringValue("parentFolderId", ParentFolderId);
             writer.WriteDateTimeOffsetValue("receivedDateTime", ReceivedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>("replyTo", ReplyTo);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>("sender", Sender);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>("replyTo", ReplyTo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>("sender", Sender);
             writer.WriteDateTimeOffsetValue("sentDateTime", SentDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
             writer.WriteStringValue("subject", Subject);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Recipient>("toRecipients", ToRecipients);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody>("uniqueBody", UniqueBody);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Recipient>("toRecipients", ToRecipients);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody>("uniqueBody", UniqueBody);
             writer.WriteCollectionOfPrimitiveValues<string>("unsubscribeData", UnsubscribeData);
             writer.WriteBoolValue("unsubscribeEnabled", UnsubscribeEnabled);
             writer.WriteStringValue("webLink", WebLink);

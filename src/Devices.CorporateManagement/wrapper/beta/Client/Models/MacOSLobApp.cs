@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     /// <summary>
     /// Contains properties and inherited properties for the macOS LOB App.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class MacOSLobApp : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileLobApp, IParsable
+    public partial class MacOSLobApp : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileLobApp, IParsable
     {
         /// <summary>The build number of the package. This should match the package CFBundleShortVersionString of the .pkg file.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -32,10 +32,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>List of ComplexType macOSLobChildApp objects. Represents the apps expected to be installed by the package.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSLobChildApp>? ChildApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSLobChildApp>? ChildApps { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSLobChildApp> ChildApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSLobChildApp> ChildApps { get; set; }
 #endif
         /// <summary>When TRUE, indicates that the app&apos;s version will NOT be used to detect if the app is installed on a device. When FALSE, indicates that the app&apos;s version will be used to detect if the app is installed on a device. Set this to true for apps that use a self update feature. The default value is FALSE.</summary>
         public bool? IgnoreVersionDetection { get; set; }
@@ -54,10 +54,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>ComplexType macOSMinimumOperatingSystem that indicates the minimum operating system applicable for the application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem? MinimumSupportedOperatingSystem { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem? MinimumSupportedOperatingSystem { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem MinimumSupportedOperatingSystem { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem MinimumSupportedOperatingSystem { get; set; }
 #endif
         /// <summary>The version number of the package. This should match the package CFBundleVersion in the packageinfo file.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -68,7 +68,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public string VersionNumber { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSLobApp"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSLobApp"/> and sets the default values.
         /// </summary>
         public MacOSLobApp() : base()
         {
@@ -77,12 +77,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSLobApp"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSLobApp"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSLobApp CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSLobApp CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSLobApp();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSLobApp();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -94,12 +94,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             {
                 { "buildNumber", n => { BuildNumber = n.GetStringValue(); } },
                 { "bundleId", n => { BundleId = n.GetStringValue(); } },
-                { "childApps", n => { ChildApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSLobChildApp>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSLobChildApp.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "childApps", n => { ChildApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSLobChildApp>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSLobChildApp.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "ignoreVersionDetection", n => { IgnoreVersionDetection = n.GetBoolValue(); } },
                 { "installAsManaged", n => { InstallAsManaged = n.GetBoolValue(); } },
                 { "md5Hash", n => { Md5Hash = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "md5HashChunkSize", n => { Md5HashChunkSize = n.GetIntValue(); } },
-                { "minimumSupportedOperatingSystem", n => { MinimumSupportedOperatingSystem = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem.CreateFromDiscriminatorValue); } },
+                { "minimumSupportedOperatingSystem", n => { MinimumSupportedOperatingSystem = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem.CreateFromDiscriminatorValue); } },
                 { "versionNumber", n => { VersionNumber = n.GetStringValue(); } },
             };
         }
@@ -113,12 +113,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("buildNumber", BuildNumber);
             writer.WriteStringValue("bundleId", BundleId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSLobChildApp>("childApps", ChildApps);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSLobChildApp>("childApps", ChildApps);
             writer.WriteBoolValue("ignoreVersionDetection", IgnoreVersionDetection);
             writer.WriteBoolValue("installAsManaged", InstallAsManaged);
             writer.WriteCollectionOfPrimitiveValues<string>("md5Hash", Md5Hash);
             writer.WriteIntValue("md5HashChunkSize", Md5HashChunkSize);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem>("minimumSupportedOperatingSystem", MinimumSupportedOperatingSystem);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem>("minimumSupportedOperatingSystem", MinimumSupportedOperatingSystem);
             writer.WriteStringValue("versionNumber", VersionNumber);
         }
     }

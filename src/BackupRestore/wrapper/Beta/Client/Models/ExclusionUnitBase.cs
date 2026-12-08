@@ -5,38 +5,38 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ExclusionUnitBase : global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.Entity, IParsable
+    public partial class ExclusionUnitBase : global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The identity of the person who created the exclusion unit.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet CreatedBy { get; set; }
 #endif
         /// <summary>The date and time when the exclusion unit was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>Contains error details if the exclusion unit is in a failed state.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError? Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError? Error { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError Error { get; set; }
 #endif
         /// <summary>The identity of the person who last modified the exclusion unit.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>The date and time when the exclusion unit was last modified. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -51,18 +51,18 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ExclusionUnitBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ExclusionUnitBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ExclusionUnitBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ExclusionUnitBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.driveExclusionUnit" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DriveExclusionUnit(),
-                "#microsoft.graph.mailboxExclusionUnit" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxExclusionUnit(),
-                "#microsoft.graph.siteExclusionUnit" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.SiteExclusionUnit(),
-                _ => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ExclusionUnitBase(),
+                "#microsoft.graph.driveExclusionUnit" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DriveExclusionUnit(),
+                "#microsoft.graph.mailboxExclusionUnit" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxExclusionUnit(),
+                "#microsoft.graph.siteExclusionUnit" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.SiteExclusionUnit(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ExclusionUnitBase(),
             };
         }
         /// <summary>
@@ -73,10 +73,10 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "policyId", n => { PolicyId = n.GetStringValue(); } },
             };
@@ -89,10 +89,10 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError>("error", Error);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError>("error", Error);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("policyId", PolicyId);
         }

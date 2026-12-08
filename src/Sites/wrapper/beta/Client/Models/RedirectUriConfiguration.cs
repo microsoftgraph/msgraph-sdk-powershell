@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,45 +25,45 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>Configuration that specifies blocked domains for redirect URIs with global and platform-specific settings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriBlockedDomainConfiguration? UriWithBlockedDomain { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriBlockedDomainConfiguration? UriWithBlockedDomain { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriBlockedDomainConfiguration UriWithBlockedDomain { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriBlockedDomainConfiguration UriWithBlockedDomain { get; set; }
 #endif
         /// <summary>Configuration that specifies blocked URI schemes for redirect URIs with global and platform-specific settings and exempt format patterns.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriBlockedSchemeConfiguration? UriWithBlockedScheme { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriBlockedSchemeConfiguration? UriWithBlockedScheme { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriBlockedSchemeConfiguration UriWithBlockedScheme { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriBlockedSchemeConfiguration UriWithBlockedScheme { get; set; }
 #endif
         /// <summary>Configuration that specifies allowed domains for redirect URIs with global and platform-specific settings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriAllowedDomainConfiguration? UriWithoutAllowedDomain { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriAllowedDomainConfiguration? UriWithoutAllowedDomain { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriAllowedDomainConfiguration UriWithoutAllowedDomain { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriAllowedDomainConfiguration UriWithoutAllowedDomain { get; set; }
 #endif
         /// <summary>Configuration that specifies allowed URI schemes for redirect URIs with global and platform-specific settings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriAllowedSchemeConfiguration? UriWithoutAllowedScheme { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriAllowedSchemeConfiguration? UriWithoutAllowedScheme { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriAllowedSchemeConfiguration UriWithoutAllowedScheme { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriAllowedSchemeConfiguration UriWithoutAllowedScheme { get; set; }
 #endif
         /// <summary>Configuration that controls the use of wildcard patterns in redirect URIs with configurable exceptions.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriWildcardConfiguration? UriWithWildcard { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriWildcardConfiguration? UriWithWildcard { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriWildcardConfiguration UriWithWildcard { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriWildcardConfiguration UriWithWildcard { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriConfiguration"/> and sets the default values.
         /// </summary>
         public RedirectUriConfiguration()
         {
@@ -72,12 +72,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -88,11 +88,11 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "uriWithBlockedDomain", n => { UriWithBlockedDomain = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriBlockedDomainConfiguration>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriBlockedDomainConfiguration.CreateFromDiscriminatorValue); } },
-                { "uriWithBlockedScheme", n => { UriWithBlockedScheme = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriBlockedSchemeConfiguration>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriBlockedSchemeConfiguration.CreateFromDiscriminatorValue); } },
-                { "uriWithWildcard", n => { UriWithWildcard = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriWildcardConfiguration>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriWildcardConfiguration.CreateFromDiscriminatorValue); } },
-                { "uriWithoutAllowedDomain", n => { UriWithoutAllowedDomain = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriAllowedDomainConfiguration>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriAllowedDomainConfiguration.CreateFromDiscriminatorValue); } },
-                { "uriWithoutAllowedScheme", n => { UriWithoutAllowedScheme = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriAllowedSchemeConfiguration>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriAllowedSchemeConfiguration.CreateFromDiscriminatorValue); } },
+                { "uriWithBlockedDomain", n => { UriWithBlockedDomain = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriBlockedDomainConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriBlockedDomainConfiguration.CreateFromDiscriminatorValue); } },
+                { "uriWithBlockedScheme", n => { UriWithBlockedScheme = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriBlockedSchemeConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriBlockedSchemeConfiguration.CreateFromDiscriminatorValue); } },
+                { "uriWithWildcard", n => { UriWithWildcard = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriWildcardConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriWildcardConfiguration.CreateFromDiscriminatorValue); } },
+                { "uriWithoutAllowedDomain", n => { UriWithoutAllowedDomain = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriAllowedDomainConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriAllowedDomainConfiguration.CreateFromDiscriminatorValue); } },
+                { "uriWithoutAllowedScheme", n => { UriWithoutAllowedScheme = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriAllowedSchemeConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriAllowedSchemeConfiguration.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -103,11 +103,11 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriBlockedDomainConfiguration>("uriWithBlockedDomain", UriWithBlockedDomain);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriBlockedSchemeConfiguration>("uriWithBlockedScheme", UriWithBlockedScheme);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriAllowedDomainConfiguration>("uriWithoutAllowedDomain", UriWithoutAllowedDomain);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriAllowedSchemeConfiguration>("uriWithoutAllowedScheme", UriWithoutAllowedScheme);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriWildcardConfiguration>("uriWithWildcard", UriWithWildcard);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriBlockedDomainConfiguration>("uriWithBlockedDomain", UriWithBlockedDomain);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriBlockedSchemeConfiguration>("uriWithBlockedScheme", UriWithBlockedScheme);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriAllowedDomainConfiguration>("uriWithoutAllowedDomain", UriWithoutAllowedDomain);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriAllowedSchemeConfiguration>("uriWithoutAllowedScheme", UriWithoutAllowedScheme);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriWildcardConfiguration>("uriWithWildcard", UriWithWildcard);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

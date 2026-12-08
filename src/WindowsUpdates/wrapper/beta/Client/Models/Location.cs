@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,18 +17,18 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>The street address of the location.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.PhysicalAddress? Address { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.PhysicalAddress? Address { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.PhysicalAddress Address { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.PhysicalAddress Address { get; set; }
 #endif
         /// <summary>The geographic coordinates and elevation of the location.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.OutlookGeoCoordinates? Coordinates { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.OutlookGeoCoordinates? Coordinates { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.OutlookGeoCoordinates Coordinates { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.OutlookGeoCoordinates Coordinates { get; set; }
 #endif
         /// <summary>The name associated with the location.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         public string LocationEmailAddress { get; set; }
 #endif
         /// <summary>The type of location. The possible values are: default, conferenceRoom, homeAddress, businessAddress,geoCoordinates, streetAddress, hotel, restaurant, localBusiness, postalAddress. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.LocationType? LocationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.LocationType? LocationType { get; set; }
         /// <summary>Optional URI representing the location.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -73,9 +73,9 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         public string UniqueId { get; set; }
 #endif
         /// <summary>For internal use only.</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.LocationUniqueIdType? UniqueIdType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.LocationUniqueIdType? UniqueIdType { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Location"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Location"/> and sets the default values.
         /// </summary>
         public Location()
         {
@@ -84,12 +84,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Location"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Location"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Location CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Location CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Location();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Location();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -99,15 +99,15 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "address", n => { Address = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.PhysicalAddress>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.PhysicalAddress.CreateFromDiscriminatorValue); } },
-                { "coordinates", n => { Coordinates = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.OutlookGeoCoordinates>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.OutlookGeoCoordinates.CreateFromDiscriminatorValue); } },
+                { "address", n => { Address = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.PhysicalAddress>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.PhysicalAddress.CreateFromDiscriminatorValue); } },
+                { "coordinates", n => { Coordinates = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.OutlookGeoCoordinates>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.OutlookGeoCoordinates.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "locationEmailAddress", n => { LocationEmailAddress = n.GetStringValue(); } },
-                { "locationType", n => { LocationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.LocationType>(); } },
+                { "locationType", n => { LocationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.LocationType>(); } },
                 { "locationUri", n => { LocationUri = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "uniqueId", n => { UniqueId = n.GetStringValue(); } },
-                { "uniqueIdType", n => { UniqueIdType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.LocationUniqueIdType>(); } },
+                { "uniqueIdType", n => { UniqueIdType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.LocationUniqueIdType>(); } },
             };
         }
         /// <summary>
@@ -117,15 +117,15 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.PhysicalAddress>("address", Address);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.OutlookGeoCoordinates>("coordinates", Coordinates);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.PhysicalAddress>("address", Address);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.OutlookGeoCoordinates>("coordinates", Coordinates);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("locationEmailAddress", LocationEmailAddress);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.LocationType>("locationType", LocationType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.LocationType>("locationType", LocationType);
             writer.WriteStringValue("locationUri", LocationUri);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("uniqueId", UniqueId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.LocationUniqueIdType>("uniqueIdType", UniqueIdType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.LocationUniqueIdType>("uniqueIdType", UniqueIdType);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

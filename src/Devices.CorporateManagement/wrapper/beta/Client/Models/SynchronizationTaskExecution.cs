@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -43,10 +43,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>If an error was encountered, contains a synchronizationError object with details.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SynchronizationError? Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SynchronizationError? Error { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SynchronizationError Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SynchronizationError Error { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -57,13 +57,13 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The state property</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecutionResult? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecutionResult? State { get; set; }
         /// <summary>Time when this job run began. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? TimeBegan { get; set; }
         /// <summary>Time when this job run ended. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? TimeEnded { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecution"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecution"/> and sets the default values.
         /// </summary>
         public SynchronizationTaskExecution()
         {
@@ -72,12 +72,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecution"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecution"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecution CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecution CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecution();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecution();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -97,9 +97,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
                 { "countImported", n => { CountImported = n.GetLongValue(); } },
                 { "countImportedDeltas", n => { CountImportedDeltas = n.GetLongValue(); } },
                 { "countImportedReferenceDeltas", n => { CountImportedReferenceDeltas = n.GetLongValue(); } },
-                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SynchronizationError>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SynchronizationError.CreateFromDiscriminatorValue); } },
+                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SynchronizationError>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SynchronizationError.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecutionResult>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecutionResult>(); } },
                 { "timeBegan", n => { TimeBegan = n.GetDateTimeOffsetValue(); } },
                 { "timeEnded", n => { TimeEnded = n.GetDateTimeOffsetValue(); } },
             };
@@ -121,9 +121,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             writer.WriteLongValue("countImported", CountImported);
             writer.WriteLongValue("countImportedDeltas", CountImportedDeltas);
             writer.WriteLongValue("countImportedReferenceDeltas", CountImportedReferenceDeltas);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SynchronizationError>("error", Error);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SynchronizationError>("error", Error);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecutionResult>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SynchronizationTaskExecutionResult>("state", State);
             writer.WriteDateTimeOffsetValue("timeBegan", TimeBegan);
             writer.WriteDateTimeOffsetValue("timeEnded", TimeEnded);
             writer.WriteAdditionalData(AdditionalData);

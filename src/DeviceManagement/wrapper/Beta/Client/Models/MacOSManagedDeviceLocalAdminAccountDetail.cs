@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The local admin account password and its last rotation timestamp of the macOS managed device
@@ -34,7 +34,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The timestamp when the admin account password was last rotated. The timestamp type represents data and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 would look like &apos;2014-01-01T00:00:00Z&apos;. Read-only.</summary>
         public DateTimeOffset? PasswordLastRotatedDateTime { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MacOSManagedDeviceLocalAdminAccountDetail"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MacOSManagedDeviceLocalAdminAccountDetail"/> and sets the default values.
         /// </summary>
         public MacOSManagedDeviceLocalAdminAccountDetail()
         {
@@ -43,12 +43,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MacOSManagedDeviceLocalAdminAccountDetail"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MacOSManagedDeviceLocalAdminAccountDetail"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MacOSManagedDeviceLocalAdminAccountDetail CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MacOSManagedDeviceLocalAdminAccountDetail CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MacOSManagedDeviceLocalAdminAccountDetail();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MacOSManagedDeviceLocalAdminAccountDetail();
         }
         /// <summary>
         /// The deserialization information for the current model

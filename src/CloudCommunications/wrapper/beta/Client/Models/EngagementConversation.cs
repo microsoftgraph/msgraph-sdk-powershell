@@ -5,31 +5,31 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models
 {
     /// <summary>
     /// Represents a conversation in Viva Engage.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class EngagementConversation : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Entity, IParsable
+    public partial class EngagementConversation : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Entity, IParsable
     {
         /// <summary>Indicates that the resource is in migration state and is currently being used for migration purposes.</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementCreationMode? CreationMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementCreationMode? CreationMode { get; set; }
         /// <summary>The messages in a Viva Engage conversation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage>? Messages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage>? Messages { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage> Messages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage> Messages { get; set; }
 #endif
         /// <summary>The starter property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage? Starter { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage? Starter { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage Starter { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage Starter { get; set; }
 #endif
         /// <summary>The unique ID of the first message in a Viva Engage conversation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -42,16 +42,16 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.onlineMeetingEngagementConversation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeetingEngagementConversation(),
-                _ => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversation(),
+                "#microsoft.graph.onlineMeetingEngagementConversation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeetingEngagementConversation(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversation(),
             };
         }
         /// <summary>
@@ -62,9 +62,9 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "creationMode", n => { CreationMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementCreationMode>(); } },
-                { "messages", n => { Messages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "starter", n => { Starter = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage.CreateFromDiscriminatorValue); } },
+                { "creationMode", n => { CreationMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementCreationMode>(); } },
+                { "messages", n => { Messages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "starter", n => { Starter = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage.CreateFromDiscriminatorValue); } },
                 { "starterId", n => { StarterId = n.GetStringValue(); } },
             };
         }
@@ -76,9 +76,9 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementCreationMode>("creationMode", CreationMode);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage>("messages", Messages);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessage>("starter", Starter);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementCreationMode>("creationMode", CreationMode);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage>("messages", Messages);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessage>("starter", Starter);
             writer.WriteStringValue("starterId", StarterId);
         }
     }

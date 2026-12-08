@@ -73,7 +73,7 @@ public sealed class FinancialsDirectiveMigrationTests
             var config = new GeneratorConfig("Microsoft.Graph.PowerShell.Financials.Client", "", UseCollisionData: useCollisionData);
             var naming = Naming.Resolve(new OperationInfo(httpMethod, path, HeaderParams: null), config, apiVersion: "beta");
             Assert.Equal(verb, naming.VerbName);
-            Assert.Equal(noun, naming.Noun);
+            Assert.Equal(ProfileNames.For(noun, "beta"), naming.Noun);
             Assert.Equal(path, naming.SourcePath);
             Assert.Equal(method, naming.SourceMethod);
         }
@@ -94,23 +94,23 @@ public sealed class FinancialsDirectiveMigrationTests
             Assert.Equal(
                 new[]
                 {
-                    "GetMgFinancial.g.cs",
-                    "GetMgFinancialCompany.g.cs",
-                    "GetMgFinancialCompanyCustomer.g.cs",
-                    "GetMgFinancialCompanyCustomer_Get.g.cs",
-                    "GetMgFinancialCompanyCustomer_List.g.cs",
-                    "GetMgFinancialCompany_Get.g.cs",
-                    "GetMgFinancialCompany_List.g.cs",
-                    "NewMgFinancialCompanyCustomer.g.cs",
-                    "RemoveMgFinancialCompanyCustomer.g.cs",
-                    "UpdateMgFinancial.g.cs",
-                    "UpdateMgFinancialCompanyCustomer.g.cs",
+                    ProfileNames.For("GetMgFinancial.g.cs", "beta"),
+                    ProfileNames.For("GetMgFinancialCompany.g.cs", "beta"),
+                    ProfileNames.For("GetMgFinancialCompanyCustomer.g.cs", "beta"),
+                    ProfileNames.For("GetMgFinancialCompanyCustomer_Get.g.cs", "beta"),
+                    ProfileNames.For("GetMgFinancialCompanyCustomer_List.g.cs", "beta"),
+                    ProfileNames.For("GetMgFinancialCompany_Get.g.cs", "beta"),
+                    ProfileNames.For("GetMgFinancialCompany_List.g.cs", "beta"),
+                    ProfileNames.For("NewMgFinancialCompanyCustomer.g.cs", "beta"),
+                    ProfileNames.For("RemoveMgFinancialCompanyCustomer.g.cs", "beta"),
+                    ProfileNames.For("UpdateMgFinancial.g.cs", "beta"),
+                    ProfileNames.For("UpdateMgFinancialCompanyCustomer.g.cs", "beta"),
                 }.OrderBy(name => name, StringComparer.Ordinal),
                 Directory.GetFiles(output, "*.g.cs").Select(Path.GetFileName).OrderBy(name => name, StringComparer.Ordinal));
-            var item = File.ReadAllText(Path.Combine(output, "GetMgFinancialCompanyCustomer_Get.g.cs"));
+            var item = File.ReadAllText(Path.Combine(output, ProfileNames.For("GetMgFinancialCompanyCustomer_Get.g.cs", "beta")));
             Assert.Contains("/financials/companies/{company-id}/customers/{customer-id}", item, StringComparison.Ordinal);
             Assert.Contains("Models.Customer", item, StringComparison.Ordinal);
-            var create = File.ReadAllText(Path.Combine(output, "NewMgFinancialCompanyCustomer.g.cs"));
+            var create = File.ReadAllText(Path.Combine(output, ProfileNames.For("NewMgFinancialCompanyCustomer.g.cs", "beta")));
             Assert.Contains("CompanyId", create, StringComparison.Ordinal);
             Assert.Contains("DisplayName", create, StringComparison.Ordinal);
         });
@@ -126,8 +126,8 @@ public sealed class FinancialsDirectiveMigrationTests
         Assert.Equal(operationId, document.Paths[path].Operations![HttpMethod.Post].OperationId);
         await WithGeneratedSources(document, output =>
         {
-            Assert.Equal(expectedFile, Path.GetFileName(Assert.Single(Directory.GetFiles(output, "*.g.cs"))));
-            Assert.Contains(path, File.ReadAllText(Path.Combine(output, expectedFile)), StringComparison.Ordinal);
+            Assert.Equal(ProfileNames.For(expectedFile, "beta"), Path.GetFileName(Assert.Single(Directory.GetFiles(output, "*.g.cs"))));
+            Assert.Contains(path, File.ReadAllText(Path.Combine(output, ProfileNames.For(expectedFile, "beta"))), StringComparison.Ordinal);
         });
     }
 
@@ -173,8 +173,8 @@ public sealed class FinancialsDirectiveMigrationTests
             }
             foreach (var verb in new[] { "Update", "Remove" })
             {
-                var root = File.ReadAllText(Path.Combine(output, $"{verb}MgFinancialCompanyItemCategory.g.cs"));
-                var nested = File.ReadAllText(Path.Combine(output, $"{verb}MgFinancialCompanyItemCategoryByItem.g.cs"));
+                var root = File.ReadAllText(Path.Combine(output, ProfileNames.For($"{verb}MgFinancialCompanyItemCategory.g.cs", "beta")));
+                var nested = File.ReadAllText(Path.Combine(output, ProfileNames.For($"{verb}MgFinancialCompanyItemCategoryByItem.g.cs", "beta")));
                 Assert.Contains("/financials/companies/{company-id}/itemCategories/{itemCategory-id}", root, StringComparison.Ordinal);
                 Assert.Contains("/financials/companies/{company-id}/items/{item-id}/itemCategory", nested, StringComparison.Ordinal);
                 Assert.Contains("public string ItemCategoryId", root, StringComparison.Ordinal);

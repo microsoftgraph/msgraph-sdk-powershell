@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AdministrativeUnit : global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject, IParsable
+    public partial class AdministrativeUnit : global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The deletedMembers property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject>? DeletedMembers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject>? DeletedMembers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject> DeletedMembers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject> DeletedMembers { get; set; }
 #endif
         /// <summary>The description property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,20 +39,20 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>The collection of open extensions defined for this administrative unit. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Extension>? Extensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Extension>? Extensions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Extension> Extensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Extension> Extensions { get; set; }
 #endif
         /// <summary>The isMemberManagementRestricted property</summary>
         public bool? IsMemberManagementRestricted { get; set; }
         /// <summary>Users and groups that are members of this administrative unit. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject>? Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject>? Members { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject> Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject> Members { get; set; }
 #endif
         /// <summary>The membershipRule property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -81,10 +81,10 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>Scoped-role members of this administrative unit.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.ScopedRoleMembership>? ScopedRoleMembers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.ScopedRoleMembership>? ScopedRoleMembers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.ScopedRoleMembership> ScopedRoleMembers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.ScopedRoleMembership> ScopedRoleMembers { get; set; }
 #endif
         /// <summary>The visibility property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -95,7 +95,7 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         public string Visibility { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.AdministrativeUnit"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.AdministrativeUnit"/> and sets the default values.
         /// </summary>
         public AdministrativeUnit() : base()
         {
@@ -104,12 +104,12 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.AdministrativeUnit"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.AdministrativeUnit"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.AdministrativeUnit CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.AdministrativeUnit CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.AdministrativeUnit();
+            return new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.AdministrativeUnit();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -119,16 +119,16 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "deletedMembers", n => { DeletedMembers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deletedMembers", n => { DeletedMembers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "extensions", n => { Extensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Extension>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Extension.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "extensions", n => { Extensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Extension>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Extension.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isMemberManagementRestricted", n => { IsMemberManagementRestricted = n.GetBoolValue(); } },
-                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "membershipRule", n => { MembershipRule = n.GetStringValue(); } },
                 { "membershipRuleProcessingState", n => { MembershipRuleProcessingState = n.GetStringValue(); } },
                 { "membershipType", n => { MembershipType = n.GetStringValue(); } },
-                { "scopedRoleMembers", n => { ScopedRoleMembers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.ScopedRoleMembership>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.ScopedRoleMembership.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "scopedRoleMembers", n => { ScopedRoleMembers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.ScopedRoleMembership>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.ScopedRoleMembership.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "visibility", n => { Visibility = n.GetStringValue(); } },
             };
         }
@@ -140,16 +140,16 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject>("deletedMembers", DeletedMembers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject>("deletedMembers", DeletedMembers);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Extension>("extensions", Extensions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Extension>("extensions", Extensions);
             writer.WriteBoolValue("isMemberManagementRestricted", IsMemberManagementRestricted);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DirectoryObject>("members", Members);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DirectoryObject>("members", Members);
             writer.WriteStringValue("membershipRule", MembershipRule);
             writer.WriteStringValue("membershipRuleProcessingState", MembershipRuleProcessingState);
             writer.WriteStringValue("membershipType", MembershipType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.ScopedRoleMembership>("scopedRoleMembers", ScopedRoleMembers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.ScopedRoleMembership>("scopedRoleMembers", ScopedRoleMembers);
             writer.WriteStringValue("visibility", Visibility);
         }
     }

@@ -5,24 +5,24 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Settings for Android For Work.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class AndroidForWorkSettings : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class AndroidForWorkSettings : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Bind status of the tenant with the Google EMM API</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidForWorkBindStatus? BindStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidForWorkBindStatus? BindStatus { get; set; }
         /// <summary>Indicates if this account is flighting for Android Device Owner Management with CloudDPC.</summary>
         public bool? DeviceOwnerManagementEnabled { get; set; }
         /// <summary>Android for Work device management targeting type for the account</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidForWorkEnrollmentTarget? EnrollmentTarget { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidForWorkEnrollmentTarget? EnrollmentTarget { get; set; }
         /// <summary>Last completion time for app sync</summary>
         public DateTimeOffset? LastAppSyncDateTime { get; set; }
         /// <summary>Sync status of the tenant with the Google EMM API</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidForWorkSyncStatus? LastAppSyncStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidForWorkSyncStatus? LastAppSyncStatus { get; set; }
         /// <summary>Last modification time for Android for Work settings</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Organization name used when onboarding Android for Work</summary>
@@ -52,12 +52,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidForWorkSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidForWorkSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidForWorkSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidForWorkSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidForWorkSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidForWorkSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,11 +67,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "bindStatus", n => { BindStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidForWorkBindStatus>(); } },
+                { "bindStatus", n => { BindStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidForWorkBindStatus>(); } },
                 { "deviceOwnerManagementEnabled", n => { DeviceOwnerManagementEnabled = n.GetBoolValue(); } },
-                { "enrollmentTarget", n => { EnrollmentTarget = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidForWorkEnrollmentTarget>(); } },
+                { "enrollmentTarget", n => { EnrollmentTarget = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidForWorkEnrollmentTarget>(); } },
                 { "lastAppSyncDateTime", n => { LastAppSyncDateTime = n.GetDateTimeOffsetValue(); } },
-                { "lastAppSyncStatus", n => { LastAppSyncStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidForWorkSyncStatus>(); } },
+                { "lastAppSyncStatus", n => { LastAppSyncStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidForWorkSyncStatus>(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "ownerOrganizationName", n => { OwnerOrganizationName = n.GetStringValue(); } },
                 { "ownerUserPrincipalName", n => { OwnerUserPrincipalName = n.GetStringValue(); } },
@@ -86,11 +86,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidForWorkBindStatus>("bindStatus", BindStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidForWorkBindStatus>("bindStatus", BindStatus);
             writer.WriteBoolValue("deviceOwnerManagementEnabled", DeviceOwnerManagementEnabled);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidForWorkEnrollmentTarget>("enrollmentTarget", EnrollmentTarget);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidForWorkEnrollmentTarget>("enrollmentTarget", EnrollmentTarget);
             writer.WriteDateTimeOffsetValue("lastAppSyncDateTime", LastAppSyncDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidForWorkSyncStatus>("lastAppSyncStatus", LastAppSyncStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidForWorkSyncStatus>("lastAppSyncStatus", LastAppSyncStatus);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("ownerOrganizationName", OwnerOrganizationName);
             writer.WriteStringValue("ownerUserPrincipalName", OwnerUserPrincipalName);

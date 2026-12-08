@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The end property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DateTimeTimeZone? End { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DateTimeTimeZone? End { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DateTimeTimeZone End { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DateTimeTimeZone End { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -33,13 +33,13 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The start property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DateTimeTimeZone? Start { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DateTimeTimeZone? Start { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DateTimeTimeZone Start { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DateTimeTimeZone Start { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeSlot"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeSlot"/> and sets the default values.
         /// </summary>
         public TimeSlot()
         {
@@ -48,12 +48,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeSlot"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeSlot"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeSlot CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeSlot CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeSlot();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeSlot();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,9 +63,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "end", n => { End = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "end", n => { End = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "start", n => { Start = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "start", n => { Start = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -75,9 +75,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DateTimeTimeZone>("end", End);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DateTimeTimeZone>("end", End);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DateTimeTimeZone>("start", Start);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DateTimeTimeZone>("start", Start);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

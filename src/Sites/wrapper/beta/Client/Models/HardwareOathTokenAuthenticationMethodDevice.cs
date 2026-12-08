@@ -5,31 +5,31 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class HardwareOathTokenAuthenticationMethodDevice : global::Microsoft.Graph.PowerShell.Sites.Client.Models.AuthenticationMethodDevice, IParsable
+    public partial class HardwareOathTokenAuthenticationMethodDevice : global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AuthenticationMethodDevice, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>User the token is assigned to. Nullable. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.Identity? AssignedTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Identity? AssignedTo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.Identity AssignedTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Identity AssignedTo { get; set; }
 #endif
         /// <summary>Assign the hardware OATH token to a user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.User? AssignTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.User? AssignTo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.User AssignTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.User AssignTo { get; set; }
 #endif
         /// <summary>Hash function of the hardrware token. The possible values are: hmacsha1 or hmacsha256. Default value is: hmacsha1. Supports $filter (eq).</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareOathTokenHashFunction? HashFunction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareOathTokenHashFunction? HashFunction { get; set; }
         /// <summary>The date and time the authentication method was last used by the user. Read-only. Optional. This optional value is null if the authentication method doesn&apos;t populate it. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? LastUsedDateTime { get; set; }
         /// <summary>Manufacturer name of the hardware token. Supports $filter (eq).</summary>
@@ -65,11 +65,11 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string SerialNumber { get; set; }
 #endif
         /// <summary>Status of the hardware OATH token.The possible values are: available, assigned, activated, failedActivation. Supports $filter(eq).</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareOathTokenStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareOathTokenStatus? Status { get; set; }
         /// <summary>Refresh interval of the 6-digit verification code, in seconds. The possible values are: 30 or 60. Supports $filter (eq).</summary>
         public int? TimeIntervalInSeconds { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareOathTokenAuthenticationMethodDevice"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareOathTokenAuthenticationMethodDevice"/> and sets the default values.
         /// </summary>
         public HardwareOathTokenAuthenticationMethodDevice() : base()
         {
@@ -78,12 +78,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareOathTokenAuthenticationMethodDevice"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareOathTokenAuthenticationMethodDevice"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareOathTokenAuthenticationMethodDevice CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareOathTokenAuthenticationMethodDevice CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareOathTokenAuthenticationMethodDevice();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareOathTokenAuthenticationMethodDevice();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -93,15 +93,15 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignTo", n => { AssignTo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.User>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.User.CreateFromDiscriminatorValue); } },
-                { "assignedTo", n => { AssignedTo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.Identity.CreateFromDiscriminatorValue); } },
-                { "hashFunction", n => { HashFunction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareOathTokenHashFunction>(); } },
+                { "assignTo", n => { AssignTo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.User>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.User.CreateFromDiscriminatorValue); } },
+                { "assignedTo", n => { AssignedTo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Identity.CreateFromDiscriminatorValue); } },
+                { "hashFunction", n => { HashFunction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareOathTokenHashFunction>(); } },
                 { "lastUsedDateTime", n => { LastUsedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "manufacturer", n => { Manufacturer = n.GetStringValue(); } },
                 { "model", n => { Model = n.GetStringValue(); } },
                 { "secretKey", n => { SecretKey = n.GetStringValue(); } },
                 { "serialNumber", n => { SerialNumber = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareOathTokenStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareOathTokenStatus>(); } },
                 { "timeIntervalInSeconds", n => { TimeIntervalInSeconds = n.GetIntValue(); } },
             };
         }
@@ -113,15 +113,15 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.Identity>("assignedTo", AssignedTo);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.User>("assignTo", AssignTo);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareOathTokenHashFunction>("hashFunction", HashFunction);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Identity>("assignedTo", AssignedTo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.User>("assignTo", AssignTo);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareOathTokenHashFunction>("hashFunction", HashFunction);
             writer.WriteDateTimeOffsetValue("lastUsedDateTime", LastUsedDateTime);
             writer.WriteStringValue("manufacturer", Manufacturer);
             writer.WriteStringValue("model", Model);
             writer.WriteStringValue("secretKey", SecretKey);
             writer.WriteStringValue("serialNumber", SerialNumber);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareOathTokenStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareOathTokenStatus>("status", Status);
             writer.WriteIntValue("timeIntervalInSeconds", TimeIntervalInSeconds);
         }
     }

@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class HistoryItem : global::Microsoft.Graph.PowerShell.Teams.Client.Models.PlannerDelta, IParsable
+    public partial class HistoryItem : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PlannerDelta, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Identity of the user (or application) that performed the change.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet? Actor { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet? Actor { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet Actor { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet Actor { get; set; }
 #endif
         /// <summary>ID of the entity the history item describes.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -29,9 +29,9 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public string EntityId { get; set; }
 #endif
         /// <summary>Type of the entity the history item describes. The possible values are: task, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.HistoryEntityType? EntityType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.HistoryEntityType? EntityType { get; set; }
         /// <summary>Type of the change event that occurred. The possible values are: created, updated, deleted, undeleted, moved, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.HistoryEventType? EventType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.HistoryEventType? EventType { get; set; }
         /// <summary>Serialized representation of the entity state after the change.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -61,12 +61,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.HistoryItem"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.HistoryItem"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.HistoryItem CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.HistoryItem CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.HistoryItem();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.HistoryItem();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,10 +76,10 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "actor", n => { Actor = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "actor", n => { Actor = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "entityId", n => { EntityId = n.GetStringValue(); } },
-                { "entityType", n => { EntityType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.HistoryEntityType>(); } },
-                { "eventType", n => { EventType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.HistoryEventType>(); } },
+                { "entityType", n => { EntityType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.HistoryEntityType>(); } },
+                { "eventType", n => { EventType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.HistoryEventType>(); } },
                 { "newData", n => { NewData = n.GetStringValue(); } },
                 { "occurredDateTime", n => { OccurredDateTime = n.GetDateTimeOffsetValue(); } },
                 { "oldData", n => { OldData = n.GetStringValue(); } },
@@ -94,10 +94,10 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet>("actor", Actor);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet>("actor", Actor);
             writer.WriteStringValue("entityId", EntityId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.HistoryEntityType>("entityType", EntityType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.HistoryEventType>("eventType", EventType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.HistoryEntityType>("entityType", EntityType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.HistoryEventType>("eventType", EventType);
             writer.WriteStringValue("newData", NewData);
             writer.WriteStringValue("oldData", OldData);
             writer.WriteStringValue("planId", PlanId);

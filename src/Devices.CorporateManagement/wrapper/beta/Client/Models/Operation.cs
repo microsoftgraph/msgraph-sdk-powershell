@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Operation : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Entity, IParsable
+    public partial class Operation : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The start time of the operation.</summary>
@@ -17,20 +17,20 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The time of the last action of the operation.</summary>
         public DateTimeOffset? LastActionDateTime { get; set; }
         /// <summary>The possible values are: notStarted, running, completed, failed. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OperationStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OperationStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Operation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Operation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Operation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Operation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.onenoteOperation" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OnenoteOperation(),
-                _ => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Operation(),
+                "#microsoft.graph.onenoteOperation" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OnenoteOperation(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Operation(),
             };
         }
         /// <summary>
@@ -43,7 +43,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             {
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastActionDateTime", n => { LastActionDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OperationStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OperationStatus>(); } },
             };
         }
         /// <summary>
@@ -56,7 +56,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDateTimeOffsetValue("lastActionDateTime", LastActionDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OperationStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OperationStatus>("status", Status);
         }
     }
 }

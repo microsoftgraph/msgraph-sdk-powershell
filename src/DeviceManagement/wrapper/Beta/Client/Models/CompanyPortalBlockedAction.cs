@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Blocked actions on the company portal as per platform and device ownership types
@@ -14,7 +14,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
     public partial class CompanyPortalBlockedAction : IAdditionalDataHolder, IParsable
     {
         /// <summary>Action on a device that can be executed in the Company Portal</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CompanyPortalAction? Action { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CompanyPortalAction? Action { get; set; }
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The OdataType property</summary>
@@ -26,11 +26,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Owner type of device.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OwnerType? OwnerType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OwnerType? OwnerType { get; set; }
         /// <summary>Supported platform types.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DevicePlatformType? Platform { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DevicePlatformType? Platform { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CompanyPortalBlockedAction"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CompanyPortalBlockedAction"/> and sets the default values.
         /// </summary>
         public CompanyPortalBlockedAction()
         {
@@ -39,12 +39,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CompanyPortalBlockedAction"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CompanyPortalBlockedAction"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CompanyPortalBlockedAction CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CompanyPortalBlockedAction CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CompanyPortalBlockedAction();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CompanyPortalBlockedAction();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -54,10 +54,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "action", n => { Action = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CompanyPortalAction>(); } },
+                { "action", n => { Action = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CompanyPortalAction>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "ownerType", n => { OwnerType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OwnerType>(); } },
-                { "platform", n => { Platform = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DevicePlatformType>(); } },
+                { "ownerType", n => { OwnerType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OwnerType>(); } },
+                { "platform", n => { Platform = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DevicePlatformType>(); } },
             };
         }
         /// <summary>
@@ -67,10 +67,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CompanyPortalAction>("action", Action);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CompanyPortalAction>("action", Action);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OwnerType>("ownerType", OwnerType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DevicePlatformType>("platform", Platform);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OwnerType>("ownerType", OwnerType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DevicePlatformType>("platform", Platform);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

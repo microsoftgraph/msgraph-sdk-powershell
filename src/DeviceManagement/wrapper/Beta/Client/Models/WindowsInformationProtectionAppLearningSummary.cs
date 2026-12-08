@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Windows Information Protection AppLearning Summary entity.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class WindowsInformationProtectionAppLearningSummary : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class WindowsInformationProtectionAppLearningSummary : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Application Name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -22,18 +22,18 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string ApplicationName { get; set; }
 #endif
         /// <summary>Possible types of Application</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ApplicationType? ApplicationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ApplicationType? ApplicationType { get; set; }
         /// <summary>Device Count</summary>
         public int? DeviceCount { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsInformationProtectionAppLearningSummary"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsInformationProtectionAppLearningSummary"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsInformationProtectionAppLearningSummary CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsInformationProtectionAppLearningSummary CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsInformationProtectionAppLearningSummary();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsInformationProtectionAppLearningSummary();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -44,7 +44,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "applicationName", n => { ApplicationName = n.GetStringValue(); } },
-                { "applicationType", n => { ApplicationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ApplicationType>(); } },
+                { "applicationType", n => { ApplicationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ApplicationType>(); } },
                 { "deviceCount", n => { DeviceCount = n.GetIntValue(); } },
             };
         }
@@ -57,7 +57,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("applicationName", ApplicationName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ApplicationType>("applicationType", ApplicationType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ApplicationType>("applicationType", ApplicationType);
             writer.WriteIntValue("deviceCount", DeviceCount);
         }
     }

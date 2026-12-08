@@ -5,84 +5,84 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ItemActivityStat : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class ItemActivityStat : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Statistics about the access actions in this interval. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat? Access { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat? Access { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat Access { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat Access { get; set; }
 #endif
         /// <summary>Exposes the itemActivities represented in this itemActivityStat resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActivity>? Activities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActivity>? Activities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActivity> Activities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActivity> Activities { get; set; }
 #endif
         /// <summary>Statistics about the create actions in this interval. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat? Create { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat? Create { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat Create { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat Create { get; set; }
 #endif
         /// <summary>Statistics about the delete actions in this interval. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat? Delete { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat? Delete { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat Delete { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat Delete { get; set; }
 #endif
         /// <summary>Statistics about the edit actions in this interval. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat? Edit { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat? Edit { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat Edit { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat Edit { get; set; }
 #endif
         /// <summary>When the interval ends. Read-only.</summary>
         public DateTimeOffset? EndDateTime { get; set; }
         /// <summary>Indicates that the statistics in this interval are based on incomplete data. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.IncompleteData? IncompleteData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IncompleteData? IncompleteData { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.IncompleteData IncompleteData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IncompleteData IncompleteData { get; set; }
 #endif
         /// <summary>Indicates whether the item is &apos;trending.&apos; Read-only.</summary>
         public bool? IsTrending { get; set; }
         /// <summary>Statistics about the move actions in this interval. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat? Move { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat? Move { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat Move { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat Move { get; set; }
 #endif
         /// <summary>When the interval starts. Read-only.</summary>
         public DateTimeOffset? StartDateTime { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActivityStat"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActivityStat"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActivityStat CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActivityStat CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActivityStat();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActivityStat();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -92,15 +92,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "access", n => { Access = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat.CreateFromDiscriminatorValue); } },
-                { "activities", n => { Activities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActivity>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActivity.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "create", n => { Create = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat.CreateFromDiscriminatorValue); } },
-                { "delete", n => { Delete = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat.CreateFromDiscriminatorValue); } },
-                { "edit", n => { Edit = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat.CreateFromDiscriminatorValue); } },
+                { "access", n => { Access = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat.CreateFromDiscriminatorValue); } },
+                { "activities", n => { Activities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActivity>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActivity.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "create", n => { Create = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat.CreateFromDiscriminatorValue); } },
+                { "delete", n => { Delete = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat.CreateFromDiscriminatorValue); } },
+                { "edit", n => { Edit = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat.CreateFromDiscriminatorValue); } },
                 { "endDateTime", n => { EndDateTime = n.GetDateTimeOffsetValue(); } },
-                { "incompleteData", n => { IncompleteData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.IncompleteData>(global::Microsoft.Graph.PowerShell.Security.Client.Models.IncompleteData.CreateFromDiscriminatorValue); } },
+                { "incompleteData", n => { IncompleteData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IncompleteData>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IncompleteData.CreateFromDiscriminatorValue); } },
                 { "isTrending", n => { IsTrending = n.GetBoolValue(); } },
-                { "move", n => { Move = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat.CreateFromDiscriminatorValue); } },
+                { "move", n => { Move = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat.CreateFromDiscriminatorValue); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
             };
         }
@@ -112,15 +112,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat>("access", Access);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActivity>("activities", Activities);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat>("create", Create);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat>("delete", Delete);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat>("edit", Edit);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat>("access", Access);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActivity>("activities", Activities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat>("create", Create);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat>("delete", Delete);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat>("edit", Edit);
             writer.WriteDateTimeOffsetValue("endDateTime", EndDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.IncompleteData>("incompleteData", IncompleteData);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IncompleteData>("incompleteData", IncompleteData);
             writer.WriteBoolValue("isTrending", IsTrending);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ItemActionStat>("move", Move);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ItemActionStat>("move", Move);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
         }
     }

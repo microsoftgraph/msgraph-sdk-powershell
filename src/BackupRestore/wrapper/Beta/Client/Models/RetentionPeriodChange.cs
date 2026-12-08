@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,11 +25,11 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RetentionPeriodChangeStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RetentionPeriodChangeStatus? Status { get; set; }
         /// <summary>Specifies the retention period, in days, that applies after the change is completed.</summary>
         public int? TargetRetentionPeriodInDays { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RetentionPeriodChange"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RetentionPeriodChange"/> and sets the default values.
         /// </summary>
         public RetentionPeriodChange()
         {
@@ -38,12 +38,12 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RetentionPeriodChange"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RetentionPeriodChange"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RetentionPeriodChange CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RetentionPeriodChange CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RetentionPeriodChange();
+            return new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RetentionPeriodChange();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -55,7 +55,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             {
                 { "effectiveFromDateTime", n => { EffectiveFromDateTime = n.GetDateTimeOffsetValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RetentionPeriodChangeStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RetentionPeriodChangeStatus>(); } },
                 { "targetRetentionPeriodInDays", n => { TargetRetentionPeriodInDays = n.GetIntValue(); } },
             };
         }
@@ -68,7 +68,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDateTimeOffsetValue("effectiveFromDateTime", EffectiveFromDateTime);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RetentionPeriodChangeStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RetentionPeriodChangeStatus>("status", Status);
             writer.WriteIntValue("targetRetentionPeriodInDays", TargetRetentionPeriodInDays);
             writer.WriteAdditionalData(AdditionalData);
         }

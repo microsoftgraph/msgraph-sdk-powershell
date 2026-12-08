@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models
 {
     /// <summary>
     /// Contains the set of ResourceActions determining the allowed and not allowed permissions for each role.
@@ -34,13 +34,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
         /// <summary>Resource Actions each containing a set of allowed and not allowed permissions.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.ResourceAction>? ResourceActions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.ResourceAction>? ResourceActions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.ResourceAction> ResourceActions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.ResourceAction> ResourceActions { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.RolePermission"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.RolePermission"/> and sets the default values.
         /// </summary>
         public RolePermission()
         {
@@ -49,12 +49,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.RolePermission"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.RolePermission"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.RolePermission CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.RolePermission CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.RolePermission();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.RolePermission();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -66,7 +66,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
             {
                 { "actions", n => { Actions = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "resourceActions", n => { ResourceActions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.ResourceAction>(global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.ResourceAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "resourceActions", n => { ResourceActions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.ResourceAction>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.ResourceAction.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -78,7 +78,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("actions", Actions);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.ResourceAction>("resourceActions", ResourceActions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.ResourceAction>("resourceActions", ResourceActions);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

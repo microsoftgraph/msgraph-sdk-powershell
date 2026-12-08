@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The user experience analytics anomaly severity overview entity contains the count information for each severity of anomaly.
@@ -32,7 +32,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverityOverview"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverityOverview"/> and sets the default values.
         /// </summary>
         public UserExperienceAnalyticsAnomalySeverityOverview()
         {
@@ -41,12 +41,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverityOverview"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverityOverview"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverityOverview CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverityOverview CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverityOverview();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverityOverview();
         }
         /// <summary>
         /// The deserialization information for the current model

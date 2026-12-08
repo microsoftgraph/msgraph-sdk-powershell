@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AlertRecord : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class AlertRecord : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The impact of the alert event. Consists of a list of key-value pair and a number followed by the aggregation type. For example, 6 affectedCloudPcCount means that 6 Cloud PCs are affected. 12 affectedCloudPcPercentage means 12% of Cloud PCs are affected. The list of key-value pair indicates the details of the alert impact.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertImpact? AlertImpact { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertImpact? AlertImpact { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertImpact AlertImpact { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertImpact AlertImpact { get; set; }
 #endif
         /// <summary>The corresponding ID of the alert rule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -29,7 +29,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManage
         public string AlertRuleId { get; set; }
 #endif
         /// <summary>The rule template of the alert event. The possible values are: cloudPcProvisionScenario, cloudPcImageUploadScenario, cloudPcOnPremiseNetworkConnectionCheckScenario, unknownFutureValue, cloudPcInGracePeriodScenario, cloudPcFrontlineInsufficientLicensesScenario, cloudPcInaccessibleScenario, cloudPcFrontlineConcurrencyScenario, cloudPcUserSettingsPersistenceScenario, cloudPcDeprovisionFailedScenario, cloudPcReserveHealthScenario. Use the Prefer: include-unknown-enum-members request header to get the following values from this evolvable enum: cloudPcInGracePeriodScenario, cloudPcFrontlineInsufficientLicensesScenario, cloudPcInaccessibleScenario, cloudPcFrontlineConcurrencyScenario, cloudPcUserSettingsPersistenceScenario, cloudPcDeprovisionFailedScenario, cloudPcReserveHealthScenario.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertRuleTemplate? AlertRuleTemplate { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertRuleTemplate? AlertRuleTemplate { get; set; }
         /// <summary>The date and time when the alert event was detected. The Timestamp type represents date and time information using ISO 8601 format. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? DetectedDateTime { get; set; }
         /// <summary>The display name of the alert record.</summary>
@@ -45,18 +45,18 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManage
         /// <summary>The date and time when the alert event was resolved. The Timestamp type represents date and time information using ISO 8601 format. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? ResolvedDateTime { get; set; }
         /// <summary>The severity of the alert event. The possible values are: unknown, informational, warning, critical, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.RuleSeverityType? Severity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.RuleSeverityType? Severity { get; set; }
         /// <summary>The status of the alert record. The possible values are: active, resolved, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertStatusType? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertStatusType? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertRecord"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertRecord"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertRecord CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertRecord CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertRecord();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertRecord();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -66,15 +66,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManage
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "alertImpact", n => { AlertImpact = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertImpact>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertImpact.CreateFromDiscriminatorValue); } },
+                { "alertImpact", n => { AlertImpact = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertImpact>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertImpact.CreateFromDiscriminatorValue); } },
                 { "alertRuleId", n => { AlertRuleId = n.GetStringValue(); } },
-                { "alertRuleTemplate", n => { AlertRuleTemplate = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertRuleTemplate>(); } },
+                { "alertRuleTemplate", n => { AlertRuleTemplate = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertRuleTemplate>(); } },
                 { "detectedDateTime", n => { DetectedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "lastUpdatedDateTime", n => { LastUpdatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "resolvedDateTime", n => { ResolvedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.RuleSeverityType>(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertStatusType>(); } },
+                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.RuleSeverityType>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertStatusType>(); } },
             };
         }
         /// <summary>
@@ -85,15 +85,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManage
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertImpact>("alertImpact", AlertImpact);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertImpact>("alertImpact", AlertImpact);
             writer.WriteStringValue("alertRuleId", AlertRuleId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertRuleTemplate>("alertRuleTemplate", AlertRuleTemplate);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertRuleTemplate>("alertRuleTemplate", AlertRuleTemplate);
             writer.WriteDateTimeOffsetValue("detectedDateTime", DetectedDateTime);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateTimeOffsetValue("lastUpdatedDateTime", LastUpdatedDateTime);
             writer.WriteDateTimeOffsetValue("resolvedDateTime", ResolvedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.RuleSeverityType>("severity", Severity);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertStatusType>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.RuleSeverityType>("severity", Severity);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertStatusType>("status", Status);
         }
     }
 }

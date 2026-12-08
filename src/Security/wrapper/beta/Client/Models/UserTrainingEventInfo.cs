@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,7 +23,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>Latest status of the training assigned to the user. The possible values are: unknown, assigned, inProgress, completed, overdue, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingStatus? LatestTrainingStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingStatus? LatestTrainingStatus { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -35,29 +35,29 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Event details of the training when it was assigned to the user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo? TrainingAssignedProperties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo? TrainingAssignedProperties { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo TrainingAssignedProperties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo TrainingAssignedProperties { get; set; }
 #endif
         /// <summary>Event details of the training when it was completed by the user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo? TrainingCompletedProperties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo? TrainingCompletedProperties { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo TrainingCompletedProperties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo TrainingCompletedProperties { get; set; }
 #endif
         /// <summary>Event details of the training when it was updated/in-progress by the user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo? TrainingUpdatedProperties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo? TrainingUpdatedProperties { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo TrainingUpdatedProperties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo TrainingUpdatedProperties { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingEventInfo"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingEventInfo"/> and sets the default values.
         /// </summary>
         public UserTrainingEventInfo()
         {
@@ -66,12 +66,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingEventInfo"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingEventInfo"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingEventInfo CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingEventInfo CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingEventInfo();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingEventInfo();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -82,11 +82,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "latestTrainingStatus", n => { LatestTrainingStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingStatus>(); } },
+                { "latestTrainingStatus", n => { LatestTrainingStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingStatus>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "trainingAssignedProperties", n => { TrainingAssignedProperties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo.CreateFromDiscriminatorValue); } },
-                { "trainingCompletedProperties", n => { TrainingCompletedProperties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo.CreateFromDiscriminatorValue); } },
-                { "trainingUpdatedProperties", n => { TrainingUpdatedProperties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo.CreateFromDiscriminatorValue); } },
+                { "trainingAssignedProperties", n => { TrainingAssignedProperties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo.CreateFromDiscriminatorValue); } },
+                { "trainingCompletedProperties", n => { TrainingCompletedProperties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo.CreateFromDiscriminatorValue); } },
+                { "trainingUpdatedProperties", n => { TrainingUpdatedProperties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -97,11 +97,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingStatus>("latestTrainingStatus", LatestTrainingStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingStatus>("latestTrainingStatus", LatestTrainingStatus);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo>("trainingAssignedProperties", TrainingAssignedProperties);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo>("trainingCompletedProperties", TrainingCompletedProperties);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserTrainingContentEventInfo>("trainingUpdatedProperties", TrainingUpdatedProperties);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo>("trainingAssignedProperties", TrainingAssignedProperties);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo>("trainingCompletedProperties", TrainingCompletedProperties);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserTrainingContentEventInfo>("trainingUpdatedProperties", TrainingUpdatedProperties);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

@@ -5,54 +5,54 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AuthenticationMethodsRoot : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class AuthenticationMethodsRoot : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Represents a specific user MFA/SSPR registration or reset event, including whether the event was successful, which authentication method was targeted, and failure reason if any.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserEventsSummary>? UserEventsSummary { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserEventsSummary>? UserEventsSummary { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserEventsSummary> UserEventsSummary { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserEventsSummary> UserEventsSummary { get; set; }
 #endif
         /// <summary>Represents the total count of MFA vs non-MFA sign-in counts for a specified period.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserMfaSignInSummary>? UserMfaSignInSummary { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserMfaSignInSummary>? UserMfaSignInSummary { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserMfaSignInSummary> UserMfaSignInSummary { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserMfaSignInSummary> UserMfaSignInSummary { get; set; }
 #endif
         /// <summary>Represents the summary of password resets and changes for a specific day. This includes the number of password resets that were self-service and those triggered by an administrator.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserPasswordResetsAndChangesSummary>? UserPasswordResetsAndChangesSummary { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserPasswordResetsAndChangesSummary>? UserPasswordResetsAndChangesSummary { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserPasswordResetsAndChangesSummary> UserPasswordResetsAndChangesSummary { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserPasswordResetsAndChangesSummary> UserPasswordResetsAndChangesSummary { get; set; }
 #endif
         /// <summary>Represents the state of a user&apos;s authentication methods, including which methods are registered and which features the user is registered and capable of (such as multifactor authentication, self-service password reset, and passwordless authentication).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationDetails>? UserRegistrationDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationDetails>? UserRegistrationDetails { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationDetails> UserRegistrationDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationDetails> UserRegistrationDetails { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationMethodsRoot"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationMethodsRoot"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationMethodsRoot CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationMethodsRoot CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationMethodsRoot();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationMethodsRoot();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,10 +62,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "userEventsSummary", n => { UserEventsSummary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserEventsSummary>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserEventsSummary.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "userMfaSignInSummary", n => { UserMfaSignInSummary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserMfaSignInSummary>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserMfaSignInSummary.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "userPasswordResetsAndChangesSummary", n => { UserPasswordResetsAndChangesSummary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserPasswordResetsAndChangesSummary>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserPasswordResetsAndChangesSummary.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "userRegistrationDetails", n => { UserRegistrationDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationDetails>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationDetails.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userEventsSummary", n => { UserEventsSummary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserEventsSummary>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserEventsSummary.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userMfaSignInSummary", n => { UserMfaSignInSummary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserMfaSignInSummary>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserMfaSignInSummary.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userPasswordResetsAndChangesSummary", n => { UserPasswordResetsAndChangesSummary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserPasswordResetsAndChangesSummary>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserPasswordResetsAndChangesSummary.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userRegistrationDetails", n => { UserRegistrationDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationDetails>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationDetails.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -76,10 +76,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserEventsSummary>("userEventsSummary", UserEventsSummary);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserMfaSignInSummary>("userMfaSignInSummary", UserMfaSignInSummary);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserPasswordResetsAndChangesSummary>("userPasswordResetsAndChangesSummary", UserPasswordResetsAndChangesSummary);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationDetails>("userRegistrationDetails", UserRegistrationDetails);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserEventsSummary>("userEventsSummary", UserEventsSummary);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserMfaSignInSummary>("userMfaSignInSummary", UserMfaSignInSummary);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserPasswordResetsAndChangesSummary>("userPasswordResetsAndChangesSummary", UserPasswordResetsAndChangesSummary);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationDetails>("userRegistrationDetails", UserRegistrationDetails);
         }
     }
 }

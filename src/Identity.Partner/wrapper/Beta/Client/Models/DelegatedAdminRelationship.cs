@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DelegatedAdminRelationship : global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.Entity, IParsable
+    public partial class DelegatedAdminRelationship : global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The access assignments associated with the delegated admin relationship.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminAccessAssignment>? AccessAssignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminAccessAssignment>? AccessAssignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminAccessAssignment> AccessAssignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminAccessAssignment> AccessAssignments { get; set; }
 #endif
         /// <summary>The accessDetails property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminAccessDetails? AccessDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminAccessDetails? AccessDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminAccessDetails AccessDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminAccessDetails AccessDetails { get; set; }
 #endif
         /// <summary>The date and time in ISO 8601 format and in UTC time when the relationship became active. Read-only.</summary>
         public DateTimeOffset? ActivatedDateTime { get; set; }
@@ -37,10 +37,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
         /// <summary>The display name and unique identifier of the customer of the relationship. This is configured either by the partner at the time the relationship is created or by the system after the customer approves the relationship. Can&apos;t be changed by the customer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipCustomerParticipant? Customer { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipCustomerParticipant? Customer { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipCustomerParticipant Customer { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipCustomerParticipant Customer { get; set; }
 #endif
         /// <summary>The display name of the relationship used for ease of identification. Must be unique across all delegated admin relationships of the partner. This is set by the partner only when the relationship is in the created status and can&apos;t be changed by the customer. Maximum length is 50 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -59,30 +59,30 @@ namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
         /// <summary>The long running operations associated with the delegated admin relationship.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation>? Operations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation>? Operations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation> Operations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation> Operations { get; set; }
 #endif
         /// <summary>The requests associated with the delegated admin relationship.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipRequest>? Requests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipRequest>? Requests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipRequest> Requests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipRequest> Requests { get; set; }
 #endif
         /// <summary>The status of the relationship. Read-only. The possible values are: activating, active, approvalPending, approved, created, expired, expiring, terminated, terminating, terminationRequested, unknownFutureValue. Supports $orderby.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationship"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationship"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationship CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationship CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationship();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationship();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -92,19 +92,19 @@ namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "accessAssignments", n => { AccessAssignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminAccessAssignment>(global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminAccessAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "accessDetails", n => { AccessDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminAccessDetails>(global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminAccessDetails.CreateFromDiscriminatorValue); } },
+                { "accessAssignments", n => { AccessAssignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminAccessAssignment>(global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminAccessAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "accessDetails", n => { AccessDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminAccessDetails>(global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminAccessDetails.CreateFromDiscriminatorValue); } },
                 { "activatedDateTime", n => { ActivatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "autoExtendDuration", n => { AutoExtendDuration = n.GetTimeSpanValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "customer", n => { Customer = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipCustomerParticipant>(global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipCustomerParticipant.CreateFromDiscriminatorValue); } },
+                { "customer", n => { Customer = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipCustomerParticipant>(global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipCustomerParticipant.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "duration", n => { Duration = n.GetTimeSpanValue(); } },
                 { "endDateTime", n => { EndDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "operations", n => { Operations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation>(global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "requests", n => { Requests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipRequest>(global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipRequest.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipStatus>(); } },
+                { "operations", n => { Operations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation>(global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "requests", n => { Requests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipRequest>(global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipRequest.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipStatus>(); } },
             };
         }
         /// <summary>
@@ -115,19 +115,19 @@ namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminAccessAssignment>("accessAssignments", AccessAssignments);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminAccessDetails>("accessDetails", AccessDetails);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminAccessAssignment>("accessAssignments", AccessAssignments);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminAccessDetails>("accessDetails", AccessDetails);
             writer.WriteDateTimeOffsetValue("activatedDateTime", ActivatedDateTime);
             writer.WriteTimeSpanValue("autoExtendDuration", AutoExtendDuration);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipCustomerParticipant>("customer", Customer);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipCustomerParticipant>("customer", Customer);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteTimeSpanValue("duration", Duration);
             writer.WriteDateTimeOffsetValue("endDateTime", EndDateTime);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation>("operations", Operations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipRequest>("requests", Requests);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipStatus>("status", Status);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation>("operations", Operations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipRequest>("requests", Requests);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipStatus>("status", Status);
         }
     }
 }

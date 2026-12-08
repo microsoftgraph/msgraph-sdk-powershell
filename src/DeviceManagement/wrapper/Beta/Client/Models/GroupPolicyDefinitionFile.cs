@@ -5,21 +5,21 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The entity represents an ADMX (Administrative Template) XML file. The ADMX file contains a collection of group policy definitions and their locations by category path. The group policy definition file also contains the languages supported as determined by the language dependent ADML (Administrative Template) language files.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class GroupPolicyDefinitionFile : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class GroupPolicyDefinitionFile : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The group policy definitions associated with the file.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinition>? Definitions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinition>? Definitions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinition> Definitions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinition> Definitions { get; set; }
 #endif
         /// <summary>The localized description of the policy settings in the ADMX file. The default value is empty.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -56,7 +56,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The date and time the entity was last modified.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Type of Group Policy File or Definition.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyType? PolicyType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyType? PolicyType { get; set; }
         /// <summary>The revision version associated with the file.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -84,16 +84,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinitionFile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinitionFile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinitionFile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinitionFile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.groupPolicyUploadedDefinitionFile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFile(),
-                _ => new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinitionFile(),
+                "#microsoft.graph.groupPolicyUploadedDefinitionFile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFile(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinitionFile(),
             };
         }
         /// <summary>
@@ -104,13 +104,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "definitions", n => { Definitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinition>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "definitions", n => { Definitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinition>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "fileName", n => { FileName = n.GetStringValue(); } },
                 { "languageCodes", n => { LanguageCodes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "policyType", n => { PolicyType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyType>(); } },
+                { "policyType", n => { PolicyType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyType>(); } },
                 { "revision", n => { Revision = n.GetStringValue(); } },
                 { "targetNamespace", n => { TargetNamespace = n.GetStringValue(); } },
                 { "targetPrefix", n => { TargetPrefix = n.GetStringValue(); } },
@@ -124,13 +124,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinition>("definitions", Definitions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinition>("definitions", Definitions);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("fileName", FileName);
             writer.WriteCollectionOfPrimitiveValues<string>("languageCodes", LanguageCodes);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyType>("policyType", PolicyType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyType>("policyType", PolicyType);
             writer.WriteStringValue("revision", Revision);
             writer.WriteStringValue("targetNamespace", TargetNamespace);
             writer.WriteStringValue("targetPrefix", TargetPrefix);

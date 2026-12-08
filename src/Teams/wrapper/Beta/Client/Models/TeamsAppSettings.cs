@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TeamsAppSettings : global::Microsoft.Graph.PowerShell.Teams.Client.Models.Entity, IParsable
+    public partial class TeamsAppSettings : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Indicates whether users are allowed to request access to the unavailable Teams apps.</summary>
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>The settings for all custom apps in the tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.CustomAppSettings? CustomAppSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.CustomAppSettings? CustomAppSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.CustomAppSettings CustomAppSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.CustomAppSettings CustomAppSettings { get; set; }
 #endif
         /// <summary>Indicates whether resource-specific consent for chats/meetings has been enabled for the tenant. True indicates that Teams apps that are allowed in the tenant and require resource-specific permissions can be installed inside chats and meetings. False blocks the installation of any Teams app that requires resource-specific permissions in a chat or a meeting.</summary>
         public bool? IsChatResourceSpecificConsentEnabled { get; set; }
@@ -29,12 +29,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamsAppSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamsAppSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamsAppSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamsAppSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamsAppSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamsAppSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -45,7 +45,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "allowUserRequestsForAppAccess", n => { AllowUserRequestsForAppAccess = n.GetBoolValue(); } },
-                { "customAppSettings", n => { CustomAppSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.CustomAppSettings>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.CustomAppSettings.CreateFromDiscriminatorValue); } },
+                { "customAppSettings", n => { CustomAppSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.CustomAppSettings>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.CustomAppSettings.CreateFromDiscriminatorValue); } },
                 { "isChatResourceSpecificConsentEnabled", n => { IsChatResourceSpecificConsentEnabled = n.GetBoolValue(); } },
                 { "isUserPersonalScopeResourceSpecificConsentEnabled", n => { IsUserPersonalScopeResourceSpecificConsentEnabled = n.GetBoolValue(); } },
             };
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteBoolValue("allowUserRequestsForAppAccess", AllowUserRequestsForAppAccess);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.CustomAppSettings>("customAppSettings", CustomAppSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.CustomAppSettings>("customAppSettings", CustomAppSettings);
             writer.WriteBoolValue("isChatResourceSpecificConsentEnabled", IsChatResourceSpecificConsentEnabled);
             writer.WriteBoolValue("isUserPersonalScopeResourceSpecificConsentEnabled", IsUserPersonalScopeResourceSpecificConsentEnabled);
         }

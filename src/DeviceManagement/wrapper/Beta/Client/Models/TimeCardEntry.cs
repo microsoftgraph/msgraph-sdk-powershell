@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,26 +17,26 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The list of breaks associated with the timeCard.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardBreak>? Breaks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardBreak>? Breaks { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardBreak> Breaks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardBreak> Breaks { get; set; }
 #endif
         /// <summary>The clock-in event of the timeCard.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEvent? ClockInEvent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEvent? ClockInEvent { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEvent ClockInEvent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEvent ClockInEvent { get; set; }
 #endif
         /// <summary>The clock-out event of the timeCard.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEvent? ClockOutEvent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEvent? ClockOutEvent { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEvent ClockOutEvent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEvent ClockOutEvent { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEntry"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEntry"/> and sets the default values.
         /// </summary>
         public TimeCardEntry()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEntry"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEntry"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEntry CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEntry CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEntry();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEntry();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -71,9 +71,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "breaks", n => { Breaks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardBreak>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardBreak.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "clockInEvent", n => { ClockInEvent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEvent>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEvent.CreateFromDiscriminatorValue); } },
-                { "clockOutEvent", n => { ClockOutEvent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEvent>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEvent.CreateFromDiscriminatorValue); } },
+                { "breaks", n => { Breaks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardBreak>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardBreak.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "clockInEvent", n => { ClockInEvent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEvent>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEvent.CreateFromDiscriminatorValue); } },
+                { "clockOutEvent", n => { ClockOutEvent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEvent>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEvent.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
         }
@@ -84,9 +84,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardBreak>("breaks", Breaks);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEvent>("clockInEvent", ClockInEvent);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TimeCardEvent>("clockOutEvent", ClockOutEvent);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardBreak>("breaks", Breaks);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEvent>("clockInEvent", ClockInEvent);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TimeCardEvent>("clockOutEvent", ClockOutEvent);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);
         }

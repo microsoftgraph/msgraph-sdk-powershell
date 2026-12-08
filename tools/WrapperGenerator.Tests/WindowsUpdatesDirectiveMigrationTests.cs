@@ -118,7 +118,7 @@ public sealed class WindowsUpdatesDirectiveMigrationTests
         Assert.Equal(228, survivors.Length);
         var names = survivors.Select(route => Naming.Resolve(
             new OperationInfo(new HttpMethod(route.Method), route.Path, Kind: route.Kind), config, apiVersion: "beta")).ToArray();
-        Assert.All(names, name => Assert.StartsWith("MgWindowsUpdates", name.Noun));
+        Assert.All(names, name => Assert.StartsWith(ProfileNames.For("MgWindowsUpdates", "beta"), name.Noun));
         foreach (var group in names.GroupBy(name => (name.VerbName, name.Noun)))
         {
             if (group.Count() == 1)
@@ -161,7 +161,7 @@ public sealed class WindowsUpdatesDirectiveMigrationTests
         Assert.False(CmdletConfigurator.IsSuppressed(new HttpMethod(method), path, config, apiVersion: "beta"));
         var name = Naming.Resolve(new OperationInfo(new HttpMethod(method), path, Kind: route.Kind), config, apiVersion: "beta");
         Assert.Equal(expectedVerb, name.VerbName);
-        Assert.Equal(expectedNoun, name.Noun);
+        Assert.Equal(ProfileNames.For(expectedNoun, "beta"), name.Noun);
     }
 
     [Theory]
@@ -174,7 +174,7 @@ public sealed class WindowsUpdatesDirectiveMigrationTests
         var config = new GeneratorConfig("Test.Client", "unused", useCollisionData);
         var name = Naming.Resolve(new OperationInfo(HttpMethod.Get,
             "/admin/windows/updates/futureItems/{futureItem-id}"), config, apiVersion: profile);
-        Assert.Equal("MgWindowsUpdatesFutureItem", name.Noun);
+        Assert.Equal(ProfileNames.For("MgWindowsUpdatesFutureItem", profile), name.Noun);
         Assert.Equal("AdminWindowsUpdateFutureItem", CmdletConfigurator.ApplyNounOverrides(HttpMethod.Get,
             "/admin/windows/updateSettings/futureItems", "AdminWindowsUpdateFutureItem", config, profile));
     }

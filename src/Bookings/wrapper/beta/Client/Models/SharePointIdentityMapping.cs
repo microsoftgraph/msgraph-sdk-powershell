@@ -5,37 +5,37 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SharePointIdentityMapping : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Entity, IParsable
+    public partial class SharePointIdentityMapping : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Indicates that an identity mapping was deleted successfully.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Deleted? Deleted { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Deleted? Deleted { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Deleted Deleted { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Deleted Deleted { get; set; }
 #endif
         /// <summary>The unique identifier of the source organization in the migration.</summary>
         public Guid? SourceOrganizationId { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMapping"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMapping"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMapping CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMapping CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.sharePointGroupIdentityMapping" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointGroupIdentityMapping(),
-                "#microsoft.graph.sharePointUserIdentityMapping" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointUserIdentityMapping(),
-                _ => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMapping(),
+                "#microsoft.graph.sharePointGroupIdentityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointGroupIdentityMapping(),
+                "#microsoft.graph.sharePointUserIdentityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointUserIdentityMapping(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMapping(),
             };
         }
         /// <summary>
@@ -46,7 +46,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "deleted", n => { Deleted = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Deleted>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Deleted.CreateFromDiscriminatorValue); } },
+                { "deleted", n => { Deleted = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Deleted>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Deleted.CreateFromDiscriminatorValue); } },
                 { "sourceOrganizationId", n => { SourceOrganizationId = n.GetGuidValue(); } },
             };
         }
@@ -58,7 +58,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Deleted>("deleted", Deleted);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Deleted>("deleted", Deleted);
             writer.WriteGuidValue("sourceOrganizationId", SourceOrganizationId);
         }
     }

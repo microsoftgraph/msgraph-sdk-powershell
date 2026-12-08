@@ -5,48 +5,48 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SharePointGroupIdentityMapping : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMapping, IParsable
+    public partial class SharePointGroupIdentityMapping : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMapping, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The groupType property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingGroupType? GroupType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingGroupType? GroupType { get; set; }
         /// <summary>The identity information of the source group in the originating organization. Contains the ID of the source group.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity? SourceGroupIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity? SourceGroupIdentity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity SourceGroupIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity SourceGroupIdentity { get; set; }
 #endif
         /// <summary>The identity information of the target group in the destination organization. Contains the ID of the target group.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity? TargetGroupIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity? TargetGroupIdentity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity TargetGroupIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity TargetGroupIdentity { get; set; }
 #endif
         /// <summary>Additional migration-specific data for the target group.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingGroupMigrationData? TargetGroupMigrationData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingGroupMigrationData? TargetGroupMigrationData { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingGroupMigrationData TargetGroupMigrationData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingGroupMigrationData TargetGroupMigrationData { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointGroupIdentityMapping"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointGroupIdentityMapping"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointGroupIdentityMapping CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointGroupIdentityMapping CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointGroupIdentityMapping();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointGroupIdentityMapping();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,10 +56,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "groupType", n => { GroupType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingGroupType>(); } },
-                { "sourceGroupIdentity", n => { SourceGroupIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity.CreateFromDiscriminatorValue); } },
-                { "targetGroupIdentity", n => { TargetGroupIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity.CreateFromDiscriminatorValue); } },
-                { "targetGroupMigrationData", n => { TargetGroupMigrationData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingGroupMigrationData>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingGroupMigrationData.CreateFromDiscriminatorValue); } },
+                { "groupType", n => { GroupType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingGroupType>(); } },
+                { "sourceGroupIdentity", n => { SourceGroupIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity.CreateFromDiscriminatorValue); } },
+                { "targetGroupIdentity", n => { TargetGroupIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity.CreateFromDiscriminatorValue); } },
+                { "targetGroupMigrationData", n => { TargetGroupMigrationData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingGroupMigrationData>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingGroupMigrationData.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -70,10 +70,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingGroupType>("groupType", GroupType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity>("sourceGroupIdentity", SourceGroupIdentity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity>("targetGroupIdentity", TargetGroupIdentity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointIdentityMappingGroupMigrationData>("targetGroupMigrationData", TargetGroupMigrationData);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingGroupType>("groupType", GroupType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity>("sourceGroupIdentity", SourceGroupIdentity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity>("targetGroupIdentity", TargetGroupIdentity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointIdentityMappingGroupMigrationData>("targetGroupMigrationData", TargetGroupMigrationData);
         }
     }
 }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class OnenoteSection : global::Microsoft.Graph.PowerShell.Teams.Client.Models.OnenoteEntityHierarchyModel, IParsable
+    public partial class OnenoteSection : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.OnenoteEntityHierarchyModel, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Indicates whether this is the user&apos;s default section. Read-only.</summary>
@@ -17,18 +17,18 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>Links for opening the section. The oneNoteClientURL link opens the section in the OneNote native client if it&apos;s installed. The oneNoteWebURL link opens the section in OneNote on the web.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.SectionLinks? Links { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SectionLinks? Links { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.SectionLinks Links { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SectionLinks Links { get; set; }
 #endif
         /// <summary>The collection of pages in the section.  Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.OnenotePage>? Pages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.OnenotePage>? Pages { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.OnenotePage> Pages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.OnenotePage> Pages { get; set; }
 #endif
         /// <summary>The pages endpoint where you can get details for all the pages in the section. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,21 +41,21 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>The notebook that contains the section.  Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.Notebook? ParentNotebook { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Notebook? ParentNotebook { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.Notebook ParentNotebook { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Notebook ParentNotebook { get; set; }
 #endif
         /// <summary>The section group that contains the section.  Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.SectionGroup? ParentSectionGroup { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SectionGroup? ParentSectionGroup { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.SectionGroup ParentSectionGroup { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SectionGroup ParentSectionGroup { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.OnenoteSection"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.OnenoteSection"/> and sets the default values.
         /// </summary>
         public OnenoteSection() : base()
         {
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.OnenoteSection"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.OnenoteSection"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.OnenoteSection CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.OnenoteSection CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.OnenoteSection();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.OnenoteSection();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -80,11 +80,11 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "isDefault", n => { IsDefault = n.GetBoolValue(); } },
-                { "links", n => { Links = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SectionLinks>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.SectionLinks.CreateFromDiscriminatorValue); } },
-                { "pages", n => { Pages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.OnenotePage>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.OnenotePage.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "links", n => { Links = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SectionLinks>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SectionLinks.CreateFromDiscriminatorValue); } },
+                { "pages", n => { Pages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.OnenotePage>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.OnenotePage.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "pagesUrl", n => { PagesUrl = n.GetStringValue(); } },
-                { "parentNotebook", n => { ParentNotebook = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.Notebook>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.Notebook.CreateFromDiscriminatorValue); } },
-                { "parentSectionGroup", n => { ParentSectionGroup = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SectionGroup>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.SectionGroup.CreateFromDiscriminatorValue); } },
+                { "parentNotebook", n => { ParentNotebook = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Notebook>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Notebook.CreateFromDiscriminatorValue); } },
+                { "parentSectionGroup", n => { ParentSectionGroup = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SectionGroup>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SectionGroup.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -96,11 +96,11 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteBoolValue("isDefault", IsDefault);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SectionLinks>("links", Links);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.OnenotePage>("pages", Pages);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SectionLinks>("links", Links);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.OnenotePage>("pages", Pages);
             writer.WriteStringValue("pagesUrl", PagesUrl);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.Notebook>("parentNotebook", ParentNotebook);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SectionGroup>("parentSectionGroup", ParentSectionGroup);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Notebook>("parentNotebook", ParentNotebook);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SectionGroup>("parentSectionGroup", ParentSectionGroup);
         }
     }
 }

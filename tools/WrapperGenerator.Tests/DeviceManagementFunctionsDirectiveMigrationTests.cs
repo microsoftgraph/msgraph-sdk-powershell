@@ -182,7 +182,7 @@ public sealed class DeviceManagementFunctionsDirectiveMigrationTests
         profile == "v1.0" && useCollisionData &&
         route.Path == "/deviceManagement/userExperienceAnalyticsSummarizeWorkFromAnywhereDevices()"
             ? "InvokeMgExperienceDeviceManagement"
-            : route.FileStem;
+            : ProfileNames.For(route.FileStem, profile);
 
     private static OpenApiDocument LoadSpec(string profile)
     {

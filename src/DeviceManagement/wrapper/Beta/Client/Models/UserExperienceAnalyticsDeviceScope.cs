@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The user experience analytics device scope entity contains device scope configuration values use to apply filtering on the endpoint analytics reports.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class UserExperienceAnalyticsDeviceScope : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class UserExperienceAnalyticsDeviceScope : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Indicates the creation date and time for the custom device scope.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -30,7 +30,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Indicates the last updated date and time for the custom device scope.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Device scope configuration query operator. Possible values are: equals, notEquals, contains, notContains, greaterThan, lessThan. Default value: equals.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceScopeOperator? Operator { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceScopeOperator? Operator { get; set; }
         /// <summary>The unique identifier of the person (admin) who created the device scope configuration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -40,9 +40,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string OwnerId { get; set; }
 #endif
         /// <summary>Device scope configuration parameter. It will be expend in future to add more parameter. Eg: device scope parameter can be OS version, Disk Type, Device manufacturer, device model or Scope tag. Default value: scopeTag.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceScopeParameter? Parameter { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceScopeParameter? Parameter { get; set; }
         /// <summary>Indicates the device scope status after the device scope has been enabled. Possible values are: none, computing, insufficientData or completed. Default value is none.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceScopeStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceScopeStatus? Status { get; set; }
         /// <summary>The device scope configuration query clause value.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -62,12 +62,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsDeviceScope"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsDeviceScope"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsDeviceScope CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsDeviceScope CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsDeviceScope();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsDeviceScope();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -82,10 +82,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "enabled", n => { Enabled = n.GetBoolValue(); } },
                 { "isBuiltIn", n => { IsBuiltIn = n.GetBoolValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "operator", n => { Operator = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceScopeOperator>(); } },
+                { "operator", n => { Operator = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceScopeOperator>(); } },
                 { "ownerId", n => { OwnerId = n.GetStringValue(); } },
-                { "parameter", n => { Parameter = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceScopeParameter>(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceScopeStatus>(); } },
+                { "parameter", n => { Parameter = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceScopeParameter>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceScopeStatus>(); } },
                 { "value", n => { Value = n.GetStringValue(); } },
                 { "valueObjectId", n => { ValueObjectId = n.GetStringValue(); } },
             };
@@ -103,10 +103,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteBoolValue("enabled", Enabled);
             writer.WriteBoolValue("isBuiltIn", IsBuiltIn);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceScopeOperator>("operator", Operator);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceScopeOperator>("operator", Operator);
             writer.WriteStringValue("ownerId", OwnerId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceScopeParameter>("parameter", Parameter);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceScopeStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceScopeParameter>("parameter", Parameter);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceScopeStatus>("status", Status);
             writer.WriteStringValue("value", Value);
             writer.WriteStringValue("valueObjectId", ValueObjectId);
         }

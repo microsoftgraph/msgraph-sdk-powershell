@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,60 +15,60 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Indicates if the current user can add existing external user recipients to this sharing link.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus? AddExistingExternalUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus? AddExistingExternalUsers { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus AddExistingExternalUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus AddExistingExternalUsers { get; set; }
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Indicates if the current user can add new external user recipients to this sharing link.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus? AddNewExternalUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus? AddNewExternalUsers { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus AddNewExternalUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus AddNewExternalUsers { get; set; }
 #endif
         /// <summary>Indicates the status of the potential sharing link variants. If selected, it generates a separate sharing link from the sharing link that would otherwise be generated without the variant, yet with an identical role and scope.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingLinkVariants? ApplyVariants { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingLinkVariants? ApplyVariants { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingLinkVariants ApplyVariants { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingLinkVariants ApplyVariants { get; set; }
 #endif
         /// <summary>Indicates if links of this role can be created.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus? CreateLink { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus? CreateLink { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus CreateLink { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus CreateLink { get; set; }
 #endif
         /// <summary>Indicates if links of this role can be deleted.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus? DeleteLink { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus? DeleteLink { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus DeleteLink { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus DeleteLink { get; set; }
 #endif
         /// <summary>Indicates if this link can include external users.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus? LinkAllowsExternalUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus? LinkAllowsExternalUsers { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus LinkAllowsExternalUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus LinkAllowsExternalUsers { get; set; }
 #endif
         /// <summary>Indicates if links must expire, meaning the link is no longer usable after a specified time. If link expiration is enabled, a default link expiration time is provided.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingLinkExpirationStatus? LinkExpiration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingLinkExpirationStatus? LinkExpiration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingLinkExpirationStatus LinkExpiration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingLinkExpirationStatus LinkExpiration { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -81,21 +81,21 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Indicates if links of this role can be retrieved.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus? RetrieveLink { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus? RetrieveLink { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus RetrieveLink { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus RetrieveLink { get; set; }
 #endif
         /// <summary>Indicates if links of this role can be updated.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus? UpdateLink { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus? UpdateLink { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus UpdateLink { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus UpdateLink { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.LinkRoleAbilities"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.LinkRoleAbilities"/> and sets the default values.
         /// </summary>
         public LinkRoleAbilities()
         {
@@ -104,12 +104,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.LinkRoleAbilities"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.LinkRoleAbilities"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.LinkRoleAbilities CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.LinkRoleAbilities CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.LinkRoleAbilities();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.LinkRoleAbilities();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -119,16 +119,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "addExistingExternalUsers", n => { AddExistingExternalUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
-                { "addNewExternalUsers", n => { AddNewExternalUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
-                { "applyVariants", n => { ApplyVariants = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingLinkVariants>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingLinkVariants.CreateFromDiscriminatorValue); } },
-                { "createLink", n => { CreateLink = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
-                { "deleteLink", n => { DeleteLink = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
-                { "linkAllowsExternalUsers", n => { LinkAllowsExternalUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
-                { "linkExpiration", n => { LinkExpiration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingLinkExpirationStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingLinkExpirationStatus.CreateFromDiscriminatorValue); } },
+                { "addExistingExternalUsers", n => { AddExistingExternalUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
+                { "addNewExternalUsers", n => { AddNewExternalUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
+                { "applyVariants", n => { ApplyVariants = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingLinkVariants>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingLinkVariants.CreateFromDiscriminatorValue); } },
+                { "createLink", n => { CreateLink = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
+                { "deleteLink", n => { DeleteLink = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
+                { "linkAllowsExternalUsers", n => { LinkAllowsExternalUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
+                { "linkExpiration", n => { LinkExpiration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingLinkExpirationStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingLinkExpirationStatus.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "retrieveLink", n => { RetrieveLink = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
-                { "updateLink", n => { UpdateLink = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
+                { "retrieveLink", n => { RetrieveLink = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
+                { "updateLink", n => { UpdateLink = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -138,16 +138,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>("addExistingExternalUsers", AddExistingExternalUsers);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>("addNewExternalUsers", AddNewExternalUsers);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingLinkVariants>("applyVariants", ApplyVariants);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>("createLink", CreateLink);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>("deleteLink", DeleteLink);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>("linkAllowsExternalUsers", LinkAllowsExternalUsers);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingLinkExpirationStatus>("linkExpiration", LinkExpiration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>("addExistingExternalUsers", AddExistingExternalUsers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>("addNewExternalUsers", AddNewExternalUsers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingLinkVariants>("applyVariants", ApplyVariants);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>("createLink", CreateLink);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>("deleteLink", DeleteLink);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>("linkAllowsExternalUsers", LinkAllowsExternalUsers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingLinkExpirationStatus>("linkExpiration", LinkExpiration);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>("retrieveLink", RetrieveLink);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharingOperationStatus>("updateLink", UpdateLink);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>("retrieveLink", RetrieveLink);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharingOperationStatus>("updateLink", UpdateLink);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

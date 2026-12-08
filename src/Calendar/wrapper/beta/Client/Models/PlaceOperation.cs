@@ -5,40 +5,40 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PlaceOperation : global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Entity, IParsable
+    public partial class PlaceOperation : global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The detailed result of the operation, including errors and successful places.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceExecutionResult>? Details { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceExecutionResult>? Details { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceExecutionResult> Details { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceExecutionResult> Details { get; set; }
 #endif
         /// <summary>The progress of the operation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceOperationProgress? Progress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceOperationProgress? Progress { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceOperationProgress Progress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceOperationProgress Progress { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceOperationStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceOperationStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceOperation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceOperation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceOperation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceOperation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceOperation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceOperation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -48,9 +48,9 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "details", n => { Details = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceExecutionResult>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceExecutionResult.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "progress", n => { Progress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceOperationProgress>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceOperationProgress.CreateFromDiscriminatorValue); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceOperationStatus>(); } },
+                { "details", n => { Details = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceExecutionResult>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceExecutionResult.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "progress", n => { Progress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceOperationProgress>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceOperationProgress.CreateFromDiscriminatorValue); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceOperationStatus>(); } },
             };
         }
         /// <summary>
@@ -61,9 +61,9 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceExecutionResult>("details", Details);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceOperationProgress>("progress", Progress);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceOperationStatus>("status", Status);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceExecutionResult>("details", Details);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceOperationProgress>("progress", Progress);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceOperationStatus>("status", Status);
         }
     }
 }

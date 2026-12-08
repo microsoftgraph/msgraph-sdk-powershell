@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     /// <summary>
     /// Contains installation experience properties for a Win32 App
@@ -16,9 +16,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Indicates the type of restart action.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Win32LobAppRestartBehavior? DeviceRestartBehavior { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Win32LobAppRestartBehavior? DeviceRestartBehavior { get; set; }
         /// <summary>Indicates whether app-in-use detection is enabled before app enforcement, and if enabled, the action to take when the app is detected to be in-use. Null indicates the feature is not enabled. Possible values are: `notEnabled`, `fail`, `terminateWithoutUserInteraction`, `terminateWithUserInteraction`.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Win32LobAppInUseActionType? InUseBehavior { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Win32LobAppInUseActionType? InUseBehavior { get; set; }
         /// <summary>The number of minutes the system will wait for install program to finish. Default value is 60 minutes.</summary>
         public int? MaxRunTimeInMinutes { get; set; }
         /// <summary>The OdataType property</summary>
@@ -30,9 +30,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Indicates the type of execution context the app runs in.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.RunAsAccountType? RunAsAccount { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.RunAsAccountType? RunAsAccount { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Win32LobAppInstallExperience"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Win32LobAppInstallExperience"/> and sets the default values.
         /// </summary>
         public Win32LobAppInstallExperience()
         {
@@ -41,12 +41,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Win32LobAppInstallExperience"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Win32LobAppInstallExperience"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Win32LobAppInstallExperience CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Win32LobAppInstallExperience CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Win32LobAppInstallExperience();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Win32LobAppInstallExperience();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,11 +56,11 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "deviceRestartBehavior", n => { DeviceRestartBehavior = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Win32LobAppRestartBehavior>(); } },
-                { "inUseBehavior", n => { InUseBehavior = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Win32LobAppInUseActionType>(); } },
+                { "deviceRestartBehavior", n => { DeviceRestartBehavior = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Win32LobAppRestartBehavior>(); } },
+                { "inUseBehavior", n => { InUseBehavior = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Win32LobAppInUseActionType>(); } },
                 { "maxRunTimeInMinutes", n => { MaxRunTimeInMinutes = n.GetIntValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "runAsAccount", n => { RunAsAccount = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.RunAsAccountType>(); } },
+                { "runAsAccount", n => { RunAsAccount = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.RunAsAccountType>(); } },
             };
         }
         /// <summary>
@@ -70,11 +70,11 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Win32LobAppRestartBehavior>("deviceRestartBehavior", DeviceRestartBehavior);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Win32LobAppInUseActionType>("inUseBehavior", InUseBehavior);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Win32LobAppRestartBehavior>("deviceRestartBehavior", DeviceRestartBehavior);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Win32LobAppInUseActionType>("inUseBehavior", InUseBehavior);
             writer.WriteIntValue("maxRunTimeInMinutes", MaxRunTimeInMinutes);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.RunAsAccountType>("runAsAccount", RunAsAccount);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.RunAsAccountType>("runAsAccount", RunAsAccount);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

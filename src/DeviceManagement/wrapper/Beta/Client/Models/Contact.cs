@@ -6,11 +6,11 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Contact : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OutlookItem, IParsable
+    public partial class Contact : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OutlookItem, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The name of the contact&apos;s assistant.</summary>
@@ -58,18 +58,18 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The contact&apos;s email addresses.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TypedEmailAddress>? EmailAddresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TypedEmailAddress>? EmailAddresses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TypedEmailAddress> EmailAddresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TypedEmailAddress> EmailAddresses { get; set; }
 #endif
         /// <summary>The collection of open extensions defined for the contact. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Extension>? Extensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Extension>? Extensions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Extension> Extensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Extension> Extensions { get; set; }
 #endif
         /// <summary>The name the contact is filed under.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -82,10 +82,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The flag value that indicates the status, start date, due date, or completion date for the contact.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.FollowupFlag? Flag { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.FollowupFlag? Flag { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.FollowupFlag Flag { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.FollowupFlag Flag { get; set; }
 #endif
         /// <summary>The contact&apos;s gender.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -156,10 +156,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The collection of multi-value extended properties defined for the contact. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
 #endif
         /// <summary>The contact&apos;s nickname.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -196,34 +196,34 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Phone numbers associated with the contact, for example, home phone, mobile phone, and business phone.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Phone>? Phones { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Phone>? Phones { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Phone> Phones { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Phone> Phones { get; set; }
 #endif
         /// <summary>Optional contact picture. You can get or set a photo for a contact.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ProfilePhoto? Photo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ProfilePhoto? Photo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ProfilePhoto Photo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ProfilePhoto Photo { get; set; }
 #endif
         /// <summary>Addresses associated with the contact, for example, home address and business address.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PhysicalAddress>? PostalAddresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PhysicalAddress>? PostalAddresses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PhysicalAddress> PostalAddresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PhysicalAddress> PostalAddresses { get; set; }
 #endif
         /// <summary>The primary email address of the contact.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress? PrimaryEmailAddress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress? PrimaryEmailAddress { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress PrimaryEmailAddress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress PrimaryEmailAddress { get; set; }
 #endif
         /// <summary>The contact&apos;s profession.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -236,18 +236,18 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The secondary email address of the contact.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress? SecondaryEmailAddress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress? SecondaryEmailAddress { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress SecondaryEmailAddress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress SecondaryEmailAddress { get; set; }
 #endif
         /// <summary>The collection of single-value extended properties defined for the contact. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
 #endif
         /// <summary>The name of the contact&apos;s spouse/partner.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -268,10 +268,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The tertiary email address of the contact.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress? TertiaryEmailAddress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress? TertiaryEmailAddress { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress TertiaryEmailAddress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress TertiaryEmailAddress { get; set; }
 #endif
         /// <summary>The contact&apos;s title.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -284,10 +284,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Web sites associated with the contact.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Website>? Websites { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Website>? Websites { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Website> Websites { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Website> Websites { get; set; }
 #endif
         /// <summary>The contact&apos;s wedding anniversary.</summary>
         public Date? WeddingAnniversary { get; set; }
@@ -316,7 +316,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string YomiSurname { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Contact"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Contact"/> and sets the default values.
         /// </summary>
         public Contact() : base()
         {
@@ -325,12 +325,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Contact"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Contact"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Contact CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Contact CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Contact();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Contact();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -346,10 +346,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "companyName", n => { CompanyName = n.GetStringValue(); } },
                 { "department", n => { Department = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "emailAddresses", n => { EmailAddresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TypedEmailAddress>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TypedEmailAddress.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "extensions", n => { Extensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Extension>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Extension.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "emailAddresses", n => { EmailAddresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TypedEmailAddress>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TypedEmailAddress.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "extensions", n => { Extensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Extension>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Extension.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "fileAs", n => { FileAs = n.GetStringValue(); } },
-                { "flag", n => { Flag = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.FollowupFlag>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.FollowupFlag.CreateFromDiscriminatorValue); } },
+                { "flag", n => { Flag = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.FollowupFlag>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.FollowupFlag.CreateFromDiscriminatorValue); } },
                 { "gender", n => { Gender = n.GetStringValue(); } },
                 { "generation", n => { Generation = n.GetStringValue(); } },
                 { "givenName", n => { GivenName = n.GetStringValue(); } },
@@ -359,23 +359,23 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "jobTitle", n => { JobTitle = n.GetStringValue(); } },
                 { "manager", n => { Manager = n.GetStringValue(); } },
                 { "middleName", n => { MiddleName = n.GetStringValue(); } },
-                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "nickName", n => { NickName = n.GetStringValue(); } },
                 { "officeLocation", n => { OfficeLocation = n.GetStringValue(); } },
                 { "parentFolderId", n => { ParentFolderId = n.GetStringValue(); } },
                 { "personalNotes", n => { PersonalNotes = n.GetStringValue(); } },
-                { "phones", n => { Phones = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Phone>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Phone.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "photo", n => { Photo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ProfilePhoto>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ProfilePhoto.CreateFromDiscriminatorValue); } },
-                { "postalAddresses", n => { PostalAddresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PhysicalAddress>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PhysicalAddress.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "primaryEmailAddress", n => { PrimaryEmailAddress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress.CreateFromDiscriminatorValue); } },
+                { "phones", n => { Phones = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Phone>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Phone.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "photo", n => { Photo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ProfilePhoto>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ProfilePhoto.CreateFromDiscriminatorValue); } },
+                { "postalAddresses", n => { PostalAddresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PhysicalAddress>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PhysicalAddress.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "primaryEmailAddress", n => { PrimaryEmailAddress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress.CreateFromDiscriminatorValue); } },
                 { "profession", n => { Profession = n.GetStringValue(); } },
-                { "secondaryEmailAddress", n => { SecondaryEmailAddress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress.CreateFromDiscriminatorValue); } },
-                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "secondaryEmailAddress", n => { SecondaryEmailAddress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress.CreateFromDiscriminatorValue); } },
+                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "spouseName", n => { SpouseName = n.GetStringValue(); } },
                 { "surname", n => { Surname = n.GetStringValue(); } },
-                { "tertiaryEmailAddress", n => { TertiaryEmailAddress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress.CreateFromDiscriminatorValue); } },
+                { "tertiaryEmailAddress", n => { TertiaryEmailAddress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress.CreateFromDiscriminatorValue); } },
                 { "title", n => { Title = n.GetStringValue(); } },
-                { "websites", n => { Websites = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Website>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Website.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "websites", n => { Websites = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Website>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Website.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "weddingAnniversary", n => { WeddingAnniversary = n.GetDateValue(); } },
                 { "yomiCompanyName", n => { YomiCompanyName = n.GetStringValue(); } },
                 { "yomiGivenName", n => { YomiGivenName = n.GetStringValue(); } },
@@ -396,10 +396,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("companyName", CompanyName);
             writer.WriteStringValue("department", Department);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TypedEmailAddress>("emailAddresses", EmailAddresses);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Extension>("extensions", Extensions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TypedEmailAddress>("emailAddresses", EmailAddresses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Extension>("extensions", Extensions);
             writer.WriteStringValue("fileAs", FileAs);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.FollowupFlag>("flag", Flag);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.FollowupFlag>("flag", Flag);
             writer.WriteStringValue("gender", Gender);
             writer.WriteStringValue("generation", Generation);
             writer.WriteStringValue("givenName", GivenName);
@@ -409,23 +409,23 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("jobTitle", JobTitle);
             writer.WriteStringValue("manager", Manager);
             writer.WriteStringValue("middleName", MiddleName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
             writer.WriteStringValue("nickName", NickName);
             writer.WriteStringValue("officeLocation", OfficeLocation);
             writer.WriteStringValue("parentFolderId", ParentFolderId);
             writer.WriteStringValue("personalNotes", PersonalNotes);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Phone>("phones", Phones);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ProfilePhoto>("photo", Photo);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PhysicalAddress>("postalAddresses", PostalAddresses);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress>("primaryEmailAddress", PrimaryEmailAddress);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Phone>("phones", Phones);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ProfilePhoto>("photo", Photo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PhysicalAddress>("postalAddresses", PostalAddresses);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress>("primaryEmailAddress", PrimaryEmailAddress);
             writer.WriteStringValue("profession", Profession);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress>("secondaryEmailAddress", SecondaryEmailAddress);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress>("secondaryEmailAddress", SecondaryEmailAddress);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
             writer.WriteStringValue("spouseName", SpouseName);
             writer.WriteStringValue("surname", Surname);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmailAddress>("tertiaryEmailAddress", TertiaryEmailAddress);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmailAddress>("tertiaryEmailAddress", TertiaryEmailAddress);
             writer.WriteStringValue("title", Title);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Website>("websites", Websites);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Website>("websites", Websites);
             writer.WriteDateValue("weddingAnniversary", WeddingAnniversary);
             writer.WriteStringValue("yomiCompanyName", YomiCompanyName);
             writer.WriteStringValue("yomiGivenName", YomiGivenName);

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DataPolicyOperation : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class DataPolicyOperation : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Represents when the request for this data policy operation was completed, in UTC time, using the ISO 8601 format. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Null until the operation completes.</summary>
@@ -17,7 +17,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Specifies the progress of an operation.</summary>
         public double? Progress { get; set; }
         /// <summary>The possible values are: notStarted, running, complete, failed, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DataPolicyOperationStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DataPolicyOperationStatus? Status { get; set; }
         /// <summary>The URL location to where data is being exported for export requests.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -39,12 +39,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DataPolicyOperation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DataPolicyOperation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DataPolicyOperation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DataPolicyOperation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DataPolicyOperation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DataPolicyOperation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,7 +56,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             {
                 { "completedDateTime", n => { CompletedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "progress", n => { Progress = n.GetDoubleValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DataPolicyOperationStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DataPolicyOperationStatus>(); } },
                 { "storageLocation", n => { StorageLocation = n.GetStringValue(); } },
                 { "submittedDateTime", n => { SubmittedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
@@ -72,7 +72,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("completedDateTime", CompletedDateTime);
             writer.WriteDoubleValue("progress", Progress);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DataPolicyOperationStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DataPolicyOperationStatus>("status", Status);
             writer.WriteStringValue("storageLocation", StorageLocation);
             writer.WriteDateTimeOffsetValue("submittedDateTime", SubmittedDateTime);
             writer.WriteStringValue("userId", UserId);

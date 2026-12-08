@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     /// <summary>
     /// Represents a staff member who provides services in a business.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class BookingStaffMember : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingPerson, IParsable
+    public partial class BookingStaffMember : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingPerson, IParsable
     {
         /// <summary>True means that if the staff member is a Microsoft 365 user, the Bookings API would verify the staff member&apos;s availability in their personal calendar in Microsoft 365, before making a booking.</summary>
         public bool? AvailabilityIsAffectedByPersonalCalendar { get; set; }
@@ -24,9 +24,9 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>The date, time and timezone when the staff member was last updated.</summary>
         public DateTimeOffset? LastUpdatedDateTime { get; set; }
         /// <summary>The membershipStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingStaffMembershipStatus? MembershipStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingStaffMembershipStatus? MembershipStatus { get; set; }
         /// <summary>The role property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingStaffRole? Role { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingStaffRole? Role { get; set; }
         /// <summary>The time zone of the staff member. For a list of possible values, see dateTimeTimeZone.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -40,20 +40,20 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>The range of hours each day of the week that the staff member is available for booking. By default, they&apos;re initialized to be the same as the businessHours property of the business.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkHours>? WorkingHours { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkHours>? WorkingHours { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkHours> WorkingHours { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkHours> WorkingHours { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingStaffMember"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingStaffMember"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingStaffMember CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingStaffMember CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingStaffMember();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingStaffMember();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -68,11 +68,11 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "isEmailNotificationEnabled", n => { IsEmailNotificationEnabled = n.GetBoolValue(); } },
                 { "lastUpdatedDateTime", n => { LastUpdatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "membershipStatus", n => { MembershipStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingStaffMembershipStatus>(); } },
-                { "role", n => { Role = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingStaffRole>(); } },
+                { "membershipStatus", n => { MembershipStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingStaffMembershipStatus>(); } },
+                { "role", n => { Role = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingStaffRole>(); } },
                 { "timeZone", n => { TimeZone = n.GetStringValue(); } },
                 { "useBusinessHours", n => { UseBusinessHours = n.GetBoolValue(); } },
-                { "workingHours", n => { WorkingHours = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkHours>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkHours.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "workingHours", n => { WorkingHours = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkHours>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkHours.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -88,11 +88,11 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteBoolValue("isEmailNotificationEnabled", IsEmailNotificationEnabled);
             writer.WriteDateTimeOffsetValue("lastUpdatedDateTime", LastUpdatedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingStaffMembershipStatus>("membershipStatus", MembershipStatus);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingStaffRole>("role", Role);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingStaffMembershipStatus>("membershipStatus", MembershipStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingStaffRole>("role", Role);
             writer.WriteStringValue("timeZone", TimeZone);
             writer.WriteBoolValue("useBusinessHours", UseBusinessHours);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkHours>("workingHours", WorkingHours);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkHours>("workingHours", WorkingHours);
         }
     }
 }

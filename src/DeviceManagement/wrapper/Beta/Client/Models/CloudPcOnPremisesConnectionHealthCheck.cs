@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -49,7 +49,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The end time of the health check item. Read-only.</summary>
         public DateTimeOffset? EndDateTime { get; set; }
         /// <summary>The type of error that occurred during this health check.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheckErrorType? ErrorType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheckErrorType? ErrorType { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -69,9 +69,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The start time of the health check item. Read-only.</summary>
         public DateTimeOffset? StartDateTime { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatus? Status { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheck"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheck"/> and sets the default values.
         /// </summary>
         public CloudPcOnPremisesConnectionHealthCheck()
         {
@@ -80,12 +80,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheck"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheck"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheck CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheck CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheck();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheck();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -100,11 +100,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "correlationId", n => { CorrelationId = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "endDateTime", n => { EndDateTime = n.GetDateTimeOffsetValue(); } },
-                { "errorType", n => { ErrorType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheckErrorType>(); } },
+                { "errorType", n => { ErrorType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheckErrorType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "recommendedAction", n => { RecommendedAction = n.GetStringValue(); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatus>(); } },
             };
         }
         /// <summary>
@@ -119,11 +119,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("correlationId", CorrelationId);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateTimeOffsetValue("endDateTime", EndDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheckErrorType>("errorType", ErrorType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionHealthCheckErrorType>("errorType", ErrorType);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("recommendedAction", RecommendedAction);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatus>("status", Status);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

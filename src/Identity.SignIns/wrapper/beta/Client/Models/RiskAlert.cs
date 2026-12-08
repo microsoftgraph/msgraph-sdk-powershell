@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public string ProviderAlertId { get; set; }
 #endif
         /// <summary>The severity property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Severity? Severity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Severity? Severity { get; set; }
         /// <summary>The source property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -57,7 +57,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public string Source { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskAlert"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskAlert"/> and sets the default values.
         /// </summary>
         public RiskAlert()
         {
@@ -66,12 +66,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskAlert"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskAlert"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskAlert CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskAlert CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskAlert();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskAlert();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -85,7 +85,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
                 { "mitreTechniques", n => { MitreTechniques = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "providerAlertId", n => { ProviderAlertId = n.GetStringValue(); } },
-                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Severity>(); } },
+                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Severity>(); } },
                 { "source", n => { Source = n.GetStringValue(); } },
             };
         }
@@ -100,7 +100,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             writer.WriteCollectionOfPrimitiveValues<string>("mitreTechniques", MitreTechniques);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("providerAlertId", ProviderAlertId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Severity>("severity", Severity);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Severity>("severity", Severity);
             writer.WriteStringValue("source", Source);
             writer.WriteAdditionalData(AdditionalData);
         }

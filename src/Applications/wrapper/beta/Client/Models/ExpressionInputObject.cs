@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>Definition of the test object.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ObjectDefinition? Definition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ObjectDefinition? Definition { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ObjectDefinition Definition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ObjectDefinition Definition { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -33,13 +33,13 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>Property values of the test object.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.StringKeyObjectValuePair>? Properties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.StringKeyObjectValuePair>? Properties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.StringKeyObjectValuePair> Properties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.StringKeyObjectValuePair> Properties { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ExpressionInputObject"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ExpressionInputObject"/> and sets the default values.
         /// </summary>
         public ExpressionInputObject()
         {
@@ -48,12 +48,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ExpressionInputObject"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ExpressionInputObject"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Applications.Client.Models.ExpressionInputObject CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ExpressionInputObject CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.ExpressionInputObject();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ExpressionInputObject();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,9 +63,9 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "definition", n => { Definition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ObjectDefinition>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.ObjectDefinition.CreateFromDiscriminatorValue); } },
+                { "definition", n => { Definition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ObjectDefinition>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ObjectDefinition.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "properties", n => { Properties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.StringKeyObjectValuePair>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.StringKeyObjectValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "properties", n => { Properties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.StringKeyObjectValuePair>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.StringKeyObjectValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -75,9 +75,9 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ObjectDefinition>("definition", Definition);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ObjectDefinition>("definition", Definition);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.StringKeyObjectValuePair>("properties", Properties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.StringKeyObjectValuePair>("properties", Properties);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

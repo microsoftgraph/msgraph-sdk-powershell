@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -35,7 +35,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Defines whether the attribute is displayed to the end user. The capability to hide isn&apos;t available through the Microsoft Entra admin center.</summary>
         public bool? Hidden { get; set; }
         /// <summary>The inputType property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputType? InputType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputType? InputType { get; set; }
         /// <summary>The label of the attribute field that&apos;s displayed to end user, unless overridden.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -55,10 +55,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The option values for certain multiple-option input types.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionOptionConfiguration>? Options { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionOptionConfiguration>? Options { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionOptionConfiguration> Options { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionOptionConfiguration> Options { get; set; }
 #endif
         /// <summary>Defines whether the field is required.</summary>
         public bool? Required { get; set; }
@@ -73,7 +73,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Defines whether Microsoft Entra ID stores the value that it collects.</summary>
         public bool? WriteToDirectory { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputConfiguration"/> and sets the default values.
         /// </summary>
         public AuthenticationAttributeCollectionInputConfiguration()
         {
@@ -82,12 +82,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -101,10 +101,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
                 { "defaultValue", n => { DefaultValue = n.GetStringValue(); } },
                 { "editable", n => { Editable = n.GetBoolValue(); } },
                 { "hidden", n => { Hidden = n.GetBoolValue(); } },
-                { "inputType", n => { InputType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputType>(); } },
+                { "inputType", n => { InputType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputType>(); } },
                 { "label", n => { Label = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "options", n => { Options = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionOptionConfiguration>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionOptionConfiguration.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "options", n => { Options = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionOptionConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionOptionConfiguration.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "required", n => { Required = n.GetBoolValue(); } },
                 { "validationRegEx", n => { ValidationRegEx = n.GetStringValue(); } },
                 { "writeToDirectory", n => { WriteToDirectory = n.GetBoolValue(); } },
@@ -121,10 +121,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             writer.WriteStringValue("defaultValue", DefaultValue);
             writer.WriteBoolValue("editable", Editable);
             writer.WriteBoolValue("hidden", Hidden);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputType>("inputType", InputType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionInputType>("inputType", InputType);
             writer.WriteStringValue("label", Label);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionOptionConfiguration>("options", Options);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationAttributeCollectionOptionConfiguration>("options", Options);
             writer.WriteBoolValue("required", Required);
             writer.WriteStringValue("validationRegEx", ValidationRegEx);
             writer.WriteBoolValue("writeToDirectory", WriteToDirectory);

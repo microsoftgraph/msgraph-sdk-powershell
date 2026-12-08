@@ -5,30 +5,30 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CloudPcUserSetting : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class CloudPcUserSetting : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Represents the set of Microsoft 365 groups and security groups in Microsoft Entra ID that have cloudPCUserSetting assigned. Returned only on $expand. For an example, see Get cloudPcUserSettingample.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcUserSettingAssignment>? Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcUserSettingAssignment>? Assignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcUserSettingAssignment> Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcUserSettingAssignment> Assignments { get; set; }
 #endif
         /// <summary>The date and time the setting was created. The timestamp type represents the date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 looks like this: &apos;2014-01-01T00:00:00Z&apos;.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>Defines whether the user&apos;s Cloud PC enables cross-region disaster recovery and specifies the network for the disaster recovery.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCrossRegionDisasterRecoverySetting? CrossRegionDisasterRecoverySetting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCrossRegionDisasterRecoverySetting? CrossRegionDisasterRecoverySetting { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCrossRegionDisasterRecoverySetting CrossRegionDisasterRecoverySetting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCrossRegionDisasterRecoverySetting CrossRegionDisasterRecoverySetting { get; set; }
 #endif
         /// <summary>The setting name displayed in the user interface.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -45,34 +45,34 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Defines the setting of the Cloud PC notification prompts for the Cloud PC user. The notificationSetting property is deprecated and will stop returning data on July 14, 2026.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcNotificationSetting? NotificationSetting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcNotificationSetting? NotificationSetting { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcNotificationSetting NotificationSetting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcNotificationSetting NotificationSetting { get; set; }
 #endif
         /// <summary>Indicates the provisioning source of the Cloud PC prepared for an end user. The possible values are: image, snapshot, unknownFutureValue. The default value is image. If this property isn&apos;t set or set to null, its functionality is the same as setting it to image.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcProvisioningSourceType? ProvisioningSourceType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcProvisioningSourceType? ProvisioningSourceType { get; set; }
         /// <summary>Indicates whether an end user is allowed to reset their Cloud PC. When true, the user is allowed to reset their Cloud PC. When false, end-user initiated reset isn&apos;t allowed. The default value is false.</summary>
         public bool? ResetEnabled { get; set; }
         /// <summary>Defines how frequently a restore point is created that is, a snapshot is taken) for users&apos; provisioned Cloud PCs (default is 12 hours), and whether the user is allowed to restore their own Cloud PCs to a backup made at a specific point in time.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcRestorePointSetting? RestorePointSetting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcRestorePointSetting? RestorePointSetting { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcRestorePointSetting RestorePointSetting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcRestorePointSetting RestorePointSetting { get; set; }
 #endif
         /// <summary>Indicates whether the self-service option is enabled. Default value is false. To enable the self-service option, change the setting to true. If the self-service option is enabled, the end user is allowed to perform some self-service operations, such as upgrading the Cloud PC through the end user portal. The selfServiceEnabled property is deprecated and stopped returning data on December 1, 2023.</summary>
         public bool? SelfServiceEnabled { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcUserSetting"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcUserSetting"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcUserSetting CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcUserSetting CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcUserSetting();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcUserSetting();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -82,16 +82,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcUserSettingAssignment>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcUserSettingAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcUserSettingAssignment>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcUserSettingAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "crossRegionDisasterRecoverySetting", n => { CrossRegionDisasterRecoverySetting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCrossRegionDisasterRecoverySetting>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCrossRegionDisasterRecoverySetting.CreateFromDiscriminatorValue); } },
+                { "crossRegionDisasterRecoverySetting", n => { CrossRegionDisasterRecoverySetting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCrossRegionDisasterRecoverySetting>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCrossRegionDisasterRecoverySetting.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "localAdminEnabled", n => { LocalAdminEnabled = n.GetBoolValue(); } },
-                { "notificationSetting", n => { NotificationSetting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcNotificationSetting>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcNotificationSetting.CreateFromDiscriminatorValue); } },
-                { "provisioningSourceType", n => { ProvisioningSourceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcProvisioningSourceType>(); } },
+                { "notificationSetting", n => { NotificationSetting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcNotificationSetting>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcNotificationSetting.CreateFromDiscriminatorValue); } },
+                { "provisioningSourceType", n => { ProvisioningSourceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcProvisioningSourceType>(); } },
                 { "resetEnabled", n => { ResetEnabled = n.GetBoolValue(); } },
-                { "restorePointSetting", n => { RestorePointSetting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcRestorePointSetting>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcRestorePointSetting.CreateFromDiscriminatorValue); } },
+                { "restorePointSetting", n => { RestorePointSetting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcRestorePointSetting>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcRestorePointSetting.CreateFromDiscriminatorValue); } },
                 { "selfServiceEnabled", n => { SelfServiceEnabled = n.GetBoolValue(); } },
             };
         }
@@ -103,16 +103,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcUserSettingAssignment>("assignments", Assignments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcUserSettingAssignment>("assignments", Assignments);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCrossRegionDisasterRecoverySetting>("crossRegionDisasterRecoverySetting", CrossRegionDisasterRecoverySetting);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCrossRegionDisasterRecoverySetting>("crossRegionDisasterRecoverySetting", CrossRegionDisasterRecoverySetting);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteBoolValue("localAdminEnabled", LocalAdminEnabled);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcNotificationSetting>("notificationSetting", NotificationSetting);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcProvisioningSourceType>("provisioningSourceType", ProvisioningSourceType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcNotificationSetting>("notificationSetting", NotificationSetting);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcProvisioningSourceType>("provisioningSourceType", ProvisioningSourceType);
             writer.WriteBoolValue("resetEnabled", ResetEnabled);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcRestorePointSetting>("restorePointSetting", RestorePointSetting);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcRestorePointSetting>("restorePointSetting", RestorePointSetting);
             writer.WriteBoolValue("selfServiceEnabled", SelfServiceEnabled);
         }
     }

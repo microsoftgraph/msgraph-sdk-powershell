@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.People.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.People.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -31,7 +31,7 @@ namespace Microsoft.Graph.PowerShell.People.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.People.Client.Models.Entity"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.Entity"/> and sets the default values.
         /// </summary>
         public Entity()
         {
@@ -40,39 +40,39 @@ namespace Microsoft.Graph.PowerShell.People.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.People.Client.Models.Entity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.Entity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.People.Client.Models.Entity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.Entity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.activityStatistics" => new global::Microsoft.Graph.PowerShell.People.Client.Models.ActivityStatistics(),
-                "#microsoft.graph.educationalActivity" => new global::Microsoft.Graph.PowerShell.People.Client.Models.EducationalActivity(),
-                "#microsoft.graph.itemAddress" => new global::Microsoft.Graph.PowerShell.People.Client.Models.ItemAddress(),
-                "#microsoft.graph.itemEmail" => new global::Microsoft.Graph.PowerShell.People.Client.Models.ItemEmail(),
-                "#microsoft.graph.itemFacet" => new global::Microsoft.Graph.PowerShell.People.Client.Models.ItemFacet(),
-                "#microsoft.graph.itemPatent" => new global::Microsoft.Graph.PowerShell.People.Client.Models.ItemPatent(),
-                "#microsoft.graph.itemPhone" => new global::Microsoft.Graph.PowerShell.People.Client.Models.ItemPhone(),
-                "#microsoft.graph.itemPublication" => new global::Microsoft.Graph.PowerShell.People.Client.Models.ItemPublication(),
-                "#microsoft.graph.languageProficiency" => new global::Microsoft.Graph.PowerShell.People.Client.Models.LanguageProficiency(),
-                "#microsoft.graph.person" => new global::Microsoft.Graph.PowerShell.People.Client.Models.Person(),
-                "#microsoft.graph.personAnnotation" => new global::Microsoft.Graph.PowerShell.People.Client.Models.PersonAnnotation(),
-                "#microsoft.graph.personAnnualEvent" => new global::Microsoft.Graph.PowerShell.People.Client.Models.PersonAnnualEvent(),
-                "#microsoft.graph.personAward" => new global::Microsoft.Graph.PowerShell.People.Client.Models.PersonAward(),
-                "#microsoft.graph.personCertification" => new global::Microsoft.Graph.PowerShell.People.Client.Models.PersonCertification(),
-                "#microsoft.graph.personInterest" => new global::Microsoft.Graph.PowerShell.People.Client.Models.PersonInterest(),
-                "#microsoft.graph.personName" => new global::Microsoft.Graph.PowerShell.People.Client.Models.PersonName(),
-                "#microsoft.graph.personWebsite" => new global::Microsoft.Graph.PowerShell.People.Client.Models.PersonWebsite(),
-                "#microsoft.graph.profile" => new global::Microsoft.Graph.PowerShell.People.Client.Models.Profile(),
-                "#microsoft.graph.projectParticipation" => new global::Microsoft.Graph.PowerShell.People.Client.Models.ProjectParticipation(),
-                "#microsoft.graph.skillProficiency" => new global::Microsoft.Graph.PowerShell.People.Client.Models.SkillProficiency(),
-                "#microsoft.graph.userAccountInformation" => new global::Microsoft.Graph.PowerShell.People.Client.Models.UserAccountInformation(),
-                "#microsoft.graph.userAnalytics" => new global::Microsoft.Graph.PowerShell.People.Client.Models.UserAnalytics(),
-                "#microsoft.graph.webAccount" => new global::Microsoft.Graph.PowerShell.People.Client.Models.WebAccount(),
-                "#microsoft.graph.workPosition" => new global::Microsoft.Graph.PowerShell.People.Client.Models.WorkPosition(),
-                _ => new global::Microsoft.Graph.PowerShell.People.Client.Models.Entity(),
+                "#microsoft.graph.activityStatistics" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.ActivityStatistics(),
+                "#microsoft.graph.educationalActivity" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.EducationalActivity(),
+                "#microsoft.graph.itemAddress" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.ItemAddress(),
+                "#microsoft.graph.itemEmail" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.ItemEmail(),
+                "#microsoft.graph.itemFacet" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.ItemFacet(),
+                "#microsoft.graph.itemPatent" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.ItemPatent(),
+                "#microsoft.graph.itemPhone" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.ItemPhone(),
+                "#microsoft.graph.itemPublication" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.ItemPublication(),
+                "#microsoft.graph.languageProficiency" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.LanguageProficiency(),
+                "#microsoft.graph.person" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.Person(),
+                "#microsoft.graph.personAnnotation" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.PersonAnnotation(),
+                "#microsoft.graph.personAnnualEvent" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.PersonAnnualEvent(),
+                "#microsoft.graph.personAward" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.PersonAward(),
+                "#microsoft.graph.personCertification" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.PersonCertification(),
+                "#microsoft.graph.personInterest" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.PersonInterest(),
+                "#microsoft.graph.personName" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.PersonName(),
+                "#microsoft.graph.personWebsite" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.PersonWebsite(),
+                "#microsoft.graph.profile" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.Profile(),
+                "#microsoft.graph.projectParticipation" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.ProjectParticipation(),
+                "#microsoft.graph.skillProficiency" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.SkillProficiency(),
+                "#microsoft.graph.userAccountInformation" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.UserAccountInformation(),
+                "#microsoft.graph.userAnalytics" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.UserAnalytics(),
+                "#microsoft.graph.webAccount" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.WebAccount(),
+                "#microsoft.graph.workPosition" => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.WorkPosition(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.People.Client.Models.Entity(),
             };
         }
         /// <summary>

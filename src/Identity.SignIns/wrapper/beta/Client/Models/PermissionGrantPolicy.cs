@@ -5,35 +5,35 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PermissionGrantPolicy : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PolicyBase, IParsable
+    public partial class PermissionGrantPolicy : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PolicyBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Condition sets that are excluded in this permission grant policy. Automatically expanded on GET.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantConditionSet>? Excludes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantConditionSet>? Excludes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantConditionSet> Excludes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantConditionSet> Excludes { get; set; }
 #endif
         /// <summary>Set to true to create all pre-approval policies in the tenant. Set to false to disable all pre-approval policies in the tenant. The default is false.</summary>
         public bool? IncludeAllPreApprovedApplications { get; set; }
         /// <summary>Condition sets that are included in this permission grant policy. Automatically expanded on GET.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantConditionSet>? Includes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantConditionSet>? Includes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantConditionSet> Includes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantConditionSet> Includes { get; set; }
 #endif
         /// <summary>The resource type the pre-approval policy applies to. Possible values: team for groups and teams, chat for chats, tenant for all supported resources in the tenant. Required.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ResourceScopeType? ResourceScopeType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ResourceScopeType? ResourceScopeType { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantPolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantPolicy"/> and sets the default values.
         /// </summary>
         public PermissionGrantPolicy() : base()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -57,10 +57,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "excludes", n => { Excludes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantConditionSet>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantConditionSet.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "excludes", n => { Excludes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantConditionSet>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantConditionSet.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "includeAllPreApprovedApplications", n => { IncludeAllPreApprovedApplications = n.GetBoolValue(); } },
-                { "includes", n => { Includes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantConditionSet>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantConditionSet.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "resourceScopeType", n => { ResourceScopeType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ResourceScopeType>(); } },
+                { "includes", n => { Includes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantConditionSet>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantConditionSet.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "resourceScopeType", n => { ResourceScopeType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ResourceScopeType>(); } },
             };
         }
         /// <summary>
@@ -71,10 +71,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantConditionSet>("excludes", Excludes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantConditionSet>("excludes", Excludes);
             writer.WriteBoolValue("includeAllPreApprovedApplications", IncludeAllPreApprovedApplications);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantConditionSet>("includes", Includes);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ResourceScopeType>("resourceScopeType", ResourceScopeType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantConditionSet>("includes", Includes);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ResourceScopeType>("resourceScopeType", ResourceScopeType);
         }
     }
 }

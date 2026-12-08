@@ -5,21 +5,21 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     /// <summary>
     /// This topic provides descriptions of the declared methods, properties and relationships exposed by the iOS LOB App Provisioning Configuration resource.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class IosLobAppProvisioningConfiguration : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Entity, IParsable
+    public partial class IosLobAppProvisioningConfiguration : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The associated group assignments for IosLobAppProvisioningConfiguration, this determines which devices/users the IOS LOB app provisioning conifguration will be targeted to.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfigurationAssignment>? Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfigurationAssignment>? Assignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfigurationAssignment> Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfigurationAssignment> Assignments { get; set; }
 #endif
         /// <summary>DateTime the object was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -34,10 +34,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The list of device installation states for this mobile app configuration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationDeviceStatus>? DeviceStatuses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationDeviceStatus>? DeviceStatuses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationDeviceStatus> DeviceStatuses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationDeviceStatus> DeviceStatuses { get; set; }
 #endif
         /// <summary>Admin provided name of the device configuration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -52,10 +52,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The associated group assignments.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppProvisioningConfigGroupAssignment>? GroupAssignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppProvisioningConfigGroupAssignment>? GroupAssignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppProvisioningConfigGroupAssignment> GroupAssignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppProvisioningConfigGroupAssignment> GroupAssignments { get; set; }
 #endif
         /// <summary>DateTime the object was last modified.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -86,22 +86,22 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The list of user installation states for this mobile app configuration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationUserStatus>? UserStatuses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationUserStatus>? UserStatuses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationUserStatus> UserStatuses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationUserStatus> UserStatuses { get; set; }
 #endif
         /// <summary>Version of the device configuration.</summary>
         public int? Version { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -111,18 +111,18 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfigurationAssignment>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfigurationAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfigurationAssignment>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfigurationAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "deviceStatuses", n => { DeviceStatuses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationDeviceStatus>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationDeviceStatus.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceStatuses", n => { DeviceStatuses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationDeviceStatus>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationDeviceStatus.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "expirationDateTime", n => { ExpirationDateTime = n.GetDateTimeOffsetValue(); } },
-                { "groupAssignments", n => { GroupAssignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppProvisioningConfigGroupAssignment>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppProvisioningConfigGroupAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "groupAssignments", n => { GroupAssignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppProvisioningConfigGroupAssignment>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppProvisioningConfigGroupAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "payload", n => { Payload = n.GetByteArrayValue(); } },
                 { "payloadFileName", n => { PayloadFileName = n.GetStringValue(); } },
                 { "roleScopeTagIds", n => { RoleScopeTagIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "userStatuses", n => { UserStatuses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationUserStatus>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationUserStatus.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userStatuses", n => { UserStatuses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationUserStatus>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationUserStatus.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "version", n => { Version = n.GetIntValue(); } },
             };
         }
@@ -134,18 +134,18 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfigurationAssignment>("assignments", Assignments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosLobAppProvisioningConfigurationAssignment>("assignments", Assignments);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationDeviceStatus>("deviceStatuses", DeviceStatuses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationDeviceStatus>("deviceStatuses", DeviceStatuses);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateTimeOffsetValue("expirationDateTime", ExpirationDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileAppProvisioningConfigGroupAssignment>("groupAssignments", GroupAssignments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileAppProvisioningConfigGroupAssignment>("groupAssignments", GroupAssignments);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteByteArrayValue("payload", Payload);
             writer.WriteStringValue("payloadFileName", PayloadFileName);
             writer.WriteCollectionOfPrimitiveValues<string>("roleScopeTagIds", RoleScopeTagIds);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationUserStatus>("userStatuses", UserStatuses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedDeviceMobileAppConfigurationUserStatus>("userStatuses", UserStatuses);
             writer.WriteIntValue("version", Version);
         }
     }

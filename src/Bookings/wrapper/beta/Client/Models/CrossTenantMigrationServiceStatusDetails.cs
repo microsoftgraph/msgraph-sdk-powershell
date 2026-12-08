@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>Errors associated with the migration for this service.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Error>? Errors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Error>? Errors { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Error> Errors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Error> Errors { get; set; }
 #endif
         /// <summary>Service status message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,9 +47,9 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         public string Service { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationServiceStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationServiceStatus? Status { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationServiceStatusDetails"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationServiceStatusDetails"/> and sets the default values.
         /// </summary>
         public CrossTenantMigrationServiceStatusDetails()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationServiceStatusDetails"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationServiceStatusDetails"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationServiceStatusDetails CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationServiceStatusDetails CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationServiceStatusDetails();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationServiceStatusDetails();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,11 +73,11 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "errors", n => { Errors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Error>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Error.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "errors", n => { Errors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Error>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Error.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "message", n => { Message = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "service", n => { Service = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationServiceStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationServiceStatus>(); } },
             };
         }
         /// <summary>
@@ -87,11 +87,11 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Error>("errors", Errors);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Error>("errors", Errors);
             writer.WriteStringValue("message", Message);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("service", Service);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationServiceStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationServiceStatus>("status", Status);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

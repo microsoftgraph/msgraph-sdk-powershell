@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>A list of users or groups that receive notifications. Only specify this property when role is set to custom.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.EmailIdentity>? CustomRecipients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.EmailIdentity>? CustomRecipients { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.EmailIdentity> CustomRecipients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.EmailIdentity> CustomRecipients { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -31,9 +31,9 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The role property</summary>
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.NotificationRecipientsType? Role { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.NotificationRecipientsType? Role { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.NotificationRecipients"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.NotificationRecipients"/> and sets the default values.
         /// </summary>
         public NotificationRecipients()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.NotificationRecipients"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.NotificationRecipients"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.NotificationRecipients CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.NotificationRecipients CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.NotificationRecipients();
+            return new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.NotificationRecipients();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -57,9 +57,9 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "customRecipients", n => { CustomRecipients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.EmailIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "customRecipients", n => { CustomRecipients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.EmailIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "role", n => { Role = n.GetEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.NotificationRecipientsType>(); } },
+                { "role", n => { Role = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.NotificationRecipientsType>(); } },
             };
         }
         /// <summary>
@@ -69,9 +69,9 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.EmailIdentity>("customRecipients", CustomRecipients);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.EmailIdentity>("customRecipients", CustomRecipients);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.NotificationRecipientsType>("role", Role);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.NotificationRecipientsType>("role", Role);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

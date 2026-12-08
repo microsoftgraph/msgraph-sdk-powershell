@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SecurityRequirement : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class SecurityRequirement : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The link to the site where the admin can take action on the requirement.</summary>
@@ -21,7 +21,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
         public string ActionUrl { get; set; }
 #endif
         /// <summary>The complianceStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.ComplianceStatus? ComplianceStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.ComplianceStatus? ComplianceStatus { get; set; }
         /// <summary>The link to documentation for the requirement.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -33,22 +33,22 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
         /// <summary>The maximum score possible for the requirement.</summary>
         public long? MaxScore { get; set; }
         /// <summary>The requirementType property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirementType? RequirementType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirementType? RequirementType { get; set; }
         /// <summary>The score received for this requirement.</summary>
         public long? Score { get; set; }
         /// <summary>The state property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirementState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirementState? State { get; set; }
         /// <summary>The date the requirement properties were last updated.</summary>
         public DateTimeOffset? UpdatedDateTime { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirement"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirement"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirement CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirement CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirement();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirement();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,12 +59,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "actionUrl", n => { ActionUrl = n.GetStringValue(); } },
-                { "complianceStatus", n => { ComplianceStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.ComplianceStatus>(); } },
+                { "complianceStatus", n => { ComplianceStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.ComplianceStatus>(); } },
                 { "helpUrl", n => { HelpUrl = n.GetStringValue(); } },
                 { "maxScore", n => { MaxScore = n.GetLongValue(); } },
-                { "requirementType", n => { RequirementType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirementType>(); } },
+                { "requirementType", n => { RequirementType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirementType>(); } },
                 { "score", n => { Score = n.GetLongValue(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirementState>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirementState>(); } },
                 { "updatedDateTime", n => { UpdatedDateTime = n.GetDateTimeOffsetValue(); } },
             };
         }
@@ -77,12 +77,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("actionUrl", ActionUrl);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.ComplianceStatus>("complianceStatus", ComplianceStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.ComplianceStatus>("complianceStatus", ComplianceStatus);
             writer.WriteStringValue("helpUrl", HelpUrl);
             writer.WriteLongValue("maxScore", MaxScore);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirementType>("requirementType", RequirementType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirementType>("requirementType", RequirementType);
             writer.WriteLongValue("score", Score);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.SecurityRequirementState>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.SecurityRequirementState>("state", State);
             writer.WriteDateTimeOffsetValue("updatedDateTime", UpdatedDateTime);
         }
     }

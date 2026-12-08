@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// ManagedDevices that are scheduled for retire
@@ -16,7 +16,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The complianceState property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ComplianceStatus? ComplianceState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ComplianceStatus? ComplianceState { get; set; }
         /// <summary>Device Compliance PolicyId</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -34,7 +34,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string DeviceCompliancePolicyName { get; set; }
 #endif
         /// <summary>Device type.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceType? DeviceType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceType? DeviceType { get; set; }
         /// <summary>Key of the entity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -60,7 +60,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string ManagedDeviceName { get; set; }
 #endif
         /// <summary>Management agent type.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementAgentType? ManagementAgent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementAgentType? ManagementAgent { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -70,7 +70,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Owner type of device.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceOwnerType? OwnerType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceOwnerType? OwnerType { get; set; }
         /// <summary>Managed Device Retire After DateTime</summary>
         public DateTimeOffset? RetireAfterDateTime { get; set; }
         /// <summary>List of Scope Tags for this Entity instance.</summary>
@@ -82,7 +82,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public List<string> RoleScopeTagIds { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RetireScheduledManagedDevice"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RetireScheduledManagedDevice"/> and sets the default values.
         /// </summary>
         public RetireScheduledManagedDevice()
         {
@@ -91,12 +91,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RetireScheduledManagedDevice"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RetireScheduledManagedDevice"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RetireScheduledManagedDevice CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RetireScheduledManagedDevice CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RetireScheduledManagedDevice();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RetireScheduledManagedDevice();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -106,16 +106,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "complianceState", n => { ComplianceState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ComplianceStatus>(); } },
+                { "complianceState", n => { ComplianceState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ComplianceStatus>(); } },
                 { "deviceCompliancePolicyId", n => { DeviceCompliancePolicyId = n.GetStringValue(); } },
                 { "deviceCompliancePolicyName", n => { DeviceCompliancePolicyName = n.GetStringValue(); } },
-                { "deviceType", n => { DeviceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceType>(); } },
+                { "deviceType", n => { DeviceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceType>(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "managedDeviceId", n => { ManagedDeviceId = n.GetStringValue(); } },
                 { "managedDeviceName", n => { ManagedDeviceName = n.GetStringValue(); } },
-                { "managementAgent", n => { ManagementAgent = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementAgentType>(); } },
+                { "managementAgent", n => { ManagementAgent = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementAgentType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "ownerType", n => { OwnerType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceOwnerType>(); } },
+                { "ownerType", n => { OwnerType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceOwnerType>(); } },
                 { "retireAfterDateTime", n => { RetireAfterDateTime = n.GetDateTimeOffsetValue(); } },
                 { "roleScopeTagIds", n => { RoleScopeTagIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
@@ -127,16 +127,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ComplianceStatus>("complianceState", ComplianceState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ComplianceStatus>("complianceState", ComplianceState);
             writer.WriteStringValue("deviceCompliancePolicyId", DeviceCompliancePolicyId);
             writer.WriteStringValue("deviceCompliancePolicyName", DeviceCompliancePolicyName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceType>("deviceType", DeviceType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceType>("deviceType", DeviceType);
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("managedDeviceId", ManagedDeviceId);
             writer.WriteStringValue("managedDeviceName", ManagedDeviceName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementAgentType>("managementAgent", ManagementAgent);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementAgentType>("managementAgent", ManagementAgent);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceOwnerType>("ownerType", OwnerType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceOwnerType>("ownerType", OwnerType);
             writer.WriteDateTimeOffsetValue("retireAfterDateTime", RetireAfterDateTime);
             writer.WriteCollectionOfPrimitiveValues<string>("roleScopeTagIds", RoleScopeTagIds);
             writer.WriteAdditionalData(AdditionalData);

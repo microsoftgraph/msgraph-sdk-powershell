@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models
 {
     /// <summary>
     /// The DeviceAndAppManagementAssignedRoleDetail is a complex type in Microsoft Intune used to represent the Role Definitions and Permissions that are assigned to a specific user. This type provides a detailed view of the roles a user holds, along with the associated permissions that determine the specific actions the user can perform within Intune environment.
@@ -34,13 +34,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
         /// <summary>A collection of RoleDefinitions represents the various administrative roles that define permissions and access levels within Microsoft Intune. Each RoleDefinition outlines a set of permissions that determine the actions an admin or user can perform in the Intune environment. These permissions can include actions like reading or writing to specific resources, managing device configurations, deploying policies, or handling user data. RoleDefinitions are critical for enforcing role-based access control (RBAC), ensuring that administrators can only interact with the features and data relevant to their responsibilities. RoleDefinitions in Intune can either be built-in roles provided by Microsoft or custom roles created by an organization to tailor access based on specific needs. These definitions are referenced when assigning roles to users or groups, effectively controlling the scope of their administrative privileges. The collection of RoleDefinitions is managed through the Intune console or the Graph API, allowing for scalable role management across large environments. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDefinition>? RoleDefinitions { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDefinition>? RoleDefinitions { get; private set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDefinition> RoleDefinitions { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDefinition> RoleDefinitions { get; private set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDetail"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDetail"/> and sets the default values.
         /// </summary>
         public DeviceAndAppManagementAssignedRoleDetail()
         {
@@ -49,12 +49,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDetail"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDetail"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDetail CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDetail CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDetail();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDetail();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -66,7 +66,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "permissions", n => { Permissions = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "roleDefinitions", n => { RoleDefinitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDefinition>(global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "roleDefinitions", n => { RoleDefinitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDefinition>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.DeviceAndAppManagementAssignedRoleDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>

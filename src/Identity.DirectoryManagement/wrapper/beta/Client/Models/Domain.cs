@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Domain : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Entity, IParsable
+    public partial class Domain : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Indicates the configured authentication type for the domain. The value is either Managed or Federated. Managed indicates a cloud managed domain where Microsoft Entra ID performs user authentication. Federated indicates authentication is federated with an identity provider such as the tenant&apos;s on-premises Active Directory via Active Directory Federation Services. Not nullable.  To update this property in delegated scenarios, the calling app must be assigned the Domain-InternalFederation.ReadWrite.All permission.</summary>
@@ -31,18 +31,18 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The objects such as users and groups that reference the domain ID. Read-only, Nullable. Does not support $expand. Supports $filter by the OData type of objects returned. For example, /domains/{domainId}/domainNameReferences/microsoft.graph.user and /domains/{domainId}/domainNameReferences/microsoft.graph.group.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject>? DomainNameReferences { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject>? DomainNameReferences { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject> DomainNameReferences { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject> DomainNameReferences { get; set; }
 #endif
         /// <summary>Domain settings configured by customer when federated with Microsoft Entra ID. Does not support $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.InternalDomainFederation>? FederationConfiguration { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.InternalDomainFederation>? FederationConfiguration { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.InternalDomainFederation> FederationConfiguration { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.InternalDomainFederation> FederationConfiguration { get; set; }
 #endif
         /// <summary>The value of the property is false if the DNS record management of the domain is delegated to Microsoft 365. Otherwise, the value is true. Not nullable.</summary>
         public bool? IsAdminManaged { get; set; }
@@ -61,34 +61,34 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Root domain of a subdomain. Read-only, Nullable. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Domain? RootDomain { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Domain? RootDomain { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Domain RootDomain { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Domain RootDomain { get; set; }
 #endif
         /// <summary>DNS records the customer adds to the DNS zone file of the domain before the domain can be used by Microsoft Online services. Read-only, Nullable. Does not support $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainDnsRecord>? ServiceConfigurationRecords { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainDnsRecord>? ServiceConfigurationRecords { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainDnsRecord> ServiceConfigurationRecords { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainDnsRecord> ServiceConfigurationRecords { get; set; }
 #endif
         /// <summary>The sharedEmailDomainInvitations property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SharedEmailDomainInvitation>? SharedEmailDomainInvitations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SharedEmailDomainInvitation>? SharedEmailDomainInvitations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SharedEmailDomainInvitation> SharedEmailDomainInvitations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SharedEmailDomainInvitation> SharedEmailDomainInvitations { get; set; }
 #endif
         /// <summary>Status of asynchronous operations scheduled for the domain.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainState? State { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainState State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainState State { get; set; }
 #endif
         /// <summary>The capabilities assigned to the domain. Can include 0, 1, or more of following values: Email, Sharepoint, EmailInternalRelayOnly, OfficeCommunicationsOnline,SharePointDefaultDomain, FullRedelegation, SharePointPublic, OrgIdAuthentication, Yammer, Intune, CustomUrlDomain. The values that you can add or remove using the API include: Email, OfficeCommunicationsOnline, Yammer, and CustomUrlDomain. Not nullable.  For more information about CustomUrlDomain, see Custom URL domains in external tenants.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -101,20 +101,20 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>DNS records that the customer adds to the DNS zone file of the domain before the customer can complete domain ownership verification with Microsoft Entra ID. Read-only, Nullable. Does not support $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainDnsRecord>? VerificationDnsRecords { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainDnsRecord>? VerificationDnsRecords { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainDnsRecord> VerificationDnsRecords { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainDnsRecord> VerificationDnsRecords { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Domain"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Domain"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Domain CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Domain CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Domain();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Domain();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -126,8 +126,8 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
             {
                 { "authenticationType", n => { AuthenticationType = n.GetStringValue(); } },
                 { "availabilityStatus", n => { AvailabilityStatus = n.GetStringValue(); } },
-                { "domainNameReferences", n => { DomainNameReferences = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "federationConfiguration", n => { FederationConfiguration = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.InternalDomainFederation>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.InternalDomainFederation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "domainNameReferences", n => { DomainNameReferences = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "federationConfiguration", n => { FederationConfiguration = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.InternalDomainFederation>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.InternalDomainFederation.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isAdminManaged", n => { IsAdminManaged = n.GetBoolValue(); } },
                 { "isDefault", n => { IsDefault = n.GetBoolValue(); } },
                 { "isInitial", n => { IsInitial = n.GetBoolValue(); } },
@@ -135,12 +135,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
                 { "isVerified", n => { IsVerified = n.GetBoolValue(); } },
                 { "passwordNotificationWindowInDays", n => { PasswordNotificationWindowInDays = n.GetIntValue(); } },
                 { "passwordValidityPeriodInDays", n => { PasswordValidityPeriodInDays = n.GetIntValue(); } },
-                { "rootDomain", n => { RootDomain = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Domain>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Domain.CreateFromDiscriminatorValue); } },
-                { "serviceConfigurationRecords", n => { ServiceConfigurationRecords = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainDnsRecord>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainDnsRecord.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "sharedEmailDomainInvitations", n => { SharedEmailDomainInvitations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SharedEmailDomainInvitation>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SharedEmailDomainInvitation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "state", n => { State = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainState>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainState.CreateFromDiscriminatorValue); } },
+                { "rootDomain", n => { RootDomain = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Domain>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Domain.CreateFromDiscriminatorValue); } },
+                { "serviceConfigurationRecords", n => { ServiceConfigurationRecords = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainDnsRecord>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainDnsRecord.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sharedEmailDomainInvitations", n => { SharedEmailDomainInvitations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SharedEmailDomainInvitation>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SharedEmailDomainInvitation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "state", n => { State = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainState>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainState.CreateFromDiscriminatorValue); } },
                 { "supportedServices", n => { SupportedServices = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "verificationDnsRecords", n => { VerificationDnsRecords = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainDnsRecord>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainDnsRecord.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "verificationDnsRecords", n => { VerificationDnsRecords = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainDnsRecord>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainDnsRecord.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -153,8 +153,8 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("authenticationType", AuthenticationType);
             writer.WriteStringValue("availabilityStatus", AvailabilityStatus);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject>("domainNameReferences", DomainNameReferences);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.InternalDomainFederation>("federationConfiguration", FederationConfiguration);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject>("domainNameReferences", DomainNameReferences);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.InternalDomainFederation>("federationConfiguration", FederationConfiguration);
             writer.WriteBoolValue("isAdminManaged", IsAdminManaged);
             writer.WriteBoolValue("isDefault", IsDefault);
             writer.WriteBoolValue("isInitial", IsInitial);
@@ -162,12 +162,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
             writer.WriteBoolValue("isVerified", IsVerified);
             writer.WriteIntValue("passwordNotificationWindowInDays", PasswordNotificationWindowInDays);
             writer.WriteIntValue("passwordValidityPeriodInDays", PasswordValidityPeriodInDays);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Domain>("rootDomain", RootDomain);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainDnsRecord>("serviceConfigurationRecords", ServiceConfigurationRecords);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SharedEmailDomainInvitation>("sharedEmailDomainInvitations", SharedEmailDomainInvitations);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainState>("state", State);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Domain>("rootDomain", RootDomain);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainDnsRecord>("serviceConfigurationRecords", ServiceConfigurationRecords);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SharedEmailDomainInvitation>("sharedEmailDomainInvitations", SharedEmailDomainInvitations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainState>("state", State);
             writer.WriteCollectionOfPrimitiveValues<string>("supportedServices", SupportedServices);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DomainDnsRecord>("verificationDnsRecords", VerificationDnsRecords);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DomainDnsRecord>("verificationDnsRecords", VerificationDnsRecords);
         }
     }
 }

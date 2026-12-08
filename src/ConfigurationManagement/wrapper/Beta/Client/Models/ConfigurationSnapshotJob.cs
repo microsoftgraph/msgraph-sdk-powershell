@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ConfigurationSnapshotJob : global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.Entity, IParsable
+    public partial class ConfigurationSnapshotJob : global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The date and time when the snapshot job was completed. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Supports $filter (eq, ne, ge, le) and $orderby.</summary>
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         /// <summary>The createdBy property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet CreatedBy { get; set; }
 #endif
         /// <summary>The date and time when the snapshot job was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Supports $filter (eq, ne, ge, le) and $orderby.</summary>
         public DateTimeOffset? CreatedDateTime { get; private set; }
@@ -65,7 +65,7 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         public List<string> Resources { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.SnapshotJobStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.SnapshotJobStatus? Status { get; set; }
         /// <summary>Globally unique identifier (GUID) of the tenant for which the snapshot is created. Supports $filter (eq, ne).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -77,12 +77,12 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationSnapshotJob"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationSnapshotJob"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationSnapshotJob CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationSnapshotJob CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationSnapshotJob();
+            return new global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationSnapshotJob();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -93,14 +93,14 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "completedDateTime", n => { CompletedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "errorDetails", n => { ErrorDetails = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "resourceLocation", n => { ResourceLocation = n.GetStringValue(); } },
                 { "resources", n => { Resources = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.SnapshotJobStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.SnapshotJobStatus>(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
             };
         }
@@ -112,11 +112,11 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteCollectionOfPrimitiveValues<string>("resources", Resources);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.SnapshotJobStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.SnapshotJobStatus>("status", Status);
         }
     }
 }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -31,7 +31,7 @@ namespace Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.Entity"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.Entity"/> and sets the default values.
         /// </summary>
         public Entity()
         {
@@ -40,25 +40,25 @@ namespace Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.Entity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.Entity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.Entity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.Entity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.administrativeUnit" => new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.AdministrativeUnit(),
-                "#microsoft.graph.directoryObject" => new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.DirectoryObject(),
-                "#microsoft.graph.extension" => new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.Extension(),
-                "#microsoft.graph.scopedRoleMembership" => new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ScopedRoleMembership(),
-                "#microsoft.graph.serviceAnnouncement" => new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceAnnouncement(),
-                "#microsoft.graph.serviceAnnouncementAttachment" => new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceAnnouncementAttachment(),
-                "#microsoft.graph.serviceAnnouncementBase" => new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceAnnouncementBase(),
-                "#microsoft.graph.serviceHealth" => new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealth(),
-                "#microsoft.graph.serviceHealthIssue" => new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssue(),
-                "#microsoft.graph.serviceUpdateMessage" => new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceUpdateMessage(),
-                _ => new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.Entity(),
+                "#microsoft.graph.administrativeUnit" => new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.AdministrativeUnit(),
+                "#microsoft.graph.directoryObject" => new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.DirectoryObject(),
+                "#microsoft.graph.extension" => new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.Extension(),
+                "#microsoft.graph.scopedRoleMembership" => new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ScopedRoleMembership(),
+                "#microsoft.graph.serviceAnnouncement" => new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceAnnouncement(),
+                "#microsoft.graph.serviceAnnouncementAttachment" => new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceAnnouncementAttachment(),
+                "#microsoft.graph.serviceAnnouncementBase" => new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceAnnouncementBase(),
+                "#microsoft.graph.serviceHealth" => new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealth(),
+                "#microsoft.graph.serviceHealthIssue" => new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssue(),
+                "#microsoft.graph.serviceUpdateMessage" => new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceUpdateMessage(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.Entity(),
             };
         }
         /// <summary>

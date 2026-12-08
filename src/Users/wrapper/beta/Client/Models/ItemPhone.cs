@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ItemPhone : global::Microsoft.Graph.PowerShell.Users.Client.Models.ItemFacet, IParsable
+    public partial class ItemPhone : global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ItemFacet, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Friendly name the user has assigned this phone number.</summary>
@@ -29,9 +29,9 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public string Number { get; set; }
 #endif
         /// <summary>The type property</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.PhoneType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PhoneType? Type { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.ItemPhone"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ItemPhone"/> and sets the default values.
         /// </summary>
         public ItemPhone() : base()
         {
@@ -40,12 +40,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.ItemPhone"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ItemPhone"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Client.Models.ItemPhone CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ItemPhone CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.ItemPhone();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ItemPhone();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -57,7 +57,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "number", n => { Number = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.PhoneType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PhoneType>(); } },
             };
         }
         /// <summary>
@@ -70,7 +70,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("number", Number);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.PhoneType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PhoneType>("type", Type);
         }
     }
 }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class GranularRestoreArtifactBase : global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.Entity, IParsable
+    public partial class GranularRestoreArtifactBase : global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The unique identifier of the browseSession</summary>
@@ -23,14 +23,14 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>Date time when the artifact&apos;s restoration completes.</summary>
         public DateTimeOffset? CompletionDateTime { get; set; }
         /// <summary>The restoration destination. The possible values are: new, inPlace, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DestinationType? DestinationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DestinationType? DestinationType { get; set; }
         /// <summary>Contains error details if the restoration fails or completes with an error.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError? Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError? Error { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError Error { get; set; }
 #endif
         /// <summary>The unique identifier for the restored artifact.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>The start time of the restoration.</summary>
         public DateTimeOffset? StartDateTime { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ArtifactRestoreStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ArtifactRestoreStatus? Status { get; set; }
         /// <summary>The original web url of the artifact being restored.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -73,17 +73,17 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.GranularRestoreArtifactBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.GranularRestoreArtifactBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.GranularRestoreArtifactBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.GranularRestoreArtifactBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.granularDriveRestoreArtifact" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.GranularDriveRestoreArtifact(),
-                "#microsoft.graph.granularSiteRestoreArtifact" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.GranularSiteRestoreArtifact(),
-                _ => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.GranularRestoreArtifactBase(),
+                "#microsoft.graph.granularDriveRestoreArtifact" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.GranularDriveRestoreArtifact(),
+                "#microsoft.graph.granularSiteRestoreArtifact" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.GranularSiteRestoreArtifact(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.GranularRestoreArtifactBase(),
             };
         }
         /// <summary>
@@ -96,14 +96,14 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             {
                 { "browseSessionId", n => { BrowseSessionId = n.GetStringValue(); } },
                 { "completionDateTime", n => { CompletionDateTime = n.GetDateTimeOffsetValue(); } },
-                { "destinationType", n => { DestinationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DestinationType>(); } },
-                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
+                { "destinationType", n => { DestinationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DestinationType>(); } },
+                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
                 { "restorePointDateTime", n => { RestorePointDateTime = n.GetDateTimeOffsetValue(); } },
                 { "restoredItemKey", n => { RestoredItemKey = n.GetStringValue(); } },
                 { "restoredItemPath", n => { RestoredItemPath = n.GetStringValue(); } },
                 { "restoredItemWebUrl", n => { RestoredItemWebUrl = n.GetStringValue(); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ArtifactRestoreStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ArtifactRestoreStatus>(); } },
                 { "webUrl", n => { WebUrl = n.GetStringValue(); } },
             };
         }
@@ -117,14 +117,14 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("browseSessionId", BrowseSessionId);
             writer.WriteDateTimeOffsetValue("completionDateTime", CompletionDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DestinationType>("destinationType", DestinationType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError>("error", Error);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DestinationType>("destinationType", DestinationType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError>("error", Error);
             writer.WriteStringValue("restoredItemKey", RestoredItemKey);
             writer.WriteStringValue("restoredItemPath", RestoredItemPath);
             writer.WriteStringValue("restoredItemWebUrl", RestoredItemWebUrl);
             writer.WriteDateTimeOffsetValue("restorePointDateTime", RestorePointDateTime);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ArtifactRestoreStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ArtifactRestoreStatus>("status", Status);
             writer.WriteStringValue("webUrl", WebUrl);
         }
     }

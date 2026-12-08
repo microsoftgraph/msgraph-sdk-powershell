@@ -5,30 +5,30 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SchemaExtensionCollectionResponse : global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.BaseCollectionPaginationCountResponse, IParsable
+    public partial class SchemaExtensionCollectionResponse : global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.BaseCollectionPaginationCountResponse, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The value property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.SchemaExtension>? Value { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.SchemaExtension>? Value { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.SchemaExtension> Value { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.SchemaExtension> Value { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.SchemaExtensionCollectionResponse"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.SchemaExtensionCollectionResponse"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.SchemaExtensionCollectionResponse CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.SchemaExtensionCollectionResponse CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.SchemaExtensionCollectionResponse();
+            return new global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.SchemaExtensionCollectionResponse();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -38,7 +38,7 @@ namespace Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "value", n => { Value = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.SchemaExtension>(global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.SchemaExtension.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "value", n => { Value = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.SchemaExtension>(global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.SchemaExtension.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -49,7 +49,7 @@ namespace Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.SchemaExtension>("value", Value);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.SchemaExtension>("value", Value);
         }
     }
 }

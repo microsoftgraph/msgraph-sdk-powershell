@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing
         /// <summary>The assignments property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.Assignment>? Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.Assignment>? Assignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.Assignment> Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.Assignment> Assignments { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -33,13 +33,13 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing
         /// <summary>The usageRights property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.UsageRight>? UsageRights { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.UsageRight>? UsageRights { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.UsageRight> UsageRights { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.UsageRight> UsageRights { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.GroupCloudLicensing"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.GroupCloudLicensing"/> and sets the default values.
         /// </summary>
         public GroupCloudLicensing()
         {
@@ -48,12 +48,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.GroupCloudLicensing"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.GroupCloudLicensing"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.GroupCloudLicensing CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.GroupCloudLicensing CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.GroupCloudLicensing();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.GroupCloudLicensing();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,9 +63,9 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.Assignment>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.Assignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.Assignment>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.Assignment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "usageRights", n => { UsageRights = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.UsageRight>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.UsageRight.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "usageRights", n => { UsageRights = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.UsageRight>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.UsageRight.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -75,9 +75,9 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.Assignment>("assignments", Assignments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.Assignment>("assignments", Assignments);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudLicensing.UsageRight>("usageRights", UsageRights);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudLicensing.UsageRight>("usageRights", UsageRights);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

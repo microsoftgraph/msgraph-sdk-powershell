@@ -5,46 +5,46 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CloudPcProvisioningPolicyAssignment : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class CloudPcProvisioningPolicyAssignment : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The assignment targeted users for the provisioning policy. This list of users is computed based on assignments, licenses, group memberships, and policies. This property is read-only. Supports$expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.User>? AssignedUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.User>? AssignedUsers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.User> AssignedUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.User> AssignedUsers { get; set; }
 #endif
         /// <summary>The assignment target for the provisioning policy. Currently, the only target supported for this policy is a user group. For details, see cloudPcManagementGroupAssignmentTarget.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcManagementAssignmentTarget? Target { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcManagementAssignmentTarget? Target { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcManagementAssignmentTarget Target { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcManagementAssignmentTarget Target { get; set; }
 #endif
         /// <summary>The assignment targeted user settings persistence for the provisioning policy. It allows user application data and Windows settings to be saved and applied between sessions.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPCUserSettingsPersistenceDetail? UserSettingsPersistenceDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPCUserSettingsPersistenceDetail? UserSettingsPersistenceDetail { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPCUserSettingsPersistenceDetail UserSettingsPersistenceDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPCUserSettingsPersistenceDetail UserSettingsPersistenceDetail { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcProvisioningPolicyAssignment"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcProvisioningPolicyAssignment"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcProvisioningPolicyAssignment CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcProvisioningPolicyAssignment CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcProvisioningPolicyAssignment();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcProvisioningPolicyAssignment();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -54,9 +54,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignedUsers", n => { AssignedUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.User>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.User.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "target", n => { Target = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcManagementAssignmentTarget>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcManagementAssignmentTarget.CreateFromDiscriminatorValue); } },
-                { "userSettingsPersistenceDetail", n => { UserSettingsPersistenceDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPCUserSettingsPersistenceDetail>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPCUserSettingsPersistenceDetail.CreateFromDiscriminatorValue); } },
+                { "assignedUsers", n => { AssignedUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.User>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.User.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "target", n => { Target = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcManagementAssignmentTarget>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcManagementAssignmentTarget.CreateFromDiscriminatorValue); } },
+                { "userSettingsPersistenceDetail", n => { UserSettingsPersistenceDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPCUserSettingsPersistenceDetail>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPCUserSettingsPersistenceDetail.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -67,9 +67,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.User>("assignedUsers", AssignedUsers);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcManagementAssignmentTarget>("target", Target);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPCUserSettingsPersistenceDetail>("userSettingsPersistenceDetail", UserSettingsPersistenceDetail);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.User>("assignedUsers", AssignedUsers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcManagementAssignmentTarget>("target", Target);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPCUserSettingsPersistenceDetail>("userSettingsPersistenceDetail", UserSettingsPersistenceDetail);
         }
     }
 }

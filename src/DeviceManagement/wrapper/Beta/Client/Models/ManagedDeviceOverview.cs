@@ -5,29 +5,29 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Summary data for managed devices
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class ManagedDeviceOverview : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class ManagedDeviceOverview : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Distribution of Exchange Access State in Intune</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceExchangeAccessStateSummary? DeviceExchangeAccessStateSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceExchangeAccessStateSummary? DeviceExchangeAccessStateSummary { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceExchangeAccessStateSummary DeviceExchangeAccessStateSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceExchangeAccessStateSummary DeviceExchangeAccessStateSummary { get; set; }
 #endif
         /// <summary>Device operating system summary.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceOperatingSystemSummary? DeviceOperatingSystemSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceOperatingSystemSummary? DeviceOperatingSystemSummary { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceOperatingSystemSummary DeviceOperatingSystemSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceOperatingSystemSummary DeviceOperatingSystemSummary { get; set; }
 #endif
         /// <summary>The number of devices enrolled in both MDM and EAS</summary>
         public int? DualEnrolledDeviceCount { get; set; }
@@ -38,22 +38,22 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Models and Manufactures meatadata for managed devices in the account</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceModelsAndManufacturers? ManagedDeviceModelsAndManufacturers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceModelsAndManufacturers? ManagedDeviceModelsAndManufacturers { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceModelsAndManufacturers ManagedDeviceModelsAndManufacturers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceModelsAndManufacturers ManagedDeviceModelsAndManufacturers { get; set; }
 #endif
         /// <summary>The number of devices enrolled in MDM</summary>
         public int? MdmEnrolledCount { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceOverview"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceOverview"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceOverview CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceOverview CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceOverview();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceOverview();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,12 +63,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "deviceExchangeAccessStateSummary", n => { DeviceExchangeAccessStateSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceExchangeAccessStateSummary>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceExchangeAccessStateSummary.CreateFromDiscriminatorValue); } },
-                { "deviceOperatingSystemSummary", n => { DeviceOperatingSystemSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceOperatingSystemSummary>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceOperatingSystemSummary.CreateFromDiscriminatorValue); } },
+                { "deviceExchangeAccessStateSummary", n => { DeviceExchangeAccessStateSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceExchangeAccessStateSummary>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceExchangeAccessStateSummary.CreateFromDiscriminatorValue); } },
+                { "deviceOperatingSystemSummary", n => { DeviceOperatingSystemSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceOperatingSystemSummary>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceOperatingSystemSummary.CreateFromDiscriminatorValue); } },
                 { "dualEnrolledDeviceCount", n => { DualEnrolledDeviceCount = n.GetIntValue(); } },
                 { "enrolledDeviceCount", n => { EnrolledDeviceCount = n.GetIntValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "managedDeviceModelsAndManufacturers", n => { ManagedDeviceModelsAndManufacturers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceModelsAndManufacturers>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceModelsAndManufacturers.CreateFromDiscriminatorValue); } },
+                { "managedDeviceModelsAndManufacturers", n => { ManagedDeviceModelsAndManufacturers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceModelsAndManufacturers>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceModelsAndManufacturers.CreateFromDiscriminatorValue); } },
                 { "mdmEnrolledCount", n => { MdmEnrolledCount = n.GetIntValue(); } },
             };
         }
@@ -80,12 +80,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceExchangeAccessStateSummary>("deviceExchangeAccessStateSummary", DeviceExchangeAccessStateSummary);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceOperatingSystemSummary>("deviceOperatingSystemSummary", DeviceOperatingSystemSummary);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceExchangeAccessStateSummary>("deviceExchangeAccessStateSummary", DeviceExchangeAccessStateSummary);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceOperatingSystemSummary>("deviceOperatingSystemSummary", DeviceOperatingSystemSummary);
             writer.WriteIntValue("dualEnrolledDeviceCount", DualEnrolledDeviceCount);
             writer.WriteIntValue("enrolledDeviceCount", EnrolledDeviceCount);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceModelsAndManufacturers>("managedDeviceModelsAndManufacturers", ManagedDeviceModelsAndManufacturers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceModelsAndManufacturers>("managedDeviceModelsAndManufacturers", ManagedDeviceModelsAndManufacturers);
             writer.WriteIntValue("mdmEnrolledCount", MdmEnrolledCount);
         }
     }

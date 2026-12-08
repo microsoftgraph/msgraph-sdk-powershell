@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     /// <summary>
     /// Device properties
@@ -40,9 +40,9 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Device type.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DeviceType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DeviceType? Type { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MobileAppSupportedDeviceType"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MobileAppSupportedDeviceType"/> and sets the default values.
         /// </summary>
         public MobileAppSupportedDeviceType()
         {
@@ -51,12 +51,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MobileAppSupportedDeviceType"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MobileAppSupportedDeviceType"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MobileAppSupportedDeviceType CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MobileAppSupportedDeviceType CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MobileAppSupportedDeviceType();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MobileAppSupportedDeviceType();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
                 { "maximumOperatingSystemVersion", n => { MaximumOperatingSystemVersion = n.GetStringValue(); } },
                 { "minimumOperatingSystemVersion", n => { MinimumOperatingSystemVersion = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DeviceType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DeviceType>(); } },
             };
         }
         /// <summary>
@@ -82,7 +82,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
             writer.WriteStringValue("maximumOperatingSystemVersion", MaximumOperatingSystemVersion);
             writer.WriteStringValue("minimumOperatingSystemVersion", MinimumOperatingSystemVersion);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DeviceType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DeviceType>("type", Type);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

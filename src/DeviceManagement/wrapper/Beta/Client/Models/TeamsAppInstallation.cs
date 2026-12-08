@@ -5,58 +5,58 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TeamsAppInstallation : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class TeamsAppInstallation : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The set of resource-specific permissions consented to while installing or upgrading the teamsApp.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppPermissionSet? ConsentedPermissionSet { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppPermissionSet? ConsentedPermissionSet { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppPermissionSet ConsentedPermissionSet { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppPermissionSet ConsentedPermissionSet { get; set; }
 #endif
         /// <summary>The details of the scope in which the app is installed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppInstallationScopeInfo? ScopeInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppInstallationScopeInfo? ScopeInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppInstallationScopeInfo ScopeInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppInstallationScopeInfo ScopeInfo { get; set; }
 #endif
         /// <summary>The app that is installed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsApp? TeamsApp { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsApp? TeamsApp { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsApp TeamsApp { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsApp TeamsApp { get; set; }
 #endif
         /// <summary>The details of this version of the app.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppDefinition? TeamsAppDefinition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppDefinition? TeamsAppDefinition { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppDefinition TeamsAppDefinition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppDefinition TeamsAppDefinition { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppInstallation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppInstallation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppInstallation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppInstallation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.userScopeTeamsAppInstallation" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserScopeTeamsAppInstallation(),
-                _ => new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppInstallation(),
+                "#microsoft.graph.userScopeTeamsAppInstallation" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserScopeTeamsAppInstallation(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppInstallation(),
             };
         }
         /// <summary>
@@ -67,10 +67,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "consentedPermissionSet", n => { ConsentedPermissionSet = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppPermissionSet>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppPermissionSet.CreateFromDiscriminatorValue); } },
-                { "scopeInfo", n => { ScopeInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppInstallationScopeInfo>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppInstallationScopeInfo.CreateFromDiscriminatorValue); } },
-                { "teamsApp", n => { TeamsApp = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsApp>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsApp.CreateFromDiscriminatorValue); } },
-                { "teamsAppDefinition", n => { TeamsAppDefinition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppDefinition>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppDefinition.CreateFromDiscriminatorValue); } },
+                { "consentedPermissionSet", n => { ConsentedPermissionSet = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppPermissionSet>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppPermissionSet.CreateFromDiscriminatorValue); } },
+                { "scopeInfo", n => { ScopeInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppInstallationScopeInfo>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppInstallationScopeInfo.CreateFromDiscriminatorValue); } },
+                { "teamsApp", n => { TeamsApp = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsApp>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsApp.CreateFromDiscriminatorValue); } },
+                { "teamsAppDefinition", n => { TeamsAppDefinition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppDefinition>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppDefinition.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -81,10 +81,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppPermissionSet>("consentedPermissionSet", ConsentedPermissionSet);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppInstallationScopeInfo>("scopeInfo", ScopeInfo);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsApp>("teamsApp", TeamsApp);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsAppDefinition>("teamsAppDefinition", TeamsAppDefinition);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppPermissionSet>("consentedPermissionSet", ConsentedPermissionSet);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppInstallationScopeInfo>("scopeInfo", ScopeInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsApp>("teamsApp", TeamsApp);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsAppDefinition>("teamsAppDefinition", TeamsAppDefinition);
         }
     }
 }

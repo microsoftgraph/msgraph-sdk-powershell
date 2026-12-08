@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// A new entity to represent driver inventories.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class WindowsDriverUpdateInventory : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class WindowsDriverUpdateInventory : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The number of devices for which this driver is applicable.</summary>
         public int? ApplicableDeviceCount { get; set; }
         /// <summary>An enum type to represent approval status of a driver.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriverApprovalStatus? ApprovalStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriverApprovalStatus? ApprovalStatus { get; set; }
         /// <summary>An enum type to represent which category a driver belongs to.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriverCategory? Category { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriverCategory? Category { get; set; }
         /// <summary>The date time when a driver should be deployed if approvalStatus is approved.</summary>
         public DateTimeOffset? DeployDateTime { get; set; }
         /// <summary>The class of the driver.</summary>
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateInventory"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateInventory"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateInventory CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateInventory CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateInventory();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateInventory();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,8 +74,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "applicableDeviceCount", n => { ApplicableDeviceCount = n.GetIntValue(); } },
-                { "approvalStatus", n => { ApprovalStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriverApprovalStatus>(); } },
-                { "category", n => { Category = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriverCategory>(); } },
+                { "approvalStatus", n => { ApprovalStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriverApprovalStatus>(); } },
+                { "category", n => { Category = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriverCategory>(); } },
                 { "deployDateTime", n => { DeployDateTime = n.GetDateTimeOffsetValue(); } },
                 { "driverClass", n => { DriverClass = n.GetStringValue(); } },
                 { "manufacturer", n => { Manufacturer = n.GetStringValue(); } },
@@ -93,8 +93,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteIntValue("applicableDeviceCount", ApplicableDeviceCount);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriverApprovalStatus>("approvalStatus", ApprovalStatus);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriverCategory>("category", Category);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriverApprovalStatus>("approvalStatus", ApprovalStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriverCategory>("category", Category);
             writer.WriteDateTimeOffsetValue("deployDateTime", DeployDateTime);
             writer.WriteStringValue("driverClass", DriverClass);
             writer.WriteStringValue("manufacturer", Manufacturer);

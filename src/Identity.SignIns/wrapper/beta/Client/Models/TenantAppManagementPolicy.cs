@@ -5,33 +5,33 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TenantAppManagementPolicy : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PolicyBase, IParsable
+    public partial class TenantAppManagementPolicy : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PolicyBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Restrictions that apply as default to all application objects in the tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration? ApplicationRestrictions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration? ApplicationRestrictions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration ApplicationRestrictions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration ApplicationRestrictions { get; set; }
 #endif
         /// <summary>Denotes whether the policy is enabled. Default value is false.</summary>
         public bool? IsEnabled { get; set; }
         /// <summary>Restrictions that apply as default to all service principal objects in the tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementServicePrincipalConfiguration? ServicePrincipalRestrictions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementServicePrincipalConfiguration? ServicePrincipalRestrictions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementServicePrincipalConfiguration ServicePrincipalRestrictions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementServicePrincipalConfiguration ServicePrincipalRestrictions { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TenantAppManagementPolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TenantAppManagementPolicy"/> and sets the default values.
         /// </summary>
         public TenantAppManagementPolicy() : base()
         {
@@ -40,12 +40,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TenantAppManagementPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TenantAppManagementPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TenantAppManagementPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TenantAppManagementPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TenantAppManagementPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TenantAppManagementPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -55,9 +55,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "applicationRestrictions", n => { ApplicationRestrictions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration.CreateFromDiscriminatorValue); } },
+                { "applicationRestrictions", n => { ApplicationRestrictions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration.CreateFromDiscriminatorValue); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
-                { "servicePrincipalRestrictions", n => { ServicePrincipalRestrictions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementServicePrincipalConfiguration>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementServicePrincipalConfiguration.CreateFromDiscriminatorValue); } },
+                { "servicePrincipalRestrictions", n => { ServicePrincipalRestrictions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementServicePrincipalConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementServicePrincipalConfiguration.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -68,9 +68,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration>("applicationRestrictions", ApplicationRestrictions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration>("applicationRestrictions", ApplicationRestrictions);
             writer.WriteBoolValue("isEnabled", IsEnabled);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementServicePrincipalConfiguration>("servicePrincipalRestrictions", ServicePrincipalRestrictions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementServicePrincipalConfiguration>("servicePrincipalRestrictions", ServicePrincipalRestrictions);
         }
     }
 }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGovernance
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityGovernance
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,16 +17,16 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGove
         /// <summary>The date and time when the current scope-processing operation started.</summary>
         public DateTimeOffset? CurrentStartedDateTime { get; set; }
         /// <summary>The currentStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingStatus? CurrentStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingStatus? CurrentStatus { get; set; }
         /// <summary>The date and time when scope processing last completed successfully.</summary>
         public DateTimeOffset? LastSuccessfulProcessingDateTime { get; set; }
         /// <summary>The latest retained scope-processing attempt.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt? LatestAttempt { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt? LatestAttempt { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt LatestAttempt { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt LatestAttempt { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -37,7 +37,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGove
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessing"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessing"/> and sets the default values.
         /// </summary>
         public LifecyclePolicyScopeProcessing()
         {
@@ -46,12 +46,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGove
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessing"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessing"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessing CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessing CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessing();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessing();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,9 +62,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGove
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "currentStartedDateTime", n => { CurrentStartedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "currentStatus", n => { CurrentStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingStatus>(); } },
+                { "currentStatus", n => { CurrentStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingStatus>(); } },
                 { "lastSuccessfulProcessingDateTime", n => { LastSuccessfulProcessingDateTime = n.GetDateTimeOffsetValue(); } },
-                { "latestAttempt", n => { LatestAttempt = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt.CreateFromDiscriminatorValue); } },
+                { "latestAttempt", n => { LatestAttempt = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
         }
@@ -76,9 +76,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGove
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDateTimeOffsetValue("currentStartedDateTime", CurrentStartedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingStatus>("currentStatus", CurrentStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingStatus>("currentStatus", CurrentStatus);
             writer.WriteDateTimeOffsetValue("lastSuccessfulProcessingDateTime", LastSuccessfulProcessingDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt>("latestAttempt", LatestAttempt);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt>("latestAttempt", LatestAttempt);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);
         }

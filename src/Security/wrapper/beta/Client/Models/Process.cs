@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -35,13 +35,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Complex type containing file hashes (cryptographic and location-sensitive).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.FileHash? FileHash { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.FileHash? FileHash { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.FileHash FileHash { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.FileHash FileHash { get; set; }
 #endif
         /// <summary>The integrity level of the process. The possible values are: unknown, untrusted, low, medium, high, system.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ProcessIntegrityLevel? IntegrityLevel { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProcessIntegrityLevel? IntegrityLevel { get; set; }
         /// <summary>True if the process is elevated.</summary>
         public bool? IsElevated { get; set; }
         /// <summary>The name of the process&apos; Image file.</summary>
@@ -83,7 +83,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The Process ID (PID) of the process.</summary>
         public int? ProcessId { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Process"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Process"/> and sets the default values.
         /// </summary>
         public Process()
         {
@@ -92,12 +92,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Process"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Process"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Process CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Process CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Process();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Process();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -110,8 +110,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "accountName", n => { AccountName = n.GetStringValue(); } },
                 { "commandLine", n => { CommandLine = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "fileHash", n => { FileHash = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.FileHash>(global::Microsoft.Graph.PowerShell.Security.Client.Models.FileHash.CreateFromDiscriminatorValue); } },
-                { "integrityLevel", n => { IntegrityLevel = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ProcessIntegrityLevel>(); } },
+                { "fileHash", n => { FileHash = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.FileHash>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.FileHash.CreateFromDiscriminatorValue); } },
+                { "integrityLevel", n => { IntegrityLevel = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProcessIntegrityLevel>(); } },
                 { "isElevated", n => { IsElevated = n.GetBoolValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
@@ -132,8 +132,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteStringValue("accountName", AccountName);
             writer.WriteStringValue("commandLine", CommandLine);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.FileHash>("fileHash", FileHash);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ProcessIntegrityLevel>("integrityLevel", IntegrityLevel);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.FileHash>("fileHash", FileHash);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProcessIntegrityLevel>("integrityLevel", IntegrityLevel);
             writer.WriteBoolValue("isElevated", IsElevated);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);

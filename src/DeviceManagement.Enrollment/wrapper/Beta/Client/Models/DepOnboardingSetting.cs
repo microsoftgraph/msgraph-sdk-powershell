@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models
 {
     /// <summary>
     /// The depOnboardingSetting represents an instance of the Apple DEP service being onboarded to Intune. The onboarded service instance manages an Apple Token used to synchronize data between Apple and Intune.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DepOnboardingSetting : global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.Entity, IParsable
+    public partial class DepOnboardingSetting : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.Entity, IParsable
     {
         /// <summary>The Apple ID used to obtain the current token.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -26,50 +26,50 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         /// <summary>Default iOS Enrollment Profile</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepIOSEnrollmentProfile? DefaultIosEnrollmentProfile { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepIOSEnrollmentProfile? DefaultIosEnrollmentProfile { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepIOSEnrollmentProfile DefaultIosEnrollmentProfile { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepIOSEnrollmentProfile DefaultIosEnrollmentProfile { get; set; }
 #endif
         /// <summary>Default MacOs Enrollment Profile</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile? DefaultMacOsEnrollmentProfile { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile? DefaultMacOsEnrollmentProfile { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile DefaultMacOsEnrollmentProfile { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile DefaultMacOsEnrollmentProfile { get; set; }
 #endif
         /// <summary>Default TvOS Enrollment Profile</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepTvOSEnrollmentProfile? DefaultTvOSEnrollmentProfile { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepTvOSEnrollmentProfile? DefaultTvOSEnrollmentProfile { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepTvOSEnrollmentProfile DefaultTvOSEnrollmentProfile { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepTvOSEnrollmentProfile DefaultTvOSEnrollmentProfile { get; set; }
 #endif
         /// <summary>Default VisionOS Enrollment Profile</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepVisionOSEnrollmentProfile? DefaultVisionOSEnrollmentProfile { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepVisionOSEnrollmentProfile? DefaultVisionOSEnrollmentProfile { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepVisionOSEnrollmentProfile DefaultVisionOSEnrollmentProfile { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepVisionOSEnrollmentProfile DefaultVisionOSEnrollmentProfile { get; set; }
 #endif
         /// <summary>The enrollment profiles.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentProfile>? EnrollmentProfiles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentProfile>? EnrollmentProfiles { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentProfile> EnrollmentProfiles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentProfile> EnrollmentProfiles { get; set; }
 #endif
         /// <summary>The imported Apple device identities.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentity>? ImportedAppleDeviceIdentities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentity>? ImportedAppleDeviceIdentities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentity> ImportedAppleDeviceIdentities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentity> ImportedAppleDeviceIdentities { get; set; }
 #endif
         /// <summary>When the service was onboarded.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -102,16 +102,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         public string TokenName { get; set; }
 #endif
         /// <summary>The tokenType property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepTokenType? TokenType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepTokenType? TokenType { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepOnboardingSetting"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepOnboardingSetting"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepOnboardingSetting CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepOnboardingSetting CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepOnboardingSetting();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepOnboardingSetting();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -123,12 +123,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
             {
                 { "appleIdentifier", n => { AppleIdentifier = n.GetStringValue(); } },
                 { "dataSharingConsentGranted", n => { DataSharingConsentGranted = n.GetBoolValue(); } },
-                { "defaultIosEnrollmentProfile", n => { DefaultIosEnrollmentProfile = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepIOSEnrollmentProfile>(global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepIOSEnrollmentProfile.CreateFromDiscriminatorValue); } },
-                { "defaultMacOsEnrollmentProfile", n => { DefaultMacOsEnrollmentProfile = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile>(global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile.CreateFromDiscriminatorValue); } },
-                { "defaultTvOSEnrollmentProfile", n => { DefaultTvOSEnrollmentProfile = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepTvOSEnrollmentProfile>(global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepTvOSEnrollmentProfile.CreateFromDiscriminatorValue); } },
-                { "defaultVisionOSEnrollmentProfile", n => { DefaultVisionOSEnrollmentProfile = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepVisionOSEnrollmentProfile>(global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepVisionOSEnrollmentProfile.CreateFromDiscriminatorValue); } },
-                { "enrollmentProfiles", n => { EnrollmentProfiles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentProfile>(global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentProfile.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "importedAppleDeviceIdentities", n => { ImportedAppleDeviceIdentities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentity>(global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "defaultIosEnrollmentProfile", n => { DefaultIosEnrollmentProfile = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepIOSEnrollmentProfile>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepIOSEnrollmentProfile.CreateFromDiscriminatorValue); } },
+                { "defaultMacOsEnrollmentProfile", n => { DefaultMacOsEnrollmentProfile = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile.CreateFromDiscriminatorValue); } },
+                { "defaultTvOSEnrollmentProfile", n => { DefaultTvOSEnrollmentProfile = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepTvOSEnrollmentProfile>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepTvOSEnrollmentProfile.CreateFromDiscriminatorValue); } },
+                { "defaultVisionOSEnrollmentProfile", n => { DefaultVisionOSEnrollmentProfile = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepVisionOSEnrollmentProfile>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepVisionOSEnrollmentProfile.CreateFromDiscriminatorValue); } },
+                { "enrollmentProfiles", n => { EnrollmentProfiles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentProfile>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentProfile.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "importedAppleDeviceIdentities", n => { ImportedAppleDeviceIdentities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentity>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastSuccessfulSyncDateTime", n => { LastSuccessfulSyncDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastSyncErrorCode", n => { LastSyncErrorCode = n.GetIntValue(); } },
@@ -138,7 +138,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
                 { "syncedDeviceCount", n => { SyncedDeviceCount = n.GetIntValue(); } },
                 { "tokenExpirationDateTime", n => { TokenExpirationDateTime = n.GetDateTimeOffsetValue(); } },
                 { "tokenName", n => { TokenName = n.GetStringValue(); } },
-                { "tokenType", n => { TokenType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepTokenType>(); } },
+                { "tokenType", n => { TokenType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepTokenType>(); } },
             };
         }
         /// <summary>
@@ -151,12 +151,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("appleIdentifier", AppleIdentifier);
             writer.WriteBoolValue("dataSharingConsentGranted", DataSharingConsentGranted);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepIOSEnrollmentProfile>("defaultIosEnrollmentProfile", DefaultIosEnrollmentProfile);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile>("defaultMacOsEnrollmentProfile", DefaultMacOsEnrollmentProfile);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepTvOSEnrollmentProfile>("defaultTvOSEnrollmentProfile", DefaultTvOSEnrollmentProfile);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepVisionOSEnrollmentProfile>("defaultVisionOSEnrollmentProfile", DefaultVisionOSEnrollmentProfile);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentProfile>("enrollmentProfiles", EnrollmentProfiles);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentity>("importedAppleDeviceIdentities", ImportedAppleDeviceIdentities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepIOSEnrollmentProfile>("defaultIosEnrollmentProfile", DefaultIosEnrollmentProfile);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile>("defaultMacOsEnrollmentProfile", DefaultMacOsEnrollmentProfile);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepTvOSEnrollmentProfile>("defaultTvOSEnrollmentProfile", DefaultTvOSEnrollmentProfile);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepVisionOSEnrollmentProfile>("defaultVisionOSEnrollmentProfile", DefaultVisionOSEnrollmentProfile);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentProfile>("enrollmentProfiles", EnrollmentProfiles);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentity>("importedAppleDeviceIdentities", ImportedAppleDeviceIdentities);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteDateTimeOffsetValue("lastSuccessfulSyncDateTime", LastSuccessfulSyncDateTime);
             writer.WriteIntValue("lastSyncErrorCode", LastSyncErrorCode);
@@ -166,7 +166,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
             writer.WriteIntValue("syncedDeviceCount", SyncedDeviceCount);
             writer.WriteDateTimeOffsetValue("tokenExpirationDateTime", TokenExpirationDateTime);
             writer.WriteStringValue("tokenName", TokenName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepTokenType>("tokenType", TokenType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepTokenType>("tokenType", TokenType);
         }
     }
 }

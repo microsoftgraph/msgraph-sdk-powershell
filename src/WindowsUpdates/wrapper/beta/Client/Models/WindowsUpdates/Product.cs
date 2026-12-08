@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Product : global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity, IParsable
+    public partial class Product : global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Represents an edition of a particular Windows product.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Edition>? Editions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Edition>? Editions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Edition> Editions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Edition> Editions { get; set; }
 #endif
         /// <summary>The friendly names of the product. For example, Version 22H2 (OS build 22621). Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,10 +39,10 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         /// <summary>Represents a known issue related to a Windows product.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue>? KnownIssues { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue>? KnownIssues { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue> KnownIssues { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue> KnownIssues { get; set; }
 #endif
         /// <summary>The name of the product. For example, Windows 11, version 22H2. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -55,20 +55,20 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         /// <summary>Represents a product revision.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ProductRevision>? Revisions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ProductRevision>? Revisions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ProductRevision> Revisions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ProductRevision> Revisions { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Product"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Product"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Product CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Product CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Product();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Product();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -78,12 +78,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "editions", n => { Editions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Edition>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Edition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "editions", n => { Editions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Edition>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Edition.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "friendlyNames", n => { FriendlyNames = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "groupName", n => { GroupName = n.GetStringValue(); } },
-                { "knownIssues", n => { KnownIssues = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "knownIssues", n => { KnownIssues = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "revisions", n => { Revisions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ProductRevision>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ProductRevision.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "revisions", n => { Revisions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ProductRevision>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ProductRevision.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -94,12 +94,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Edition>("editions", Editions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Edition>("editions", Editions);
             writer.WriteCollectionOfPrimitiveValues<string>("friendlyNames", FriendlyNames);
             writer.WriteStringValue("groupName", GroupName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue>("knownIssues", KnownIssues);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue>("knownIssues", KnownIssues);
             writer.WriteStringValue("name", Name);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ProductRevision>("revisions", Revisions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ProductRevision>("revisions", Revisions);
         }
     }
 }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class HostCookie : global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Artifact, IParsable
+    public partial class HostCookie : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Artifact, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The URI for which the cookie is valid.</summary>
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The host property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host? Host { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host? Host { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host Host { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host Host { get; set; }
 #endif
         /// <summary>The most recent date and time when this hostCookie was observed by Microsoft Defender Threat Intelligence. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? LastSeenDateTime { get; set; }
@@ -41,7 +41,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string Name { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostCookie"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostCookie"/> and sets the default values.
         /// </summary>
         public HostCookie() : base()
         {
@@ -50,12 +50,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostCookie"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostCookie"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostCookie CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostCookie CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostCookie();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostCookie();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,7 +67,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             {
                 { "domain", n => { Domain = n.GetStringValue(); } },
                 { "firstSeenDateTime", n => { FirstSeenDateTime = n.GetDateTimeOffsetValue(); } },
-                { "host", n => { Host = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host.CreateFromDiscriminatorValue); } },
+                { "host", n => { Host = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host.CreateFromDiscriminatorValue); } },
                 { "lastSeenDateTime", n => { LastSeenDateTime = n.GetDateTimeOffsetValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
             };
@@ -82,7 +82,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             base.Serialize(writer);
             writer.WriteStringValue("domain", Domain);
             writer.WriteDateTimeOffsetValue("firstSeenDateTime", FirstSeenDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host>("host", Host);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host>("host", Host);
             writer.WriteDateTimeOffsetValue("lastSeenDateTime", LastSeenDateTime);
             writer.WriteStringValue("name", Name);
         }

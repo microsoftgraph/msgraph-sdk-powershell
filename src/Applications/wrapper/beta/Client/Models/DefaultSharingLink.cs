@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,11 +25,11 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The default sharing link role. The possible values are: none, view, edit, manageList, review, restrictedView, submitOnly, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.SharingRole? Role { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SharingRole? Role { get; set; }
         /// <summary>The default sharing link scope. The possible values are: anyone, organization, specificPeople, anonymous, users, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.SharingScope? Scope { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SharingScope? Scope { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.DefaultSharingLink"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DefaultSharingLink"/> and sets the default values.
         /// </summary>
         public DefaultSharingLink()
         {
@@ -38,12 +38,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.DefaultSharingLink"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DefaultSharingLink"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Applications.Client.Models.DefaultSharingLink CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DefaultSharingLink CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.DefaultSharingLink();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DefaultSharingLink();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -55,8 +55,8 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             {
                 { "defaultToExistingAccess", n => { DefaultToExistingAccess = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "role", n => { Role = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SharingRole>(); } },
-                { "scope", n => { Scope = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SharingScope>(); } },
+                { "role", n => { Role = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SharingRole>(); } },
+                { "scope", n => { Scope = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SharingScope>(); } },
             };
         }
         /// <summary>
@@ -68,8 +68,8 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("defaultToExistingAccess", DefaultToExistingAccess);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SharingRole>("role", Role);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SharingScope>("scope", Scope);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SharingRole>("role", Role);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SharingScope>("scope", Scope);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

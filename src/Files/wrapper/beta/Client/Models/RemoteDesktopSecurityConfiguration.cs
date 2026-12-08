@@ -5,40 +5,40 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class RemoteDesktopSecurityConfiguration : global::Microsoft.Graph.PowerShell.Files.Client.Models.Entity, IParsable
+    public partial class RemoteDesktopSecurityConfiguration : global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The collection of approved client apps that are associated with the RDS configuration. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.ApprovedClientApp>? ApprovedClientApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ApprovedClientApp>? ApprovedClientApps { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.ApprovedClientApp> ApprovedClientApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ApprovedClientApp> ApprovedClientApps { get; set; }
 #endif
         /// <summary>Determines if Microsoft Entra ID RDS authentication protocol for RDP is enabled.</summary>
         public bool? IsRemoteDesktopProtocolEnabled { get; set; }
         /// <summary>The collection of target device groups that are associated with the RDS security configuration that will be enabled for SSO when a client connects to the target device over RDP using the new Microsoft Entra ID RDS authentication protocol.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.TargetDeviceGroup>? TargetDeviceGroups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TargetDeviceGroup>? TargetDeviceGroups { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.TargetDeviceGroup> TargetDeviceGroups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TargetDeviceGroup> TargetDeviceGroups { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.RemoteDesktopSecurityConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.RemoteDesktopSecurityConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Files.Client.Models.RemoteDesktopSecurityConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.RemoteDesktopSecurityConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.RemoteDesktopSecurityConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.RemoteDesktopSecurityConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -48,9 +48,9 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "approvedClientApps", n => { ApprovedClientApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.ApprovedClientApp>(global::Microsoft.Graph.PowerShell.Files.Client.Models.ApprovedClientApp.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "approvedClientApps", n => { ApprovedClientApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ApprovedClientApp>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ApprovedClientApp.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isRemoteDesktopProtocolEnabled", n => { IsRemoteDesktopProtocolEnabled = n.GetBoolValue(); } },
-                { "targetDeviceGroups", n => { TargetDeviceGroups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.TargetDeviceGroup>(global::Microsoft.Graph.PowerShell.Files.Client.Models.TargetDeviceGroup.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "targetDeviceGroups", n => { TargetDeviceGroups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TargetDeviceGroup>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TargetDeviceGroup.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -61,9 +61,9 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.ApprovedClientApp>("approvedClientApps", ApprovedClientApps);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.ApprovedClientApp>("approvedClientApps", ApprovedClientApps);
             writer.WriteBoolValue("isRemoteDesktopProtocolEnabled", IsRemoteDesktopProtocolEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.TargetDeviceGroup>("targetDeviceGroups", TargetDeviceGroups);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.TargetDeviceGroup>("targetDeviceGroups", TargetDeviceGroups);
         }
     }
 }

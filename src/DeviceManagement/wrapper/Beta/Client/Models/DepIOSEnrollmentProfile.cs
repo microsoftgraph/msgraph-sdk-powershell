@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The DepIOSEnrollmentProfile resource represents an Apple Device Enrollment Program (DEP) enrollment profile specific to iOS configuration. This type of profile must be assigned to Apple DEP serial numbers before the corresponding devices can enroll via DEP.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DepIOSEnrollmentProfile : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DepEnrollmentBaseProfile, IParsable
+    public partial class DepIOSEnrollmentProfile : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DepEnrollmentBaseProfile, IParsable
     {
         /// <summary>Indicates if Apperance screen is disabled</summary>
         public bool? AppearanceScreenDisabled { get; set; }
@@ -48,14 +48,14 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Indicates if iMessage and FaceTime screen is disabled</summary>
         public bool? IMessageAndFaceTimeScreenDisabled { get; set; }
         /// <summary>The iTunesPairingMode property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ITunesPairingMode? ITunesPairingMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ITunesPairingMode? ITunesPairingMode { get; set; }
         /// <summary>Management certificates for Apple Configurator</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementCertificateWithThumbprint>? ManagementCertificates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementCertificateWithThumbprint>? ManagementCertificates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementCertificateWithThumbprint> ManagementCertificates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementCertificateWithThumbprint> ManagementCertificates { get; set; }
 #endif
         /// <summary>Indicates if onboarding setup screen is disabled</summary>
         public bool? OnBoardingScreenDisabled { get; set; }
@@ -90,7 +90,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Indicates if zoom setup pane is disabled</summary>
         public bool? ZoomDisabled { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DepIOSEnrollmentProfile"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DepIOSEnrollmentProfile"/> and sets the default values.
         /// </summary>
         public DepIOSEnrollmentProfile() : base()
         {
@@ -99,12 +99,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DepIOSEnrollmentProfile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DepIOSEnrollmentProfile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DepIOSEnrollmentProfile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DepIOSEnrollmentProfile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DepIOSEnrollmentProfile();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DepIOSEnrollmentProfile();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -125,8 +125,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "forceTemporarySession", n => { ForceTemporarySession = n.GetBoolValue(); } },
                 { "homeButtonScreenDisabled", n => { HomeButtonScreenDisabled = n.GetBoolValue(); } },
                 { "iMessageAndFaceTimeScreenDisabled", n => { IMessageAndFaceTimeScreenDisabled = n.GetBoolValue(); } },
-                { "iTunesPairingMode", n => { ITunesPairingMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ITunesPairingMode>(); } },
-                { "managementCertificates", n => { ManagementCertificates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementCertificateWithThumbprint>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementCertificateWithThumbprint.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "iTunesPairingMode", n => { ITunesPairingMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ITunesPairingMode>(); } },
+                { "managementCertificates", n => { ManagementCertificates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementCertificateWithThumbprint>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementCertificateWithThumbprint.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "onBoardingScreenDisabled", n => { OnBoardingScreenDisabled = n.GetBoolValue(); } },
                 { "passCodeDisabled", n => { PassCodeDisabled = n.GetBoolValue(); } },
                 { "passcodeLockGracePeriodInSeconds", n => { PasscodeLockGracePeriodInSeconds = n.GetIntValue(); } },
@@ -164,8 +164,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteBoolValue("forceTemporarySession", ForceTemporarySession);
             writer.WriteBoolValue("homeButtonScreenDisabled", HomeButtonScreenDisabled);
             writer.WriteBoolValue("iMessageAndFaceTimeScreenDisabled", IMessageAndFaceTimeScreenDisabled);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ITunesPairingMode>("iTunesPairingMode", ITunesPairingMode);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementCertificateWithThumbprint>("managementCertificates", ManagementCertificates);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ITunesPairingMode>("iTunesPairingMode", ITunesPairingMode);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementCertificateWithThumbprint>("managementCertificates", ManagementCertificates);
             writer.WriteBoolValue("onBoardingScreenDisabled", OnBoardingScreenDisabled);
             writer.WriteBoolValue("passCodeDisabled", PassCodeDisabled);
             writer.WriteIntValue("passcodeLockGracePeriodInSeconds", PasscodeLockGracePeriodInSeconds);

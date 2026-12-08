@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class OfferShiftRequest : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ScheduleChangeRequest, IParsable
+    public partial class OfferShiftRequest : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ScheduleChangeRequest, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The date and time when the recipient approved or declined the request.</summary>
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string SenderShiftId { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OfferShiftRequest"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OfferShiftRequest"/> and sets the default values.
         /// </summary>
         public OfferShiftRequest() : base()
         {
@@ -48,16 +48,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OfferShiftRequest"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OfferShiftRequest"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OfferShiftRequest CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OfferShiftRequest CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.swapShiftsChangeRequest" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SwapShiftsChangeRequest(),
-                _ => new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OfferShiftRequest(),
+                "#microsoft.graph.swapShiftsChangeRequest" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SwapShiftsChangeRequest(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OfferShiftRequest(),
             };
         }
         /// <summary>

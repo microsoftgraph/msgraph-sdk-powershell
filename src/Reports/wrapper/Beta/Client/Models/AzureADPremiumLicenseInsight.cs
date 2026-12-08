@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AzureADPremiumLicenseInsight : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class AzureADPremiumLicenseInsight : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The number of Microsoft Entra ID P1 licenses entitled to the tenant.</summary>
@@ -21,44 +21,44 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The utilization data for Microsoft Entra Internet Access features.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.InternetAccessFeatureUtilizations? InternetAccessFeatureUtilizations { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.InternetAccessFeatureUtilizations? InternetAccessFeatureUtilizations { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.InternetAccessFeatureUtilizations InternetAccessFeatureUtilizations { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.InternetAccessFeatureUtilizations InternetAccessFeatureUtilizations { get; set; }
 #endif
         /// <summary>The p1FeatureUtilizations property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AzureADPremiumP1FeatureUtilizations? P1FeatureUtilizations { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AzureADPremiumP1FeatureUtilizations? P1FeatureUtilizations { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AzureADPremiumP1FeatureUtilizations P1FeatureUtilizations { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AzureADPremiumP1FeatureUtilizations P1FeatureUtilizations { get; set; }
 #endif
         /// <summary>The p2FeatureUtilizations property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AzureADPremiumP2FeatureUtilizations? P2FeatureUtilizations { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AzureADPremiumP2FeatureUtilizations? P2FeatureUtilizations { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AzureADPremiumP2FeatureUtilizations P2FeatureUtilizations { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AzureADPremiumP2FeatureUtilizations P2FeatureUtilizations { get; set; }
 #endif
         /// <summary>The utilization data for Microsoft Entra Private Access features.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.PrivateAccessFeatureUtilizations? PrivateAccessFeatureUtilizations { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PrivateAccessFeatureUtilizations? PrivateAccessFeatureUtilizations { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.PrivateAccessFeatureUtilizations PrivateAccessFeatureUtilizations { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PrivateAccessFeatureUtilizations PrivateAccessFeatureUtilizations { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AzureADPremiumLicenseInsight"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AzureADPremiumLicenseInsight"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AzureADPremiumLicenseInsight CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AzureADPremiumLicenseInsight CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AzureADPremiumLicenseInsight();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AzureADPremiumLicenseInsight();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -71,10 +71,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 { "entitledP1LicenseCount", n => { EntitledP1LicenseCount = n.GetLongValue(); } },
                 { "entitledP2LicenseCount", n => { EntitledP2LicenseCount = n.GetLongValue(); } },
                 { "entitledTotalLicenseCount", n => { EntitledTotalLicenseCount = n.GetLongValue(); } },
-                { "internetAccessFeatureUtilizations", n => { InternetAccessFeatureUtilizations = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.InternetAccessFeatureUtilizations>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.InternetAccessFeatureUtilizations.CreateFromDiscriminatorValue); } },
-                { "p1FeatureUtilizations", n => { P1FeatureUtilizations = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AzureADPremiumP1FeatureUtilizations>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.AzureADPremiumP1FeatureUtilizations.CreateFromDiscriminatorValue); } },
-                { "p2FeatureUtilizations", n => { P2FeatureUtilizations = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AzureADPremiumP2FeatureUtilizations>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.AzureADPremiumP2FeatureUtilizations.CreateFromDiscriminatorValue); } },
-                { "privateAccessFeatureUtilizations", n => { PrivateAccessFeatureUtilizations = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.PrivateAccessFeatureUtilizations>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.PrivateAccessFeatureUtilizations.CreateFromDiscriminatorValue); } },
+                { "internetAccessFeatureUtilizations", n => { InternetAccessFeatureUtilizations = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.InternetAccessFeatureUtilizations>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.InternetAccessFeatureUtilizations.CreateFromDiscriminatorValue); } },
+                { "p1FeatureUtilizations", n => { P1FeatureUtilizations = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AzureADPremiumP1FeatureUtilizations>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AzureADPremiumP1FeatureUtilizations.CreateFromDiscriminatorValue); } },
+                { "p2FeatureUtilizations", n => { P2FeatureUtilizations = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AzureADPremiumP2FeatureUtilizations>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AzureADPremiumP2FeatureUtilizations.CreateFromDiscriminatorValue); } },
+                { "privateAccessFeatureUtilizations", n => { PrivateAccessFeatureUtilizations = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PrivateAccessFeatureUtilizations>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PrivateAccessFeatureUtilizations.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -88,10 +88,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             writer.WriteLongValue("entitledP1LicenseCount", EntitledP1LicenseCount);
             writer.WriteLongValue("entitledP2LicenseCount", EntitledP2LicenseCount);
             writer.WriteLongValue("entitledTotalLicenseCount", EntitledTotalLicenseCount);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.InternetAccessFeatureUtilizations>("internetAccessFeatureUtilizations", InternetAccessFeatureUtilizations);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AzureADPremiumP1FeatureUtilizations>("p1FeatureUtilizations", P1FeatureUtilizations);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AzureADPremiumP2FeatureUtilizations>("p2FeatureUtilizations", P2FeatureUtilizations);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.PrivateAccessFeatureUtilizations>("privateAccessFeatureUtilizations", PrivateAccessFeatureUtilizations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.InternetAccessFeatureUtilizations>("internetAccessFeatureUtilizations", InternetAccessFeatureUtilizations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AzureADPremiumP1FeatureUtilizations>("p1FeatureUtilizations", P1FeatureUtilizations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AzureADPremiumP2FeatureUtilizations>("p2FeatureUtilizations", P2FeatureUtilizations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PrivateAccessFeatureUtilizations>("privateAccessFeatureUtilizations", PrivateAccessFeatureUtilizations);
         }
     }
 }

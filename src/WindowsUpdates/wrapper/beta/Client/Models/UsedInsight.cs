@@ -5,54 +5,54 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class UsedInsight : global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity, IParsable
+    public partial class UsedInsight : global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Information about when the item was last viewed or modified by the user. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.UsageDetails? LastUsed { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.UsageDetails? LastUsed { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.UsageDetails LastUsed { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.UsageDetails LastUsed { get; set; }
 #endif
         /// <summary>Used for navigating to the item that was used. For file attachments, the type is fileAttachment. For linked attachments, the type is driveItem.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity? Resource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity? Resource { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity Resource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity Resource { get; set; }
 #endif
         /// <summary>Reference properties of the used document, such as the url and type of the document. Read-only</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ResourceReference? ResourceReference { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ResourceReference? ResourceReference { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ResourceReference ResourceReference { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ResourceReference ResourceReference { get; private set; }
 #endif
         /// <summary>Properties that you can use to visualize the document in your experience. Read-only</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ResourceVisualization? ResourceVisualization { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ResourceVisualization? ResourceVisualization { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ResourceVisualization ResourceVisualization { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ResourceVisualization ResourceVisualization { get; private set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.UsedInsight"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.UsedInsight"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.UsedInsight CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.UsedInsight CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.UsedInsight();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.UsedInsight();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,10 +62,10 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "lastUsed", n => { LastUsed = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.UsageDetails>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.UsageDetails.CreateFromDiscriminatorValue); } },
-                { "resource", n => { Resource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity.CreateFromDiscriminatorValue); } },
-                { "resourceReference", n => { ResourceReference = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ResourceReference>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ResourceReference.CreateFromDiscriminatorValue); } },
-                { "resourceVisualization", n => { ResourceVisualization = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ResourceVisualization>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ResourceVisualization.CreateFromDiscriminatorValue); } },
+                { "lastUsed", n => { LastUsed = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.UsageDetails>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.UsageDetails.CreateFromDiscriminatorValue); } },
+                { "resource", n => { Resource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity.CreateFromDiscriminatorValue); } },
+                { "resourceReference", n => { ResourceReference = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ResourceReference>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ResourceReference.CreateFromDiscriminatorValue); } },
+                { "resourceVisualization", n => { ResourceVisualization = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ResourceVisualization>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ResourceVisualization.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -76,8 +76,8 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.UsageDetails>("lastUsed", LastUsed);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity>("resource", Resource);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.UsageDetails>("lastUsed", LastUsed);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity>("resource", Resource);
         }
     }
 }

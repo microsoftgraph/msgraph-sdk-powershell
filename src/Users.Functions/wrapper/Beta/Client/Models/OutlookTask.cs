@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class OutlookTask : global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.OutlookItem, IParsable
+    public partial class OutlookTask : global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.OutlookItem, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The name of the person who has been assigned the task in Outlook. Read-only.</summary>
@@ -23,48 +23,48 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>The collection of fileAttachment, itemAttachment, and referenceAttachment attachments for the task. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Attachment>? Attachments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Attachment>? Attachments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Attachment> Attachments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Attachment> Attachments { get; set; }
 #endif
         /// <summary>The task body that typically contains information about the task. Only the HTML type is supported.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody? Body { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody? Body { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody Body { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody Body { get; set; }
 #endif
         /// <summary>The date in the specified time zone that the task was finished.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone? CompletedDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone? CompletedDateTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone CompletedDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone CompletedDateTime { get; set; }
 #endif
         /// <summary>The date in the specified time zone that the task is to be finished.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone? DueDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone? DueDateTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone DueDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone DueDateTime { get; set; }
 #endif
         /// <summary>Set to true if the task has attachments.</summary>
         public bool? HasAttachments { get; set; }
         /// <summary>The importance of the event. The possible values are: low, normal, high.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Importance? Importance { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Importance? Importance { get; set; }
         /// <summary>Set to true if an alert is set to remind the user of the task.</summary>
         public bool? IsReminderOn { get; set; }
         /// <summary>The collection of multi-value extended properties defined for the task. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
 #endif
         /// <summary>The name of the person who created the task.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -85,39 +85,39 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>The recurrence pattern for the task.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PatternedRecurrence? Recurrence { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PatternedRecurrence? Recurrence { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PatternedRecurrence Recurrence { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PatternedRecurrence Recurrence { get; set; }
 #endif
         /// <summary>The date and time for a reminder alert of the task to occur.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone? ReminderDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone? ReminderDateTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone ReminderDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone ReminderDateTime { get; set; }
 #endif
         /// <summary>Indicates the level of privacy for the task. The possible values are: normal, personal, private, confidential.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Sensitivity? Sensitivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Sensitivity? Sensitivity { get; set; }
         /// <summary>The collection of single-value extended properties defined for the task. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
 #endif
         /// <summary>The date in the specified time zone when the task is to begin.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone? StartDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone? StartDateTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone StartDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone StartDateTime { get; set; }
 #endif
         /// <summary>Indicates the state or progress of the task. The possible values are: notStarted, inProgress, completed, waitingOnOthers, deferred.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.TaskStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.TaskStatus? Status { get; set; }
         /// <summary>A brief description or title of the task.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -127,7 +127,7 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         public string Subject { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.OutlookTask"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.OutlookTask"/> and sets the default values.
         /// </summary>
         public OutlookTask() : base()
         {
@@ -136,12 +136,12 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.OutlookTask"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.OutlookTask"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.OutlookTask CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.OutlookTask CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.OutlookTask();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.OutlookTask();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -152,22 +152,22 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "assignedTo", n => { AssignedTo = n.GetStringValue(); } },
-                { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Attachment>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Attachment.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "body", n => { Body = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
-                { "completedDateTime", n => { CompletedDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
-                { "dueDateTime", n => { DueDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Attachment>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Attachment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "body", n => { Body = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
+                { "completedDateTime", n => { CompletedDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "dueDateTime", n => { DueDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
                 { "hasAttachments", n => { HasAttachments = n.GetBoolValue(); } },
-                { "importance", n => { Importance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Importance>(); } },
+                { "importance", n => { Importance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Importance>(); } },
                 { "isReminderOn", n => { IsReminderOn = n.GetBoolValue(); } },
-                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "owner", n => { Owner = n.GetStringValue(); } },
                 { "parentFolderId", n => { ParentFolderId = n.GetStringValue(); } },
-                { "recurrence", n => { Recurrence = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PatternedRecurrence>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PatternedRecurrence.CreateFromDiscriminatorValue); } },
-                { "reminderDateTime", n => { ReminderDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
-                { "sensitivity", n => { Sensitivity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Sensitivity>(); } },
-                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "startDateTime", n => { StartDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.TaskStatus>(); } },
+                { "recurrence", n => { Recurrence = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PatternedRecurrence>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PatternedRecurrence.CreateFromDiscriminatorValue); } },
+                { "reminderDateTime", n => { ReminderDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "sensitivity", n => { Sensitivity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Sensitivity>(); } },
+                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "startDateTime", n => { StartDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.TaskStatus>(); } },
                 { "subject", n => { Subject = n.GetStringValue(); } },
             };
         }
@@ -180,22 +180,22 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("assignedTo", AssignedTo);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Attachment>("attachments", Attachments);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ItemBody>("body", Body);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>("completedDateTime", CompletedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>("dueDateTime", DueDateTime);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Attachment>("attachments", Attachments);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ItemBody>("body", Body);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>("completedDateTime", CompletedDateTime);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>("dueDateTime", DueDateTime);
             writer.WriteBoolValue("hasAttachments", HasAttachments);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Importance>("importance", Importance);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Importance>("importance", Importance);
             writer.WriteBoolValue("isReminderOn", IsReminderOn);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
             writer.WriteStringValue("owner", Owner);
             writer.WriteStringValue("parentFolderId", ParentFolderId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PatternedRecurrence>("recurrence", Recurrence);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>("reminderDateTime", ReminderDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Sensitivity>("sensitivity", Sensitivity);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>("startDateTime", StartDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.TaskStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PatternedRecurrence>("recurrence", Recurrence);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>("reminderDateTime", ReminderDateTime);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Sensitivity>("sensitivity", Sensitivity);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>("startDateTime", StartDateTime);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.TaskStatus>("status", Status);
             writer.WriteStringValue("subject", Subject);
         }
     }

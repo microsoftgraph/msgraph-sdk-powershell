@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,7 +23,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string Browser { get; set; }
 #endif
         /// <summary>The clickSource property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ClickSource? ClickSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ClickSource? ClickSource { get; set; }
         /// <summary>Date and time of the simulation event by a user in an attack simulation and training campaign.</summary>
         public DateTimeOffset? EventDateTime { get; set; }
         /// <summary>Name of the simulation event by a user in an attack simulation and training campaign.</summary>
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string OsPlatformDeviceDetails { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSimulationEventInfo"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSimulationEventInfo"/> and sets the default values.
         /// </summary>
         public UserSimulationEventInfo()
         {
@@ -68,12 +68,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSimulationEventInfo"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSimulationEventInfo"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSimulationEventInfo CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSimulationEventInfo CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSimulationEventInfo();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSimulationEventInfo();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -84,7 +84,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "browser", n => { Browser = n.GetStringValue(); } },
-                { "clickSource", n => { ClickSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ClickSource>(); } },
+                { "clickSource", n => { ClickSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ClickSource>(); } },
                 { "eventDateTime", n => { EventDateTime = n.GetDateTimeOffsetValue(); } },
                 { "eventName", n => { EventName = n.GetStringValue(); } },
                 { "ipAddress", n => { IpAddress = n.GetStringValue(); } },
@@ -100,7 +100,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("browser", Browser);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ClickSource>("clickSource", ClickSource);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ClickSource>("clickSource", ClickSource);
             writer.WriteDateTimeOffsetValue("eventDateTime", EventDateTime);
             writer.WriteStringValue("eventName", EventName);
             writer.WriteStringValue("ipAddress", IpAddress);

@@ -107,7 +107,7 @@ public sealed class IdentityPartnerDirectiveMigrationTests
                         apiVersion: profile));
                     var naming = Naming.Resolve(new OperationInfo(method, path), config, apiVersion: profile);
                     Assert.Equal(verb, naming.VerbName);
-                    Assert.Equal("Mg" + noun, naming.Noun);
+                    Assert.Equal(ProfileNames.For("Mg", profile) + noun, naming.Noun);
                 }
             }
         }
@@ -131,7 +131,7 @@ public sealed class IdentityPartnerDirectiveMigrationTests
             });
             foreach (var route in Routes)
             {
-                var patch = File.ReadAllText(Path.Combine(output, $"UpdateMg{route.Noun}.g.cs"));
+                var patch = File.ReadAllText(Path.Combine(output, ProfileNames.For($"UpdateMg{route.Noun}.g.cs", profile)));
                 Assert.Single(System.Text.RegularExpressions.Regex.Matches(patch, @"\.PatchAsync\("));
                 Assert.DoesNotContain(".GetAsync(", patch, StringComparison.Ordinal);
                 Assert.DoesNotContain("QueryParameters.", patch, StringComparison.Ordinal);

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class LearningCourseActivity : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class LearningCourseActivity : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Date and time when the assignment was completed. Optional.</summary>
@@ -49,16 +49,16 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         public string LearningProviderId { get; set; }
 #endif
         /// <summary>The status of the course activity. The possible values are: notStarted, inProgress, completed. Required.</summary>
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.CourseStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CourseStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.LearningCourseActivity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.LearningCourseActivity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.LearningCourseActivity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.LearningCourseActivity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.LearningCourseActivity();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.LearningCourseActivity();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,7 +74,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
                 { "learnerUserId", n => { LearnerUserId = n.GetStringValue(); } },
                 { "learningContentId", n => { LearningContentId = n.GetStringValue(); } },
                 { "learningProviderId", n => { LearningProviderId = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.CourseStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CourseStatus>(); } },
             };
         }
         /// <summary>
@@ -91,7 +91,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             writer.WriteStringValue("learnerUserId", LearnerUserId);
             writer.WriteStringValue("learningContentId", LearningContentId);
             writer.WriteStringValue("learningProviderId", LearningProviderId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.CourseStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CourseStatus>("status", Status);
         }
     }
 }

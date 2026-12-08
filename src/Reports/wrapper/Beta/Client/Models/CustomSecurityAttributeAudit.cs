@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CustomSecurityAttributeAudit : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class CustomSecurityAttributeAudit : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The activityDateTime property</summary>
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The additionalDetails property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.KeyValue>? AdditionalDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.KeyValue>? AdditionalDetails { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.KeyValue> AdditionalDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.KeyValue> AdditionalDetails { get; set; }
 #endif
         /// <summary>The category property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,10 +49,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The initiatedBy property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditActivityInitiator? InitiatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditActivityInitiator? InitiatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditActivityInitiator InitiatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditActivityInitiator InitiatedBy { get; set; }
 #endif
         /// <summary>The loggedByService property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -71,7 +71,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string OperationType { get; set; }
 #endif
         /// <summary>The result property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.OperationResult? Result { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.OperationResult? Result { get; set; }
         /// <summary>The resultReason property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -83,10 +83,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The targetResources property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.TargetResource>? TargetResources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.TargetResource>? TargetResources { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.TargetResource> TargetResources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.TargetResource> TargetResources { get; set; }
 #endif
         /// <summary>The userAgent property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -99,12 +99,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.CustomSecurityAttributeAudit"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CustomSecurityAttributeAudit"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.CustomSecurityAttributeAudit CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CustomSecurityAttributeAudit CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.CustomSecurityAttributeAudit();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CustomSecurityAttributeAudit();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -116,15 +116,15 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             {
                 { "activityDateTime", n => { ActivityDateTime = n.GetDateTimeOffsetValue(); } },
                 { "activityDisplayName", n => { ActivityDisplayName = n.GetStringValue(); } },
-                { "additionalDetails", n => { AdditionalDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.KeyValue>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.KeyValue.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "additionalDetails", n => { AdditionalDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.KeyValue>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.KeyValue.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "category", n => { Category = n.GetStringValue(); } },
                 { "correlationId", n => { CorrelationId = n.GetStringValue(); } },
-                { "initiatedBy", n => { InitiatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditActivityInitiator>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditActivityInitiator.CreateFromDiscriminatorValue); } },
+                { "initiatedBy", n => { InitiatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditActivityInitiator>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditActivityInitiator.CreateFromDiscriminatorValue); } },
                 { "loggedByService", n => { LoggedByService = n.GetStringValue(); } },
                 { "operationType", n => { OperationType = n.GetStringValue(); } },
-                { "result", n => { Result = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.OperationResult>(); } },
+                { "result", n => { Result = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.OperationResult>(); } },
                 { "resultReason", n => { ResultReason = n.GetStringValue(); } },
-                { "targetResources", n => { TargetResources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.TargetResource>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.TargetResource.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "targetResources", n => { TargetResources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.TargetResource>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.TargetResource.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "userAgent", n => { UserAgent = n.GetStringValue(); } },
             };
         }
@@ -138,15 +138,15 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("activityDateTime", ActivityDateTime);
             writer.WriteStringValue("activityDisplayName", ActivityDisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.KeyValue>("additionalDetails", AdditionalDetails);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.KeyValue>("additionalDetails", AdditionalDetails);
             writer.WriteStringValue("category", Category);
             writer.WriteStringValue("correlationId", CorrelationId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditActivityInitiator>("initiatedBy", InitiatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditActivityInitiator>("initiatedBy", InitiatedBy);
             writer.WriteStringValue("loggedByService", LoggedByService);
             writer.WriteStringValue("operationType", OperationType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.OperationResult>("result", Result);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.OperationResult>("result", Result);
             writer.WriteStringValue("resultReason", ResultReason);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.TargetResource>("targetResources", TargetResources);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.TargetResource>("targetResources", TargetResources);
             writer.WriteStringValue("userAgent", UserAgent);
         }
     }

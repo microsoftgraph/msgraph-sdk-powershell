@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Bucket : global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.PlannerDelta, IParsable
+    public partial class Bucket : global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.PlannerDelta, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Server-computed, read-only capability flags indicating which optional features are enabled for the entity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.BucketCapability? Capabilities { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.BucketCapability? Capabilities { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.BucketCapability Capabilities { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.BucketCapability Capabilities { get; private set; }
 #endif
         /// <summary>Read-only creation metadata for the entity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.CreationInfo? CreationInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.CreationInfo? CreationInfo { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.CreationInfo CreationInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.CreationInfo CreationInfo { get; private set; }
 #endif
         /// <summary>Title of the bucket.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,18 +39,18 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>Custom extension field values set on the entity. Supports $select.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ExtensionFieldCollection? Extensions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ExtensionFieldCollection? Extensions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ExtensionFieldCollection Extensions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ExtensionFieldCollection Extensions { get; set; }
 #endif
         /// <summary>Identity of the user (or application) who last modified the entity. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>Date and time the entity was last modified. The value is represented in ISO 8601 format and is always in UTC time. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -65,12 +65,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Bucket"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Bucket"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Bucket CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Bucket CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Bucket();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Bucket();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -80,11 +80,11 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "capabilities", n => { Capabilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.BucketCapability>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.BucketCapability.CreateFromDiscriminatorValue); } },
-                { "creationInfo", n => { CreationInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.CreationInfo>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.CreationInfo.CreateFromDiscriminatorValue); } },
+                { "capabilities", n => { Capabilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.BucketCapability>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.BucketCapability.CreateFromDiscriminatorValue); } },
+                { "creationInfo", n => { CreationInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.CreationInfo>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.CreationInfo.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "extensions", n => { Extensions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ExtensionFieldCollection>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ExtensionFieldCollection.CreateFromDiscriminatorValue); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "extensions", n => { Extensions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ExtensionFieldCollection>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ExtensionFieldCollection.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "planId", n => { PlanId = n.GetStringValue(); } },
             };
@@ -98,8 +98,8 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ExtensionFieldCollection>("extensions", Extensions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ExtensionFieldCollection>("extensions", Extensions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("planId", PlanId);
         }

@@ -6,11 +6,11 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AuthenticationsMetric : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class AuthenticationsMetric : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The ID of the Microsoft Entra application. Supports $filter (eq).</summary>
@@ -52,10 +52,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The failures property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationFailure>? Failures { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationFailure>? Failures { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationFailure> Failures { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationFailure> Failures { get; set; }
 #endif
         /// <summary>The identityProvider property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -86,12 +86,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationsMetric"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationsMetric"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationsMetric CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationsMetric CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationsMetric();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationsMetric();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -107,7 +107,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 { "browser", n => { Browser = n.GetStringValue(); } },
                 { "country", n => { Country = n.GetStringValue(); } },
                 { "factDate", n => { FactDate = n.GetDateValue(); } },
-                { "failures", n => { Failures = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationFailure>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationFailure.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "failures", n => { Failures = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationFailure>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationFailure.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "identityProvider", n => { IdentityProvider = n.GetStringValue(); } },
                 { "language", n => { Language = n.GetStringValue(); } },
                 { "os", n => { Os = n.GetStringValue(); } },
@@ -128,7 +128,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             writer.WriteStringValue("browser", Browser);
             writer.WriteStringValue("country", Country);
             writer.WriteDateValue("factDate", FactDate);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationFailure>("failures", Failures);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationFailure>("failures", Failures);
             writer.WriteStringValue("identityProvider", IdentityProvider);
             writer.WriteStringValue("language", Language);
             writer.WriteStringValue("os", Os);

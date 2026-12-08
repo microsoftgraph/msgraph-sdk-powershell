@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CloudPcServicePlan : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class CloudPcServicePlan : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The name for the service plan. Read-only.</summary>
@@ -21,15 +21,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>Specifies the type of license used when provisioning Cloud PCs. By default, the license type is dedicated. The possible values are: dedicated, shared, unknownFutureValue, sharedByUser, sharedByEntraGroup, reserve. Use the Prefer: include-unknown-enum-members request header to get the following values from this evolvable enum: sharedByUser, sharedByEntraGroup, reserve. The shared member is deprecated and will stop returning on April 30, 2027; going forward, use the sharedByUser member.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcProvisioningType? ProvisioningType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcProvisioningType? ProvisioningType { get; set; }
         /// <summary>The size of the RAM in GB. Read-only.</summary>
         public int? RamInGB { get; set; }
         /// <summary>The size of the operating system disk in GB. Read-only.</summary>
         public int? StorageInGB { get; set; }
         /// <summary>The supportedSolution property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcManagementService? SupportedSolution { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcManagementService? SupportedSolution { get; set; }
         /// <summary>The type of the service plan. The possible values are: enterprise, business, unknownFutureValue. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcServicePlanType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcServicePlanType? Type { get; set; }
         /// <summary>The size of the user profile disk in GB. Read-only.</summary>
         public int? UserProfileInGB { get; set; }
         /// <summary>The number of vCPUs. Read-only.</summary>
@@ -37,12 +37,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcServicePlan"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcServicePlan"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcServicePlan CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcServicePlan CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcServicePlan();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcServicePlan();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -53,11 +53,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "provisioningType", n => { ProvisioningType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcProvisioningType>(); } },
+                { "provisioningType", n => { ProvisioningType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcProvisioningType>(); } },
                 { "ramInGB", n => { RamInGB = n.GetIntValue(); } },
                 { "storageInGB", n => { StorageInGB = n.GetIntValue(); } },
-                { "supportedSolution", n => { SupportedSolution = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcManagementService>(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcServicePlanType>(); } },
+                { "supportedSolution", n => { SupportedSolution = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcManagementService>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcServicePlanType>(); } },
                 { "userProfileInGB", n => { UserProfileInGB = n.GetIntValue(); } },
                 { "vCpuCount", n => { VCpuCount = n.GetIntValue(); } },
             };
@@ -71,11 +71,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcProvisioningType>("provisioningType", ProvisioningType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcProvisioningType>("provisioningType", ProvisioningType);
             writer.WriteIntValue("ramInGB", RamInGB);
             writer.WriteIntValue("storageInGB", StorageInGB);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcManagementService>("supportedSolution", SupportedSolution);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcServicePlanType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcManagementService>("supportedSolution", SupportedSolution);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcServicePlanType>("type", Type);
             writer.WriteIntValue("userProfileInGB", UserProfileInGB);
             writer.WriteIntValue("vCpuCount", VCpuCount);
         }

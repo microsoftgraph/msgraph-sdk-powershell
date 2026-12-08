@@ -5,16 +5,16 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     /// <summary>
     /// Abstract class that contains properties and inherited properties for apps that you can manage with an Intune app protection policy.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class ManagedApp : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileApp, IParsable
+    public partial class ManagedApp : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileApp, IParsable
     {
         /// <summary>A managed (MAM) application&apos;s availability.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppAvailability? AppAvailability { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppAvailability? AppAvailability { get; set; }
         /// <summary>The Application&apos;s version.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -24,7 +24,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public string Version { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedApp"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedApp"/> and sets the default values.
         /// </summary>
         public ManagedApp() : base()
         {
@@ -33,18 +33,18 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedApp"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedApp"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedApp CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedApp CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.managedAndroidLobApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAndroidLobApp(),
-                "#microsoft.graph.managedIOSLobApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedIOSLobApp(),
-                "#microsoft.graph.managedMobileLobApp" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedMobileLobApp(),
-                _ => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedApp(),
+                "#microsoft.graph.managedAndroidLobApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAndroidLobApp(),
+                "#microsoft.graph.managedIOSLobApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedIOSLobApp(),
+                "#microsoft.graph.managedMobileLobApp" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedMobileLobApp(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedApp(),
             };
         }
         /// <summary>
@@ -55,7 +55,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "appAvailability", n => { AppAvailability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppAvailability>(); } },
+                { "appAvailability", n => { AppAvailability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppAvailability>(); } },
                 { "version", n => { Version = n.GetStringValue(); } },
             };
         }
@@ -67,7 +67,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppAvailability>("appAvailability", AppAvailability);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppAvailability>("appAvailability", AppAvailability);
             writer.WriteStringValue("version", Version);
         }
     }

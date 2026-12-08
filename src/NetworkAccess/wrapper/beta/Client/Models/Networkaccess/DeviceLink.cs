@@ -5,25 +5,25 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DeviceLink : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Entity, IParsable
+    public partial class DeviceLink : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Determines the maximum allowed Mbps (megabits per second) bandwidth from a device link. The possible values are:250,500,750,1000.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BandwidthCapacityInMbps? BandwidthCapacityInMbps { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BandwidthCapacityInMbps? BandwidthCapacityInMbps { get; set; }
         /// <summary>The bgpConfiguration property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BgpConfiguration? BgpConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BgpConfiguration? BgpConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BgpConfiguration BgpConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BgpConfiguration BgpConfiguration { get; set; }
 #endif
         /// <summary>The deviceVendor property</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.DeviceVendor? DeviceVendor { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.DeviceVendor? DeviceVendor { get; set; }
         /// <summary>The public IP address of your CPE (customer premise equipment) device.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -45,28 +45,28 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>The redundancyConfiguration property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.RedundancyConfiguration? RedundancyConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.RedundancyConfiguration? RedundancyConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.RedundancyConfiguration RedundancyConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.RedundancyConfiguration RedundancyConfiguration { get; set; }
 #endif
         /// <summary>The tunnelConfiguration property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TunnelConfiguration? TunnelConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TunnelConfiguration? TunnelConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TunnelConfiguration TunnelConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TunnelConfiguration TunnelConfiguration { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.DeviceLink"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.DeviceLink"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.DeviceLink CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.DeviceLink CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.DeviceLink();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.DeviceLink();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,14 +76,14 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "bandwidthCapacityInMbps", n => { BandwidthCapacityInMbps = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BandwidthCapacityInMbps>(); } },
-                { "bgpConfiguration", n => { BgpConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BgpConfiguration>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BgpConfiguration.CreateFromDiscriminatorValue); } },
-                { "deviceVendor", n => { DeviceVendor = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.DeviceVendor>(); } },
+                { "bandwidthCapacityInMbps", n => { BandwidthCapacityInMbps = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BandwidthCapacityInMbps>(); } },
+                { "bgpConfiguration", n => { BgpConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BgpConfiguration>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BgpConfiguration.CreateFromDiscriminatorValue); } },
+                { "deviceVendor", n => { DeviceVendor = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.DeviceVendor>(); } },
                 { "ipAddress", n => { IpAddress = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "redundancyConfiguration", n => { RedundancyConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.RedundancyConfiguration>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.RedundancyConfiguration.CreateFromDiscriminatorValue); } },
-                { "tunnelConfiguration", n => { TunnelConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TunnelConfiguration>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TunnelConfiguration.CreateFromDiscriminatorValue); } },
+                { "redundancyConfiguration", n => { RedundancyConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.RedundancyConfiguration>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.RedundancyConfiguration.CreateFromDiscriminatorValue); } },
+                { "tunnelConfiguration", n => { TunnelConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TunnelConfiguration>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TunnelConfiguration.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -94,14 +94,14 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BandwidthCapacityInMbps>("bandwidthCapacityInMbps", BandwidthCapacityInMbps);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BgpConfiguration>("bgpConfiguration", BgpConfiguration);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.DeviceVendor>("deviceVendor", DeviceVendor);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BandwidthCapacityInMbps>("bandwidthCapacityInMbps", BandwidthCapacityInMbps);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BgpConfiguration>("bgpConfiguration", BgpConfiguration);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.DeviceVendor>("deviceVendor", DeviceVendor);
             writer.WriteStringValue("ipAddress", IpAddress);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("name", Name);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.RedundancyConfiguration>("redundancyConfiguration", RedundancyConfiguration);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TunnelConfiguration>("tunnelConfiguration", TunnelConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.RedundancyConfiguration>("redundancyConfiguration", RedundancyConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TunnelConfiguration>("tunnelConfiguration", TunnelConfiguration);
         }
     }
 }

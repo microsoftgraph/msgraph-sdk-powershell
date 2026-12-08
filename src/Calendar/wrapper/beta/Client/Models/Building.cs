@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Building : global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Place, IParsable
+    public partial class Building : global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Place, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Indicates whether the building has a wireless network.</summary>
@@ -17,23 +17,23 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>Map file associated with a building in Places. This object is the IMDF-format representation of building.geojson.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.BuildingMap? Map { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.BuildingMap? Map { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.BuildingMap Map { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.BuildingMap Map { get; set; }
 #endif
         /// <summary>A set of links to external resources that are associated with the building. Inherited from place.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ResourceLink>? ResourceLinks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ResourceLink>? ResourceLinks { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ResourceLink> ResourceLinks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ResourceLink> ResourceLinks { get; set; }
 #endif
         /// <summary>The wifiState property</summary>
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceFeatureEnablement? WifiState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceFeatureEnablement? WifiState { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Building"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Building"/> and sets the default values.
         /// </summary>
         public Building() : base()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Building"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Building"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Building CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Building CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Building();
+            return new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Building();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -58,9 +58,9 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "hasWiFi", n => { HasWiFi = n.GetBoolValue(); } },
-                { "map", n => { Map = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.BuildingMap>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.BuildingMap.CreateFromDiscriminatorValue); } },
-                { "resourceLinks", n => { ResourceLinks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ResourceLink>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ResourceLink.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "wifiState", n => { WifiState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceFeatureEnablement>(); } },
+                { "map", n => { Map = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.BuildingMap>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.BuildingMap.CreateFromDiscriminatorValue); } },
+                { "resourceLinks", n => { ResourceLinks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ResourceLink>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ResourceLink.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "wifiState", n => { WifiState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceFeatureEnablement>(); } },
             };
         }
         /// <summary>
@@ -72,9 +72,9 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteBoolValue("hasWiFi", HasWiFi);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.BuildingMap>("map", Map);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ResourceLink>("resourceLinks", ResourceLinks);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceFeatureEnablement>("wifiState", WifiState);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.BuildingMap>("map", Map);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ResourceLink>("resourceLinks", ResourceLinks);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceFeatureEnablement>("wifiState", WifiState);
         }
     }
 }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DelegatedAdminCustomer : global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.Entity, IParsable
+    public partial class DelegatedAdminCustomer : global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The Microsoft Entra ID display name of the customer tenant. Read-only. Supports $orderby.</summary>
@@ -23,10 +23,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
         /// <summary>Contains the management details of a service in the customer tenant that&apos;s managed by delegated administration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminServiceManagementDetail>? ServiceManagementDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminServiceManagementDetail>? ServiceManagementDetails { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminServiceManagementDetail> ServiceManagementDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminServiceManagementDetail> ServiceManagementDetails { get; set; }
 #endif
         /// <summary>The Microsoft Entra ID-assigned tenant ID of the customer. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,12 +39,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminCustomer"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminCustomer"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminCustomer CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminCustomer CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminCustomer();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminCustomer();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -55,7 +55,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "serviceManagementDetails", n => { ServiceManagementDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminServiceManagementDetail>(global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminServiceManagementDetail.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "serviceManagementDetails", n => { ServiceManagementDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminServiceManagementDetail>(global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminServiceManagementDetail.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
             };
         }
@@ -68,7 +68,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminServiceManagementDetail>("serviceManagementDetails", ServiceManagementDetails);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminServiceManagementDetail>("serviceManagementDetails", ServiceManagementDetails);
             writer.WriteStringValue("tenantId", TenantId);
         }
     }

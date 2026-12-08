@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGovernance
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentityGovernance
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -19,10 +19,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGoverna
         /// <summary>The error associated with an unsuccessful attempt.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PublicError? Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PublicError? Error { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PublicError Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PublicError Error { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -35,9 +35,9 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGoverna
         /// <summary>The date and time when the attempt started.</summary>
         public DateTimeOffset? StartedDateTime { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttemptStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttemptStatus? Status { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt"/> and sets the default values.
         /// </summary>
         public LifecyclePolicyScopeProcessingAttempt()
         {
@@ -46,12 +46,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGoverna
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttempt();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,10 +62,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGoverna
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "completedDateTime", n => { CompletedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
+                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "startedDateTime", n => { StartedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttemptStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttemptStatus>(); } },
             };
         }
         /// <summary>
@@ -76,10 +76,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGoverna
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDateTimeOffsetValue("completedDateTime", CompletedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PublicError>("error", Error);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PublicError>("error", Error);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteDateTimeOffsetValue("startedDateTime", StartedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttemptStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentityGovernance.LifecyclePolicyScopeProcessingAttemptStatus>("status", Status);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

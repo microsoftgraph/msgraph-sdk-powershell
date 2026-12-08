@@ -5,29 +5,29 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The Zebra FOTA deployment entity that describes settings, deployment device groups required to create a FOTA deployment, and deployment status.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class ZebraFotaDeployment : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class ZebraFotaDeployment : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The Zebra FOTA deployment complex type that describes the settings required to create a FOTA deployment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentSettings? DeploymentSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentSettings? DeploymentSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentSettings DeploymentSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentSettings DeploymentSettings { get; set; }
 #endif
         /// <summary>Represents the deployment status from Zebra. The status is a high level status of the deployment as opposed being a detailed status per device.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus? DeploymentStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus? DeploymentStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus DeploymentStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus DeploymentStatus { get; set; }
 #endif
         /// <summary>A human readable description of the deployment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeployment"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeployment"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeployment CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeployment CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeployment();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeployment();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -71,8 +71,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "deploymentSettings", n => { DeploymentSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentSettings>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentSettings.CreateFromDiscriminatorValue); } },
-                { "deploymentStatus", n => { DeploymentStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus.CreateFromDiscriminatorValue); } },
+                { "deploymentSettings", n => { DeploymentSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentSettings>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentSettings.CreateFromDiscriminatorValue); } },
+                { "deploymentStatus", n => { DeploymentStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus.CreateFromDiscriminatorValue); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "roleScopeTagIds", n => { RoleScopeTagIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -86,8 +86,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentSettings>("deploymentSettings", DeploymentSettings);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus>("deploymentStatus", DeploymentStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentSettings>("deploymentSettings", DeploymentSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus>("deploymentStatus", DeploymentStatus);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteCollectionOfPrimitiveValues<string>("roleScopeTagIds", RoleScopeTagIds);

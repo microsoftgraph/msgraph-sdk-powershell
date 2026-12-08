@@ -98,7 +98,7 @@ public sealed class PeopleDirectiveMigrationTests
             var config = Config(useCollisionData);
             Assert.False(CmdletConfigurator.IsSuppressed(new HttpMethod(method), path, config, apiVersion: "beta"));
             var naming = Naming.Resolve(new OperationInfo(new HttpMethod(method), path), config, apiVersion: "beta");
-            Assert.Equal("MgUserActivityStatistics", naming.Noun);
+            Assert.Equal(ProfileNames.For("MgUserActivityStatistics", "beta"), naming.Noun);
             Assert.Equal(verb, naming.VerbName);
             Assert.Equal(path, naming.SourcePath);
             Assert.Contains(".Analytics.ActivityStatistics", naming.BuilderExpression);
@@ -125,7 +125,7 @@ public sealed class PeopleDirectiveMigrationTests
             var config = Config(useCollisionData);
             Assert.False(CmdletConfigurator.IsSuppressed(new HttpMethod(method), path, config, apiVersion: profile));
             var naming = Naming.Resolve(new OperationInfo(new HttpMethod(method), path), config, apiVersion: profile);
-            Assert.Equal(noun, naming.Noun);
+            Assert.Equal(ProfileNames.For(noun, profile), naming.Noun);
             Assert.Equal(path, naming.SourcePath);
             Assert.Null(CmdletConfigurator.TryGetOverriddenVerb(new HttpMethod(method), path, config, apiVersion: profile));
         }

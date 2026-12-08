@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PrinterShare : global::Microsoft.Graph.PowerShell.Teams.Client.Models.PrinterBase, IParsable
+    public partial class PrinterShare : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PrinterBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>If true, all users and groups can access this printer share. This property supersedes the lists of allowed users and groups defined by the allowedUsers and allowedGroups navigation properties.</summary>
@@ -17,39 +17,39 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>The groups whose users have access to print using the printer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.Group>? AllowedGroups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Group>? AllowedGroups { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.Group> AllowedGroups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Group> AllowedGroups { get; set; }
 #endif
         /// <summary>The users who have access to print using the printer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.User>? AllowedUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.User>? AllowedUsers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.User> AllowedUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.User> AllowedUsers { get; set; }
 #endif
         /// <summary>The DateTimeOffset when the printer share was created. Read-only.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>The printer that this printer share is related to.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.Printer? Printer { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Printer? Printer { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.Printer Printer { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Printer Printer { get; set; }
 #endif
         /// <summary>More data for a printer share as viewed by the signed-in user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.PrinterShareViewpoint? ViewPoint { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PrinterShareViewpoint? ViewPoint { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.PrinterShareViewpoint ViewPoint { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PrinterShareViewpoint ViewPoint { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.PrinterShare"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PrinterShare"/> and sets the default values.
         /// </summary>
         public PrinterShare() : base()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.PrinterShare"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PrinterShare"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.PrinterShare CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PrinterShare CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.PrinterShare();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PrinterShare();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,11 +74,11 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "allowAllUsers", n => { AllowAllUsers = n.GetBoolValue(); } },
-                { "allowedGroups", n => { AllowedGroups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.Group>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.Group.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "allowedUsers", n => { AllowedUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.User>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.User.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "allowedGroups", n => { AllowedGroups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Group>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Group.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "allowedUsers", n => { AllowedUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.User>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.User.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "printer", n => { Printer = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.Printer>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.Printer.CreateFromDiscriminatorValue); } },
-                { "viewPoint", n => { ViewPoint = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.PrinterShareViewpoint>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.PrinterShareViewpoint.CreateFromDiscriminatorValue); } },
+                { "printer", n => { Printer = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Printer>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Printer.CreateFromDiscriminatorValue); } },
+                { "viewPoint", n => { ViewPoint = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PrinterShareViewpoint>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PrinterShareViewpoint.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -90,11 +90,11 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteBoolValue("allowAllUsers", AllowAllUsers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.Group>("allowedGroups", AllowedGroups);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.User>("allowedUsers", AllowedUsers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Group>("allowedGroups", AllowedGroups);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.User>("allowedUsers", AllowedUsers);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.Printer>("printer", Printer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.PrinterShareViewpoint>("viewPoint", ViewPoint);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Printer>("printer", Printer);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PrinterShareViewpoint>("viewPoint", ViewPoint);
         }
     }
 }

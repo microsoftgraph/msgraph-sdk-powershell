@@ -6,11 +6,11 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class MfaCompletionMetric : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class MfaCompletionMetric : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The ID of the Microsoft Entra application. Supports $filter (eq).</summary>
@@ -52,10 +52,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The mfaFailures property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaFailure>? MfaFailures { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaFailure>? MfaFailures { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaFailure> MfaFailures { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaFailure> MfaFailures { get; set; }
 #endif
         /// <summary>The MFA authentication method used by the customers. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -78,12 +78,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaCompletionMetric"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaCompletionMetric"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaCompletionMetric CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaCompletionMetric CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaCompletionMetric();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaCompletionMetric();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -99,7 +99,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 { "factDate", n => { FactDate = n.GetDateValue(); } },
                 { "identityProvider", n => { IdentityProvider = n.GetStringValue(); } },
                 { "language", n => { Language = n.GetStringValue(); } },
-                { "mfaFailures", n => { MfaFailures = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaFailure>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaFailure.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mfaFailures", n => { MfaFailures = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaFailure>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaFailure.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "mfaMethod", n => { MfaMethod = n.GetStringValue(); } },
                 { "os", n => { Os = n.GetStringValue(); } },
                 { "successCount", n => { SuccessCount = n.GetLongValue(); } },
@@ -119,7 +119,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             writer.WriteDateValue("factDate", FactDate);
             writer.WriteStringValue("identityProvider", IdentityProvider);
             writer.WriteStringValue("language", Language);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaFailure>("mfaFailures", MfaFailures);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaFailure>("mfaFailures", MfaFailures);
             writer.WriteStringValue("mfaMethod", MfaMethod);
             writer.WriteStringValue("os", Os);
             writer.WriteLongValue("successCount", SuccessCount);

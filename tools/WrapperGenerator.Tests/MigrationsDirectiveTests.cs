@@ -65,7 +65,7 @@ public sealed class MigrationsDirectiveTests
             Assert.False(CmdletConfigurator.IsSuppressed(new HttpMethod(method), path, config, apiVersion: "beta"));
             var naming = Naming.Resolve(new OperationInfo(new HttpMethod(method), path, Kind: kind), config, apiVersion: "beta");
             Assert.Equal(verb, naming.VerbName);
-            Assert.Equal(noun, naming.Noun);
+            Assert.Equal(ProfileNames.For(noun, "beta"), naming.Noun);
         }
     }
 
@@ -191,19 +191,19 @@ public sealed class MigrationsDirectiveTests
             var files = Directory.GetFiles(output, "*.g.cs");
             string[] expected =
             [
-                "GetMgCrossTenantMigrationJob.g.cs",
-                "GetMgCrossTenantMigrationJob_Get.g.cs",
-                "GetMgCrossTenantMigrationJob_List.g.cs",
-                "GetMgCrossTenantMigrationJobUser.g.cs",
-                "GetMgCrossTenantMigrationJobUser_Get.g.cs",
-                "GetMgCrossTenantMigrationJobUser_List.g.cs",
-                "MoveMgCrossTenantMigrationJob.g.cs",
-                "NewMgCrossTenantMigrationJob.g.cs",
-                "RemoveMgCrossTenantMigrationJob.g.cs",
-                "StopMgCrossTenantMigrationJob.g.cs",
-                "StopMgCrossTenantMigrationJobUser.g.cs",
-                "TestMgCrossTenantMigrationJob.g.cs",
-                "UpdateMgCrossTenantMigrationJob.g.cs",
+                ProfileNames.For("GetMgCrossTenantMigrationJob.g.cs", profile),
+                ProfileNames.For("GetMgCrossTenantMigrationJob_Get.g.cs", profile),
+                ProfileNames.For("GetMgCrossTenantMigrationJob_List.g.cs", profile),
+                ProfileNames.For("GetMgCrossTenantMigrationJobUser.g.cs", profile),
+                ProfileNames.For("GetMgCrossTenantMigrationJobUser_Get.g.cs", profile),
+                ProfileNames.For("GetMgCrossTenantMigrationJobUser_List.g.cs", profile),
+                ProfileNames.For("MoveMgCrossTenantMigrationJob.g.cs", profile),
+                ProfileNames.For("NewMgCrossTenantMigrationJob.g.cs", profile),
+                ProfileNames.For("RemoveMgCrossTenantMigrationJob.g.cs", profile),
+                ProfileNames.For("StopMgCrossTenantMigrationJob.g.cs", profile),
+                ProfileNames.For("StopMgCrossTenantMigrationJobUser.g.cs", profile),
+                ProfileNames.For("TestMgCrossTenantMigrationJob.g.cs", profile),
+                ProfileNames.For("UpdateMgCrossTenantMigrationJob.g.cs", profile),
             ];
             Assert.Equal(expected.OrderBy(name => name), files.Select(Path.GetFileName).OrderBy(name => name));
             Assert.All(files, file => Assert.Contains("[GraphRoute(", File.ReadAllText(file)));
@@ -216,7 +216,7 @@ public sealed class MigrationsDirectiveTests
                 Assert.DoesNotContain("GetRequestAdapter()", source);
                 Assert.DoesNotContain($"GetRequestAdapter(\"{(profile == "beta" ? "v1.0" : "beta")}\")", source);
             });
-            var update = File.ReadAllText(Path.Combine(output, "UpdateMgCrossTenantMigrationJob.g.cs"));
+            var update = File.ReadAllText(Path.Combine(output, ProfileNames.For("UpdateMgCrossTenantMigrationJob.g.cs", profile)));
             Assert.Single(System.Text.RegularExpressions.Regex.Matches(update, @"\.PatchAsync\("));
             Assert.DoesNotContain(".GetAsync(", update);
             Assert.DoesNotContain("GetRequestBuilder", update);
@@ -228,9 +228,9 @@ public sealed class MigrationsDirectiveTests
             Assert.DoesNotContain("PassThru", update);
             Assert.DoesNotContain("Refetch", update);
             Assert.Contains("DefaultParameterSetName = \"List\"", File.ReadAllText(
-                Path.Combine(output, "GetMgCrossTenantMigrationJob.g.cs")));
+                Path.Combine(output, ProfileNames.For("GetMgCrossTenantMigrationJob.g.cs", profile))));
             Assert.Contains("DefaultParameterSetName = \"List\"", File.ReadAllText(
-                Path.Combine(output, "GetMgCrossTenantMigrationJobUser.g.cs")));
+                Path.Combine(output, ProfileNames.For("GetMgCrossTenantMigrationJobUser.g.cs", profile))));
         }
         finally
         {

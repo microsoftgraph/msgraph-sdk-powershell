@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models
 {
     /// <summary>
     /// The user experience analytics summary of Devices not windows autopilot ready.
@@ -30,7 +30,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
         /// <summary>The count of windows 10 devices that are Intune and co-managed. Read-only.</summary>
         public int? TotalWindows10DevicesWithoutTenantAttached { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary"/> and sets the default values.
         /// </summary>
         public UserExperienceAnalyticsAutopilotDevicesSummary()
         {
@@ -39,12 +39,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary();
         }
         /// <summary>
         /// The deserialization information for the current model

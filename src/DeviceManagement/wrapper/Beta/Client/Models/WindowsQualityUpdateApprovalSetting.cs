@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Entity to record approval settings for windows quality update policies
@@ -16,7 +16,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Enum type to describe the approval type for different type of quality updates.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdatePolicyApprovalMethodType? ApprovalMethodType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdatePolicyApprovalMethodType? ApprovalMethodType { get; set; }
         /// <summary>The deferral days for auto approval type, not applicable for manual approve</summary>
         public int? DeferredDeploymentInDay { get; set; }
         /// <summary>The OdataType property</summary>
@@ -28,11 +28,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The publishing cadence of the quality update. Possible values are: monthly, outOfBand. This property cannot be modified and is automatically populated when the catalog is created.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateCadence? WindowsQualityUpdateCadence { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateCadence? WindowsQualityUpdateCadence { get; set; }
         /// <summary>Windows quality update category</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateCategory? WindowsQualityUpdateCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateCategory? WindowsQualityUpdateCategory { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateApprovalSetting"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateApprovalSetting"/> and sets the default values.
         /// </summary>
         public WindowsQualityUpdateApprovalSetting()
         {
@@ -41,12 +41,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateApprovalSetting"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateApprovalSetting"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateApprovalSetting CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateApprovalSetting CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateApprovalSetting();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateApprovalSetting();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,11 +56,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "approvalMethodType", n => { ApprovalMethodType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdatePolicyApprovalMethodType>(); } },
+                { "approvalMethodType", n => { ApprovalMethodType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdatePolicyApprovalMethodType>(); } },
                 { "deferredDeploymentInDay", n => { DeferredDeploymentInDay = n.GetIntValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "windowsQualityUpdateCadence", n => { WindowsQualityUpdateCadence = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateCadence>(); } },
-                { "windowsQualityUpdateCategory", n => { WindowsQualityUpdateCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateCategory>(); } },
+                { "windowsQualityUpdateCadence", n => { WindowsQualityUpdateCadence = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateCadence>(); } },
+                { "windowsQualityUpdateCategory", n => { WindowsQualityUpdateCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateCategory>(); } },
             };
         }
         /// <summary>
@@ -70,11 +70,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdatePolicyApprovalMethodType>("approvalMethodType", ApprovalMethodType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdatePolicyApprovalMethodType>("approvalMethodType", ApprovalMethodType);
             writer.WriteIntValue("deferredDeploymentInDay", DeferredDeploymentInDay);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateCadence>("windowsQualityUpdateCadence", WindowsQualityUpdateCadence);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateCategory>("windowsQualityUpdateCategory", WindowsQualityUpdateCategory);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateCadence>("windowsQualityUpdateCadence", WindowsQualityUpdateCadence);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateCategory>("windowsQualityUpdateCategory", WindowsQualityUpdateCategory);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models
 {
     /// <summary>
     /// Support for this Entity is being deprecated starting May 2026 &amp; will no longer be supported.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DeviceConfigurationState : global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Entity, IParsable
+    public partial class DeviceConfigurationState : global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Entity, IParsable
     {
         /// <summary>The name of the policy for this policyBase</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -22,19 +22,19 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>Supported platform types for policies.</summary>
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.PolicyPlatformType? PlatformType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.PolicyPlatformType? PlatformType { get; set; }
         /// <summary>Count of how many setting a policy holds</summary>
         public int? SettingCount { get; set; }
         /// <summary>The settingStates property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DeviceConfigurationSettingState>? SettingStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DeviceConfigurationSettingState>? SettingStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DeviceConfigurationSettingState> SettingStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DeviceConfigurationSettingState> SettingStates { get; set; }
 #endif
         /// <summary>The state property</summary>
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.ComplianceStatus? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.ComplianceStatus? State { get; set; }
         /// <summary>User unique identifier, must be Guid</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DeviceConfigurationState"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DeviceConfigurationState"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DeviceConfigurationState CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DeviceConfigurationState CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DeviceConfigurationState();
+            return new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DeviceConfigurationState();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -72,10 +72,10 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "platformType", n => { PlatformType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.PolicyPlatformType>(); } },
+                { "platformType", n => { PlatformType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.PolicyPlatformType>(); } },
                 { "settingCount", n => { SettingCount = n.GetIntValue(); } },
-                { "settingStates", n => { SettingStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DeviceConfigurationSettingState>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DeviceConfigurationSettingState.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.ComplianceStatus>(); } },
+                { "settingStates", n => { SettingStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DeviceConfigurationSettingState>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DeviceConfigurationSettingState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.ComplianceStatus>(); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
                 { "version", n => { Version = n.GetIntValue(); } },
@@ -90,10 +90,10 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.PolicyPlatformType>("platformType", PlatformType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.PolicyPlatformType>("platformType", PlatformType);
             writer.WriteIntValue("settingCount", SettingCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.DeviceConfigurationSettingState>("settingStates", SettingStates);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.ComplianceStatus>("state", State);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.DeviceConfigurationSettingState>("settingStates", SettingStates);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.ComplianceStatus>("state", State);
             writer.WriteStringValue("userId", UserId);
             writer.WriteStringValue("userPrincipalName", UserPrincipalName);
             writer.WriteIntValue("version", Version);

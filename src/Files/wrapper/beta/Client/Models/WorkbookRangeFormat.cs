@@ -5,38 +5,38 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WorkbookRangeFormat : global::Microsoft.Graph.PowerShell.Files.Client.Models.Entity, IParsable
+    public partial class WorkbookRangeFormat : global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Collection of border objects that apply to the overall range selected Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeBorder>? Borders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeBorder>? Borders { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeBorder> Borders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeBorder> Borders { get; set; }
 #endif
         /// <summary>The width of all columns within the range. If the column widths aren&apos;t uniform, null will be returned.</summary>
         public double? ColumnWidth { get; set; }
         /// <summary>Returns the fill object defined on the overall range. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFill? Fill { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFill? Fill { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFill Fill { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFill Fill { get; set; }
 #endif
         /// <summary>Returns the font object defined on the overall range selected Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFont? Font { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFont? Font { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFont Font { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFont Font { get; set; }
 #endif
         /// <summary>The horizontal alignment for the specified object. The possible values are: General, Left, Center, Right, Fill, Justify, CenterAcrossSelection, Distributed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,10 +49,10 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>Returns the format protection object for a range. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookFormatProtection? Protection { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookFormatProtection? Protection { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookFormatProtection Protection { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookFormatProtection Protection { get; set; }
 #endif
         /// <summary>The height of all rows in the range. If the row heights aren&apos;t uniform null will be returned.</summary>
         public double? RowHeight { get; set; }
@@ -69,12 +69,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFormat"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFormat"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFormat CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFormat CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFormat();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFormat();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -84,12 +84,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "borders", n => { Borders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeBorder>(global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeBorder.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "borders", n => { Borders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeBorder>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeBorder.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "columnWidth", n => { ColumnWidth = n.GetDoubleValue(); } },
-                { "fill", n => { Fill = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFill>(global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFill.CreateFromDiscriminatorValue); } },
-                { "font", n => { Font = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFont>(global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFont.CreateFromDiscriminatorValue); } },
+                { "fill", n => { Fill = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFill>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFill.CreateFromDiscriminatorValue); } },
+                { "font", n => { Font = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFont>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFont.CreateFromDiscriminatorValue); } },
                 { "horizontalAlignment", n => { HorizontalAlignment = n.GetStringValue(); } },
-                { "protection", n => { Protection = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookFormatProtection>(global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookFormatProtection.CreateFromDiscriminatorValue); } },
+                { "protection", n => { Protection = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookFormatProtection>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookFormatProtection.CreateFromDiscriminatorValue); } },
                 { "rowHeight", n => { RowHeight = n.GetDoubleValue(); } },
                 { "verticalAlignment", n => { VerticalAlignment = n.GetStringValue(); } },
                 { "wrapText", n => { WrapText = n.GetBoolValue(); } },
@@ -103,12 +103,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeBorder>("borders", Borders);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeBorder>("borders", Borders);
             writer.WriteDoubleValue("columnWidth", ColumnWidth);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFill>("fill", Fill);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFont>("font", Font);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFill>("fill", Fill);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFont>("font", Font);
             writer.WriteStringValue("horizontalAlignment", HorizontalAlignment);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookFormatProtection>("protection", Protection);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookFormatProtection>("protection", Protection);
             writer.WriteDoubleValue("rowHeight", RowHeight);
             writer.WriteStringValue("verticalAlignment", VerticalAlignment);
             writer.WriteBoolValue("wrapText", WrapText);

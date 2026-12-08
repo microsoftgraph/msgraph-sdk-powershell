@@ -50,7 +50,7 @@ public sealed class FilesDirectiveMigrationTests
             await new PowerShellWrapperGenerationService(document,
                 new GeneratorConfig("Microsoft.Graph.PowerShell.Files.Client", output),
                 NullLogger.Instance, apiVersion: profile).GenerateAsync(CancellationToken.None);
-            var source = File.ReadAllText(Path.Combine(output, "UpdateMgDriveItem.g.cs"));
+            var source = File.ReadAllText(Path.Combine(output, ProfileNames.For("UpdateMgDriveItem.g.cs", profile)));
             Assert.Contains("PatchAsync(body", source);
             Assert.Contains($"GetRequestAdapter(\"{profile}\")", source);
             Assert.Contains("AddRequestHeaders(requestConfiguration.Headers)", source);
@@ -159,12 +159,12 @@ public sealed class FilesDirectiveMigrationTests
             await new PowerShellWrapperGenerationService(document,
                 new GeneratorConfig("Microsoft.Graph.PowerShell.Files.Client", output, useCollisionData),
                 NullLogger.Instance, apiVersion: profile).GenerateAsync(CancellationToken.None);
-            var singleton = File.ReadAllText(Path.Combine(output, "GetMgShareListItem.g.cs"));
+            var singleton = File.ReadAllText(Path.Combine(output, ProfileNames.For("GetMgShareListItem.g.cs", profile)));
             Assert.Contains($"[GraphRoute(\"GET\", \"{SharedListSingleton}\")]", singleton);
             Assert.Contains($"GetRequestAdapter(\"{profile}\")", singleton);
             Assert.DoesNotContain("GetRequestAdapter()", singleton);
             Assert.DoesNotContain("public string Route", singleton);
-            var collectionPath = Path.Combine(output, "GetMgShareListContainedItem.g.cs");
+            var collectionPath = Path.Combine(output, ProfileNames.For("GetMgShareListContainedItem.g.cs", profile));
             if (profile == "v1.0" && useCollisionData)
                 Assert.False(File.Exists(collectionPath)); // Preserve existing v1.0 derived suppression.
             else
@@ -203,12 +203,12 @@ public sealed class FilesDirectiveMigrationTests
         {
             var naming = Naming.Resolve(new OperationInfo(HttpMethod.Get, path), config, apiVersion: profile);
             Assert.Equal("Get", naming.VerbName);
-            Assert.Equal($"Mg{noun}", naming.Noun);
+            Assert.Equal(ProfileNames.For($"Mg{noun}", profile), naming.Noun);
             Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Get, path, config, apiVersion: profile));
             Assert.Equal("Unchanged", CmdletConfigurator.ApplyNounOverrides(HttpMethod.Patch, path, "Unchanged", config, apiVersion: profile));
         }
-        Assert.Equal("MgGroupDrive", Naming.Resolve(new OperationInfo(HttpMethod.Get, "/groups/{group-id}/drives"), config, apiVersion: profile).Noun);
-        Assert.Equal("MgUserDrive", Naming.Resolve(new OperationInfo(HttpMethod.Get, "/users/{user-id}/drives"), config, apiVersion: profile).Noun);
+        Assert.Equal(ProfileNames.For("MgGroupDrive", profile), Naming.Resolve(new OperationInfo(HttpMethod.Get, "/groups/{group-id}/drives"), config, apiVersion: profile).Noun);
+        Assert.Equal(ProfileNames.For("MgUserDrive", profile), Naming.Resolve(new OperationInfo(HttpMethod.Get, "/users/{user-id}/drives"), config, apiVersion: profile).Noun);
     }
 
     [Theory]

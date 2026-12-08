@@ -5,37 +5,37 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement
 {
     /// <summary>
     /// A connected source-control repository that delivers security content as code(the customer-facing shape of the internal Source Control resource). Tenant is resolvedfrom the caller token; there is no subscription, resource group, or workspace in the path.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class ContentManagementRepository : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class ContentManagementRepository : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     {
         /// <summary>Content kinds this repository is configured to deploy. The possible values are: customDetection, unknownFutureValue, defenderWorkbook. Use the Prefer: include-unknown-enum-members request header to get defenderWorkbook.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryContentType?>? ContentTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryContentType?>? ContentTypes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryContentType?> ContentTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryContentType?> ContentTypes { get; set; }
 #endif
         /// <summary>Bring-your-own deployment identity used for deployment. Optional; when omitted the platform-managed identity path is used. Provide a service principal or a managed identity. Immutable after connecting.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.DeploymentIdentity? DeploymentIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.DeploymentIdentity? DeploymentIdentity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.DeploymentIdentity DeploymentIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.DeploymentIdentity DeploymentIdentity { get; set; }
 #endif
         /// <summary>Optional Azure deployment scope, immutable after connecting the repository.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.DeploymentScope? DeploymentScope { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.DeploymentScope? DeploymentScope { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.DeploymentScope DeploymentScope { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.DeploymentScope DeploymentScope { get; set; }
 #endif
         /// <summary>Optional description of the connection.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -56,62 +56,62 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentMana
         /// <summary>Status of the most recent deployment from this repository. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo? LastDeploymentInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo? LastDeploymentInfo { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo LastDeploymentInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo LastDeploymentInfo { get; private set; }
 #endif
         /// <summary>The setup pull request opened for this connection, when applicable. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest? PullRequest { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest? PullRequest { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest PullRequest { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest PullRequest { get; private set; }
 #endif
         /// <summary>Source-control provider.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryType? RepoType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryType? RepoType { get; set; }
         /// <summary>Service principal / managed identity used by the connection. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryServicePrincipal? ServicePrincipal { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryServicePrincipal? ServicePrincipal { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryServicePrincipal ServicePrincipal { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryServicePrincipal ServicePrincipal { get; private set; }
 #endif
         /// <summary>Repository location settings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositorySettings? SourceLocation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositorySettings? SourceLocation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositorySettings SourceLocation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositorySettings SourceLocation { get; set; }
 #endif
         /// <summary>Creation and last modification provenance. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.SystemData? SystemData { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.SystemData? SystemData { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.SystemData SystemData { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.SystemData SystemData { get; private set; }
 #endif
         /// <summary>Workload identity federation details for the connection, when configured. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryWorkloadIdentityFederation? WorkloadIdentityFederation { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryWorkloadIdentityFederation? WorkloadIdentityFederation { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryWorkloadIdentityFederation WorkloadIdentityFederation { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryWorkloadIdentityFederation WorkloadIdentityFederation { get; private set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.ContentManagementRepository"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.ContentManagementRepository"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.ContentManagementRepository CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.ContentManagementRepository CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.ContentManagementRepository();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.ContentManagementRepository();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -121,18 +121,18 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentMana
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "contentTypes", n => { ContentTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryContentType>()?.AsList(); } },
-                { "deploymentIdentity", n => { DeploymentIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.DeploymentIdentity>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.DeploymentIdentity.CreateFromDiscriminatorValue); } },
-                { "deploymentScope", n => { DeploymentScope = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.DeploymentScope>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.DeploymentScope.CreateFromDiscriminatorValue); } },
+                { "contentTypes", n => { ContentTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryContentType>()?.AsList(); } },
+                { "deploymentIdentity", n => { DeploymentIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.DeploymentIdentity>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.DeploymentIdentity.CreateFromDiscriminatorValue); } },
+                { "deploymentScope", n => { DeploymentScope = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.DeploymentScope>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.DeploymentScope.CreateFromDiscriminatorValue); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "lastDeploymentInfo", n => { LastDeploymentInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo.CreateFromDiscriminatorValue); } },
-                { "pullRequest", n => { PullRequest = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest.CreateFromDiscriminatorValue); } },
-                { "repoType", n => { RepoType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryType>(); } },
-                { "servicePrincipal", n => { ServicePrincipal = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryServicePrincipal>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryServicePrincipal.CreateFromDiscriminatorValue); } },
-                { "sourceLocation", n => { SourceLocation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositorySettings>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositorySettings.CreateFromDiscriminatorValue); } },
-                { "systemData", n => { SystemData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.SystemData>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.SystemData.CreateFromDiscriminatorValue); } },
-                { "workloadIdentityFederation", n => { WorkloadIdentityFederation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryWorkloadIdentityFederation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryWorkloadIdentityFederation.CreateFromDiscriminatorValue); } },
+                { "lastDeploymentInfo", n => { LastDeploymentInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryDeploymentInfo.CreateFromDiscriminatorValue); } },
+                { "pullRequest", n => { PullRequest = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest.CreateFromDiscriminatorValue); } },
+                { "repoType", n => { RepoType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryType>(); } },
+                { "servicePrincipal", n => { ServicePrincipal = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryServicePrincipal>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryServicePrincipal.CreateFromDiscriminatorValue); } },
+                { "sourceLocation", n => { SourceLocation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositorySettings>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositorySettings.CreateFromDiscriminatorValue); } },
+                { "systemData", n => { SystemData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.SystemData>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.SystemData.CreateFromDiscriminatorValue); } },
+                { "workloadIdentityFederation", n => { WorkloadIdentityFederation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryWorkloadIdentityFederation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryWorkloadIdentityFederation.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -143,13 +143,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentMana
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryContentType>("contentTypes", ContentTypes);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.DeploymentIdentity>("deploymentIdentity", DeploymentIdentity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.DeploymentScope>("deploymentScope", DeploymentScope);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryContentType>("contentTypes", ContentTypes);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.DeploymentIdentity>("deploymentIdentity", DeploymentIdentity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.DeploymentScope>("deploymentScope", DeploymentScope);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryType>("repoType", RepoType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositorySettings>("sourceLocation", SourceLocation);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryType>("repoType", RepoType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositorySettings>("sourceLocation", SourceLocation);
         }
     }
 }

@@ -6,11 +6,11 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PrintUsage : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class PrintUsage : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The blackAndWhitePageCount property</summary>
@@ -38,17 +38,17 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.PrintUsage"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PrintUsage"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.PrintUsage CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PrintUsage CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.printUsageByPrinter" => new global::Microsoft.Graph.PowerShell.Reports.Client.Models.PrintUsageByPrinter(),
-                "#microsoft.graph.printUsageByUser" => new global::Microsoft.Graph.PowerShell.Reports.Client.Models.PrintUsageByUser(),
-                _ => new global::Microsoft.Graph.PowerShell.Reports.Client.Models.PrintUsage(),
+                "#microsoft.graph.printUsageByPrinter" => new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PrintUsageByPrinter(),
+                "#microsoft.graph.printUsageByUser" => new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PrintUsageByUser(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PrintUsage(),
             };
         }
         /// <summary>

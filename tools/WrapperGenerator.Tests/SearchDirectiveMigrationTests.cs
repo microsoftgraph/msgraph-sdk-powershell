@@ -179,31 +179,31 @@ public sealed class SearchDirectiveMigrationTests
                 }
             }
 
-            AssertEmitted(output, "GetMgExternalConnection_List.g.cs", "GET", "/external/connections");
-            AssertEmitted(output, "GetMgExternalConnection_Get.g.cs", "GET", ConnectionPath);
-            AssertEmitted(output, "NewMgExternalConnection.g.cs", "POST", "/external/connections");
-            AssertEmitted(output, "UpdateMgExternalConnection.g.cs", "PATCH", ConnectionPath);
-            AssertEmitted(output, "RemoveMgExternalConnection.g.cs", "DELETE", ConnectionPath);
-            AssertEmitted(output, "SetMgExternalConnectionItem.g.cs", "PUT", ItemPath);
-            AssertEmitted(output, "GetMgExternalConnectionSchema.g.cs", "GET", SchemaPath);
-            AssertEmitted(output, "UpdateMgExternalConnectionSchema.g.cs", "PATCH", SchemaPath);
-            AssertEmitted(output, "GetMgSearchBookmark_List.g.cs", "GET", "/search/bookmarks");
-            AssertEmitted(output, "GetMgSearchBookmark_Get.g.cs", "GET", "/search/bookmarks/{bookmark-id}");
-            AssertEmitted(output, queryFile, "POST", "/search/query");
-            Assert.False(File.Exists(Path.Combine(output,
-                queryFile == "InvokeMgQuerySearch.g.cs" ? "InvokeMgSearchQuery.g.cs" : "InvokeMgQuerySearch.g.cs")));
+            AssertEmitted(output, ProfileNames.For("GetMgExternalConnection_List.g.cs", profile), "GET", "/external/connections");
+            AssertEmitted(output, ProfileNames.For("GetMgExternalConnection_Get.g.cs", profile), "GET", ConnectionPath);
+            AssertEmitted(output, ProfileNames.For("NewMgExternalConnection.g.cs", profile), "POST", "/external/connections");
+            AssertEmitted(output, ProfileNames.For("UpdateMgExternalConnection.g.cs", profile), "PATCH", ConnectionPath);
+            AssertEmitted(output, ProfileNames.For("RemoveMgExternalConnection.g.cs", profile), "DELETE", ConnectionPath);
+            AssertEmitted(output, ProfileNames.For("SetMgExternalConnectionItem.g.cs", profile), "PUT", ItemPath);
+            AssertEmitted(output, ProfileNames.For("GetMgExternalConnectionSchema.g.cs", profile), "GET", SchemaPath);
+            AssertEmitted(output, ProfileNames.For("UpdateMgExternalConnectionSchema.g.cs", profile), "PATCH", SchemaPath);
+            AssertEmitted(output, ProfileNames.For("GetMgSearchBookmark_List.g.cs", profile), "GET", "/search/bookmarks");
+            AssertEmitted(output, ProfileNames.For("GetMgSearchBookmark_Get.g.cs", profile), "GET", "/search/bookmarks/{bookmark-id}");
+            AssertEmitted(output, ProfileNames.For(queryFile, profile), "POST", "/search/query");
+            Assert.False(File.Exists(Path.Combine(output, ProfileNames.For(
+                queryFile == "InvokeMgQuerySearch.g.cs" ? "InvokeMgSearchQuery.g.cs" : "InvokeMgQuerySearch.g.cs", profile))));
 
             if (profile == "beta")
             {
-                AssertEmitted(output, "GetMgExternalConnectionQuota.g.cs", "GET", QuotaPath);
-                AssertEmitted(output, "UpdateMgExternalConnectionQuota.g.cs", "PATCH", QuotaPath);
-                AssertEmitted(output, "RemoveMgExternalConnectionQuota.g.cs", "DELETE", QuotaPath);
+                AssertEmitted(output, ProfileNames.For("GetMgExternalConnectionQuota.g.cs", profile), "GET", QuotaPath);
+                AssertEmitted(output, ProfileNames.For("UpdateMgExternalConnectionQuota.g.cs", profile), "PATCH", QuotaPath);
+                AssertEmitted(output, ProfileNames.For("RemoveMgExternalConnectionQuota.g.cs", profile), "DELETE", QuotaPath);
                 AssertIndustryDataCommands(output);
             }
             else
             {
-                Assert.Empty(Directory.GetFiles(output, "*MgExternalConnectionQuota.g.cs"));
-                Assert.Empty(Directory.GetFiles(output, "*MgExternalIndustryData*.g.cs"));
+                Assert.Empty(Directory.GetFiles(output, ProfileNames.For("*MgExternalConnectionQuota.g.cs", profile)));
+                Assert.Empty(Directory.GetFiles(output, ProfileNames.For("*MgExternalIndustryData*.g.cs", profile)));
             }
         }
         finally
@@ -230,7 +230,7 @@ public sealed class SearchDirectiveMigrationTests
         })
         {
             var naming = Naming.Resolve(new OperationInfo(HttpMethod.Get, path, Kind: kind), config, apiVersion: profile);
-            Assert.Equal("Mg" + expected, naming.Noun);
+            Assert.Equal(ProfileNames.For("Mg", profile) + expected, naming.Noun);
             Assert.Equal(expected, CmdletConfigurator.ApplyNounOverrides(HttpMethod.Get, path, expected, config, apiVersion: profile));
             Assert.Null(CmdletConfigurator.TryGetOverriddenVerb(HttpMethod.Get, path, config, apiVersion: profile));
             Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Get, path, config, apiVersion: profile));
@@ -240,17 +240,17 @@ public sealed class SearchDirectiveMigrationTests
 
     private static void AssertIndustryDataCommands(string output)
     {
-        const string statistics = "GetMgExternalIndustryDataRunStatistics";
-        const string activity = "GetMgExternalIndustryDataRunActivity";
+        const string statistics = "GetMgBetaExternalIndustryDataRunStatistics";
+        const string activity = "GetMgBetaExternalIndustryDataRunActivity";
         AssertEmitted(output, statistics + ".g.cs", "GET", RunPath + StatisticsFunction);
-        AssertEmitted(output, "GetMgExternalIndustryDataRunGetStatistics.g.cs", "GET", RunsPath + StatisticsFunction);
+        AssertEmitted(output, "GetMgBetaExternalIndustryDataRunGetStatistics.g.cs", "GET", RunsPath + StatisticsFunction);
         AssertEmitted(output, activity + "_List.g.cs", "GET", RunActivitiesPath);
         AssertEmitted(output, activity + "_Get.g.cs", "GET", RunActivityPath);
         AssertEmitted(output, activity + "Flow.g.cs", "GET", ActivityPath);
         var activityDispatcher = File.ReadAllText(Path.Combine(output, activity + ".g.cs"));
         Assert.Contains("DefaultParameterSetName = \"List\"", activityDispatcher);
         Assert.DoesNotContain("public string Route", activityDispatcher);
-        Assert.Empty(Directory.GetFiles(output, "*MgExternalIndustryData*_Route*.g.cs"));
+        Assert.Empty(Directory.GetFiles(output, "*MgBetaExternalIndustryData*_Route*.g.cs"));
         var runActivityWorker = File.ReadAllText(Path.Combine(output, activity + "_Get.g.cs"));
         var nestedActivityWorker = File.ReadAllText(Path.Combine(output, activity + "Flow.g.cs"));
         Assert.Contains(".IndustryDataRunActivity)", runActivityWorker);

@@ -6,7 +6,7 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -18,10 +18,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Information about the company or employer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.CompanyDetail? Company { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CompanyDetail? Company { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.CompanyDetail Company { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CompanyDetail Company { get; set; }
 #endif
         /// <summary>A description for the position in question.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -110,7 +110,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string Summary { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.PositionDetail"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PositionDetail"/> and sets the default values.
         /// </summary>
         public PositionDetail()
         {
@@ -119,12 +119,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.PositionDetail"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PositionDetail"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.PositionDetail CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PositionDetail CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.PositionDetail();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PositionDetail();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -134,7 +134,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "company", n => { Company = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.CompanyDetail>(global::Microsoft.Graph.PowerShell.Security.Client.Models.CompanyDetail.CreateFromDiscriminatorValue); } },
+                { "company", n => { Company = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CompanyDetail>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CompanyDetail.CreateFromDiscriminatorValue); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "employeeId", n => { EmployeeId = n.GetStringValue(); } },
                 { "employeeType", n => { EmployeeType = n.GetStringValue(); } },
@@ -157,7 +157,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.CompanyDetail>("company", Company);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CompanyDetail>("company", Company);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("employeeId", EmployeeId);
             writer.WriteStringValue("employeeType", EmployeeType);

@@ -5,15 +5,15 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TokenLifetimePolicy : global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.StsPolicy, IParsable
+    public partial class TokenLifetimePolicy : global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.StsPolicy, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.TokenLifetimePolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.TokenLifetimePolicy"/> and sets the default values.
         /// </summary>
         public TokenLifetimePolicy() : base()
         {
@@ -22,12 +22,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.TokenLifetimePolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.TokenLifetimePolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.TokenLifetimePolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.TokenLifetimePolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.TokenLifetimePolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.TokenLifetimePolicy();
         }
         /// <summary>
         /// The deserialization information for the current model

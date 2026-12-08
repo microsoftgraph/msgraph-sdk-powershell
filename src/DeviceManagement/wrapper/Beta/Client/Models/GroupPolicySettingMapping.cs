@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The Group Policy setting to MDM/Intune mapping.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class GroupPolicySettingMapping : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class GroupPolicySettingMapping : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Admx Group Policy Id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -66,7 +66,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string MdmSettingUri { get; set; }
 #endif
         /// <summary>Mdm Support Status of the setting.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MdmSupportedState? MdmSupportedState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MdmSupportedState? MdmSupportedState { get; set; }
         /// <summary>Parent Id of the group policy setting.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -116,9 +116,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string SettingName { get; set; }
 #endif
         /// <summary>Scope of the group policy setting.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingScope? SettingScope { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingScope? SettingScope { get; set; }
         /// <summary>Setting type of the group policy.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingType? SettingType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingType? SettingType { get; set; }
         /// <summary>The value of this group policy setting.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -146,12 +146,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingMapping"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingMapping"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingMapping CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingMapping CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingMapping();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingMapping();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -169,15 +169,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "mdmCspName", n => { MdmCspName = n.GetStringValue(); } },
                 { "mdmMinimumOSVersion", n => { MdmMinimumOSVersion = n.GetIntValue(); } },
                 { "mdmSettingUri", n => { MdmSettingUri = n.GetStringValue(); } },
-                { "mdmSupportedState", n => { MdmSupportedState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MdmSupportedState>(); } },
+                { "mdmSupportedState", n => { MdmSupportedState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MdmSupportedState>(); } },
                 { "parentId", n => { ParentId = n.GetStringValue(); } },
                 { "settingCategory", n => { SettingCategory = n.GetStringValue(); } },
                 { "settingDisplayName", n => { SettingDisplayName = n.GetStringValue(); } },
                 { "settingDisplayValue", n => { SettingDisplayValue = n.GetStringValue(); } },
                 { "settingDisplayValueType", n => { SettingDisplayValueType = n.GetStringValue(); } },
                 { "settingName", n => { SettingName = n.GetStringValue(); } },
-                { "settingScope", n => { SettingScope = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingScope>(); } },
-                { "settingType", n => { SettingType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingType>(); } },
+                { "settingScope", n => { SettingScope = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingScope>(); } },
+                { "settingType", n => { SettingType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingType>(); } },
                 { "settingValue", n => { SettingValue = n.GetStringValue(); } },
                 { "settingValueDisplayUnits", n => { SettingValueDisplayUnits = n.GetStringValue(); } },
                 { "settingValueType", n => { SettingValueType = n.GetStringValue(); } },
@@ -199,15 +199,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("mdmCspName", MdmCspName);
             writer.WriteIntValue("mdmMinimumOSVersion", MdmMinimumOSVersion);
             writer.WriteStringValue("mdmSettingUri", MdmSettingUri);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MdmSupportedState>("mdmSupportedState", MdmSupportedState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MdmSupportedState>("mdmSupportedState", MdmSupportedState);
             writer.WriteStringValue("parentId", ParentId);
             writer.WriteStringValue("settingCategory", SettingCategory);
             writer.WriteStringValue("settingDisplayName", SettingDisplayName);
             writer.WriteStringValue("settingDisplayValue", SettingDisplayValue);
             writer.WriteStringValue("settingDisplayValueType", SettingDisplayValueType);
             writer.WriteStringValue("settingName", SettingName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingScope>("settingScope", SettingScope);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingType>("settingType", SettingType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingScope>("settingScope", SettingScope);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingType>("settingType", SettingType);
             writer.WriteStringValue("settingValue", SettingValue);
             writer.WriteStringValue("settingValueDisplayUnits", SettingValueDisplayUnits);
             writer.WriteStringValue("settingValueType", SettingValueType);

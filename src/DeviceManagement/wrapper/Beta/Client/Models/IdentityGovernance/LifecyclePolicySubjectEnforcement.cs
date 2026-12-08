@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -19,11 +19,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGove
         /// <summary>Indicates whether enforcement reached a terminal state.</summary>
         public bool? IsTerminal { get; set; }
         /// <summary>The lastAction property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyEnforcementActionState? LastAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyEnforcementActionState? LastAction { get; set; }
         /// <summary>The date and time when the last enforcement action completed.</summary>
         public DateTimeOffset? LastActionDateTime { get; set; }
         /// <summary>The next enforcement action. The possible values are: nonComplianceNotification, firstNotification, secondNotification, finalNotification, disable, disableNotification, delete, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyNextEnforcementAction? NextAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyNextEnforcementAction? NextAction { get; set; }
         /// <summary>The date and time when the next enforcement action is scheduled.</summary>
         public DateTimeOffset? NextActionDateTime { get; set; }
         /// <summary>The OdataType property</summary>
@@ -35,9 +35,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGove
         public string OdataType { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyEnforcementStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyEnforcementStatus? Status { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicySubjectEnforcement"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicySubjectEnforcement"/> and sets the default values.
         /// </summary>
         public LifecyclePolicySubjectEnforcement()
         {
@@ -46,12 +46,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGove
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicySubjectEnforcement"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicySubjectEnforcement"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicySubjectEnforcement CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicySubjectEnforcement CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicySubjectEnforcement();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicySubjectEnforcement();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,12 +63,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGove
             {
                 { "isLocked", n => { IsLocked = n.GetBoolValue(); } },
                 { "isTerminal", n => { IsTerminal = n.GetBoolValue(); } },
-                { "lastAction", n => { LastAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyEnforcementActionState>(); } },
+                { "lastAction", n => { LastAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyEnforcementActionState>(); } },
                 { "lastActionDateTime", n => { LastActionDateTime = n.GetDateTimeOffsetValue(); } },
-                { "nextAction", n => { NextAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyNextEnforcementAction>(); } },
+                { "nextAction", n => { NextAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyNextEnforcementAction>(); } },
                 { "nextActionDateTime", n => { NextActionDateTime = n.GetDateTimeOffsetValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyEnforcementStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyEnforcementStatus>(); } },
             };
         }
         /// <summary>
@@ -80,12 +80,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGove
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("isLocked", IsLocked);
             writer.WriteBoolValue("isTerminal", IsTerminal);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyEnforcementActionState>("lastAction", LastAction);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyEnforcementActionState>("lastAction", LastAction);
             writer.WriteDateTimeOffsetValue("lastActionDateTime", LastActionDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyNextEnforcementAction>("nextAction", NextAction);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyNextEnforcementAction>("nextAction", NextAction);
             writer.WriteDateTimeOffsetValue("nextActionDateTime", NextActionDateTime);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyEnforcementStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentityGovernance.LifecyclePolicyEnforcementStatus>("status", Status);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

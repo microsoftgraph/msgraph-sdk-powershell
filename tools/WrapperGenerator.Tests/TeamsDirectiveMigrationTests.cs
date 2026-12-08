@@ -108,7 +108,7 @@ public sealed class TeamsDirectiveMigrationTests
                     {
                         var name = Naming.Resolve(new OperationInfo(method, path, Kind: Kind(operation)), config, apiVersion: profile);
                         Assert.Equal("Get", name.VerbName);
-                        Assert.Equal("Mg" + evidence.GetProperty("expectedNoun").GetString(), name.Noun);
+                        Assert.Equal(ProfileNames.For("Mg", profile) + evidence.GetProperty("expectedNoun").GetString(), name.Noun);
                     }
                 }
             }
@@ -153,7 +153,7 @@ public sealed class TeamsDirectiveMigrationTests
         {
             Assert.True(Document("openApiDocs_KiotaCompat", profile).Paths[path].Operations!.ContainsKey(new HttpMethod(method)));
             foreach (var useDerivedData in new[] { false, true })
-                Assert.Equal(expectedNoun, Naming.Resolve(new OperationInfo(new HttpMethod(method), path),
+                Assert.Equal(ProfileNames.For(expectedNoun, profile), Naming.Resolve(new OperationInfo(new HttpMethod(method), path),
                     new GeneratorConfig("Test.Client", "unused", useDerivedData), apiVersion: profile).Noun);
         }
     }
@@ -202,12 +202,12 @@ public sealed class TeamsDirectiveMigrationTests
                 new GeneratorConfig("Microsoft.Graph.PowerShell.Teams.Client", output), NullLogger.Instance, apiVersion: profile);
             await service.GenerateAsync(CancellationToken.None);
             var sources = Directory.GetFiles(output, "*.g.cs").ToDictionary(file => new FileInfo(file).Name, File.ReadAllText);
-            Assert.Contains("GetMgUserJoinedTeam.g.cs", sources.Keys);
-            Assert.Contains("GetMgTeamChannel.g.cs", sources.Keys);
-            Assert.Contains("UpdateMgChatMessage.g.cs", sources.Keys);
-            Assert.Contains($"GetRequestAdapter(\"{profile}\")", sources["UpdateMgChatMessage.g.cs"]);
-            Assert.DoesNotContain("GetRequestAdapter()", sources["UpdateMgChatMessage.g.cs"]);
-            var patchSource = sources["UpdateMgChatMessage.g.cs"];
+            Assert.Contains(ProfileNames.For("GetMgUserJoinedTeam.g.cs", profile), sources.Keys);
+            Assert.Contains(ProfileNames.For("GetMgTeamChannel.g.cs", profile), sources.Keys);
+            Assert.Contains(ProfileNames.For("UpdateMgChatMessage.g.cs", profile), sources.Keys);
+            Assert.Contains($"GetRequestAdapter(\"{profile}\")", sources[ProfileNames.For("UpdateMgChatMessage.g.cs", profile)]);
+            Assert.DoesNotContain("GetRequestAdapter()", sources[ProfileNames.For("UpdateMgChatMessage.g.cs", profile)]);
+            var patchSource = sources[ProfileNames.For("UpdateMgChatMessage.g.cs", profile)];
             Assert.Contains(".PatchAsync(body", patchSource);
             Assert.DoesNotContain(".GetAsync(", patchSource);
             Assert.DoesNotContain("re-fetch", patchSource);
@@ -224,7 +224,7 @@ public sealed class TeamsDirectiveMigrationTests
                 else
                 {
                     var noun = evidence.GetProperty("expectedNoun").GetString()!;
-                    Assert.Contains("GetMg" + noun + ".g.cs", sources.Keys);
+                    Assert.Contains(ProfileNames.For("GetMg", profile) + noun + ".g.cs", sources.Keys);
                     Assert.Contains(sources.Values, source => source.Contains(route, StringComparison.Ordinal));
                 }
             }
@@ -286,11 +286,11 @@ public sealed class TeamsDirectiveMigrationTests
             var config = new GeneratorConfig("Microsoft.Graph.PowerShell.Teams.Client", output, useDerivedData);
             await new PowerShellWrapperGenerationService(selected, config, NullLogger.Instance, apiVersion: profile)
                 .GenerateAsync(CancellationToken.None);
-            var publicSource = File.ReadAllText(Path.Combine(output, "GetMgAllUserChatMessage.g.cs"));
+            var publicSource = File.ReadAllText(Path.Combine(output, ProfileNames.For("GetMgAllUserChatMessage.g.cs", profile)));
             Assert.Contains("DefaultParameterSetName = \"List\"", publicSource);
             Assert.DoesNotContain("public string Route", publicSource);
             Assert.DoesNotContain("public string? Model", publicSource);
-            var aggregateFile = Path.Combine(output, "GetMgAllUserChatMessageAcrossChat.g.cs");
+            var aggregateFile = Path.Combine(output, ProfileNames.For("GetMgAllUserChatMessageAcrossChat.g.cs", profile));
             var frozenSuppression = profile == "v1.0" && useDerivedData;
             Assert.Equal(frozenSuppression, CmdletConfigurator.IsSuppressed(HttpMethod.Get,
                 "/users/{user-id}/chats/getAllMessages()", config, apiVersion: profile));

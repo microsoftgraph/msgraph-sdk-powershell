@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CaseTypeConfiguration : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class CaseTypeConfiguration : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The contained custom-field definitions that make up the blank-form schema for this case type. Read-only. Supports $count, $expand, $filter, $orderby, $select, and $top.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CustomFieldDefinition>? CustomFields { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.CustomFieldDefinition>? CustomFields { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CustomFieldDefinition> CustomFields { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.CustomFieldDefinition> CustomFields { get; set; }
 #endif
         /// <summary>The id of the top-level status that a new case of this type starts in.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,28 +39,28 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         /// <summary>The contained SLA policy definitions configured for this case type. Supports $filter and $orderby on createdBy, createdDateTime, description, displayName, id, isActive, lastModifiedBy, and lastModifiedDateTime on the collection endpoint. For information about supported query parameters, see List slaPolicies. Also supports $count, $select, and $top on the collection endpoint. Supports $expand=slaPolicies when getting a case type configuration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition>? SlaPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition>? SlaPolicies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition> SlaPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition> SlaPolicies { get; set; }
 #endif
         /// <summary>The contained top-level statuses that a case of this type can be set to. Read-only. Supports $count, $expand, $filter, $orderby, $select, and $top.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.StatusDefinition>? Statuses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.StatusDefinition>? Statuses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.StatusDefinition> Statuses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.StatusDefinition> Statuses { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CaseTypeConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.CaseTypeConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CaseTypeConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.CaseTypeConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CaseTypeConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.CaseTypeConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -70,11 +70,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "customFields", n => { CustomFields = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CustomFieldDefinition>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CustomFieldDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "customFields", n => { CustomFields = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.CustomFieldDefinition>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.CustomFieldDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "defaultStatusId", n => { DefaultStatusId = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "slaPolicies", n => { SlaPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "statuses", n => { Statuses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.StatusDefinition>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.StatusDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "slaPolicies", n => { SlaPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "statuses", n => { Statuses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.StatusDefinition>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.StatusDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -85,11 +85,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CustomFieldDefinition>("customFields", CustomFields);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.CustomFieldDefinition>("customFields", CustomFields);
             writer.WriteStringValue("defaultStatusId", DefaultStatusId);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition>("slaPolicies", SlaPolicies);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.StatusDefinition>("statuses", Statuses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyDefinition>("slaPolicies", SlaPolicies);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.StatusDefinition>("statuses", Statuses);
         }
     }
 }

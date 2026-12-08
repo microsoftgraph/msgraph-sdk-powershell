@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CrossTenantMigrationJob : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Entity, IParsable
+    public partial class CrossTenantMigrationJob : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Date and time after which the migration should be performed. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.</summary>
@@ -35,13 +35,13 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>Settings to use for migration of Exchange workload. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ExchangeOnlineCrossTenantMigrationSettings? ExchangeSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ExchangeOnlineCrossTenantMigrationSettings? ExchangeSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ExchangeOnlineCrossTenantMigrationSettings ExchangeSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ExchangeOnlineCrossTenantMigrationSettings ExchangeSettings { get; set; }
 #endif
         /// <summary>The jobType property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationJobType? JobType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationJobType? JobType { get; set; }
         /// <summary>When this migration job was last updated. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z. Read-only.</summary>
         public DateTimeOffset? LastUpdatedDateTime { get; set; }
         /// <summary>Status message of the migration job. Nullable. Read-only.</summary>
@@ -77,7 +77,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         public string SourceTenantId { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationJobStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationJobStatus? Status { get; set; }
         /// <summary>ID of the target tenant for the content migration. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -89,10 +89,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>Details and status of the users migrated in this migration job.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationTask>? Users { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationTask>? Users { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationTask> Users { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationTask> Users { get; set; }
 #endif
         /// <summary>Workloads to migrate. Supported workloads are Teams, Exchange, and ODSP (OneDrive/SharePoint).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -105,12 +105,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationJob"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationJob"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationJob CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationJob CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationJob();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationJob();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -124,16 +124,16 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
                 { "createdBy", n => { CreatedBy = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "exchangeSettings", n => { ExchangeSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ExchangeOnlineCrossTenantMigrationSettings>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ExchangeOnlineCrossTenantMigrationSettings.CreateFromDiscriminatorValue); } },
-                { "jobType", n => { JobType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationJobType>(); } },
+                { "exchangeSettings", n => { ExchangeSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ExchangeOnlineCrossTenantMigrationSettings>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ExchangeOnlineCrossTenantMigrationSettings.CreateFromDiscriminatorValue); } },
+                { "jobType", n => { JobType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationJobType>(); } },
                 { "lastUpdatedDateTime", n => { LastUpdatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "message", n => { Message = n.GetStringValue(); } },
                 { "resourceType", n => { ResourceType = n.GetStringValue(); } },
                 { "resources", n => { Resources = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "sourceTenantId", n => { SourceTenantId = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationJobStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationJobStatus>(); } },
                 { "targetTenantId", n => { TargetTenantId = n.GetStringValue(); } },
-                { "users", n => { Users = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationTask>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationTask.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "users", n => { Users = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationTask>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationTask.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "workloads", n => { Workloads = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
@@ -149,16 +149,16 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
             writer.WriteStringValue("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ExchangeOnlineCrossTenantMigrationSettings>("exchangeSettings", ExchangeSettings);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationJobType>("jobType", JobType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ExchangeOnlineCrossTenantMigrationSettings>("exchangeSettings", ExchangeSettings);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationJobType>("jobType", JobType);
             writer.WriteDateTimeOffsetValue("lastUpdatedDateTime", LastUpdatedDateTime);
             writer.WriteStringValue("message", Message);
             writer.WriteCollectionOfPrimitiveValues<string>("resources", Resources);
             writer.WriteStringValue("resourceType", ResourceType);
             writer.WriteStringValue("sourceTenantId", SourceTenantId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationJobStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationJobStatus>("status", Status);
             writer.WriteStringValue("targetTenantId", TargetTenantId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CrossTenantMigrationTask>("users", Users);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CrossTenantMigrationTask>("users", Users);
             writer.WriteCollectionOfPrimitiveValues<string>("workloads", Workloads);
         }
     }

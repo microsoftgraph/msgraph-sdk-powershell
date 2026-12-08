@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string ServiceName { get; set; }
 #endif
         /// <summary>Indicates the status of the event creation request. The possible values are: none, inProcessing, failed, success.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EventPropagationStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EventPropagationStatus? Status { get; set; }
         /// <summary>Additional information about the status of the event creation request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -49,7 +49,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string StatusInformation { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EventPropagationResult"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EventPropagationResult"/> and sets the default values.
         /// </summary>
         public EventPropagationResult()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EventPropagationResult"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EventPropagationResult"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EventPropagationResult CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EventPropagationResult CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EventPropagationResult();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EventPropagationResult();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,7 +76,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "location", n => { Location = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "serviceName", n => { ServiceName = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EventPropagationStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EventPropagationStatus>(); } },
                 { "statusInformation", n => { StatusInformation = n.GetStringValue(); } },
             };
         }
@@ -90,7 +90,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteStringValue("location", Location);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("serviceName", ServiceName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EventPropagationStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EventPropagationStatus>("status", Status);
             writer.WriteStringValue("statusInformation", StatusInformation);
             writer.WriteAdditionalData(AdditionalData);
         }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -19,10 +19,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         /// <summary>The condition that a case must match for this timer to apply. Required when isDefault is false. Omit this property for the default timer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock? Filters { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock? Filters { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock Filters { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock Filters { get; set; }
 #endif
         /// <summary>Whether this timer is the fallback when no other timer&apos;s filters match. Required when supplying a timer. Exactly one timer per policy must have a value of true.</summary>
         public bool? IsDefault { get; set; }
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         /// <summary>The elapsed time in minutes after which an early warning is raised.</summary>
         public int? WarningThresholdInMinutes { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer"/> and sets the default values.
         /// </summary>
         public SlaPolicyTimer()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyTimer();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -72,7 +72,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "breachThresholdInMinutes", n => { BreachThresholdInMinutes = n.GetIntValue(); } },
-                { "filters", n => { Filters = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock.CreateFromDiscriminatorValue); } },
+                { "filters", n => { Filters = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock.CreateFromDiscriminatorValue); } },
                 { "isDefault", n => { IsDefault = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "order", n => { Order = n.GetIntValue(); } },
@@ -88,7 +88,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteIntValue("breachThresholdInMinutes", BreachThresholdInMinutes);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>("filters", Filters);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.SlaPolicyCriteriaBlock>("filters", Filters);
             writer.WriteBoolValue("isDefault", IsDefault);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteIntValue("order", Order);

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ConfigurationDrift : global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.Entity, IParsable
+    public partial class ConfigurationDrift : global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Resource instance for which the drift is detected. Supports $filter (eq, ne, startsWith) and $orderby.</summary>
@@ -23,10 +23,10 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         /// <summary>Properties within one or more resource instances in which drift is detected. Requires $select to retrieve.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.DriftedProperty>? DriftedProperties { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.DriftedProperty>? DriftedProperties { get; private set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.DriftedProperty> DriftedProperties { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.DriftedProperty> DriftedProperties { get; private set; }
 #endif
         /// <summary>The date and time at which drift is first detected. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Supports $filter (eq, ne, ge, le) and $orderby.</summary>
         public DateTimeOffset? FirstReportedDateTime { get; private set; }
@@ -41,10 +41,10 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         /// <summary>The resourceInstanceIdentifier property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType? ResourceInstanceIdentifier { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType? ResourceInstanceIdentifier { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType ResourceInstanceIdentifier { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType ResourceInstanceIdentifier { get; set; }
 #endif
         /// <summary>Resource for which the drift is detected. Supports $filter (eq, ne, startsWith).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -55,7 +55,7 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         public string ResourceType { get; private set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.DriftStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.DriftStatus? Status { get; set; }
         /// <summary>Globally unique identifier (GUID) of the tenant for which the monitor runs. Fetched automatically by the system. Supports $filter (eq, ne).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -67,12 +67,12 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationDrift"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationDrift"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationDrift CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationDrift CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationDrift();
+            return new global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationDrift();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -83,12 +83,12 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "baselineResourceDisplayName", n => { BaselineResourceDisplayName = n.GetStringValue(); } },
-                { "driftedProperties", n => { DriftedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.DriftedProperty>(global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.DriftedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "driftedProperties", n => { DriftedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.DriftedProperty>(global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.DriftedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "firstReportedDateTime", n => { FirstReportedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "monitorId", n => { MonitorId = n.GetStringValue(); } },
-                { "resourceInstanceIdentifier", n => { ResourceInstanceIdentifier = n.GetObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType>(global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType.CreateFromDiscriminatorValue); } },
+                { "resourceInstanceIdentifier", n => { ResourceInstanceIdentifier = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType>(global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType.CreateFromDiscriminatorValue); } },
                 { "resourceType", n => { ResourceType = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.DriftStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.DriftStatus>(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
             };
         }
@@ -100,8 +100,8 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType>("resourceInstanceIdentifier", ResourceInstanceIdentifier);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.DriftStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType>("resourceInstanceIdentifier", ResourceInstanceIdentifier);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.DriftStatus>("status", Status);
         }
     }
 }

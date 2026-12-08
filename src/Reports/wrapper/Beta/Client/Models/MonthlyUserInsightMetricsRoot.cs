@@ -5,94 +5,94 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class MonthlyUserInsightMetricsRoot : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class MonthlyUserInsightMetricsRoot : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Insights for active users on apps registered in the tenant for a specified period.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ActiveUsersMetric>? ActiveUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ActiveUsersMetric>? ActiveUsers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ActiveUsersMetric> ActiveUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ActiveUsersMetric> ActiveUsers { get; set; }
 #endif
         /// <summary>Insights for authentications on apps registered in the tenant for a specified period.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationsMetric>? Authentications { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationsMetric>? Authentications { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationsMetric> Authentications { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationsMetric> Authentications { get; set; }
 #endif
         /// <summary>The inactiveUsers property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MonthlyInactiveUsersMetric>? InactiveUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MonthlyInactiveUsersMetric>? InactiveUsers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MonthlyInactiveUsersMetric> InactiveUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MonthlyInactiveUsersMetric> InactiveUsers { get; set; }
 #endif
         /// <summary>The inactiveUsersByApplication property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MonthlyInactiveUsersByApplicationMetric>? InactiveUsersByApplication { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MonthlyInactiveUsersByApplicationMetric>? InactiveUsersByApplication { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MonthlyInactiveUsersByApplicationMetric> InactiveUsersByApplication { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MonthlyInactiveUsersByApplicationMetric> InactiveUsersByApplication { get; set; }
 #endif
         /// <summary>Insights for MFA usage on apps registered in the tenant for a specified period.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaCompletionMetric>? MfaCompletions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaCompletionMetric>? MfaCompletions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaCompletionMetric> MfaCompletions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaCompletionMetric> MfaCompletions { get; set; }
 #endif
         /// <summary>The mfaRegisteredUsers property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaUserCountMetric>? MfaRegisteredUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaUserCountMetric>? MfaRegisteredUsers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaUserCountMetric> MfaRegisteredUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaUserCountMetric> MfaRegisteredUsers { get; set; }
 #endif
         /// <summary>Insights for all user requests on apps registered in the tenant for a specified period.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRequestsMetric>? Requests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRequestsMetric>? Requests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRequestsMetric> Requests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRequestsMetric> Requests { get; set; }
 #endif
         /// <summary>Total sign-ups on apps registered in the tenant for a specified period.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserSignUpMetric>? SignUps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserSignUpMetric>? SignUps { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserSignUpMetric> SignUps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserSignUpMetric> SignUps { get; set; }
 #endif
         /// <summary>Summary of all usage insights on apps registered in the tenant for a specified period.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.InsightSummary>? Summary { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.InsightSummary>? Summary { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.InsightSummary> Summary { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.InsightSummary> Summary { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.MonthlyUserInsightMetricsRoot"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MonthlyUserInsightMetricsRoot"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.MonthlyUserInsightMetricsRoot CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MonthlyUserInsightMetricsRoot CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.MonthlyUserInsightMetricsRoot();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MonthlyUserInsightMetricsRoot();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -102,15 +102,15 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "activeUsers", n => { ActiveUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ActiveUsersMetric>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ActiveUsersMetric.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "authentications", n => { Authentications = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationsMetric>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationsMetric.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "inactiveUsers", n => { InactiveUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MonthlyInactiveUsersMetric>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.MonthlyInactiveUsersMetric.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "inactiveUsersByApplication", n => { InactiveUsersByApplication = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MonthlyInactiveUsersByApplicationMetric>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.MonthlyInactiveUsersByApplicationMetric.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "mfaCompletions", n => { MfaCompletions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaCompletionMetric>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaCompletionMetric.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "mfaRegisteredUsers", n => { MfaRegisteredUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaUserCountMetric>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaUserCountMetric.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "requests", n => { Requests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRequestsMetric>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRequestsMetric.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "signUps", n => { SignUps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserSignUpMetric>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserSignUpMetric.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "summary", n => { Summary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.InsightSummary>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.InsightSummary.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "activeUsers", n => { ActiveUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ActiveUsersMetric>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ActiveUsersMetric.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "authentications", n => { Authentications = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationsMetric>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationsMetric.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "inactiveUsers", n => { InactiveUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MonthlyInactiveUsersMetric>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MonthlyInactiveUsersMetric.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "inactiveUsersByApplication", n => { InactiveUsersByApplication = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MonthlyInactiveUsersByApplicationMetric>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MonthlyInactiveUsersByApplicationMetric.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mfaCompletions", n => { MfaCompletions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaCompletionMetric>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaCompletionMetric.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mfaRegisteredUsers", n => { MfaRegisteredUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaUserCountMetric>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaUserCountMetric.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "requests", n => { Requests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRequestsMetric>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRequestsMetric.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "signUps", n => { SignUps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserSignUpMetric>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserSignUpMetric.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "summary", n => { Summary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.InsightSummary>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.InsightSummary.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -121,15 +121,15 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ActiveUsersMetric>("activeUsers", ActiveUsers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationsMetric>("authentications", Authentications);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MonthlyInactiveUsersMetric>("inactiveUsers", InactiveUsers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MonthlyInactiveUsersByApplicationMetric>("inactiveUsersByApplication", InactiveUsersByApplication);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaCompletionMetric>("mfaCompletions", MfaCompletions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MfaUserCountMetric>("mfaRegisteredUsers", MfaRegisteredUsers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRequestsMetric>("requests", Requests);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserSignUpMetric>("signUps", SignUps);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.InsightSummary>("summary", Summary);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ActiveUsersMetric>("activeUsers", ActiveUsers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationsMetric>("authentications", Authentications);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MonthlyInactiveUsersMetric>("inactiveUsers", InactiveUsers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MonthlyInactiveUsersByApplicationMetric>("inactiveUsersByApplication", InactiveUsersByApplication);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaCompletionMetric>("mfaCompletions", MfaCompletions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MfaUserCountMetric>("mfaRegisteredUsers", MfaRegisteredUsers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRequestsMetric>("requests", Requests);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserSignUpMetric>("signUps", SignUps);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.InsightSummary>("summary", Summary);
         }
     }
 }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ApprovalItem : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Entity, IParsable
+    public partial class ApprovalItem : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Indicates whether the approval item can be canceled.</summary>
@@ -17,14 +17,14 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>Indicates whether email notification is enabled.</summary>
         public bool? AllowEmailNotification { get; set; }
         /// <summary>The workflow type of the approval item. The possible values are: basic, basicAwaitAll, custom, customAwaitAll. Required.</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemType? ApprovalType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemType? ApprovalType { get; set; }
         /// <summary>The identity of the principals to whom the approval item was initially assigned. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalIdentitySet>? Approvers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalIdentitySet>? Approvers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalIdentitySet> Approvers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalIdentitySet> Approvers { get; set; }
 #endif
         /// <summary>Approval request completion date and time. Read-only.</summary>
         public DateTimeOffset? CompletedDateTime { get; private set; }
@@ -49,18 +49,18 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>The identity set of the principal who owns the approval item. Only provide a value for this property when creating an approval item on behalf of the principal. If the owner field isn&apos;t provided, the user information from the user context is used.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalIdentitySet? Owner { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalIdentitySet? Owner { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalIdentitySet Owner { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalIdentitySet Owner { get; private set; }
 #endif
         /// <summary>A collection of requests created for each approver on the approval item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemRequest>? Requests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemRequest>? Requests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemRequest> Requests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemRequest> Requests { get; set; }
 #endif
         /// <summary>Approval response prompts. Only provide a value for this property when creating a custom approval item. For custom approval items, supply two response prompt strings. The default response prompts are &apos;Approve&apos; and &apos;Reject&apos;.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -73,10 +73,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>A collection of responses created for the approval item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemResponse>? Responses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemResponse>? Responses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemResponse> Responses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemResponse> Responses { get; set; }
 #endif
         /// <summary>The result field is only populated once the approval item is in its final state. The result of the approval item is based on the approvalType. For basic approval items, the result is either &apos;Approved&apos; or &apos;Rejected&apos;. For custom approval items, the result could either be a single response or multiple responses separated by a semi-colon. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -87,24 +87,24 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         public string Result { get; private set; }
 #endif
         /// <summary>The approval item state. The possible values are: canceled, created, pending, completed. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemState? State { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemState? State { get; private set; }
         /// <summary>Represents user viewpoints data on the ApprovalItem. The data includes the users roles regarding the approval item. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemViewPoint? ViewPoint { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemViewPoint? ViewPoint { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemViewPoint ViewPoint { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemViewPoint ViewPoint { get; private set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItem"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItem"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItem CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItem CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItem();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItem();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -116,19 +116,19 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
             {
                 { "allowCancel", n => { AllowCancel = n.GetBoolValue(); } },
                 { "allowEmailNotification", n => { AllowEmailNotification = n.GetBoolValue(); } },
-                { "approvalType", n => { ApprovalType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemType>(); } },
-                { "approvers", n => { Approvers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalIdentitySet>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalIdentitySet.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "approvalType", n => { ApprovalType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemType>(); } },
+                { "approvers", n => { Approvers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalIdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalIdentitySet.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "completedDateTime", n => { CompletedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "owner", n => { Owner = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalIdentitySet>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalIdentitySet.CreateFromDiscriminatorValue); } },
-                { "requests", n => { Requests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemRequest>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemRequest.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "owner", n => { Owner = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalIdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalIdentitySet.CreateFromDiscriminatorValue); } },
+                { "requests", n => { Requests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemRequest>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemRequest.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "responsePrompts", n => { ResponsePrompts = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "responses", n => { Responses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemResponse>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemResponse.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "responses", n => { Responses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemResponse>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemResponse.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "result", n => { Result = n.GetStringValue(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemState>(); } },
-                { "viewPoint", n => { ViewPoint = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemViewPoint>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemViewPoint.CreateFromDiscriminatorValue); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemState>(); } },
+                { "viewPoint", n => { ViewPoint = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemViewPoint>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemViewPoint.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -140,13 +140,13 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteBoolValue("allowEmailNotification", AllowEmailNotification);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemType>("approvalType", ApprovalType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalIdentitySet>("approvers", Approvers);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemType>("approvalType", ApprovalType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalIdentitySet>("approvers", Approvers);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemRequest>("requests", Requests);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemRequest>("requests", Requests);
             writer.WriteCollectionOfPrimitiveValues<string>("responsePrompts", ResponsePrompts);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalItemResponse>("responses", Responses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalItemResponse>("responses", Responses);
         }
     }
 }

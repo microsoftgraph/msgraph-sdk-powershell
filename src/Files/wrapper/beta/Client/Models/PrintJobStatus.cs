@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -27,10 +27,10 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>Additional details for print job state. Valid values are described in the following table. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobStateDetail?>? Details { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobStateDetail?>? Details { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobStateDetail?> Details { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobStateDetail?> Details { get; set; }
 #endif
         /// <summary>True if the job was acknowledged by a printer; false otherwise. Read-only.</summary>
         public bool? IsAcquiredByPrinter { get; set; }
@@ -43,7 +43,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The processingState property</summary>
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobProcessingState? ProcessingState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobProcessingState? ProcessingState { get; set; }
         /// <summary>The processingStateDescription property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -53,9 +53,9 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public string ProcessingStateDescription { get; set; }
 #endif
         /// <summary>The state property</summary>
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobProcessingState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobProcessingState? State { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobStatus"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobStatus"/> and sets the default values.
         /// </summary>
         public PrintJobStatus()
         {
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobStatus"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobStatus"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobStatus CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobStatus CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobStatus();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobStatus();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -81,12 +81,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             {
                 { "acquiredByPrinter", n => { AcquiredByPrinter = n.GetBoolValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "details", n => { Details = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobStateDetail>()?.AsList(); } },
+                { "details", n => { Details = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobStateDetail>()?.AsList(); } },
                 { "isAcquiredByPrinter", n => { IsAcquiredByPrinter = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "processingState", n => { ProcessingState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobProcessingState>(); } },
+                { "processingState", n => { ProcessingState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobProcessingState>(); } },
                 { "processingStateDescription", n => { ProcessingStateDescription = n.GetStringValue(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobProcessingState>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobProcessingState>(); } },
             };
         }
         /// <summary>
@@ -98,12 +98,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("acquiredByPrinter", AcquiredByPrinter);
             writer.WriteStringValue("description", Description);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobStateDetail>("details", Details);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobStateDetail>("details", Details);
             writer.WriteBoolValue("isAcquiredByPrinter", IsAcquiredByPrinter);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobProcessingState>("processingState", ProcessingState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobProcessingState>("processingState", ProcessingState);
             writer.WriteStringValue("processingStateDescription", ProcessingStateDescription);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PrintJobProcessingState>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PrintJobProcessingState>("state", State);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class IpSecurityProfile : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class IpSecurityProfile : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The activityGroupNames property</summary>
@@ -53,18 +53,18 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The ipCategories property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.IpCategory>? IpCategories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IpCategory>? IpCategories { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.IpCategory> IpCategories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IpCategory> IpCategories { get; set; }
 #endif
         /// <summary>The ipReferenceData property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.IpReferenceData>? IpReferenceData { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IpReferenceData>? IpReferenceData { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.IpReferenceData> IpReferenceData { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IpReferenceData> IpReferenceData { get; set; }
 #endif
         /// <summary>The lastSeenDateTime property</summary>
         public DateTimeOffset? LastSeenDateTime { get; set; }
@@ -87,20 +87,20 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The vendorInformation property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.IpSecurityProfile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IpSecurityProfile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.IpSecurityProfile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IpSecurityProfile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.IpSecurityProfile();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IpSecurityProfile();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -117,12 +117,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "countHits", n => { CountHits = n.GetIntValue(); } },
                 { "countHosts", n => { CountHosts = n.GetIntValue(); } },
                 { "firstSeenDateTime", n => { FirstSeenDateTime = n.GetDateTimeOffsetValue(); } },
-                { "ipCategories", n => { IpCategories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.IpCategory>(global::Microsoft.Graph.PowerShell.Security.Client.Models.IpCategory.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "ipReferenceData", n => { IpReferenceData = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.IpReferenceData>(global::Microsoft.Graph.PowerShell.Security.Client.Models.IpReferenceData.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "ipCategories", n => { IpCategories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IpCategory>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IpCategory.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "ipReferenceData", n => { IpReferenceData = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IpReferenceData>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IpReferenceData.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "lastSeenDateTime", n => { LastSeenDateTime = n.GetDateTimeOffsetValue(); } },
                 { "riskScore", n => { RiskScore = n.GetStringValue(); } },
                 { "tags", n => { Tags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
+                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -140,12 +140,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteIntValue("countHits", CountHits);
             writer.WriteIntValue("countHosts", CountHosts);
             writer.WriteDateTimeOffsetValue("firstSeenDateTime", FirstSeenDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.IpCategory>("ipCategories", IpCategories);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.IpReferenceData>("ipReferenceData", IpReferenceData);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IpCategory>("ipCategories", IpCategories);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IpReferenceData>("ipReferenceData", IpReferenceData);
             writer.WriteDateTimeOffsetValue("lastSeenDateTime", LastSeenDateTime);
             writer.WriteStringValue("riskScore", RiskScore);
             writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
         }
     }
 }

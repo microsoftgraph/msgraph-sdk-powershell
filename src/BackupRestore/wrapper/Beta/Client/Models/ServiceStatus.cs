@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,18 +15,18 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The type of consumer. The possible values are: unknown, firstparty, thirdparty, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupServiceConsumer? BackupServiceConsumer { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupServiceConsumer? BackupServiceConsumer { get; set; }
         /// <summary>The reason the service is disabled. The possible values are: none, controllerServiceAppDeleted, invalidBillingProfile, userRequested, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DisableReason? DisableReason { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DisableReason? DisableReason { get; set; }
         /// <summary>The expiration time of the grace period.</summary>
         public DateTimeOffset? GracePeriodDateTime { get; set; }
         /// <summary>Identity of the person who last modified the entity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>Timestamp of the last modification of the entity.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -41,9 +41,9 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>The expiration time of the restoration allowed period.</summary>
         public DateTimeOffset? RestoreAllowedTillDateTime { get; set; }
         /// <summary>Status of the service. This value indicates what capabilities can be used. The possible values are: disabled, enabled, protectionChangeLocked, restoreLocked, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupServiceStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupServiceStatus? Status { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ServiceStatus"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ServiceStatus"/> and sets the default values.
         /// </summary>
         public ServiceStatus()
         {
@@ -52,12 +52,12 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ServiceStatus"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ServiceStatus"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ServiceStatus CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ServiceStatus CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ServiceStatus();
+            return new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ServiceStatus();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,14 +67,14 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "backupServiceConsumer", n => { BackupServiceConsumer = n.GetEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupServiceConsumer>(); } },
-                { "disableReason", n => { DisableReason = n.GetEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DisableReason>(); } },
+                { "backupServiceConsumer", n => { BackupServiceConsumer = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupServiceConsumer>(); } },
+                { "disableReason", n => { DisableReason = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DisableReason>(); } },
                 { "gracePeriodDateTime", n => { GracePeriodDateTime = n.GetDateTimeOffsetValue(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "restoreAllowedTillDateTime", n => { RestoreAllowedTillDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupServiceStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupServiceStatus>(); } },
             };
         }
         /// <summary>
@@ -84,14 +84,14 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupServiceConsumer>("backupServiceConsumer", BackupServiceConsumer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DisableReason>("disableReason", DisableReason);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupServiceConsumer>("backupServiceConsumer", BackupServiceConsumer);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DisableReason>("disableReason", DisableReason);
             writer.WriteDateTimeOffsetValue("gracePeriodDateTime", GracePeriodDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteDateTimeOffsetValue("restoreAllowedTillDateTime", RestoreAllowedTillDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupServiceStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupServiceStatus>("status", Status);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

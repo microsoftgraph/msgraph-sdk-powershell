@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,7 +25,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         public string BasicServiceSetIdentifier { get; set; }
 #endif
         /// <summary>The connectionType property</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkConnectionType? ConnectionType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkConnectionType? ConnectionType { get; set; }
         /// <summary>Fraction of the call that the media endpoint detected the network delay was significant enough to impact the ability to have real-time two-way communication.</summary>
         public float? DelayEventRatio { get; set; }
         /// <summary>DNS suffix associated with the network adapter of the media endpoint.</summary>
@@ -55,7 +55,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         public string MacAddress { get; set; }
 #endif
         /// <summary>The networkTransportProtocol property</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkTransportProtocol? NetworkTransportProtocol { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkTransportProtocol? NetworkTransportProtocol { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -99,13 +99,13 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         /// <summary>List of network trace route hops collected for this media stream.*</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.TraceRouteHop>? TraceRouteHops { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.TraceRouteHop>? TraceRouteHops { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.TraceRouteHop> TraceRouteHops { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.TraceRouteHop> TraceRouteHops { get; set; }
 #endif
         /// <summary>The wifiBand property</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.WifiBand? WifiBand { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.WifiBand? WifiBand { get; set; }
         /// <summary>Estimated remaining battery charge in percentage reported by the media endpoint.</summary>
         public int? WifiBatteryCharge { get; set; }
         /// <summary>WiFi channel used by the media endpoint.</summary>
@@ -127,7 +127,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         public string WifiMicrosoftDriverVersion { get; set; }
 #endif
         /// <summary>The wifiRadioType property</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.WifiRadioType? WifiRadioType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.WifiRadioType? WifiRadioType { get; set; }
         /// <summary>WiFi signal strength in percentage reported by the media endpoint.</summary>
         public int? WifiSignalStrength { get; set; }
         /// <summary>Name of the WiFi driver used by the media endpoint. Value may be localized based on the language used by endpoint.</summary>
@@ -147,7 +147,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         public string WifiVendorDriverVersion { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo"/> and sets the default values.
         /// </summary>
         public NetworkInfo()
         {
@@ -156,12 +156,12 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -173,13 +173,13 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
             {
                 { "bandwidthLowEventRatio", n => { BandwidthLowEventRatio = n.GetFloatValue(); } },
                 { "basicServiceSetIdentifier", n => { BasicServiceSetIdentifier = n.GetStringValue(); } },
-                { "connectionType", n => { ConnectionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkConnectionType>(); } },
+                { "connectionType", n => { ConnectionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkConnectionType>(); } },
                 { "delayEventRatio", n => { DelayEventRatio = n.GetFloatValue(); } },
                 { "dnsSuffix", n => { DnsSuffix = n.GetStringValue(); } },
                 { "ipAddress", n => { IpAddress = n.GetStringValue(); } },
                 { "linkSpeed", n => { LinkSpeed = n.GetLongValue(); } },
                 { "macAddress", n => { MacAddress = n.GetStringValue(); } },
-                { "networkTransportProtocol", n => { NetworkTransportProtocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkTransportProtocol>(); } },
+                { "networkTransportProtocol", n => { NetworkTransportProtocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkTransportProtocol>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "port", n => { Port = n.GetIntValue(); } },
                 { "receivedQualityEventRatio", n => { ReceivedQualityEventRatio = n.GetFloatValue(); } },
@@ -188,13 +188,13 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
                 { "relayPort", n => { RelayPort = n.GetIntValue(); } },
                 { "sentQualityEventRatio", n => { SentQualityEventRatio = n.GetFloatValue(); } },
                 { "subnet", n => { Subnet = n.GetStringValue(); } },
-                { "traceRouteHops", n => { TraceRouteHops = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.TraceRouteHop>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.TraceRouteHop.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "wifiBand", n => { WifiBand = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.WifiBand>(); } },
+                { "traceRouteHops", n => { TraceRouteHops = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.TraceRouteHop>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.TraceRouteHop.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "wifiBand", n => { WifiBand = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.WifiBand>(); } },
                 { "wifiBatteryCharge", n => { WifiBatteryCharge = n.GetIntValue(); } },
                 { "wifiChannel", n => { WifiChannel = n.GetIntValue(); } },
                 { "wifiMicrosoftDriver", n => { WifiMicrosoftDriver = n.GetStringValue(); } },
                 { "wifiMicrosoftDriverVersion", n => { WifiMicrosoftDriverVersion = n.GetStringValue(); } },
-                { "wifiRadioType", n => { WifiRadioType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.WifiRadioType>(); } },
+                { "wifiRadioType", n => { WifiRadioType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.WifiRadioType>(); } },
                 { "wifiSignalStrength", n => { WifiSignalStrength = n.GetIntValue(); } },
                 { "wifiVendorDriver", n => { WifiVendorDriver = n.GetStringValue(); } },
                 { "wifiVendorDriverVersion", n => { WifiVendorDriverVersion = n.GetStringValue(); } },
@@ -209,13 +209,13 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteFloatValue("bandwidthLowEventRatio", BandwidthLowEventRatio);
             writer.WriteStringValue("basicServiceSetIdentifier", BasicServiceSetIdentifier);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkConnectionType>("connectionType", ConnectionType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkConnectionType>("connectionType", ConnectionType);
             writer.WriteFloatValue("delayEventRatio", DelayEventRatio);
             writer.WriteStringValue("dnsSuffix", DnsSuffix);
             writer.WriteStringValue("ipAddress", IpAddress);
             writer.WriteLongValue("linkSpeed", LinkSpeed);
             writer.WriteStringValue("macAddress", MacAddress);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkTransportProtocol>("networkTransportProtocol", NetworkTransportProtocol);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkTransportProtocol>("networkTransportProtocol", NetworkTransportProtocol);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteIntValue("port", Port);
             writer.WriteFloatValue("receivedQualityEventRatio", ReceivedQualityEventRatio);
@@ -224,13 +224,13 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
             writer.WriteIntValue("relayPort", RelayPort);
             writer.WriteFloatValue("sentQualityEventRatio", SentQualityEventRatio);
             writer.WriteStringValue("subnet", Subnet);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.TraceRouteHop>("traceRouteHops", TraceRouteHops);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.WifiBand>("wifiBand", WifiBand);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.TraceRouteHop>("traceRouteHops", TraceRouteHops);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.WifiBand>("wifiBand", WifiBand);
             writer.WriteIntValue("wifiBatteryCharge", WifiBatteryCharge);
             writer.WriteIntValue("wifiChannel", WifiChannel);
             writer.WriteStringValue("wifiMicrosoftDriver", WifiMicrosoftDriver);
             writer.WriteStringValue("wifiMicrosoftDriverVersion", WifiMicrosoftDriverVersion);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.WifiRadioType>("wifiRadioType", WifiRadioType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.WifiRadioType>("wifiRadioType", WifiRadioType);
             writer.WriteIntValue("wifiSignalStrength", WifiSignalStrength);
             writer.WriteStringValue("wifiVendorDriver", WifiVendorDriver);
             writer.WriteStringValue("wifiVendorDriverVersion", WifiVendorDriverVersion);

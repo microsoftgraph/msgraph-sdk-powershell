@@ -5,7 +5,7 @@
   "kiotaVersion": "1.36.1",
   "clientClassName": "ApiClient",
   "typeAccessModifier": "Public",
-  "clientNamespaceName": "Microsoft.Graph.PowerShell.WindowsUpdates.Client",
+  "clientNamespaceName": "Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client",
   "language": "CSharp",
   "usesBackingStore": false,
   "excludeBackwardCompatible": false,

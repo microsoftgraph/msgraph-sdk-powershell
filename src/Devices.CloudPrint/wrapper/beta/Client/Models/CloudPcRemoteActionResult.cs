@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -21,7 +21,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         public string ActionName { get; set; }
 #endif
         /// <summary>State of the action. The possible values are: None, pending, canceled, active, done, failed, notSupported. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ActionState? ActionState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ActionState? ActionState { get; set; }
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The ID of the Cloud PC device on which the remote action is performed. Read-only.</summary>
@@ -55,21 +55,21 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>The extended details of the action status, including error code, error message, and additional information. For example, &apos;statusDetail&apos;: {&apos;code&apos;: &apos;internalServerError&apos;,&apos;message&apos;: &apos;There was an internal server error. Please contact support xxx.&apos;,&apos;additionalInformation&apos;: [ { &apos;@odata.type&apos;:&apos;microsoft.graph.keyValuePair&apos;,&apos;name&apos;: &apos;correlationId&apos;,&apos;value&apos;: &apos;52367774-cfb7-4e9c-ab51-1b864c31f2d1&apos;} ]}</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcStatusDetail? StatusDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcStatusDetail? StatusDetail { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcStatusDetail StatusDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcStatusDetail StatusDetail { get; set; }
 #endif
         /// <summary>The details of the Cloud PC status. This property is deprecated and will no longer be supported effective August 31, 2024. Use statusDetail instead.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcStatusDetails? StatusDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcStatusDetails? StatusDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcStatusDetails StatusDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcStatusDetails StatusDetails { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult"/> and sets the default values.
         /// </summary>
         public CloudPcRemoteActionResult()
         {
@@ -78,12 +78,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -94,14 +94,14 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "actionName", n => { ActionName = n.GetStringValue(); } },
-                { "actionState", n => { ActionState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ActionState>(); } },
+                { "actionState", n => { ActionState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ActionState>(); } },
                 { "cloudPcId", n => { CloudPcId = n.GetStringValue(); } },
                 { "lastUpdatedDateTime", n => { LastUpdatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "managedDeviceId", n => { ManagedDeviceId = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
-                { "statusDetail", n => { StatusDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcStatusDetail>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcStatusDetail.CreateFromDiscriminatorValue); } },
-                { "statusDetails", n => { StatusDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcStatusDetails>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcStatusDetails.CreateFromDiscriminatorValue); } },
+                { "statusDetail", n => { StatusDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcStatusDetail>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcStatusDetail.CreateFromDiscriminatorValue); } },
+                { "statusDetails", n => { StatusDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcStatusDetails>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcStatusDetails.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -112,14 +112,14 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("actionName", ActionName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ActionState>("actionState", ActionState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ActionState>("actionState", ActionState);
             writer.WriteStringValue("cloudPcId", CloudPcId);
             writer.WriteDateTimeOffsetValue("lastUpdatedDateTime", LastUpdatedDateTime);
             writer.WriteStringValue("managedDeviceId", ManagedDeviceId);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcStatusDetail>("statusDetail", StatusDetail);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcStatusDetails>("statusDetails", StatusDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcStatusDetail>("statusDetail", StatusDetail);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcStatusDetails>("statusDetails", StatusDetails);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -31,9 +31,9 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         public string Reason { get; set; }
 #endif
         /// <summary>The stage property</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.FailureStage? Stage { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.FailureStage? Stage { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.FailureInfo"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.FailureInfo"/> and sets the default values.
         /// </summary>
         public FailureInfo()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.FailureInfo"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.FailureInfo"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.FailureInfo CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.FailureInfo CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.FailureInfo();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.FailureInfo();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "reason", n => { Reason = n.GetStringValue(); } },
-                { "stage", n => { Stage = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.FailureStage>(); } },
+                { "stage", n => { Stage = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.FailureStage>(); } },
             };
         }
         /// <summary>
@@ -71,7 +71,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("reason", Reason);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.FailureStage>("stage", Stage);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.FailureStage>("stage", Stage);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

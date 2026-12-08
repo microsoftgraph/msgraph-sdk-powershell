@@ -5,44 +5,44 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     /// <summary>
     /// Policy used to configure detailed management settings for a specified set of apps
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class ManagedAppProtection : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppPolicy, IParsable
+    public partial class ManagedAppProtection : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppPolicy, IParsable
     {
         /// <summary>Data storage locations where a user may store managed data.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataIngestionLocation?>? AllowedDataIngestionLocations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataIngestionLocation?>? AllowedDataIngestionLocations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataIngestionLocation?> AllowedDataIngestionLocations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataIngestionLocation?> AllowedDataIngestionLocations { get; set; }
 #endif
         /// <summary>Data storage locations where a user may store managed data.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataStorageLocation?>? AllowedDataStorageLocations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataStorageLocation?>? AllowedDataStorageLocations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataStorageLocation?> AllowedDataStorageLocations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataStorageLocation?> AllowedDataStorageLocations { get; set; }
 #endif
         /// <summary>Data can be transferred from/to these classes of apps</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataTransferLevel? AllowedInboundDataTransferSources { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataTransferLevel? AllowedInboundDataTransferSources { get; set; }
         /// <summary>Specify the number of characters that may be cut or copied from Org data and accounts to any application. This setting overrides the AllowedOutboundClipboardSharingLevel restriction. Default value of &apos;0&apos; means no exception is allowed. Valid values 0 to 65535</summary>
         public int? AllowedOutboundClipboardSharingExceptionLength { get; set; }
         /// <summary>Represents the level to which the device&apos;s clipboard may be shared between apps</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppClipboardSharingLevel? AllowedOutboundClipboardSharingLevel { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppClipboardSharingLevel? AllowedOutboundClipboardSharingLevel { get; set; }
         /// <summary>Data can be transferred from/to these classes of apps</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataTransferLevel? AllowedOutboundDataTransferDestinations { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataTransferLevel? AllowedOutboundDataTransferDestinations { get; set; }
         /// <summary>An admin initiated action to be applied on a managed app.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction? AppActionIfDeviceComplianceRequired { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction? AppActionIfDeviceComplianceRequired { get; set; }
         /// <summary>An admin initiated action to be applied on a managed app.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction? AppActionIfMaximumPinRetriesExceeded { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction? AppActionIfMaximumPinRetriesExceeded { get; set; }
         /// <summary>If set, it will specify what action to take in the case where the user is unable to checkin because their authentication token is invalid. This happens when the user is deleted or disabled in AAD. Possible values are: block, wipe, warn, blockWhenSettingIsSupported.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction? AppActionIfUnableToAuthenticateUser { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction? AppActionIfUnableToAuthenticateUser { get; set; }
         /// <summary>Indicates whether a user can bring data into org documents.</summary>
         public bool? BlockDataIngestionIntoOrganizationDocuments { get; set; }
         /// <summary>Indicates whether contacts can be synced to the user&apos;s device.</summary>
@@ -52,7 +52,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>Indicates whether device compliance is required.</summary>
         public bool? DeviceComplianceRequired { get; set; }
         /// <summary>The classes of apps that are allowed to click-to-open a phone number, for making phone calls or sending text messages.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppPhoneNumberRedirectLevel? DialerRestrictionLevel { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppPhoneNumberRedirectLevel? DialerRestrictionLevel { get; set; }
         /// <summary>Indicates whether use of the app pin is required if the device pin is set.</summary>
         public bool? DisableAppPinIfDevicePinIsSet { get; set; }
         /// <summary>Indicates whether use of the fingerprint reader is allowed in place of a pin if PinRequired is set to True.</summary>
@@ -60,11 +60,11 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>A grace period before blocking app access during off clock hours.</summary>
         public TimeSpan? GracePeriodToBlockAppsDuringOffClockHours { get; set; }
         /// <summary>Type of managed browser</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedBrowserType? ManagedBrowser { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedBrowserType? ManagedBrowser { get; set; }
         /// <summary>Indicates whether internet links should be opened in the managed browser app, or any custom browser specified by CustomBrowserProtocol (for iOS) or CustomBrowserPackageId/CustomBrowserDisplayName (for Android)</summary>
         public bool? ManagedBrowserToOpenLinksRequired { get; set; }
         /// <summary>The maxium threat level allowed for an app to be compliant.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDeviceThreatLevel? MaximumAllowedDeviceThreatLevel { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDeviceThreatLevel? MaximumAllowedDeviceThreatLevel { get; set; }
         /// <summary>Maximum number of incorrect pin retry attempts before the managed app is either blocked or wiped. Valid values 1 to 65535</summary>
         public int? MaximumPinRetries { get; set; }
         /// <summary>Versions bigger than the specified version will block the managed app from accessing company data.</summary>
@@ -142,11 +142,11 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public string MinimumWipeOsVersion { get; set; }
 #endif
         /// <summary>Indicates how to prioritize which Mobile Threat Defense (MTD) partner is enabled for a given platform, when more than one is enabled. An app can only be actively using a single Mobile Threat Defense partner. When NULL, Microsoft Defender will be given preference. Otherwise setting the value to defenderOverThirdPartyPartner or thirdPartyPartnerOverDefender will make explicit which partner to prioritize. Possible values are: null, defenderOverThirdPartyPartner, thirdPartyPartnerOverDefender and unknownFutureValue. Default value is null. Possible values are: defenderOverThirdPartyPartner, thirdPartyPartnerOverDefender, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileThreatDefensePartnerPriority? MobileThreatDefensePartnerPriority { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileThreatDefensePartnerPriority? MobileThreatDefensePartnerPriority { get; set; }
         /// <summary>An admin initiated action to be applied on a managed app.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction? MobileThreatDefenseRemediationAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction? MobileThreatDefenseRemediationAction { get; set; }
         /// <summary>Restrict managed app notification</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppNotificationRestriction? NotificationRestriction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppNotificationRestriction? NotificationRestriction { get; set; }
         /// <summary>Indicates whether organizational credentials are required for app use.</summary>
         public bool? OrganizationalCredentialsRequired { get; set; }
         /// <summary>TimePeriod before the all-level pin must be reset if PinRequired is set to True.</summary>
@@ -158,7 +158,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The period after which access is checked when the device is connected to the internet.</summary>
         public TimeSpan? PeriodOnlineBeforeAccessCheck { get; set; }
         /// <summary>Character set which is to be used for a user&apos;s app PIN</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppPinCharacterSet? PinCharacterSet { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppPinCharacterSet? PinCharacterSet { get; set; }
         /// <summary>Indicates whether an app-level pin is required.</summary>
         public bool? PinRequired { get; set; }
         /// <summary>Timeout in minutes for an app pin instead of non biometrics passcode</summary>
@@ -168,15 +168,15 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>Indicates whether printing is allowed from managed apps.</summary>
         public bool? PrintBlocked { get; set; }
         /// <summary>Defines how app messaging redirection is protected by an App Protection Policy. Default is anyApp.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MessagingRedirectAppType? ProtectedMessagingRedirectAppType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MessagingRedirectAppType? ProtectedMessagingRedirectAppType { get; set; }
         /// <summary>Specifies whether Microsoft Purview Data Loss Prevention (DLP) content evaluation is required before data sharing.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppPurviewEvaluationRequirement? PurviewContentEvaluationRequired { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppPurviewEvaluationRequirement? PurviewContentEvaluationRequired { get; set; }
         /// <summary>Indicates whether users may use the &apos;Save As&apos; menu item to save a copy of protected files.</summary>
         public bool? SaveAsBlocked { get; set; }
         /// <summary>Indicates whether simplePin is blocked.</summary>
         public bool? SimplePinBlocked { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppProtection"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppProtection"/> and sets the default values.
         /// </summary>
         public ManagedAppProtection() : base()
         {
@@ -185,19 +185,19 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppProtection"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppProtection"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppProtection CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppProtection CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.androidManagedAppProtection" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.AndroidManagedAppProtection(),
-                "#microsoft.graph.defaultManagedAppProtection" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DefaultManagedAppProtection(),
-                "#microsoft.graph.iosManagedAppProtection" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosManagedAppProtection(),
-                "#microsoft.graph.targetedManagedAppProtection" => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TargetedManagedAppProtection(),
-                _ => new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppProtection(),
+                "#microsoft.graph.androidManagedAppProtection" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.AndroidManagedAppProtection(),
+                "#microsoft.graph.defaultManagedAppProtection" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DefaultManagedAppProtection(),
+                "#microsoft.graph.iosManagedAppProtection" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosManagedAppProtection(),
+                "#microsoft.graph.targetedManagedAppProtection" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TargetedManagedAppProtection(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppProtection(),
             };
         }
         /// <summary>
@@ -208,26 +208,26 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "allowedDataIngestionLocations", n => { AllowedDataIngestionLocations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataIngestionLocation>()?.AsList(); } },
-                { "allowedDataStorageLocations", n => { AllowedDataStorageLocations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataStorageLocation>()?.AsList(); } },
-                { "allowedInboundDataTransferSources", n => { AllowedInboundDataTransferSources = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataTransferLevel>(); } },
+                { "allowedDataIngestionLocations", n => { AllowedDataIngestionLocations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataIngestionLocation>()?.AsList(); } },
+                { "allowedDataStorageLocations", n => { AllowedDataStorageLocations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataStorageLocation>()?.AsList(); } },
+                { "allowedInboundDataTransferSources", n => { AllowedInboundDataTransferSources = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataTransferLevel>(); } },
                 { "allowedOutboundClipboardSharingExceptionLength", n => { AllowedOutboundClipboardSharingExceptionLength = n.GetIntValue(); } },
-                { "allowedOutboundClipboardSharingLevel", n => { AllowedOutboundClipboardSharingLevel = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppClipboardSharingLevel>(); } },
-                { "allowedOutboundDataTransferDestinations", n => { AllowedOutboundDataTransferDestinations = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataTransferLevel>(); } },
-                { "appActionIfDeviceComplianceRequired", n => { AppActionIfDeviceComplianceRequired = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>(); } },
-                { "appActionIfMaximumPinRetriesExceeded", n => { AppActionIfMaximumPinRetriesExceeded = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>(); } },
-                { "appActionIfUnableToAuthenticateUser", n => { AppActionIfUnableToAuthenticateUser = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>(); } },
+                { "allowedOutboundClipboardSharingLevel", n => { AllowedOutboundClipboardSharingLevel = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppClipboardSharingLevel>(); } },
+                { "allowedOutboundDataTransferDestinations", n => { AllowedOutboundDataTransferDestinations = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataTransferLevel>(); } },
+                { "appActionIfDeviceComplianceRequired", n => { AppActionIfDeviceComplianceRequired = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>(); } },
+                { "appActionIfMaximumPinRetriesExceeded", n => { AppActionIfMaximumPinRetriesExceeded = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>(); } },
+                { "appActionIfUnableToAuthenticateUser", n => { AppActionIfUnableToAuthenticateUser = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>(); } },
                 { "blockDataIngestionIntoOrganizationDocuments", n => { BlockDataIngestionIntoOrganizationDocuments = n.GetBoolValue(); } },
                 { "contactSyncBlocked", n => { ContactSyncBlocked = n.GetBoolValue(); } },
                 { "dataBackupBlocked", n => { DataBackupBlocked = n.GetBoolValue(); } },
                 { "deviceComplianceRequired", n => { DeviceComplianceRequired = n.GetBoolValue(); } },
-                { "dialerRestrictionLevel", n => { DialerRestrictionLevel = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppPhoneNumberRedirectLevel>(); } },
+                { "dialerRestrictionLevel", n => { DialerRestrictionLevel = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppPhoneNumberRedirectLevel>(); } },
                 { "disableAppPinIfDevicePinIsSet", n => { DisableAppPinIfDevicePinIsSet = n.GetBoolValue(); } },
                 { "fingerprintBlocked", n => { FingerprintBlocked = n.GetBoolValue(); } },
                 { "gracePeriodToBlockAppsDuringOffClockHours", n => { GracePeriodToBlockAppsDuringOffClockHours = n.GetTimeSpanValue(); } },
-                { "managedBrowser", n => { ManagedBrowser = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedBrowserType>(); } },
+                { "managedBrowser", n => { ManagedBrowser = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedBrowserType>(); } },
                 { "managedBrowserToOpenLinksRequired", n => { ManagedBrowserToOpenLinksRequired = n.GetBoolValue(); } },
-                { "maximumAllowedDeviceThreatLevel", n => { MaximumAllowedDeviceThreatLevel = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDeviceThreatLevel>(); } },
+                { "maximumAllowedDeviceThreatLevel", n => { MaximumAllowedDeviceThreatLevel = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDeviceThreatLevel>(); } },
                 { "maximumPinRetries", n => { MaximumPinRetries = n.GetIntValue(); } },
                 { "maximumRequiredOsVersion", n => { MaximumRequiredOsVersion = n.GetStringValue(); } },
                 { "maximumWarningOsVersion", n => { MaximumWarningOsVersion = n.GetStringValue(); } },
@@ -239,21 +239,21 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
                 { "minimumWarningOsVersion", n => { MinimumWarningOsVersion = n.GetStringValue(); } },
                 { "minimumWipeAppVersion", n => { MinimumWipeAppVersion = n.GetStringValue(); } },
                 { "minimumWipeOsVersion", n => { MinimumWipeOsVersion = n.GetStringValue(); } },
-                { "mobileThreatDefensePartnerPriority", n => { MobileThreatDefensePartnerPriority = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileThreatDefensePartnerPriority>(); } },
-                { "mobileThreatDefenseRemediationAction", n => { MobileThreatDefenseRemediationAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>(); } },
-                { "notificationRestriction", n => { NotificationRestriction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppNotificationRestriction>(); } },
+                { "mobileThreatDefensePartnerPriority", n => { MobileThreatDefensePartnerPriority = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileThreatDefensePartnerPriority>(); } },
+                { "mobileThreatDefenseRemediationAction", n => { MobileThreatDefenseRemediationAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>(); } },
+                { "notificationRestriction", n => { NotificationRestriction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppNotificationRestriction>(); } },
                 { "organizationalCredentialsRequired", n => { OrganizationalCredentialsRequired = n.GetBoolValue(); } },
                 { "periodBeforePinReset", n => { PeriodBeforePinReset = n.GetTimeSpanValue(); } },
                 { "periodOfflineBeforeAccessCheck", n => { PeriodOfflineBeforeAccessCheck = n.GetTimeSpanValue(); } },
                 { "periodOfflineBeforeWipeIsEnforced", n => { PeriodOfflineBeforeWipeIsEnforced = n.GetTimeSpanValue(); } },
                 { "periodOnlineBeforeAccessCheck", n => { PeriodOnlineBeforeAccessCheck = n.GetTimeSpanValue(); } },
-                { "pinCharacterSet", n => { PinCharacterSet = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppPinCharacterSet>(); } },
+                { "pinCharacterSet", n => { PinCharacterSet = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppPinCharacterSet>(); } },
                 { "pinRequired", n => { PinRequired = n.GetBoolValue(); } },
                 { "pinRequiredInsteadOfBiometricTimeout", n => { PinRequiredInsteadOfBiometricTimeout = n.GetTimeSpanValue(); } },
                 { "previousPinBlockCount", n => { PreviousPinBlockCount = n.GetIntValue(); } },
                 { "printBlocked", n => { PrintBlocked = n.GetBoolValue(); } },
-                { "protectedMessagingRedirectAppType", n => { ProtectedMessagingRedirectAppType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MessagingRedirectAppType>(); } },
-                { "purviewContentEvaluationRequired", n => { PurviewContentEvaluationRequired = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppPurviewEvaluationRequirement>(); } },
+                { "protectedMessagingRedirectAppType", n => { ProtectedMessagingRedirectAppType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MessagingRedirectAppType>(); } },
+                { "purviewContentEvaluationRequired", n => { PurviewContentEvaluationRequired = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppPurviewEvaluationRequirement>(); } },
                 { "saveAsBlocked", n => { SaveAsBlocked = n.GetBoolValue(); } },
                 { "simplePinBlocked", n => { SimplePinBlocked = n.GetBoolValue(); } },
             };
@@ -266,26 +266,26 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataIngestionLocation>("allowedDataIngestionLocations", AllowedDataIngestionLocations);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataStorageLocation>("allowedDataStorageLocations", AllowedDataStorageLocations);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataTransferLevel>("allowedInboundDataTransferSources", AllowedInboundDataTransferSources);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataIngestionLocation>("allowedDataIngestionLocations", AllowedDataIngestionLocations);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataStorageLocation>("allowedDataStorageLocations", AllowedDataStorageLocations);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataTransferLevel>("allowedInboundDataTransferSources", AllowedInboundDataTransferSources);
             writer.WriteIntValue("allowedOutboundClipboardSharingExceptionLength", AllowedOutboundClipboardSharingExceptionLength);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppClipboardSharingLevel>("allowedOutboundClipboardSharingLevel", AllowedOutboundClipboardSharingLevel);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDataTransferLevel>("allowedOutboundDataTransferDestinations", AllowedOutboundDataTransferDestinations);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>("appActionIfDeviceComplianceRequired", AppActionIfDeviceComplianceRequired);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>("appActionIfMaximumPinRetriesExceeded", AppActionIfMaximumPinRetriesExceeded);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>("appActionIfUnableToAuthenticateUser", AppActionIfUnableToAuthenticateUser);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppClipboardSharingLevel>("allowedOutboundClipboardSharingLevel", AllowedOutboundClipboardSharingLevel);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDataTransferLevel>("allowedOutboundDataTransferDestinations", AllowedOutboundDataTransferDestinations);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>("appActionIfDeviceComplianceRequired", AppActionIfDeviceComplianceRequired);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>("appActionIfMaximumPinRetriesExceeded", AppActionIfMaximumPinRetriesExceeded);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>("appActionIfUnableToAuthenticateUser", AppActionIfUnableToAuthenticateUser);
             writer.WriteBoolValue("blockDataIngestionIntoOrganizationDocuments", BlockDataIngestionIntoOrganizationDocuments);
             writer.WriteBoolValue("contactSyncBlocked", ContactSyncBlocked);
             writer.WriteBoolValue("dataBackupBlocked", DataBackupBlocked);
             writer.WriteBoolValue("deviceComplianceRequired", DeviceComplianceRequired);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppPhoneNumberRedirectLevel>("dialerRestrictionLevel", DialerRestrictionLevel);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppPhoneNumberRedirectLevel>("dialerRestrictionLevel", DialerRestrictionLevel);
             writer.WriteBoolValue("disableAppPinIfDevicePinIsSet", DisableAppPinIfDevicePinIsSet);
             writer.WriteBoolValue("fingerprintBlocked", FingerprintBlocked);
             writer.WriteTimeSpanValue("gracePeriodToBlockAppsDuringOffClockHours", GracePeriodToBlockAppsDuringOffClockHours);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedBrowserType>("managedBrowser", ManagedBrowser);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedBrowserType>("managedBrowser", ManagedBrowser);
             writer.WriteBoolValue("managedBrowserToOpenLinksRequired", ManagedBrowserToOpenLinksRequired);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppDeviceThreatLevel>("maximumAllowedDeviceThreatLevel", MaximumAllowedDeviceThreatLevel);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppDeviceThreatLevel>("maximumAllowedDeviceThreatLevel", MaximumAllowedDeviceThreatLevel);
             writer.WriteIntValue("maximumPinRetries", MaximumPinRetries);
             writer.WriteStringValue("maximumRequiredOsVersion", MaximumRequiredOsVersion);
             writer.WriteStringValue("maximumWarningOsVersion", MaximumWarningOsVersion);
@@ -297,21 +297,21 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             writer.WriteStringValue("minimumWarningOsVersion", MinimumWarningOsVersion);
             writer.WriteStringValue("minimumWipeAppVersion", MinimumWipeAppVersion);
             writer.WriteStringValue("minimumWipeOsVersion", MinimumWipeOsVersion);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileThreatDefensePartnerPriority>("mobileThreatDefensePartnerPriority", MobileThreatDefensePartnerPriority);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>("mobileThreatDefenseRemediationAction", MobileThreatDefenseRemediationAction);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppNotificationRestriction>("notificationRestriction", NotificationRestriction);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileThreatDefensePartnerPriority>("mobileThreatDefensePartnerPriority", MobileThreatDefensePartnerPriority);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppRemediationAction>("mobileThreatDefenseRemediationAction", MobileThreatDefenseRemediationAction);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppNotificationRestriction>("notificationRestriction", NotificationRestriction);
             writer.WriteBoolValue("organizationalCredentialsRequired", OrganizationalCredentialsRequired);
             writer.WriteTimeSpanValue("periodBeforePinReset", PeriodBeforePinReset);
             writer.WriteTimeSpanValue("periodOfflineBeforeAccessCheck", PeriodOfflineBeforeAccessCheck);
             writer.WriteTimeSpanValue("periodOfflineBeforeWipeIsEnforced", PeriodOfflineBeforeWipeIsEnforced);
             writer.WriteTimeSpanValue("periodOnlineBeforeAccessCheck", PeriodOnlineBeforeAccessCheck);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppPinCharacterSet>("pinCharacterSet", PinCharacterSet);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppPinCharacterSet>("pinCharacterSet", PinCharacterSet);
             writer.WriteBoolValue("pinRequired", PinRequired);
             writer.WriteTimeSpanValue("pinRequiredInsteadOfBiometricTimeout", PinRequiredInsteadOfBiometricTimeout);
             writer.WriteIntValue("previousPinBlockCount", PreviousPinBlockCount);
             writer.WriteBoolValue("printBlocked", PrintBlocked);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MessagingRedirectAppType>("protectedMessagingRedirectAppType", ProtectedMessagingRedirectAppType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ManagedAppPurviewEvaluationRequirement>("purviewContentEvaluationRequired", PurviewContentEvaluationRequired);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MessagingRedirectAppType>("protectedMessagingRedirectAppType", ProtectedMessagingRedirectAppType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ManagedAppPurviewEvaluationRequirement>("purviewContentEvaluationRequired", PurviewContentEvaluationRequired);
             writer.WriteBoolValue("saveAsBlocked", SaveAsBlocked);
             writer.WriteBoolValue("simplePinBlocked", SimplePinBlocked);
         }

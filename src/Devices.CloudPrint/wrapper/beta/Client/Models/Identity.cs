@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Identity"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Identity"/> and sets the default values.
         /// </summary>
         public Identity()
         {
@@ -48,22 +48,22 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Identity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Identity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Identity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Identity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.communicationsUserIdentity" => new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CommunicationsUserIdentity(),
-                "#microsoft.graph.sharePointGroupIdentity" => new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SharePointGroupIdentity(),
-                "#microsoft.graph.sharePointIdentity" => new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SharePointIdentity(),
-                "#microsoft.graph.teamworkConversationIdentity" => new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TeamworkConversationIdentity(),
-                "#microsoft.graph.teamworkTagIdentity" => new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TeamworkTagIdentity(),
-                "#microsoft.graph.teamworkUserIdentity" => new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.TeamworkUserIdentity(),
-                "#microsoft.graph.userIdentity" => new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.UserIdentity(),
-                _ => new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Identity(),
+                "#microsoft.graph.communicationsUserIdentity" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CommunicationsUserIdentity(),
+                "#microsoft.graph.sharePointGroupIdentity" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SharePointGroupIdentity(),
+                "#microsoft.graph.sharePointIdentity" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SharePointIdentity(),
+                "#microsoft.graph.teamworkConversationIdentity" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TeamworkConversationIdentity(),
+                "#microsoft.graph.teamworkTagIdentity" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TeamworkTagIdentity(),
+                "#microsoft.graph.teamworkUserIdentity" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.TeamworkUserIdentity(),
+                "#microsoft.graph.userIdentity" => new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.UserIdentity(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Identity(),
             };
         }
         /// <summary>

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,34 +17,34 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         /// <summary>Device information associated with the callee endpoint of this media.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.DeviceInfo? CalleeDevice { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.DeviceInfo? CalleeDevice { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.DeviceInfo CalleeDevice { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.DeviceInfo CalleeDevice { get; set; }
 #endif
         /// <summary>Network information associated with the callee endpoint of this media.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo? CalleeNetwork { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo? CalleeNetwork { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo CalleeNetwork { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo CalleeNetwork { get; set; }
 #endif
         /// <summary>Device information associated with the caller endpoint of this media.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.DeviceInfo? CallerDevice { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.DeviceInfo? CallerDevice { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.DeviceInfo CallerDevice { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.DeviceInfo CallerDevice { get; set; }
 #endif
         /// <summary>Network information associated with the caller endpoint of this media.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo? CallerNetwork { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo? CallerNetwork { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo CallerNetwork { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo CallerNetwork { get; set; }
 #endif
         /// <summary>How the media was identified during media negotiation stage.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -65,13 +65,13 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         /// <summary>Network streams associated with this media.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.MediaStream>? Streams { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.MediaStream>? Streams { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.MediaStream> Streams { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.MediaStream> Streams { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Media"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Media"/> and sets the default values.
         /// </summary>
         public Media()
         {
@@ -80,12 +80,12 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Media"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Media"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Media CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Media CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Media();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Media();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -95,13 +95,13 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "calleeDevice", n => { CalleeDevice = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.DeviceInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.DeviceInfo.CreateFromDiscriminatorValue); } },
-                { "calleeNetwork", n => { CalleeNetwork = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo.CreateFromDiscriminatorValue); } },
-                { "callerDevice", n => { CallerDevice = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.DeviceInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.DeviceInfo.CreateFromDiscriminatorValue); } },
-                { "callerNetwork", n => { CallerNetwork = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo.CreateFromDiscriminatorValue); } },
+                { "calleeDevice", n => { CalleeDevice = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.DeviceInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.DeviceInfo.CreateFromDiscriminatorValue); } },
+                { "calleeNetwork", n => { CalleeNetwork = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo.CreateFromDiscriminatorValue); } },
+                { "callerDevice", n => { CallerDevice = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.DeviceInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.DeviceInfo.CreateFromDiscriminatorValue); } },
+                { "callerNetwork", n => { CallerNetwork = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo.CreateFromDiscriminatorValue); } },
                 { "label", n => { Label = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "streams", n => { Streams = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.MediaStream>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.MediaStream.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "streams", n => { Streams = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.MediaStream>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.MediaStream.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -111,13 +111,13 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.DeviceInfo>("calleeDevice", CalleeDevice);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo>("calleeNetwork", CalleeNetwork);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.DeviceInfo>("callerDevice", CallerDevice);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.NetworkInfo>("callerNetwork", CallerNetwork);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.DeviceInfo>("calleeDevice", CalleeDevice);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo>("calleeNetwork", CalleeNetwork);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.DeviceInfo>("callerDevice", CallerDevice);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.NetworkInfo>("callerNetwork", CallerNetwork);
             writer.WriteStringValue("label", Label);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.MediaStream>("streams", Streams);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.MediaStream>("streams", Streams);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

@@ -5,22 +5,22 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class IpApplicationSegment : global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationSegment, IParsable
+    public partial class IpApplicationSegment : global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationSegment, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The action property</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ActionType? Action { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ActionType? Action { get; set; }
         /// <summary>The on-premises nonweb application published through Microsoft Entra application proxy. Expanded by default and supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.Application? Application { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Application? Application { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.Application Application { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Application Application { get; set; }
 #endif
         /// <summary>Either the IP address, IP range, or FQDN of the applicationSegment, with or without wildcards.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -31,7 +31,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public string DestinationHost { get; set; }
 #endif
         /// <summary>The possible values are: ipAddress, ipRange, ipRangeCidr, fqdn, dnsSuffix, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.PrivateNetworkDestinationType? DestinationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PrivateNetworkDestinationType? DestinationType { get; set; }
         /// <summary>Port supported for the application segment. DO NOT USE.</summary>
         public int? Port { get; set; }
         /// <summary>List of ports supported for the application segment.</summary>
@@ -43,9 +43,9 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public List<string> Ports { get; set; }
 #endif
         /// <summary>Indicates the protocol of the network traffic acquired for the application segment. The possible values are: tcp, udp, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.PrivateNetworkProtocol? Protocol { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PrivateNetworkProtocol? Protocol { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.IpApplicationSegment"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IpApplicationSegment"/> and sets the default values.
         /// </summary>
         public IpApplicationSegment() : base()
         {
@@ -54,12 +54,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.IpApplicationSegment"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IpApplicationSegment"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Applications.Client.Models.IpApplicationSegment CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IpApplicationSegment CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.IpApplicationSegment();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IpApplicationSegment();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -69,13 +69,13 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "action", n => { Action = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ActionType>(); } },
-                { "application", n => { Application = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.Application>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.Application.CreateFromDiscriminatorValue); } },
+                { "action", n => { Action = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ActionType>(); } },
+                { "application", n => { Application = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Application>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Application.CreateFromDiscriminatorValue); } },
                 { "destinationHost", n => { DestinationHost = n.GetStringValue(); } },
-                { "destinationType", n => { DestinationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.PrivateNetworkDestinationType>(); } },
+                { "destinationType", n => { DestinationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PrivateNetworkDestinationType>(); } },
                 { "port", n => { Port = n.GetIntValue(); } },
                 { "ports", n => { Ports = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "protocol", n => { Protocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.PrivateNetworkProtocol>(); } },
+                { "protocol", n => { Protocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PrivateNetworkProtocol>(); } },
             };
         }
         /// <summary>
@@ -86,13 +86,13 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ActionType>("action", Action);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.Application>("application", Application);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ActionType>("action", Action);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Application>("application", Application);
             writer.WriteStringValue("destinationHost", DestinationHost);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.PrivateNetworkDestinationType>("destinationType", DestinationType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PrivateNetworkDestinationType>("destinationType", DestinationType);
             writer.WriteIntValue("port", Port);
             writer.WriteCollectionOfPrimitiveValues<string>("ports", Ports);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.PrivateNetworkProtocol>("protocol", Protocol);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PrivateNetworkProtocol>("protocol", Protocol);
         }
     }
 }

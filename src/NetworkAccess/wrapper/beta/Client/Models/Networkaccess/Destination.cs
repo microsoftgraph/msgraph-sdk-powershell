@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -37,7 +37,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>The most recent access DateTime.</summary>
         public DateTimeOffset? LastAccessDateTime { get; set; }
         /// <summary>The networkingProtocol property</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol? NetworkingProtocol { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol? NetworkingProtocol { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -55,13 +55,13 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>The totalBytesSent property</summary>
         public long? TotalBytesSent { get; set; }
         /// <summary>The trafficType property</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TrafficType? TrafficType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TrafficType? TrafficType { get; set; }
         /// <summary>The number of transactions.</summary>
         public int? TransactionCount { get; set; }
         /// <summary>The number of unique Microsoft Entra ID users that were seen.</summary>
         public int? UserCount { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Destination"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Destination"/> and sets the default values.
         /// </summary>
         public Destination()
         {
@@ -70,12 +70,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Destination"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Destination"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Destination CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Destination CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Destination();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Destination();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -90,13 +90,13 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
                 { "fqdn", n => { Fqdn = n.GetStringValue(); } },
                 { "ip", n => { Ip = n.GetStringValue(); } },
                 { "lastAccessDateTime", n => { LastAccessDateTime = n.GetDateTimeOffsetValue(); } },
-                { "networkingProtocol", n => { NetworkingProtocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol>(); } },
+                { "networkingProtocol", n => { NetworkingProtocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "port", n => { Port = n.GetIntValue(); } },
                 { "threatCount", n => { ThreatCount = n.GetIntValue(); } },
                 { "totalBytesReceived", n => { TotalBytesReceived = n.GetLongValue(); } },
                 { "totalBytesSent", n => { TotalBytesSent = n.GetLongValue(); } },
-                { "trafficType", n => { TrafficType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TrafficType>(); } },
+                { "trafficType", n => { TrafficType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TrafficType>(); } },
                 { "transactionCount", n => { TransactionCount = n.GetIntValue(); } },
                 { "userCount", n => { UserCount = n.GetIntValue(); } },
             };
@@ -113,13 +113,13 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
             writer.WriteStringValue("fqdn", Fqdn);
             writer.WriteStringValue("ip", Ip);
             writer.WriteDateTimeOffsetValue("lastAccessDateTime", LastAccessDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol>("networkingProtocol", NetworkingProtocol);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol>("networkingProtocol", NetworkingProtocol);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteIntValue("port", Port);
             writer.WriteIntValue("threatCount", ThreatCount);
             writer.WriteLongValue("totalBytesReceived", TotalBytesReceived);
             writer.WriteLongValue("totalBytesSent", TotalBytesSent);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TrafficType>("trafficType", TrafficType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TrafficType>("trafficType", TrafficType);
             writer.WriteIntValue("transactionCount", TransactionCount);
             writer.WriteIntValue("userCount", UserCount);
             writer.WriteAdditionalData(AdditionalData);

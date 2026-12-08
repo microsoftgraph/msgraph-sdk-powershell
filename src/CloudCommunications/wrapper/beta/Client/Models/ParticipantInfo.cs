@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,14 +23,14 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         public string CountryCode { get; set; }
 #endif
         /// <summary>The type of endpoint the participant is using. The possible values are: default, voicemail, skypeForBusiness, skypeForBusinessVoipPhone and unknownFutureValue. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EndpointType? EndpointType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EndpointType? EndpointType { get; set; }
         /// <summary>The identity property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IdentitySet? Identity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IdentitySet? Identity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IdentitySet Identity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IdentitySet Identity { get; set; }
 #endif
         /// <summary>The language culture string. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -43,10 +43,10 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>The nonAnonymizedIdentity property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IdentitySet? NonAnonymizedIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IdentitySet? NonAnonymizedIdentity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IdentitySet NonAnonymizedIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IdentitySet NonAnonymizedIdentity { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -81,7 +81,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         public string Region { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo"/> and sets the default values.
         /// </summary>
         public ParticipantInfo()
         {
@@ -90,12 +90,12 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -106,10 +106,10 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "countryCode", n => { CountryCode = n.GetStringValue(); } },
-                { "endpointType", n => { EndpointType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EndpointType>(); } },
-                { "identity", n => { Identity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "endpointType", n => { EndpointType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EndpointType>(); } },
+                { "identity", n => { Identity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "languageId", n => { LanguageId = n.GetStringValue(); } },
-                { "nonAnonymizedIdentity", n => { NonAnonymizedIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "nonAnonymizedIdentity", n => { NonAnonymizedIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "participantId", n => { ParticipantId = n.GetStringValue(); } },
                 { "platformId", n => { PlatformId = n.GetStringValue(); } },
@@ -124,10 +124,10 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("countryCode", CountryCode);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EndpointType>("endpointType", EndpointType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IdentitySet>("identity", Identity);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EndpointType>("endpointType", EndpointType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IdentitySet>("identity", Identity);
             writer.WriteStringValue("languageId", LanguageId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IdentitySet>("nonAnonymizedIdentity", NonAnonymizedIdentity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IdentitySet>("nonAnonymizedIdentity", NonAnonymizedIdentity);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("participantId", ParticipantId);
             writer.WriteStringValue("platformId", PlatformId);

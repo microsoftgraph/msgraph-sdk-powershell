@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>An error object indicating the reason for the conversion failure. This value isn&apos;t present if the conversion succeeded.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.GenericError? ErrorDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.GenericError? ErrorDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.GenericError ErrorDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.GenericError ErrorDetails { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         public string TargetId { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ConvertIdResult"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ConvertIdResult"/> and sets the default values.
         /// </summary>
         public ConvertIdResult()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ConvertIdResult"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ConvertIdResult"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ConvertIdResult CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ConvertIdResult CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ConvertIdResult();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ConvertIdResult();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -71,7 +71,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "errorDetails", n => { ErrorDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.GenericError>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.GenericError.CreateFromDiscriminatorValue); } },
+                { "errorDetails", n => { ErrorDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.GenericError>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.GenericError.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "sourceId", n => { SourceId = n.GetStringValue(); } },
                 { "targetId", n => { TargetId = n.GetStringValue(); } },
@@ -84,7 +84,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.GenericError>("errorDetails", ErrorDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.GenericError>("errorDetails", ErrorDetails);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("sourceId", SourceId);
             writer.WriteStringValue("targetId", TargetId);

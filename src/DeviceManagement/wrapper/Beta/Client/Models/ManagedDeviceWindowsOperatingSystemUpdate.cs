@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Updates for different Windows&apos; versions are usually released on the Patch Tuesday or B-week  of each month. This complex type defines the Build-version and the release-date for a particular B-week update of the Windows&apos; version.
@@ -36,7 +36,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Indicates the Year in which this B-week update was released. Read-only.</summary>
         public int? ReleaseYear { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate"/> and sets the default values.
         /// </summary>
         public ManagedDeviceWindowsOperatingSystemUpdate()
         {
@@ -45,12 +45,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate();
         }
         /// <summary>
         /// The deserialization information for the current model

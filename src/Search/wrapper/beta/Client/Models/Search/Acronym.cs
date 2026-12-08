@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Acronym : global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.SearchAnswer, IParsable
+    public partial class Acronym : global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.SearchAnswer, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>What the acronym stands for.</summary>
@@ -21,16 +21,16 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
         public string StandsFor { get; set; }
 #endif
         /// <summary>The state property</summary>
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.AnswerState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.AnswerState? State { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Acronym"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Acronym"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Acronym CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Acronym CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Acronym();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Acronym();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -41,7 +41,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "standsFor", n => { StandsFor = n.GetStringValue(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.AnswerState>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.AnswerState>(); } },
             };
         }
         /// <summary>
@@ -53,7 +53,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("standsFor", StandsFor);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.AnswerState>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.AnswerState>("state", State);
         }
     }
 }

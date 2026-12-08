@@ -5,7 +5,7 @@
   "kiotaVersion": "1.36.1",
   "clientClassName": "ApiClient",
   "typeAccessModifier": "Public",
-  "clientNamespaceName": "Microsoft.Graph.PowerShell.NetworkAccess.Client",
+  "clientNamespaceName": "Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client",
   "language": "CSharp",
   "usesBackingStore": false,
   "excludeBackwardCompatible": false,

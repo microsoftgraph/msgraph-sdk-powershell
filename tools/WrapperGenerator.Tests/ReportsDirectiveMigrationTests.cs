@@ -219,7 +219,7 @@ public sealed class ReportsDirectiveMigrationTests
             Assert.Equal("function", extension.Node!.ToString().Trim('"'));
             var naming = Naming.Resolve(new OperationInfo(HttpMethod.Get, item.Path, Kind: OperationKind.Function), config, apiVersion: profile);
             Assert.Equal("Get", naming.VerbName);
-            Assert.Equal("Mg" + item.Noun, naming.Noun);
+            Assert.Equal(ProfileNames.For("Mg", profile) + item.Noun, naming.Noun);
             Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Get, item.Path, config, apiVersion: profile));
         }
     }
@@ -244,12 +244,12 @@ public sealed class ReportsDirectiveMigrationTests
             var config = new GeneratorConfig("Test.Client", output, useCollisionData);
             await new PowerShellWrapperGenerationService(target, config, NullLogger.Instance, apiVersion: profile)
                 .GenerateAsync(CancellationToken.None);
-            var expected = cases.Select(item => "GetMg" + item.Noun + ".g.cs").OrderBy(name => name).ToArray();
+            var expected = cases.Select(item => ProfileNames.For("GetMg", profile) + item.Noun + ".g.cs").OrderBy(name => name).ToArray();
             var files = Directory.GetFiles(output, "*.g.cs").Select(Path.GetFileName).OrderBy(name => name).ToArray();
             Assert.Equal(expected, files);
             foreach (var item in cases)
             {
-                var code = File.ReadAllText(Path.Combine(output, "GetMg" + item.Noun + ".g.cs"));
+                var code = File.ReadAllText(Path.Combine(output, ProfileNames.For("GetMg", profile) + item.Noun + ".g.cs"));
                 Assert.Contains(item.Path, code, StringComparison.Ordinal);
                 Assert.Contains($"GetRequestAdapter(\"{profile}\")", code, StringComparison.Ordinal);
                 Assert.DoesNotContain("GetRequestAdapter()", code, StringComparison.Ordinal);
@@ -273,7 +273,7 @@ public sealed class ReportsDirectiveMigrationTests
             var path = "/reports/applicationSignInDetailedSummary" + suffix;
             var operation = Specs["beta"].Value.Paths[path].Operations![HttpMethod.Get];
             Assert.NotNull(operation.OperationId);
-            Assert.Equal("MgReportApplicationSignInDetailedSummary" + (suffix == "/$count" ? "Count" : ""),
+            Assert.Equal(ProfileNames.For("MgReportApplicationSignInDetailedSummary", "beta") + (suffix == "/$count" ? "Count" : ""),
                 Naming.Resolve(new OperationInfo(HttpMethod.Get, path), config, apiVersion: "beta").Noun);
         }
     }
@@ -336,7 +336,7 @@ public sealed class ReportsDirectiveMigrationTests
             var config = new GeneratorConfig("Test.Client", output, useCollisionData);
             await new PowerShellWrapperGenerationService(target, config, NullLogger.Instance, apiVersion: profile)
                 .GenerateAsync(CancellationToken.None);
-            var code = File.ReadAllText(Path.Combine(output, "UpdateMgReportAuthenticationMethodUserRegistrationDetail.g.cs"));
+            var code = File.ReadAllText(Path.Combine(output, ProfileNames.For("UpdateMgReportAuthenticationMethodUserRegistrationDetail.g.cs", profile)));
             Assert.Contains($"GetRequestAdapter(\"{profile}\")", code, StringComparison.Ordinal);
             Assert.Contains("[GraphRoute(\"PATCH\", \"" + path + "\")]", code, StringComparison.Ordinal);
             Assert.Contains("SupportsShouldProcess = true", code, StringComparison.Ordinal);

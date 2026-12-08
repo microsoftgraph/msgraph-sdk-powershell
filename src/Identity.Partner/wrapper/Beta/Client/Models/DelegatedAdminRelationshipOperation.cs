@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DelegatedAdminRelationshipOperation : global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.Entity, IParsable
+    public partial class DelegatedAdminRelationshipOperation : global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The time in ISO 8601 format and in UTC time when the long-running operation was created. Read-only.</summary>
@@ -25,18 +25,18 @@ namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
         /// <summary>The time in ISO 8601 format and in UTC time when the long-running operation was last modified. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>The operationType property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperationType? OperationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperationType? OperationType { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.LongRunningOperationStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.LongRunningOperationStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -49,8 +49,8 @@ namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "data", n => { Data = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "operationType", n => { OperationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperationType>(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.LongRunningOperationStatus>(); } },
+                { "operationType", n => { OperationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperationType>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.LongRunningOperationStatus>(); } },
             };
         }
         /// <summary>
@@ -64,8 +64,8 @@ namespace Microsoft.Graph.PowerShell.Identity.Partner.Client.Models
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("data", Data);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperationType>("operationType", OperationType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Partner.Client.Models.LongRunningOperationStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.DelegatedAdminRelationshipOperationType>("operationType", OperationType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Partner.Client.Models.LongRunningOperationStatus>("status", Status);
         }
     }
 }

@@ -158,20 +158,20 @@ public sealed class UsersDirectiveMigrationTests
         var config = new GeneratorConfig("Test.Client", "unused", useCollisionData);
         (string Method, string Path, string Noun)[] neighbors =
         [
-            ("GET", "/users", "MgUser"),
-            ("POST", "/users", "MgUser"),
-            ("PATCH", "/users/{user-id}", "MgUser"),
-            ("GET", "/users/{user-id}/licenseDetails", "MgUserLicenseDetail"),
-            ("GET", "/users/{user-id}/licenseDetails/{licenseDetails-id}", "MgUserLicenseDetail"),
-            ("GET", "/users/{user-id}/photo", "MgUserPhoto"),
-            ("GET", "/users/{user-id}/photo/$value", "MgUserPhotoContent"),
-            ("PUT", "/users/{user-id}/photo/$value", "MgUserPhotoContent"),
-            ("GET", "/users/{user-id}/todo/lists", "MgUserTodoList"),
-            ("POST", "/users/{user-id}/todo/lists", "MgUserTodoList"),
-            ("GET", "/users/{user-id}/todo/lists/{todoTaskList-id}", "MgUserTodoList"),
-            ("GET", "/users/{user-id}/outlook/masterCategories", "MgUserOutlookMasterCategory"),
-            ("POST", "/users/{user-id}/outlook/masterCategories", "MgUserOutlookMasterCategory"),
-            ("GET", "/users/{user-id}/outlook/masterCategories/{outlookCategory-id}", "MgUserOutlookMasterCategory"),
+            ("GET", "/users", ProfileNames.For("MgUser", profile)),
+            ("POST", "/users", ProfileNames.For("MgUser", profile)),
+            ("PATCH", "/users/{user-id}", ProfileNames.For("MgUser", profile)),
+            ("GET", "/users/{user-id}/licenseDetails", ProfileNames.For("MgUserLicenseDetail", profile)),
+            ("GET", "/users/{user-id}/licenseDetails/{licenseDetails-id}", ProfileNames.For("MgUserLicenseDetail", profile)),
+            ("GET", "/users/{user-id}/photo", ProfileNames.For("MgUserPhoto", profile)),
+            ("GET", "/users/{user-id}/photo/$value", ProfileNames.For("MgUserPhotoContent", profile)),
+            ("PUT", "/users/{user-id}/photo/$value", ProfileNames.For("MgUserPhotoContent", profile)),
+            ("GET", "/users/{user-id}/todo/lists", ProfileNames.For("MgUserTodoList", profile)),
+            ("POST", "/users/{user-id}/todo/lists", ProfileNames.For("MgUserTodoList", profile)),
+            ("GET", "/users/{user-id}/todo/lists/{todoTaskList-id}", ProfileNames.For("MgUserTodoList", profile)),
+            ("GET", "/users/{user-id}/outlook/masterCategories", ProfileNames.For("MgUserOutlookMasterCategory", profile)),
+            ("POST", "/users/{user-id}/outlook/masterCategories", ProfileNames.For("MgUserOutlookMasterCategory", profile)),
+            ("GET", "/users/{user-id}/outlook/masterCategories/{outlookCategory-id}", ProfileNames.For("MgUserOutlookMasterCategory", profile)),
         ];
         foreach (var neighbor in neighbors)
         {
@@ -211,7 +211,7 @@ public sealed class UsersDirectiveMigrationTests
         {
             Assert.True(document.Paths[path].Operations!.ContainsKey(HttpMethod.Delete));
             Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Delete, path, config, apiVersion: profile));
-            Assert.Equal("Mg" + noun, Naming.Resolve(new OperationInfo(HttpMethod.Delete, path), config, apiVersion: profile).Noun);
+            Assert.Equal(ProfileNames.For("Mg", profile) + noun, Naming.Resolve(new OperationInfo(HttpMethod.Delete, path), config, apiVersion: profile).Noun);
             Assert.Single(metadata.RootElement.EnumerateArray(), row =>
                 row.GetProperty("ApiVersion").GetString() == profile
                 && row.GetProperty("Command").GetString() == "Remove-" + publishedPrefix + noun
@@ -269,7 +269,7 @@ public sealed class UsersDirectiveMigrationTests
     public async Task GeneratesSharedSuppressionsAndDistinctPublishedSponsorCommands(string profile)
     {
         var output = await GenerateActualProfile(profile);
-        var root = output["RemoveMgUserSponsorByRef.g.cs"];
+        var root = output[ProfileNames.For("RemoveMgUserSponsorByRef.g.cs", profile)];
         Assert.Contains("client.Users[UserId].Sponsors.Ref.DeleteAsync", root, StringComparison.Ordinal);
         Assert.Contains("public string QueryId", root, StringComparison.Ordinal);
         Assert.Contains("[ValidateNotNullOrEmpty]", root, StringComparison.Ordinal);
@@ -278,9 +278,9 @@ public sealed class UsersDirectiveMigrationTests
         Assert.DoesNotContain("[Alias(\"Id\")]", root, StringComparison.Ordinal);
         Assert.DoesNotContain("public string DirectoryObjectId", root, StringComparison.Ordinal);
         Assert.Contains("public string DirectoryObjectId",
-            output["RemoveMgUserSponsorDirectoryObjectByRef.g.cs"], StringComparison.Ordinal);
-        Assert.DoesNotContain("QueryId", output["RemoveMgUserSponsorDirectoryObjectByRef.g.cs"], StringComparison.Ordinal);
-        var patch = output["UpdateMgUser.g.cs"];
+            output[ProfileNames.For("RemoveMgUserSponsorDirectoryObjectByRef.g.cs", profile)], StringComparison.Ordinal);
+        Assert.DoesNotContain("QueryId", output[ProfileNames.For("RemoveMgUserSponsorDirectoryObjectByRef.g.cs", profile)], StringComparison.Ordinal);
+        var patch = output[ProfileNames.For("UpdateMgUser.g.cs", profile)];
         Assert.Contains("client.Users[UserId].PatchAsync", patch, StringComparison.Ordinal);
         Assert.DoesNotContain("client.Users[UserId].GetAsync", patch, StringComparison.Ordinal);
         Assert.DoesNotContain("QueryId", patch, StringComparison.Ordinal);
@@ -288,17 +288,17 @@ public sealed class UsersDirectiveMigrationTests
         Assert.Contains("WriteObject(result)", patch, StringComparison.Ordinal);
         foreach (var suppressed in new[]
         {
-            "GetMgUserTodo.g.cs", "UpdateMgUserTodo.g.cs", "RemoveMgUserTodo.g.cs",
-            "NewMgUserLicenseDetail.g.cs", "UpdateMgUserPhoto.g.cs",
-            "GetMgUserOutlook.g.cs",
+            ProfileNames.For("GetMgUserTodo.g.cs", profile), ProfileNames.For("UpdateMgUserTodo.g.cs", profile), ProfileNames.For("RemoveMgUserTodo.g.cs", profile),
+            ProfileNames.For("NewMgUserLicenseDetail.g.cs", profile), ProfileNames.For("UpdateMgUserPhoto.g.cs", profile),
+            ProfileNames.For("GetMgUserOutlook.g.cs", profile),
         })
             Assert.False(output.ContainsKey(suppressed), $"Suppressed command was generated: {suppressed}");
         Assert.Contains("/users/{user-id}/outlook/masterCategories",
-            output["GetMgUserOutlookMasterCategory_List.g.cs"], StringComparison.Ordinal);
+            output[ProfileNames.For("GetMgUserOutlookMasterCategory_List.g.cs", profile)], StringComparison.Ordinal);
         Assert.Contains("/users/{user-id}/outlook/masterCategories/{outlookCategory-id}",
-            output["GetMgUserOutlookMasterCategory_Get.g.cs"], StringComparison.Ordinal);
+            output[ProfileNames.For("GetMgUserOutlookMasterCategory_Get.g.cs", profile)], StringComparison.Ordinal);
         Assert.Contains("/users/{user-id}/outlook/masterCategories",
-            output["NewMgUserOutlookMasterCategory.g.cs"], StringComparison.Ordinal);
+            output[ProfileNames.For("NewMgUserOutlookMasterCategory.g.cs", profile)], StringComparison.Ordinal);
     }
 
     [Theory]
@@ -328,10 +328,10 @@ public sealed class UsersDirectiveMigrationTests
         var output = await GenerateActualProfile("beta");
         foreach (var command in new[] { "Get", "Remove" })
         {
-            var source = output[$"{command}MgUserPhotoContent.g.cs"];
+            var source = output[ProfileNames.For($"{command}MgUserPhotoContent.g.cs", "beta")];
             Assert.Contains("/users/{user-id}/photo/$value", source, StringComparison.Ordinal);
             Assert.DoesNotContain("ProfilePhotoId", source, StringComparison.Ordinal);
-            var byId = output[$"{command}MgUserPhotoContentById.g.cs"];
+            var byId = output[ProfileNames.For($"{command}MgUserPhotoContentById.g.cs", "beta")];
             Assert.Contains("/users/{user-id}/photos/{profilePhoto-id}/$value", byId, StringComparison.Ordinal);
             Assert.Contains("public string ProfilePhotoId", byId, StringComparison.Ordinal);
             Assert.Contains($"client.Users[UserId].Photo.Content.{(command == "Get" ? "Get" : "Delete")}Async",
@@ -339,12 +339,12 @@ public sealed class UsersDirectiveMigrationTests
             Assert.Contains($"client.Users[UserId].Photos[ProfilePhotoId].Content.{(command == "Get" ? "Get" : "Delete")}Async",
                 byId, StringComparison.Ordinal);
         }
-        Assert.Contains("OutFile", output["GetMgUserPhotoContent.g.cs"], StringComparison.Ordinal);
-        Assert.Contains("IfMatch", output["RemoveMgUserPhotoContent.g.cs"], StringComparison.Ordinal);
-        Assert.Contains("SupportsShouldProcess = true", output["RemoveMgUserPhotoContent.g.cs"], StringComparison.Ordinal);
-        Assert.Contains("OutFile", output["GetMgUserPhotoContentById.g.cs"], StringComparison.Ordinal);
-        Assert.Contains("IfMatch", output["RemoveMgUserPhotoContentById.g.cs"], StringComparison.Ordinal);
-        Assert.Contains("SupportsShouldProcess = true", output["RemoveMgUserPhotoContentById.g.cs"], StringComparison.Ordinal);
+        Assert.Contains("OutFile", output[ProfileNames.For("GetMgUserPhotoContent.g.cs", "beta")], StringComparison.Ordinal);
+        Assert.Contains("IfMatch", output[ProfileNames.For("RemoveMgUserPhotoContent.g.cs", "beta")], StringComparison.Ordinal);
+        Assert.Contains("SupportsShouldProcess = true", output[ProfileNames.For("RemoveMgUserPhotoContent.g.cs", "beta")], StringComparison.Ordinal);
+        Assert.Contains("OutFile", output[ProfileNames.For("GetMgUserPhotoContentById.g.cs", "beta")], StringComparison.Ordinal);
+        Assert.Contains("IfMatch", output[ProfileNames.For("RemoveMgUserPhotoContentById.g.cs", "beta")], StringComparison.Ordinal);
+        Assert.Contains("SupportsShouldProcess = true", output[ProfileNames.For("RemoveMgUserPhotoContentById.g.cs", "beta")], StringComparison.Ordinal);
         Assert.DoesNotContain(output.Keys, name => name.Contains("_Route", StringComparison.Ordinal));
     }
 
@@ -360,8 +360,8 @@ public sealed class UsersDirectiveMigrationTests
         {
             const string item = "/users/{user-id}/photos/{profilePhoto-id}/$value";
             const string singleton = "/users/{user-id}/photo/$value";
-            Assert.Equal("MgUserPhotoContentById", Naming.Resolve(new OperationInfo(method, item), config, apiVersion: profile).Noun);
-            Assert.Equal("MgUserPhotoContent", Naming.Resolve(new OperationInfo(method, singleton), config, apiVersion: profile).Noun);
+            Assert.Equal(ProfileNames.For("MgUserPhotoContentById", profile), Naming.Resolve(new OperationInfo(method, item), config, apiVersion: profile).Noun);
+            Assert.Equal(ProfileNames.For("MgUserPhotoContent", profile), Naming.Resolve(new OperationInfo(method, singleton), config, apiVersion: profile).Noun);
             Assert.Equal(profile == "v1.0" && useCollisionData && method != HttpMethod.Put,
                 CmdletConfigurator.IsSuppressed(method, item, config, apiVersion: profile));
         }

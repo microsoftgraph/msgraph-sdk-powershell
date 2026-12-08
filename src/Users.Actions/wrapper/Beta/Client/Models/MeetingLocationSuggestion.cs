@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,14 +15,14 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The availability property</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.FreeBusyStatus? Availability { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.FreeBusyStatus? Availability { get; set; }
         /// <summary>The location property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Location? Location { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Location? Location { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Location Location { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Location Location { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -35,13 +35,13 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>The timeSlotAvailabilities property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TimeSlotAvailability>? TimeSlotAvailabilities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TimeSlotAvailability>? TimeSlotAvailabilities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TimeSlotAvailability> TimeSlotAvailabilities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TimeSlotAvailability> TimeSlotAvailabilities { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MeetingLocationSuggestion"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MeetingLocationSuggestion"/> and sets the default values.
         /// </summary>
         public MeetingLocationSuggestion()
         {
@@ -50,12 +50,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MeetingLocationSuggestion"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MeetingLocationSuggestion"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MeetingLocationSuggestion CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MeetingLocationSuggestion CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MeetingLocationSuggestion();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MeetingLocationSuggestion();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -65,10 +65,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "availability", n => { Availability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.FreeBusyStatus>(); } },
-                { "location", n => { Location = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Location.CreateFromDiscriminatorValue); } },
+                { "availability", n => { Availability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.FreeBusyStatus>(); } },
+                { "location", n => { Location = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Location.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "timeSlotAvailabilities", n => { TimeSlotAvailabilities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TimeSlotAvailability>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TimeSlotAvailability.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "timeSlotAvailabilities", n => { TimeSlotAvailabilities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TimeSlotAvailability>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TimeSlotAvailability.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -78,10 +78,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.FreeBusyStatus>("availability", Availability);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Location>("location", Location);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.FreeBusyStatus>("availability", Availability);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Location>("location", Location);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TimeSlotAvailability>("timeSlotAvailabilities", TimeSlotAvailabilities);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TimeSlotAvailability>("timeSlotAvailabilities", TimeSlotAvailabilities);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

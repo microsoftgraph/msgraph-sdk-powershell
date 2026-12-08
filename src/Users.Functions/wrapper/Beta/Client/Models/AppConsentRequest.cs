@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AppConsentRequest : global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Entity, IParsable
+    public partial class AppConsentRequest : global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The display name of the app for which consent is requested. Required. Supports $filter (eq only) and $orderby.</summary>
@@ -39,28 +39,28 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>A list of pending scopes waiting for approval. This is empty if the consentType is Static. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppConsentRequestScope>? PendingScopes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppConsentRequestScope>? PendingScopes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppConsentRequestScope> PendingScopes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppConsentRequestScope> PendingScopes { get; set; }
 #endif
         /// <summary>A list of pending user consent requests. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.UserConsentRequest>? UserConsentRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.UserConsentRequest>? UserConsentRequests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.UserConsentRequest> UserConsentRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.UserConsentRequest> UserConsentRequests { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppConsentRequest"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppConsentRequest"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppConsentRequest CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppConsentRequest CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppConsentRequest();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppConsentRequest();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,8 +73,8 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
                 { "appDisplayName", n => { AppDisplayName = n.GetStringValue(); } },
                 { "appId", n => { AppId = n.GetStringValue(); } },
                 { "consentType", n => { ConsentType = n.GetStringValue(); } },
-                { "pendingScopes", n => { PendingScopes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppConsentRequestScope>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppConsentRequestScope.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "userConsentRequests", n => { UserConsentRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.UserConsentRequest>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.UserConsentRequest.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "pendingScopes", n => { PendingScopes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppConsentRequestScope>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppConsentRequestScope.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userConsentRequests", n => { UserConsentRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.UserConsentRequest>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.UserConsentRequest.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -88,8 +88,8 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
             writer.WriteStringValue("appDisplayName", AppDisplayName);
             writer.WriteStringValue("appId", AppId);
             writer.WriteStringValue("consentType", ConsentType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppConsentRequestScope>("pendingScopes", PendingScopes);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.UserConsentRequest>("userConsentRequests", UserConsentRequests);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppConsentRequestScope>("pendingScopes", PendingScopes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.UserConsentRequest>("userConsentRequests", UserConsentRequests);
         }
     }
 }

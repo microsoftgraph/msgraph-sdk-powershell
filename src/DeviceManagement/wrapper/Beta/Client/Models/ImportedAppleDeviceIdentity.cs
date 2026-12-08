@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The importedAppleDeviceIdentity resource represents the imported device identity of an Apple device .
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class ImportedAppleDeviceIdentity : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class ImportedAppleDeviceIdentity : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Created Date Time of the device</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -24,9 +24,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string Description { get; set; }
 #endif
         /// <summary>The discoverySource property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DiscoverySource? DiscoverySource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DiscoverySource? DiscoverySource { get; set; }
         /// <summary>The enrollmentState property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EnrollmentState? EnrollmentState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EnrollmentState? EnrollmentState { get; set; }
         /// <summary>Indicates if the device is deleted from Apple Business Manager</summary>
         public bool? IsDeleted { get; set; }
         /// <summary>Indicates if the Apple device is supervised.</summary>
@@ -34,7 +34,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Last Contacted Date Time of the device</summary>
         public DateTimeOffset? LastContactedDateTime { get; set; }
         /// <summary>Supported platform types for policies.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Platform? Platform { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Platform? Platform { get; set; }
         /// <summary>The time enrollment profile was assigned to the device</summary>
         public DateTimeOffset? RequestedEnrollmentProfileAssignmentDateTime { get; set; }
         /// <summary>Enrollment profile Id admin intends to apply to the device during next enrollment</summary>
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedAppleDeviceIdentity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedAppleDeviceIdentity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedAppleDeviceIdentity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedAppleDeviceIdentity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedAppleDeviceIdentity();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedAppleDeviceIdentity();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,12 +73,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             {
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "discoverySource", n => { DiscoverySource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DiscoverySource>(); } },
-                { "enrollmentState", n => { EnrollmentState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EnrollmentState>(); } },
+                { "discoverySource", n => { DiscoverySource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DiscoverySource>(); } },
+                { "enrollmentState", n => { EnrollmentState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EnrollmentState>(); } },
                 { "isDeleted", n => { IsDeleted = n.GetBoolValue(); } },
                 { "isSupervised", n => { IsSupervised = n.GetBoolValue(); } },
                 { "lastContactedDateTime", n => { LastContactedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "platform", n => { Platform = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Platform>(); } },
+                { "platform", n => { Platform = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Platform>(); } },
                 { "requestedEnrollmentProfileAssignmentDateTime", n => { RequestedEnrollmentProfileAssignmentDateTime = n.GetDateTimeOffsetValue(); } },
                 { "requestedEnrollmentProfileId", n => { RequestedEnrollmentProfileId = n.GetStringValue(); } },
                 { "serialNumber", n => { SerialNumber = n.GetStringValue(); } },
@@ -94,12 +94,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DiscoverySource>("discoverySource", DiscoverySource);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EnrollmentState>("enrollmentState", EnrollmentState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DiscoverySource>("discoverySource", DiscoverySource);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EnrollmentState>("enrollmentState", EnrollmentState);
             writer.WriteBoolValue("isDeleted", IsDeleted);
             writer.WriteBoolValue("isSupervised", IsSupervised);
             writer.WriteDateTimeOffsetValue("lastContactedDateTime", LastContactedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Platform>("platform", Platform);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Platform>("platform", Platform);
             writer.WriteDateTimeOffsetValue("requestedEnrollmentProfileAssignmentDateTime", RequestedEnrollmentProfileAssignmentDateTime);
             writer.WriteStringValue("requestedEnrollmentProfileId", RequestedEnrollmentProfileId);
             writer.WriteStringValue("serialNumber", SerialNumber);

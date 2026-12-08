@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     /// <summary>
     /// Addressable transcript entity owned only by an agent run and referenced by the session aggregate. The key explicitly maps Graph id to backend messageId without shadowing an inherited property; ids are unique across the containing session.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class InvestigationMessage : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class InvestigationMessage : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     {
         /// <summary>Opaque identifier of the agent-processing turn associated with this message, when available. Does not identify the overall session or run.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -24,10 +24,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Embedded message-author role and identifier, not an independently addressable resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessageAuthor? Author { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessageAuthor? Author { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessageAuthor Author { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessageAuthor Author { get; set; }
 #endif
         /// <summary>Optional in historical transcript reads when the source omits content.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -40,9 +40,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>UTC persistence timestamp. Backend wire name: timestamp.</summary>
         public DateTimeOffset? CreatedDateTime { get; private set; }
         /// <summary>Read-only message categories from the existing transcript contract.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessageType? Kind { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessageType? Kind { get; set; }
         /// <summary>Transcript message role or recorded author kind. These are independent fields; a tool or system message can have an agent author.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessageRole? Role { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessageRole? Role { get; set; }
         /// <summary>Opaque chronological sequence identifier, when available. Does not advertise Graph delta or a message-item key.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -54,12 +54,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessage"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessage"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessage CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessage CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessage();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessage();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -70,11 +70,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "agentTurnId", n => { AgentTurnId = n.GetStringValue(); } },
-                { "author", n => { Author = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessageAuthor>(global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessageAuthor.CreateFromDiscriminatorValue); } },
+                { "author", n => { Author = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessageAuthor>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessageAuthor.CreateFromDiscriminatorValue); } },
                 { "content", n => { Content = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "kind", n => { Kind = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessageType>(); } },
-                { "role", n => { Role = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessageRole>(); } },
+                { "kind", n => { Kind = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessageType>(); } },
+                { "role", n => { Role = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessageRole>(); } },
                 { "sequenceId", n => { SequenceId = n.GetStringValue(); } },
             };
         }
@@ -86,10 +86,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessageAuthor>("author", Author);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessageAuthor>("author", Author);
             writer.WriteStringValue("content", Content);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessageType>("kind", Kind);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationMessageRole>("role", Role);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessageType>("kind", Kind);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationMessageRole>("role", Role);
         }
     }
 }

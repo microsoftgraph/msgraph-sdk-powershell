@@ -6,7 +6,7 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CloudLicensing
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -28,7 +28,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing
         /// <summary>The date when the subscription started.</summary>
         public Date? StartDate { get; set; }
         /// <summary>The state property</summary>
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing.SubscriptionState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CloudLicensing.SubscriptionState? State { get; set; }
         /// <summary>Identifier for the subscription object.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -38,9 +38,9 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing
         public string SubscriptionId { get; set; }
 #endif
         /// <summary>The tags property</summary>
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing.SubscriptionTags? Tags { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CloudLicensing.SubscriptionTags? Tags { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing.Subscription"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CloudLicensing.Subscription"/> and sets the default values.
         /// </summary>
         public Subscription()
         {
@@ -49,12 +49,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing.Subscription"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CloudLicensing.Subscription"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing.Subscription CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CloudLicensing.Subscription CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing.Subscription();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CloudLicensing.Subscription();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,9 +67,9 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing
                 { "nextLifecycleDate", n => { NextLifecycleDate = n.GetDateValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "startDate", n => { StartDate = n.GetDateValue(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing.SubscriptionState>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CloudLicensing.SubscriptionState>(); } },
                 { "subscriptionId", n => { SubscriptionId = n.GetStringValue(); } },
-                { "tags", n => { Tags = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing.SubscriptionTags>(); } },
+                { "tags", n => { Tags = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CloudLicensing.SubscriptionTags>(); } },
             };
         }
         /// <summary>
@@ -82,9 +82,9 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing
             writer.WriteDateValue("nextLifecycleDate", NextLifecycleDate);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteDateValue("startDate", StartDate);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing.SubscriptionState>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CloudLicensing.SubscriptionState>("state", State);
             writer.WriteStringValue("subscriptionId", SubscriptionId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.CloudLicensing.SubscriptionTags>("tags", Tags);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.CloudLicensing.SubscriptionTags>("tags", Tags);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

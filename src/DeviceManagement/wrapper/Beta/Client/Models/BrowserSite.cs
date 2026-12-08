@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Singleton entity which is used to specify IE mode site metadata
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class BrowserSite : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class BrowserSite : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Controls the behavior of redirected sites. If true, indicates that the site will open in Internet Explorer 11 or Microsoft Edge even if the site is navigated to as part of a HTTP or meta refresh redirection chain.</summary>
         public bool? AllowRedirect { get; set; }
@@ -24,7 +24,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string Comment { get; set; }
 #endif
         /// <summary>The compatibilityMode property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteCompatibilityMode? CompatibilityMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteCompatibilityMode? CompatibilityMode { get; set; }
         /// <summary>The date and time when the site was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>The date and time when the site was deleted.</summary>
@@ -32,27 +32,27 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The history of modifications applied to the site.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteHistory>? History { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteHistory>? History { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteHistory> History { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteHistory> History { get; set; }
 #endif
         /// <summary>The user who last modified the site.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>The date and time when the site was last modified.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>The mergeType property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteMergeType? MergeType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteMergeType? MergeType { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteStatus? Status { get; set; }
         /// <summary>The targetEnvironment property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteTargetEnvironment? TargetEnvironment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteTargetEnvironment? TargetEnvironment { get; set; }
         /// <summary>The URL of the site.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSite"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSite"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSite CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSite CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSite();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSite();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -81,15 +81,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             {
                 { "allowRedirect", n => { AllowRedirect = n.GetBoolValue(); } },
                 { "comment", n => { Comment = n.GetStringValue(); } },
-                { "compatibilityMode", n => { CompatibilityMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteCompatibilityMode>(); } },
+                { "compatibilityMode", n => { CompatibilityMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteCompatibilityMode>(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "deletedDateTime", n => { DeletedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "history", n => { History = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteHistory>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteHistory.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "history", n => { History = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteHistory>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteHistory.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "mergeType", n => { MergeType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteMergeType>(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteStatus>(); } },
-                { "targetEnvironment", n => { TargetEnvironment = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteTargetEnvironment>(); } },
+                { "mergeType", n => { MergeType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteMergeType>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteStatus>(); } },
+                { "targetEnvironment", n => { TargetEnvironment = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteTargetEnvironment>(); } },
                 { "webUrl", n => { WebUrl = n.GetStringValue(); } },
             };
         }
@@ -103,15 +103,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             base.Serialize(writer);
             writer.WriteBoolValue("allowRedirect", AllowRedirect);
             writer.WriteStringValue("comment", Comment);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteCompatibilityMode>("compatibilityMode", CompatibilityMode);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteCompatibilityMode>("compatibilityMode", CompatibilityMode);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDateTimeOffsetValue("deletedDateTime", DeletedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteHistory>("history", History);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteHistory>("history", History);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteMergeType>("mergeType", MergeType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteStatus>("status", Status);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSiteTargetEnvironment>("targetEnvironment", TargetEnvironment);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteMergeType>("mergeType", MergeType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSiteTargetEnvironment>("targetEnvironment", TargetEnvironment);
             writer.WriteStringValue("webUrl", WebUrl);
         }
     }

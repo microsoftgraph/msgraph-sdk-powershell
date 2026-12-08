@@ -1,0 +1,74 @@
+#nullable enable
+
+using System;
+using System.Linq;
+using System.Management.Automation;
+using System.Net.Http;
+using Microsoft.Graph.Wrapper.Runtime;
+using Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client;
+using Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models;
+using Microsoft.Kiota.Abstractions.Authentication;
+using Microsoft.Kiota.Http.HttpClientLibrary;
+
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement
+{
+    [GraphRoute("PATCH", "/deviceManagement/templates/{deviceManagementTemplate-id}/settings/{deviceManagementSettingInstance-id}")]
+    [Cmdlet(VerbsData.Update, "MgBetaDeviceManagementTemplateSetting", SupportsShouldProcess = true, ConfirmImpact = ConfirmImpact.Medium)]
+    [OutputType(typeof(Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagementSettingInstance))]
+    public class UpdateMgBetaDeviceManagementTemplateSettingCommand : GraphClientCmdlet
+    {
+        [Parameter(Mandatory = true, Position = 0)]
+        public string DeviceManagementTemplateId { get; set; } = string.Empty;
+        [Parameter(Mandatory = true, Position = 1)]
+        public string DeviceManagementSettingInstanceId { get; set; } = string.Empty;
+
+        [Parameter(Mandatory = false)]
+        public string? DefinitionId { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public string? ValueJson { get; set; }
+
+
+
+
+
+
+
+        protected override void ProcessRecord()
+        {
+            if (!ShouldProcess(DeviceManagementSettingInstanceId, "Update"))
+                return;
+
+            var body = new Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagementSettingInstance();
+
+    if (this.IsParameterBound(nameof(DefinitionId)))
+        body.DefinitionId = DefinitionId;
+
+    if (this.IsParameterBound(nameof(ValueJson)))
+        body.ValueJson = ValueJson;
+
+
+
+        var requestAdapter = GetRequestAdapter("beta");
+        var client = new ApiClient(requestAdapter);
+
+            Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagementSettingInstance? result;
+            try
+            {
+                result = client.DeviceManagement.Templates[DeviceManagementTemplateId].Settings[DeviceManagementSettingInstanceId].PatchAsync(body, requestConfiguration =>
+                {
+
+                        AddRequestHeaders(requestConfiguration.Headers);
+                }).GetAwaiter().GetResult();
+            }
+            catch (Exception ex) when (ex is not PipelineStoppedException && ex is not OperationCanceledException)
+            {
+                ThrowGraphRequestFailed(ex, DeviceManagementSettingInstanceId);
+                return;
+            }
+
+            if (result is not null)
+                WriteObject(result);
+        }
+    }
+}

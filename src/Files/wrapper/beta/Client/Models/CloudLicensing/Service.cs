@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models.CloudLicensing
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models.CloudLicensing
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,7 +15,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models.CloudLicensing
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The assignableTo property</summary>
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.CloudLicensing.AssigneeTypes? AssignableTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.CloudLicensing.AssigneeTypes? AssignableTo { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -35,7 +35,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models.CloudLicensing
         public string PlanName { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.CloudLicensing.Service"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.CloudLicensing.Service"/> and sets the default values.
         /// </summary>
         public Service()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models.CloudLicensing
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.CloudLicensing.Service"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.CloudLicensing.Service"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Files.Client.Models.CloudLicensing.Service CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.CloudLicensing.Service CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.CloudLicensing.Service();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.CloudLicensing.Service();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models.CloudLicensing
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "assignableTo", n => { AssignableTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.CloudLicensing.AssigneeTypes>(); } },
+                { "assignableTo", n => { AssignableTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.CloudLicensing.AssigneeTypes>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "planId", n => { PlanId = n.GetGuidValue(); } },
                 { "planName", n => { PlanName = n.GetStringValue(); } },
@@ -72,7 +72,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models.CloudLicensing
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.CloudLicensing.AssigneeTypes>("assignableTo", AssignableTo);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.CloudLicensing.AssigneeTypes>("assignableTo", AssignableTo);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteGuidValue("planId", PlanId);
             writer.WriteStringValue("planName", PlanName);

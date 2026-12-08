@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Describes the status for a single FOTA deployment.
@@ -20,7 +20,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The date and time when this deployment was completed or canceled. The actual date time is determined by the value of state. If the state is canceled, this property holds the cancellation date/time. If the the state is completed, this property holds the completion date/time. If the deployment is not completed before the deployment end date, then completed date/time and end date/time are the same. This is always in the deployment timezone. Note: An installation that is in progress can continue past the deployment end date.</summary>
         public DateTimeOffset? CompleteOrCanceledDateTime { get; set; }
         /// <summary>An error code indicating the failure reason, when the deployment state is createFailed. Possible values: See zebraFotaErrorCode enum.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaErrorCode? ErrorCode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaErrorCode? ErrorCode { get; set; }
         /// <summary> Date and time when the deployment status was updated from Zebra</summary>
         public DateTimeOffset? LastUpdatedDateTime { get; set; }
         /// <summary>The OdataType property</summary>
@@ -32,7 +32,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Represents the state of Zebra FOTA deployment.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentState? State { get; set; }
         /// <summary>An integer that indicates the total number of devices where installation was successful.</summary>
         public int? TotalAwaitingInstall { get; set; }
         /// <summary>An integer that indicates the total number of devices where installation was canceled.</summary>
@@ -54,7 +54,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>An integer that indicates the total number of devices where no deployment status or end state has not received, even after the scheduled end date was reached.</summary>
         public int? TotalUnknown { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus"/> and sets the default values.
         /// </summary>
         public ZebraFotaDeploymentStatus()
         {
@@ -63,12 +63,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentStatus();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -80,10 +80,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             {
                 { "cancelRequested", n => { CancelRequested = n.GetBoolValue(); } },
                 { "completeOrCanceledDateTime", n => { CompleteOrCanceledDateTime = n.GetDateTimeOffsetValue(); } },
-                { "errorCode", n => { ErrorCode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaErrorCode>(); } },
+                { "errorCode", n => { ErrorCode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaErrorCode>(); } },
                 { "lastUpdatedDateTime", n => { LastUpdatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentState>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentState>(); } },
                 { "totalAwaitingInstall", n => { TotalAwaitingInstall = n.GetIntValue(); } },
                 { "totalCanceled", n => { TotalCanceled = n.GetIntValue(); } },
                 { "totalCreated", n => { TotalCreated = n.GetIntValue(); } },
@@ -105,10 +105,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("cancelRequested", CancelRequested);
             writer.WriteDateTimeOffsetValue("completeOrCanceledDateTime", CompleteOrCanceledDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaErrorCode>("errorCode", ErrorCode);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaErrorCode>("errorCode", ErrorCode);
             writer.WriteDateTimeOffsetValue("lastUpdatedDateTime", LastUpdatedDateTime);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ZebraFotaDeploymentState>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ZebraFotaDeploymentState>("state", State);
             writer.WriteIntValue("totalAwaitingInstall", TotalAwaitingInstall);
             writer.WriteIntValue("totalCanceled", TotalCanceled);
             writer.WriteIntValue("totalCreated", TotalCreated);

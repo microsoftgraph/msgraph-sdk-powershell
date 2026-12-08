@@ -5,36 +5,36 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AccessPackageResource : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class AccessPackageResource : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Contains the environment information for the resource. This environment can be set using either the @odata.bind annotation or the environment&apos;s originId. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceEnvironment? AccessPackageResourceEnvironment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceEnvironment? AccessPackageResourceEnvironment { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceEnvironment AccessPackageResourceEnvironment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceEnvironment AccessPackageResourceEnvironment { get; set; }
 #endif
         /// <summary>Read-only. Nullable. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceRole>? AccessPackageResourceRoles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceRole>? AccessPackageResourceRoles { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceRole> AccessPackageResourceRoles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceRole> AccessPackageResourceRoles { get; set; }
 #endif
         /// <summary>Read-only. Nullable. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceScope>? AccessPackageResourceScopes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceScope>? AccessPackageResourceScopes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceScope> AccessPackageResourceScopes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceScope> AccessPackageResourceScopes { get; set; }
 #endif
         /// <summary>The name of the user or application that first added this resource. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,10 +49,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Contains information about the attributes to be collected from the requestor and sent to the resource application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceAttribute>? Attributes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceAttribute>? Attributes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceAttribute> Attributes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceAttribute> Attributes { get; set; }
 #endif
         /// <summary>A description for the resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -73,10 +73,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The connector that integrates with external origin systems to provision access to resources from those systems. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ExternalOriginResourceConnector? ExternalOriginResourceConnector { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ExternalOriginResourceConnector? ExternalOriginResourceConnector { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ExternalOriginResourceConnector ExternalOriginResourceConnector { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ExternalOriginResourceConnector ExternalOriginResourceConnector { get; set; }
 #endif
         /// <summary>True if the resource is not yet available for assignment. Read-only.</summary>
         public bool? IsPendingOnboarding { get; set; }
@@ -107,10 +107,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The uploadSessions property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomDataProvidedResourceUploadSession>? UploadSessions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomDataProvidedResourceUploadSession>? UploadSessions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomDataProvidedResourceUploadSession> UploadSessions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomDataProvidedResourceUploadSession> UploadSessions { get; set; }
 #endif
         /// <summary>A unique resource locator for the resource, such as the URL for signing a user into an application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -123,12 +123,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResource"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResource"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResource CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResource CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResource();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResource();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -138,20 +138,20 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "accessPackageResourceEnvironment", n => { AccessPackageResourceEnvironment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceEnvironment>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceEnvironment.CreateFromDiscriminatorValue); } },
-                { "accessPackageResourceRoles", n => { AccessPackageResourceRoles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceRole>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceRole.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "accessPackageResourceScopes", n => { AccessPackageResourceScopes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceScope>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceScope.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "accessPackageResourceEnvironment", n => { AccessPackageResourceEnvironment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceEnvironment>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceEnvironment.CreateFromDiscriminatorValue); } },
+                { "accessPackageResourceRoles", n => { AccessPackageResourceRoles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceRole>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceRole.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "accessPackageResourceScopes", n => { AccessPackageResourceScopes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceScope>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceScope.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "addedBy", n => { AddedBy = n.GetStringValue(); } },
                 { "addedOn", n => { AddedOn = n.GetDateTimeOffsetValue(); } },
-                { "attributes", n => { Attributes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceAttribute>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceAttribute.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "attributes", n => { Attributes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceAttribute>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceAttribute.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "externalOriginResourceConnector", n => { ExternalOriginResourceConnector = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ExternalOriginResourceConnector>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ExternalOriginResourceConnector.CreateFromDiscriminatorValue); } },
+                { "externalOriginResourceConnector", n => { ExternalOriginResourceConnector = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ExternalOriginResourceConnector>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ExternalOriginResourceConnector.CreateFromDiscriminatorValue); } },
                 { "isPendingOnboarding", n => { IsPendingOnboarding = n.GetBoolValue(); } },
                 { "originId", n => { OriginId = n.GetStringValue(); } },
                 { "originSystem", n => { OriginSystem = n.GetStringValue(); } },
                 { "resourceType", n => { ResourceType = n.GetStringValue(); } },
-                { "uploadSessions", n => { UploadSessions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomDataProvidedResourceUploadSession>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomDataProvidedResourceUploadSession.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "uploadSessions", n => { UploadSessions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomDataProvidedResourceUploadSession>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomDataProvidedResourceUploadSession.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "url", n => { Url = n.GetStringValue(); } },
             };
         }
@@ -163,20 +163,20 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceEnvironment>("accessPackageResourceEnvironment", AccessPackageResourceEnvironment);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceRole>("accessPackageResourceRoles", AccessPackageResourceRoles);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceScope>("accessPackageResourceScopes", AccessPackageResourceScopes);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceEnvironment>("accessPackageResourceEnvironment", AccessPackageResourceEnvironment);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceRole>("accessPackageResourceRoles", AccessPackageResourceRoles);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceScope>("accessPackageResourceScopes", AccessPackageResourceScopes);
             writer.WriteStringValue("addedBy", AddedBy);
             writer.WriteDateTimeOffsetValue("addedOn", AddedOn);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageResourceAttribute>("attributes", Attributes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageResourceAttribute>("attributes", Attributes);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ExternalOriginResourceConnector>("externalOriginResourceConnector", ExternalOriginResourceConnector);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ExternalOriginResourceConnector>("externalOriginResourceConnector", ExternalOriginResourceConnector);
             writer.WriteBoolValue("isPendingOnboarding", IsPendingOnboarding);
             writer.WriteStringValue("originId", OriginId);
             writer.WriteStringValue("originSystem", OriginSystem);
             writer.WriteStringValue("resourceType", ResourceType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomDataProvidedResourceUploadSession>("uploadSessions", UploadSessions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomDataProvidedResourceUploadSession>("uploadSessions", UploadSessions);
             writer.WriteStringValue("url", Url);
         }
     }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AnalyzedEmail : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class AnalyzedEmail : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>A collection of values that contain the IDs of any alerts associated with the email.</summary>
@@ -23,18 +23,18 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>A collection of the attachments in the email.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailAttachment>? Attachments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailAttachment>? Attachments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailAttachment> Attachments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailAttachment> Attachments { get; set; }
 #endif
         /// <summary>The authentication details associated with the email.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailAuthenticationDetail? AuthenticationDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailAuthenticationDetail? AuthenticationDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailAuthenticationDetail AuthenticationDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailAuthenticationDetail AuthenticationDetails { get; set; }
 #endif
         /// <summary>The bulk complaint level of the email. A higher level is more likely to be spam.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public List<string> DetectionMethods { get; set; }
 #endif
         /// <summary>The direction of the emails. The possible values are: unknown, inbound, outbound, intraOrg, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AntispamDirectionality? Directionality { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AntispamDirectionality? Directionality { get; set; }
         /// <summary>The distribution list details to which the email was sent.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -81,10 +81,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Data loss prevention rules configured in purview.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDlpRuleInfo>? DlpRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDlpRuleInfo>? DlpRules { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDlpRuleInfo> DlpRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDlpRuleInfo> DlpRules { get; set; }
 #endif
         /// <summary>The identifier for the group of similar emails clustered based on heuristic analysis of their content.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -97,10 +97,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The name of the Exchange transport rules (ETRs) associated with the email.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailExchangeTransportRuleInfo>? ExchangeTransportRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailExchangeTransportRuleInfo>? ExchangeTransportRules { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailExchangeTransportRuleInfo> ExchangeTransportRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailExchangeTransportRuleInfo> ExchangeTransportRules { get; set; }
 #endif
         /// <summary>Email smtp forwarding details.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -137,10 +137,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The latest delivery details of the email.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail? LatestDelivery { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail? LatestDelivery { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail LatestDelivery { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail LatestDelivery { get; set; }
 #endif
         /// <summary>Date-time when the email record was logged.</summary>
         public DateTimeOffset? LoggedDateTime { get; set; }
@@ -155,10 +155,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The original delivery details of the email.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail? OriginalDelivery { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail? OriginalDelivery { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail OriginalDelivery { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail OriginalDelivery { get; set; }
 #endif
         /// <summary>An aggregated list of all overrides with source on email.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -211,10 +211,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Details of the recipients.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailRecipientDetail? RecipientDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailRecipientDetail? RecipientDetail { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailRecipientDetail RecipientDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailRecipientDetail RecipientDetail { get; set; }
 #endif
         /// <summary>Contains the email address of the recipient.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -235,10 +235,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Sender details of the email.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailSenderDetail? SenderDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailSenderDetail? SenderDetail { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailSenderDetail SenderDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailSenderDetail SenderDetail { get; set; }
 #endif
         /// <summary>Size of the email in bytes.</summary>
         public int? SizeInBytes { get; set; }
@@ -261,44 +261,44 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Information about threats detected in the email.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatDetectionDetail>? ThreatDetectionDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatDetectionDetail>? ThreatDetectionDetails { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatDetectionDetail> ThreatDetectionDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatDetectionDetail> ThreatDetectionDetails { get; set; }
 #endif
         /// <summary>Indicates the threat types. The possible values are: unknown, spam, malware, phish, none, unknownFutureValue.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatType?>? ThreatTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatType?>? ThreatTypes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatType?> ThreatTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatType?> ThreatTypes { get; set; }
 #endif
         /// <summary>Delivery and post-delivery events that happened to the email.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TimelineEvent>? TimelineEvents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TimelineEvent>? TimelineEvents { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TimelineEvent> TimelineEvents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TimelineEvent> TimelineEvents { get; set; }
 #endif
         /// <summary>A collection of the URLs in the email.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailUrl>? Urls { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailUrl>? Urls { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailUrl> Urls { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailUrl> Urls { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmail"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmail"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmail CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmail CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmail();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmail();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -309,42 +309,42 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "alertIds", n => { AlertIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailAttachment>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailAttachment.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "authenticationDetails", n => { AuthenticationDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailAuthenticationDetail>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailAuthenticationDetail.CreateFromDiscriminatorValue); } },
+                { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailAttachment>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailAttachment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "authenticationDetails", n => { AuthenticationDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailAuthenticationDetail>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailAuthenticationDetail.CreateFromDiscriminatorValue); } },
                 { "bulkComplaintLevel", n => { BulkComplaintLevel = n.GetStringValue(); } },
                 { "clientType", n => { ClientType = n.GetStringValue(); } },
                 { "contexts", n => { Contexts = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "detectionMethods", n => { DetectionMethods = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "directionality", n => { Directionality = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AntispamDirectionality>(); } },
+                { "directionality", n => { Directionality = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AntispamDirectionality>(); } },
                 { "distributionList", n => { DistributionList = n.GetStringValue(); } },
-                { "dlpRules", n => { DlpRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDlpRuleInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDlpRuleInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "dlpRules", n => { DlpRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDlpRuleInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDlpRuleInfo.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "emailClusterId", n => { EmailClusterId = n.GetStringValue(); } },
-                { "exchangeTransportRules", n => { ExchangeTransportRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailExchangeTransportRuleInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailExchangeTransportRuleInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "exchangeTransportRules", n => { ExchangeTransportRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailExchangeTransportRuleInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailExchangeTransportRuleInfo.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "forwardingDetail", n => { ForwardingDetail = n.GetStringValue(); } },
                 { "inboundConnectorFormattedName", n => { InboundConnectorFormattedName = n.GetStringValue(); } },
                 { "internetMessageId", n => { InternetMessageId = n.GetStringValue(); } },
                 { "language", n => { Language = n.GetStringValue(); } },
-                { "latestDelivery", n => { LatestDelivery = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail.CreateFromDiscriminatorValue); } },
+                { "latestDelivery", n => { LatestDelivery = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail.CreateFromDiscriminatorValue); } },
                 { "loggedDateTime", n => { LoggedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "networkMessageId", n => { NetworkMessageId = n.GetStringValue(); } },
-                { "originalDelivery", n => { OriginalDelivery = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail.CreateFromDiscriminatorValue); } },
+                { "originalDelivery", n => { OriginalDelivery = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail.CreateFromDiscriminatorValue); } },
                 { "overrideSources", n => { OverrideSources = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "phishConfidenceLevel", n => { PhishConfidenceLevel = n.GetStringValue(); } },
                 { "policy", n => { Policy = n.GetStringValue(); } },
                 { "policyAction", n => { PolicyAction = n.GetStringValue(); } },
                 { "policyType", n => { PolicyType = n.GetStringValue(); } },
                 { "primaryOverrideSource", n => { PrimaryOverrideSource = n.GetStringValue(); } },
-                { "recipientDetail", n => { RecipientDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailRecipientDetail>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailRecipientDetail.CreateFromDiscriminatorValue); } },
+                { "recipientDetail", n => { RecipientDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailRecipientDetail>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailRecipientDetail.CreateFromDiscriminatorValue); } },
                 { "recipientEmailAddress", n => { RecipientEmailAddress = n.GetStringValue(); } },
                 { "returnPath", n => { ReturnPath = n.GetStringValue(); } },
-                { "senderDetail", n => { SenderDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailSenderDetail>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailSenderDetail.CreateFromDiscriminatorValue); } },
+                { "senderDetail", n => { SenderDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailSenderDetail>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailSenderDetail.CreateFromDiscriminatorValue); } },
                 { "sizeInBytes", n => { SizeInBytes = n.GetIntValue(); } },
                 { "spamConfidenceLevel", n => { SpamConfidenceLevel = n.GetStringValue(); } },
                 { "subject", n => { Subject = n.GetStringValue(); } },
-                { "threatDetectionDetails", n => { ThreatDetectionDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatDetectionDetail>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatDetectionDetail.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "threatTypes", n => { ThreatTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatType>()?.AsList(); } },
-                { "timelineEvents", n => { TimelineEvents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TimelineEvent>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TimelineEvent.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "urls", n => { Urls = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailUrl>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailUrl.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "threatDetectionDetails", n => { ThreatDetectionDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatDetectionDetail>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatDetectionDetail.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "threatTypes", n => { ThreatTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatType>()?.AsList(); } },
+                { "timelineEvents", n => { TimelineEvents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TimelineEvent>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TimelineEvent.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "urls", n => { Urls = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailUrl>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailUrl.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -356,42 +356,42 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteCollectionOfPrimitiveValues<string>("alertIds", AlertIds);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailAttachment>("attachments", Attachments);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailAuthenticationDetail>("authenticationDetails", AuthenticationDetails);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailAttachment>("attachments", Attachments);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailAuthenticationDetail>("authenticationDetails", AuthenticationDetails);
             writer.WriteStringValue("bulkComplaintLevel", BulkComplaintLevel);
             writer.WriteStringValue("clientType", ClientType);
             writer.WriteCollectionOfPrimitiveValues<string>("contexts", Contexts);
             writer.WriteCollectionOfPrimitiveValues<string>("detectionMethods", DetectionMethods);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AntispamDirectionality>("directionality", Directionality);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AntispamDirectionality>("directionality", Directionality);
             writer.WriteStringValue("distributionList", DistributionList);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDlpRuleInfo>("dlpRules", DlpRules);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDlpRuleInfo>("dlpRules", DlpRules);
             writer.WriteStringValue("emailClusterId", EmailClusterId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailExchangeTransportRuleInfo>("exchangeTransportRules", ExchangeTransportRules);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailExchangeTransportRuleInfo>("exchangeTransportRules", ExchangeTransportRules);
             writer.WriteStringValue("forwardingDetail", ForwardingDetail);
             writer.WriteStringValue("inboundConnectorFormattedName", InboundConnectorFormattedName);
             writer.WriteStringValue("internetMessageId", InternetMessageId);
             writer.WriteStringValue("language", Language);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail>("latestDelivery", LatestDelivery);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail>("latestDelivery", LatestDelivery);
             writer.WriteDateTimeOffsetValue("loggedDateTime", LoggedDateTime);
             writer.WriteStringValue("networkMessageId", NetworkMessageId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail>("originalDelivery", OriginalDelivery);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailDeliveryDetail>("originalDelivery", OriginalDelivery);
             writer.WriteCollectionOfPrimitiveValues<string>("overrideSources", OverrideSources);
             writer.WriteStringValue("phishConfidenceLevel", PhishConfidenceLevel);
             writer.WriteStringValue("policy", Policy);
             writer.WriteStringValue("policyAction", PolicyAction);
             writer.WriteStringValue("policyType", PolicyType);
             writer.WriteStringValue("primaryOverrideSource", PrimaryOverrideSource);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailRecipientDetail>("recipientDetail", RecipientDetail);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailRecipientDetail>("recipientDetail", RecipientDetail);
             writer.WriteStringValue("recipientEmailAddress", RecipientEmailAddress);
             writer.WriteStringValue("returnPath", ReturnPath);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailSenderDetail>("senderDetail", SenderDetail);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailSenderDetail>("senderDetail", SenderDetail);
             writer.WriteIntValue("sizeInBytes", SizeInBytes);
             writer.WriteStringValue("spamConfidenceLevel", SpamConfidenceLevel);
             writer.WriteStringValue("subject", Subject);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatDetectionDetail>("threatDetectionDetails", ThreatDetectionDetails);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatType>("threatTypes", ThreatTypes);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TimelineEvent>("timelineEvents", TimelineEvents);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailUrl>("urls", Urls);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatDetectionDetail>("threatDetectionDetails", ThreatDetectionDetails);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatType>("threatTypes", ThreatTypes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TimelineEvent>("timelineEvents", TimelineEvents);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailUrl>("urls", Urls);
         }
     }
 }

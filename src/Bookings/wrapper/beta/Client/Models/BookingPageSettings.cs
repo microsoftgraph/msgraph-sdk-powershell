@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -13,7 +13,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
     #pragma warning restore CS1591
     {
         /// <summary>The accessControl property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingPageAccessControl? AccessControl { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingPageAccessControl? AccessControl { get; set; }
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Custom color for the bookings page. The value should be in Hex format. Example: #123456.</summary>
@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         public string TermsAndConditionsWebUrl { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingPageSettings"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingPageSettings"/> and sets the default values.
         /// </summary>
         public BookingPageSettings()
         {
@@ -84,12 +84,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingPageSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingPageSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingPageSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingPageSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingPageSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingPageSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -99,7 +99,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "accessControl", n => { AccessControl = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingPageAccessControl>(); } },
+                { "accessControl", n => { AccessControl = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingPageAccessControl>(); } },
                 { "bookingPageColorCode", n => { BookingPageColorCode = n.GetStringValue(); } },
                 { "businessTimeZone", n => { BusinessTimeZone = n.GetStringValue(); } },
                 { "customerConsentMessage", n => { CustomerConsentMessage = n.GetStringValue(); } },
@@ -120,7 +120,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingPageAccessControl>("accessControl", AccessControl);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingPageAccessControl>("accessControl", AccessControl);
             writer.WriteStringValue("bookingPageColorCode", BookingPageColorCode);
             writer.WriteStringValue("businessTimeZone", BusinessTimeZone);
             writer.WriteStringValue("customerConsentMessage", CustomerConsentMessage);

@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class UserTeamwork : global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Entity, IParsable
+    public partial class UserTeamwork : global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The list of associatedTeamInfo objects that a user is associated with.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AssociatedTeamInfo>? AssociatedTeams { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AssociatedTeamInfo>? AssociatedTeams { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AssociatedTeamInfo> AssociatedTeams { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AssociatedTeamInfo> AssociatedTeams { get; set; }
 #endif
         /// <summary>The apps installed in the personal scope of this user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.UserScopeTeamsAppInstallation>? InstalledApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.UserScopeTeamsAppInstallation>? InstalledApps { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.UserScopeTeamsAppInstallation> InstalledApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.UserScopeTeamsAppInstallation> InstalledApps { get; set; }
 #endif
         /// <summary>Represents the location that a user selected in Microsoft Teams and doesn&apos;t follow the Office&apos;s locale setting. A user’s locale is represented by their preferred language and country or region. For example, en-us. The language component follows two-letter codes as defined in ISO 639-1, and the country component follows two-letter codes as defined in ISO 3166-1 alpha-2.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,20 +47,20 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>The sections in the user&apos;s chat list.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.TeamworkSection>? Sections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.TeamworkSection>? Sections { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.TeamworkSection> Sections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.TeamworkSection> Sections { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.UserTeamwork"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.UserTeamwork"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.UserTeamwork CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.UserTeamwork CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.UserTeamwork();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.UserTeamwork();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -70,11 +70,11 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "associatedTeams", n => { AssociatedTeams = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AssociatedTeamInfo>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AssociatedTeamInfo.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "installedApps", n => { InstalledApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.UserScopeTeamsAppInstallation>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.UserScopeTeamsAppInstallation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "associatedTeams", n => { AssociatedTeams = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AssociatedTeamInfo>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AssociatedTeamInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "installedApps", n => { InstalledApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.UserScopeTeamsAppInstallation>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.UserScopeTeamsAppInstallation.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "locale", n => { Locale = n.GetStringValue(); } },
                 { "region", n => { Region = n.GetStringValue(); } },
-                { "sections", n => { Sections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.TeamworkSection>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.TeamworkSection.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sections", n => { Sections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.TeamworkSection>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.TeamworkSection.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -85,11 +85,11 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AssociatedTeamInfo>("associatedTeams", AssociatedTeams);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.UserScopeTeamsAppInstallation>("installedApps", InstalledApps);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AssociatedTeamInfo>("associatedTeams", AssociatedTeams);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.UserScopeTeamsAppInstallation>("installedApps", InstalledApps);
             writer.WriteStringValue("locale", Locale);
             writer.WriteStringValue("region", Region);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.TeamworkSection>("sections", Sections);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.TeamworkSection>("sections", Sections);
         }
     }
 }

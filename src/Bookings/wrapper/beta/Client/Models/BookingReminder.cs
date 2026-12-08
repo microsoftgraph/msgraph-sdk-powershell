@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     /// <summary>
     /// This type represents when and to whom to send an e-mail reminder.
@@ -34,9 +34,9 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>The amount of time before the start of an appointment that the reminder should be sent. It&apos;s denoted in ISO 8601 format.</summary>
         public TimeSpan? Offset { get; set; }
         /// <summary>The recipients property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingReminderRecipients? Recipients { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingReminderRecipients? Recipients { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingReminder"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingReminder"/> and sets the default values.
         /// </summary>
         public BookingReminder()
         {
@@ -45,12 +45,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingReminder"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingReminder"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingReminder CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingReminder CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingReminder();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingReminder();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,7 +63,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
                 { "message", n => { Message = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "offset", n => { Offset = n.GetTimeSpanValue(); } },
-                { "recipients", n => { Recipients = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingReminderRecipients>(); } },
+                { "recipients", n => { Recipients = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingReminderRecipients>(); } },
             };
         }
         /// <summary>
@@ -76,7 +76,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
             writer.WriteStringValue("message", Message);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteTimeSpanValue("offset", Offset);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingReminderRecipients>("recipients", Recipients);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingReminderRecipients>("recipients", Recipients);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

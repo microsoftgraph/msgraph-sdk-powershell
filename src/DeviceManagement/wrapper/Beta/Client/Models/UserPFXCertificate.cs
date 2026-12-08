@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Entity that encapsulates all information required for a user&apos;s PFX certificates.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class UserPFXCertificate : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class UserPFXCertificate : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Date/time when this PFX certificate was imported.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -34,7 +34,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Certificate&apos;s validity expiration date/time.</summary>
         public DateTimeOffset? ExpirationDateTime { get; set; }
         /// <summary>Supported values for the intended purpose of a user PFX certificate.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserPfxIntendedPurpose? IntendedPurpose { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserPfxIntendedPurpose? IntendedPurpose { get; set; }
         /// <summary>Name of the key (within the provider) used to encrypt the blob.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -46,7 +46,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Date/time when this PFX certificate was last modified.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Supported values for the padding scheme used by encryption provider.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserPfxPaddingScheme? PaddingScheme { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserPfxPaddingScheme? PaddingScheme { get; set; }
         /// <summary>Crypto provider used to encrypt this blob.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -76,12 +76,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserPFXCertificate"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserPFXCertificate"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserPFXCertificate CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserPFXCertificate CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserPFXCertificate();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserPFXCertificate();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -95,10 +95,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "encryptedPfxBlob", n => { EncryptedPfxBlob = n.GetByteArrayValue(); } },
                 { "encryptedPfxPassword", n => { EncryptedPfxPassword = n.GetStringValue(); } },
                 { "expirationDateTime", n => { ExpirationDateTime = n.GetDateTimeOffsetValue(); } },
-                { "intendedPurpose", n => { IntendedPurpose = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserPfxIntendedPurpose>(); } },
+                { "intendedPurpose", n => { IntendedPurpose = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserPfxIntendedPurpose>(); } },
                 { "keyName", n => { KeyName = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "paddingScheme", n => { PaddingScheme = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserPfxPaddingScheme>(); } },
+                { "paddingScheme", n => { PaddingScheme = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserPfxPaddingScheme>(); } },
                 { "providerName", n => { ProviderName = n.GetStringValue(); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
                 { "thumbprint", n => { Thumbprint = n.GetStringValue(); } },
@@ -117,10 +117,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteByteArrayValue("encryptedPfxBlob", EncryptedPfxBlob);
             writer.WriteStringValue("encryptedPfxPassword", EncryptedPfxPassword);
             writer.WriteDateTimeOffsetValue("expirationDateTime", ExpirationDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserPfxIntendedPurpose>("intendedPurpose", IntendedPurpose);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserPfxIntendedPurpose>("intendedPurpose", IntendedPurpose);
             writer.WriteStringValue("keyName", KeyName);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserPfxPaddingScheme>("paddingScheme", PaddingScheme);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserPfxPaddingScheme>("paddingScheme", PaddingScheme);
             writer.WriteStringValue("providerName", ProviderName);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
             writer.WriteStringValue("thumbprint", Thumbprint);

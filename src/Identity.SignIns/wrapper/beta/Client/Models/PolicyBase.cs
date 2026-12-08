@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PolicyBase : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DirectoryObject, IParsable
+    public partial class PolicyBase : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DirectoryObject, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Description for this policy. Required.</summary>
@@ -29,7 +29,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PolicyBase"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PolicyBase"/> and sets the default values.
         /// </summary>
         public PolicyBase() : base()
         {
@@ -38,32 +38,32 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PolicyBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PolicyBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PolicyBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PolicyBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.activityBasedTimeoutPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ActivityBasedTimeoutPolicy(),
-                "#microsoft.graph.appManagementPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementPolicy(),
-                "#microsoft.graph.authorizationPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthorizationPolicy(),
-                "#microsoft.graph.b2bManagementPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2bManagementPolicy(),
-                "#microsoft.graph.claimsMappingPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimsMappingPolicy(),
-                "#microsoft.graph.crossTenantAccessPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantAccessPolicy(),
-                "#microsoft.graph.externalIdentitiesPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ExternalIdentitiesPolicy(),
-                "#microsoft.graph.homeRealmDiscoveryPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.HomeRealmDiscoveryPolicy(),
-                "#microsoft.graph.identitySecurityDefaultsEnforcementPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentitySecurityDefaultsEnforcementPolicy(),
-                "#microsoft.graph.onPremAuthenticationPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.OnPremAuthenticationPolicy(),
-                "#microsoft.graph.permissionGrantPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantPolicy(),
-                "#microsoft.graph.servicePrincipalCreationPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ServicePrincipalCreationPolicy(),
-                "#microsoft.graph.stsPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.StsPolicy(),
-                "#microsoft.graph.tenantAppManagementPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TenantAppManagementPolicy(),
-                "#microsoft.graph.tenantRelationshipAccessPolicyBase" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TenantRelationshipAccessPolicyBase(),
-                "#microsoft.graph.tokenIssuancePolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TokenIssuancePolicy(),
-                "#microsoft.graph.tokenLifetimePolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TokenLifetimePolicy(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PolicyBase(),
+                "#microsoft.graph.activityBasedTimeoutPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ActivityBasedTimeoutPolicy(),
+                "#microsoft.graph.appManagementPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementPolicy(),
+                "#microsoft.graph.authorizationPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthorizationPolicy(),
+                "#microsoft.graph.b2bManagementPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2bManagementPolicy(),
+                "#microsoft.graph.claimsMappingPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimsMappingPolicy(),
+                "#microsoft.graph.crossTenantAccessPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantAccessPolicy(),
+                "#microsoft.graph.externalIdentitiesPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ExternalIdentitiesPolicy(),
+                "#microsoft.graph.homeRealmDiscoveryPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.HomeRealmDiscoveryPolicy(),
+                "#microsoft.graph.identitySecurityDefaultsEnforcementPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentitySecurityDefaultsEnforcementPolicy(),
+                "#microsoft.graph.onPremAuthenticationPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.OnPremAuthenticationPolicy(),
+                "#microsoft.graph.permissionGrantPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantPolicy(),
+                "#microsoft.graph.servicePrincipalCreationPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ServicePrincipalCreationPolicy(),
+                "#microsoft.graph.stsPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.StsPolicy(),
+                "#microsoft.graph.tenantAppManagementPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TenantAppManagementPolicy(),
+                "#microsoft.graph.tenantRelationshipAccessPolicyBase" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TenantRelationshipAccessPolicyBase(),
+                "#microsoft.graph.tokenIssuancePolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TokenIssuancePolicy(),
+                "#microsoft.graph.tokenLifetimePolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TokenLifetimePolicy(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PolicyBase(),
             };
         }
         /// <summary>

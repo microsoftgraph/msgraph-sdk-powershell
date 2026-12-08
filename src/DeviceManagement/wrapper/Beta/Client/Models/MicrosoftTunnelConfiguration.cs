@@ -5,21 +5,21 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Entity that represents a collection of Microsoft Tunnel settings
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class MicrosoftTunnelConfiguration : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class MicrosoftTunnelConfiguration : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Additional settings that may be applied to the server</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.KeyValuePair>? AdvancedSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.KeyValuePair>? AdvancedSettings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.KeyValuePair> AdvancedSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.KeyValuePair> AdvancedSettings { get; set; }
 #endif
         /// <summary>The Default Domain appendix that will be used by the clients</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -126,12 +126,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftTunnelConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftTunnelConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftTunnelConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftTunnelConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftTunnelConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftTunnelConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -141,7 +141,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "advancedSettings", n => { AdvancedSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "advancedSettings", n => { AdvancedSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "defaultDomainSuffix", n => { DefaultDomainSuffix = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "disableUdpConnections", n => { DisableUdpConnections = n.GetBoolValue(); } },
@@ -167,7 +167,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.KeyValuePair>("advancedSettings", AdvancedSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.KeyValuePair>("advancedSettings", AdvancedSettings);
             writer.WriteStringValue("defaultDomainSuffix", DefaultDomainSuffix);
             writer.WriteStringValue("description", Description);
             writer.WriteBoolValue("disableUdpConnections", DisableUdpConnections);

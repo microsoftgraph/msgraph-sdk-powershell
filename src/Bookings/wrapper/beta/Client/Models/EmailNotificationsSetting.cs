@@ -5,34 +5,34 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EmailNotificationsSetting : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Entity, IParsable
+    public partial class EmailNotificationsSetting : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The additionalEvents property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.NotificationEventsType? AdditionalEvents { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.NotificationEventsType? AdditionalEvents { get; set; }
         /// <summary>Indicates whether notifications are enabled.</summary>
         public bool? IsEnabled { get; set; }
         /// <summary>The recipients property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.NotificationRecipients? Recipients { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.NotificationRecipients? Recipients { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.NotificationRecipients Recipients { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.NotificationRecipients Recipients { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.EmailNotificationsSetting"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.EmailNotificationsSetting"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.EmailNotificationsSetting CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.EmailNotificationsSetting CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.EmailNotificationsSetting();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.EmailNotificationsSetting();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -42,9 +42,9 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "additionalEvents", n => { AdditionalEvents = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.NotificationEventsType>(); } },
+                { "additionalEvents", n => { AdditionalEvents = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.NotificationEventsType>(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
-                { "recipients", n => { Recipients = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.NotificationRecipients>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.NotificationRecipients.CreateFromDiscriminatorValue); } },
+                { "recipients", n => { Recipients = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.NotificationRecipients>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.NotificationRecipients.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -55,9 +55,9 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.NotificationEventsType>("additionalEvents", AdditionalEvents);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.NotificationEventsType>("additionalEvents", AdditionalEvents);
             writer.WriteBoolValue("isEnabled", IsEnabled);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.NotificationRecipients>("recipients", Recipients);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.NotificationRecipients>("recipients", Recipients);
         }
     }
 }

@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Team : global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Entity, IParsable
+    public partial class Team : global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>List of channels either hosted in or shared with the team (incoming channels).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel>? AllChannels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel>? AllChannels { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel> AllChannels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel> AllChannels { get; set; }
 #endif
         /// <summary>The collection of channels and messages associated with the team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel>? Channels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel>? Channels { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel> Channels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel> Channels { get; set; }
 #endif
         /// <summary>An optional label. Typically describes the data or business sensitivity of the team. Must match one of a pre-configured set in the tenant&apos;s directory.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,10 +49,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>Settings to configure team discoverability by others.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamDiscoverySettings? DiscoverySettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamDiscoverySettings? DiscoverySettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamDiscoverySettings DiscoverySettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamDiscoverySettings DiscoverySettings { get; set; }
 #endif
         /// <summary>The name of the team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -73,42 +73,42 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>Settings to configure the use of Giphy, memes, and stickers in the team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamFunSettings? FunSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamFunSettings? FunSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamFunSettings FunSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamFunSettings FunSettings { get; set; }
 #endif
         /// <summary>The group property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Group? Group { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Group? Group { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Group Group { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Group Group { get; set; }
 #endif
         /// <summary>Settings to configure whether guests can create, update, or delete channels in the team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamGuestSettings? GuestSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamGuestSettings? GuestSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamGuestSettings GuestSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamGuestSettings GuestSettings { get; set; }
 #endif
         /// <summary>List of channels shared with the team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel>? IncomingChannels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel>? IncomingChannels { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel> IncomingChannels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel> IncomingChannels { get; set; }
 #endif
         /// <summary>The apps installed in this team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsAppInstallation>? InstalledApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsAppInstallation>? InstalledApps { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsAppInstallation> InstalledApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsAppInstallation> InstalledApps { get; set; }
 #endif
         /// <summary>A unique ID for the team used in a few places such as the audit log/Office 365 Management Activity API.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -125,108 +125,108 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>Members and owners of the team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ConversationMember>? Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ConversationMember>? Members { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ConversationMember> Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ConversationMember> Members { get; set; }
 #endif
         /// <summary>Settings to configure whether members can perform certain actions, for example, create channels and add bots, in the team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamMemberSettings? MemberSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamMemberSettings? MemberSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamMemberSettings MemberSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamMemberSettings MemberSettings { get; set; }
 #endif
         /// <summary>Settings to configure messaging and mentions in the team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamMessagingSettings? MessagingSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamMessagingSettings? MessagingSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamMessagingSettings MessagingSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamMessagingSettings MessagingSettings { get; set; }
 #endif
         /// <summary>The async operations that ran or are running on this team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsAsyncOperation>? Operations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsAsyncOperation>? Operations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsAsyncOperation> Operations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsAsyncOperation> Operations { get; set; }
 #endif
         /// <summary>The list of this team&apos;s owners. Currently, when creating a team using application permissions, exactly one owner must be specified. When using user-delegated permissions, no owner can be specified (the current user is the owner). The owner must be specified as an object ID (GUID), not a UPN.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.User>? Owners { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.User>? Owners { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.User> Owners { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.User> Owners { get; set; }
 #endif
         /// <summary>A collection of permissions granted to apps to access the team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ResourceSpecificPermissionGrant>? PermissionGrants { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ResourceSpecificPermissionGrant>? PermissionGrants { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ResourceSpecificPermissionGrant> PermissionGrants { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ResourceSpecificPermissionGrant> PermissionGrants { get; set; }
 #endif
         /// <summary>The team photo.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ProfilePhoto? Photo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ProfilePhoto? Photo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ProfilePhoto Photo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ProfilePhoto Photo { get; set; }
 #endif
         /// <summary>The general channel for the team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel? PrimaryChannel { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel? PrimaryChannel { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel PrimaryChannel { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel PrimaryChannel { get; set; }
 #endif
         /// <summary>The schedule of shifts for this team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Schedule? Schedule { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Schedule? Schedule { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Schedule Schedule { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Schedule Schedule { get; set; }
 #endif
         /// <summary>Optional. Indicates whether the team is intended for a particular use case.  Each team specialization has access to unique behaviors and experiences targeted to its use case.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamSpecialization? Specialization { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamSpecialization? Specialization { get; set; }
         /// <summary>Contains summary information about the team, including the number of owners, members, and guests.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamSummary? Summary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamSummary? Summary { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamSummary Summary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamSummary Summary { get; set; }
 #endif
         /// <summary>The tags associated with the team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamworkTag>? Tags { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamworkTag>? Tags { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamworkTag> Tags { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamworkTag> Tags { get; set; }
 #endif
         /// <summary>The template this team was created from. See available templates.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsTemplate? Template { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsTemplate? Template { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsTemplate Template { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsTemplate Template { get; set; }
 #endif
         /// <summary>Generic representation of a team template definition for a team with a specific structure and configuration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamTemplateDefinition? TemplateDefinition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamTemplateDefinition? TemplateDefinition { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamTemplateDefinition TemplateDefinition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamTemplateDefinition TemplateDefinition { get; set; }
 #endif
         /// <summary>The ID of the Microsoft Entra tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -237,7 +237,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         public string TenantId { get; set; }
 #endif
         /// <summary>The visibility of the group and team. Defaults to Public.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamVisibilityType? Visibility { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamVisibilityType? Visibility { get; set; }
         /// <summary>A hyperlink that goes to the team in the Microsoft Teams client. It&apos;s the URL you get when you right-click a team in the Microsoft Teams client and select Get link to team. This URL should be treated as an opaque blob, and not parsed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -249,12 +249,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Team"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Team"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Team CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Team CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Team();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Team();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -264,38 +264,38 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "allChannels", n => { AllChannels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "channels", n => { Channels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "allChannels", n => { AllChannels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "channels", n => { Channels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "classification", n => { Classification = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "discoverySettings", n => { DiscoverySettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamDiscoverySettings>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamDiscoverySettings.CreateFromDiscriminatorValue); } },
+                { "discoverySettings", n => { DiscoverySettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamDiscoverySettings>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamDiscoverySettings.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "firstChannelName", n => { FirstChannelName = n.GetStringValue(); } },
-                { "funSettings", n => { FunSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamFunSettings>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamFunSettings.CreateFromDiscriminatorValue); } },
-                { "group", n => { Group = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Group>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Group.CreateFromDiscriminatorValue); } },
-                { "guestSettings", n => { GuestSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamGuestSettings>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamGuestSettings.CreateFromDiscriminatorValue); } },
-                { "incomingChannels", n => { IncomingChannels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "installedApps", n => { InstalledApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsAppInstallation>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsAppInstallation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "funSettings", n => { FunSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamFunSettings>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamFunSettings.CreateFromDiscriminatorValue); } },
+                { "group", n => { Group = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Group>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Group.CreateFromDiscriminatorValue); } },
+                { "guestSettings", n => { GuestSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamGuestSettings>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamGuestSettings.CreateFromDiscriminatorValue); } },
+                { "incomingChannels", n => { IncomingChannels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "installedApps", n => { InstalledApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsAppInstallation>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsAppInstallation.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "internalId", n => { InternalId = n.GetStringValue(); } },
                 { "isArchived", n => { IsArchived = n.GetBoolValue(); } },
                 { "isMembershipLimitedToOwners", n => { IsMembershipLimitedToOwners = n.GetBoolValue(); } },
-                { "memberSettings", n => { MemberSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamMemberSettings>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamMemberSettings.CreateFromDiscriminatorValue); } },
-                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ConversationMember>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ConversationMember.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "messagingSettings", n => { MessagingSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamMessagingSettings>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamMessagingSettings.CreateFromDiscriminatorValue); } },
-                { "operations", n => { Operations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsAsyncOperation>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsAsyncOperation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "owners", n => { Owners = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.User>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.User.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "permissionGrants", n => { PermissionGrants = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ResourceSpecificPermissionGrant>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ResourceSpecificPermissionGrant.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "photo", n => { Photo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ProfilePhoto>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ProfilePhoto.CreateFromDiscriminatorValue); } },
-                { "primaryChannel", n => { PrimaryChannel = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel.CreateFromDiscriminatorValue); } },
-                { "schedule", n => { Schedule = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Schedule>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Schedule.CreateFromDiscriminatorValue); } },
-                { "specialization", n => { Specialization = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamSpecialization>(); } },
-                { "summary", n => { Summary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamSummary>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamSummary.CreateFromDiscriminatorValue); } },
-                { "tags", n => { Tags = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamworkTag>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamworkTag.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "template", n => { Template = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsTemplate>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsTemplate.CreateFromDiscriminatorValue); } },
-                { "templateDefinition", n => { TemplateDefinition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamTemplateDefinition>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamTemplateDefinition.CreateFromDiscriminatorValue); } },
+                { "memberSettings", n => { MemberSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamMemberSettings>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamMemberSettings.CreateFromDiscriminatorValue); } },
+                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ConversationMember>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ConversationMember.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "messagingSettings", n => { MessagingSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamMessagingSettings>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamMessagingSettings.CreateFromDiscriminatorValue); } },
+                { "operations", n => { Operations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsAsyncOperation>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsAsyncOperation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "owners", n => { Owners = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.User>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.User.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "permissionGrants", n => { PermissionGrants = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ResourceSpecificPermissionGrant>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ResourceSpecificPermissionGrant.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "photo", n => { Photo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ProfilePhoto>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ProfilePhoto.CreateFromDiscriminatorValue); } },
+                { "primaryChannel", n => { PrimaryChannel = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel.CreateFromDiscriminatorValue); } },
+                { "schedule", n => { Schedule = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Schedule>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Schedule.CreateFromDiscriminatorValue); } },
+                { "specialization", n => { Specialization = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamSpecialization>(); } },
+                { "summary", n => { Summary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamSummary>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamSummary.CreateFromDiscriminatorValue); } },
+                { "tags", n => { Tags = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamworkTag>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamworkTag.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "template", n => { Template = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsTemplate>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsTemplate.CreateFromDiscriminatorValue); } },
+                { "templateDefinition", n => { TemplateDefinition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamTemplateDefinition>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamTemplateDefinition.CreateFromDiscriminatorValue); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
-                { "visibility", n => { Visibility = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamVisibilityType>(); } },
+                { "visibility", n => { Visibility = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamVisibilityType>(); } },
                 { "webUrl", n => { WebUrl = n.GetStringValue(); } },
             };
         }
@@ -307,38 +307,38 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel>("allChannels", AllChannels);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel>("channels", Channels);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel>("allChannels", AllChannels);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel>("channels", Channels);
             writer.WriteStringValue("classification", Classification);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamDiscoverySettings>("discoverySettings", DiscoverySettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamDiscoverySettings>("discoverySettings", DiscoverySettings);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("firstChannelName", FirstChannelName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamFunSettings>("funSettings", FunSettings);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Group>("group", Group);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamGuestSettings>("guestSettings", GuestSettings);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel>("incomingChannels", IncomingChannels);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsAppInstallation>("installedApps", InstalledApps);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamFunSettings>("funSettings", FunSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Group>("group", Group);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamGuestSettings>("guestSettings", GuestSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel>("incomingChannels", IncomingChannels);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsAppInstallation>("installedApps", InstalledApps);
             writer.WriteStringValue("internalId", InternalId);
             writer.WriteBoolValue("isArchived", IsArchived);
             writer.WriteBoolValue("isMembershipLimitedToOwners", IsMembershipLimitedToOwners);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ConversationMember>("members", Members);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamMemberSettings>("memberSettings", MemberSettings);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamMessagingSettings>("messagingSettings", MessagingSettings);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsAsyncOperation>("operations", Operations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.User>("owners", Owners);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ResourceSpecificPermissionGrant>("permissionGrants", PermissionGrants);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ProfilePhoto>("photo", Photo);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Channel>("primaryChannel", PrimaryChannel);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Schedule>("schedule", Schedule);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamSpecialization>("specialization", Specialization);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamSummary>("summary", Summary);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamworkTag>("tags", Tags);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamsTemplate>("template", Template);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamTemplateDefinition>("templateDefinition", TemplateDefinition);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ConversationMember>("members", Members);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamMemberSettings>("memberSettings", MemberSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamMessagingSettings>("messagingSettings", MessagingSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsAsyncOperation>("operations", Operations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.User>("owners", Owners);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ResourceSpecificPermissionGrant>("permissionGrants", PermissionGrants);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ProfilePhoto>("photo", Photo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Channel>("primaryChannel", PrimaryChannel);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Schedule>("schedule", Schedule);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamSpecialization>("specialization", Specialization);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamSummary>("summary", Summary);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamworkTag>("tags", Tags);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamsTemplate>("template", Template);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamTemplateDefinition>("templateDefinition", TemplateDefinition);
             writer.WriteStringValue("tenantId", TenantId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamVisibilityType>("visibility", Visibility);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamVisibilityType>("visibility", Visibility);
             writer.WriteStringValue("webUrl", WebUrl);
         }
     }

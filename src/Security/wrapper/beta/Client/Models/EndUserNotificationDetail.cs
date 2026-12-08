@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EndUserNotificationDetail : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class EndUserNotificationDetail : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Email HTML content.</summary>
@@ -41,10 +41,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Email details of the sender.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity? SentFrom { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity? SentFrom { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity SentFrom { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity SentFrom { get; set; }
 #endif
         /// <summary>Mail subject.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -57,12 +57,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.EndUserNotificationDetail"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EndUserNotificationDetail"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.EndUserNotificationDetail CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EndUserNotificationDetail CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.EndUserNotificationDetail();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EndUserNotificationDetail();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,7 +76,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "isDefaultLangauge", n => { IsDefaultLangauge = n.GetBoolValue(); } },
                 { "language", n => { Language = n.GetStringValue(); } },
                 { "locale", n => { Locale = n.GetStringValue(); } },
-                { "sentFrom", n => { SentFrom = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
+                { "sentFrom", n => { SentFrom = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
                 { "subject", n => { Subject = n.GetStringValue(); } },
             };
         }
@@ -92,7 +92,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteBoolValue("isDefaultLangauge", IsDefaultLangauge);
             writer.WriteStringValue("language", Language);
             writer.WriteStringValue("locale", Locale);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>("sentFrom", SentFrom);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>("sentFrom", SentFrom);
             writer.WriteStringValue("subject", Subject);
         }
     }

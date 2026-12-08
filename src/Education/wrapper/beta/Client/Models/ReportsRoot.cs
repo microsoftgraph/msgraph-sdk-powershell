@@ -5,54 +5,54 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ReportsRoot : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class ReportsRoot : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Details of submitted reading assignments.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingAssignmentSubmission>? ReadingAssignmentSubmissions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingAssignmentSubmission>? ReadingAssignmentSubmissions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingAssignmentSubmission> ReadingAssignmentSubmissions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingAssignmentSubmission> ReadingAssignmentSubmissions { get; set; }
 #endif
         /// <summary>Details of practiced Reading Coach passages.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingCoachPassage>? ReadingCoachPassages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingCoachPassage>? ReadingCoachPassages { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingCoachPassage> ReadingCoachPassages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingCoachPassage> ReadingCoachPassages { get; set; }
 #endif
         /// <summary>Details of check-in responses.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReflectCheckInResponse>? ReflectCheckInResponses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReflectCheckInResponse>? ReflectCheckInResponses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReflectCheckInResponse> ReflectCheckInResponses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReflectCheckInResponse> ReflectCheckInResponses { get; set; }
 #endif
         /// <summary>Details of submitted speaker assignments.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.SpeakerAssignmentSubmission>? SpeakerAssignmentSubmissions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.SpeakerAssignmentSubmission>? SpeakerAssignmentSubmissions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.SpeakerAssignmentSubmission> SpeakerAssignmentSubmissions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.SpeakerAssignmentSubmission> SpeakerAssignmentSubmissions { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.ReportsRoot"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReportsRoot"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.ReportsRoot CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReportsRoot CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.ReportsRoot();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReportsRoot();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,10 +62,10 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "readingAssignmentSubmissions", n => { ReadingAssignmentSubmissions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingAssignmentSubmission>(global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingAssignmentSubmission.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "readingCoachPassages", n => { ReadingCoachPassages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingCoachPassage>(global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingCoachPassage.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "reflectCheckInResponses", n => { ReflectCheckInResponses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReflectCheckInResponse>(global::Microsoft.Graph.PowerShell.Education.Client.Models.ReflectCheckInResponse.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "speakerAssignmentSubmissions", n => { SpeakerAssignmentSubmissions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.SpeakerAssignmentSubmission>(global::Microsoft.Graph.PowerShell.Education.Client.Models.SpeakerAssignmentSubmission.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "readingAssignmentSubmissions", n => { ReadingAssignmentSubmissions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingAssignmentSubmission>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingAssignmentSubmission.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "readingCoachPassages", n => { ReadingCoachPassages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingCoachPassage>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingCoachPassage.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "reflectCheckInResponses", n => { ReflectCheckInResponses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReflectCheckInResponse>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReflectCheckInResponse.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "speakerAssignmentSubmissions", n => { SpeakerAssignmentSubmissions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.SpeakerAssignmentSubmission>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.SpeakerAssignmentSubmission.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -76,10 +76,10 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingAssignmentSubmission>("readingAssignmentSubmissions", ReadingAssignmentSubmissions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReadingCoachPassage>("readingCoachPassages", ReadingCoachPassages);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.ReflectCheckInResponse>("reflectCheckInResponses", ReflectCheckInResponses);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.SpeakerAssignmentSubmission>("speakerAssignmentSubmissions", SpeakerAssignmentSubmissions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingAssignmentSubmission>("readingAssignmentSubmissions", ReadingAssignmentSubmissions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReadingCoachPassage>("readingCoachPassages", ReadingCoachPassages);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ReflectCheckInResponse>("reflectCheckInResponses", ReflectCheckInResponses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.SpeakerAssignmentSubmission>("speakerAssignmentSubmissions", SpeakerAssignmentSubmissions);
         }
     }
 }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,7 +15,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Specifies what kind of creation source the task is created with. The possible values are: external, publication and unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerCreationSourceKind? CreationSourceKind { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlannerCreationSourceKind? CreationSourceKind { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -27,13 +27,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Information about the publication process that created this task. This field is deprecated and clients should move to using the new inheritance model.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerTeamsPublicationInfo? TeamsPublicationInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlannerTeamsPublicationInfo? TeamsPublicationInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerTeamsPublicationInfo TeamsPublicationInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlannerTeamsPublicationInfo TeamsPublicationInfo { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerTaskCreation"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlannerTaskCreation"/> and sets the default values.
         /// </summary>
         public PlannerTaskCreation()
         {
@@ -42,16 +42,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerTaskCreation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlannerTaskCreation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerTaskCreation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlannerTaskCreation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.plannerTeamsPublicationInfo" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerTeamsPublicationInfo(),
-                _ => new global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerTaskCreation(),
+                "#microsoft.graph.plannerTeamsPublicationInfo" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlannerTeamsPublicationInfo(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlannerTaskCreation(),
             };
         }
         /// <summary>
@@ -62,9 +62,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "creationSourceKind", n => { CreationSourceKind = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerCreationSourceKind>(); } },
+                { "creationSourceKind", n => { CreationSourceKind = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlannerCreationSourceKind>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "teamsPublicationInfo", n => { TeamsPublicationInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerTeamsPublicationInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerTeamsPublicationInfo.CreateFromDiscriminatorValue); } },
+                { "teamsPublicationInfo", n => { TeamsPublicationInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlannerTeamsPublicationInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlannerTeamsPublicationInfo.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -74,9 +74,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerCreationSourceKind>("creationSourceKind", CreationSourceKind);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlannerCreationSourceKind>("creationSourceKind", CreationSourceKind);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.PlannerTeamsPublicationInfo>("teamsPublicationInfo", TeamsPublicationInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlannerTeamsPublicationInfo>("teamsPublicationInfo", TeamsPublicationInfo);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

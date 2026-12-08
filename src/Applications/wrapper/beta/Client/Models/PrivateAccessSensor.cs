@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PrivateAccessSensor : global::Microsoft.Graph.PowerShell.Applications.Client.Models.Entity, IParsable
+    public partial class PrivateAccessSensor : global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>External IP of sensor.</summary>
@@ -33,7 +33,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public string MachineName { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.SensorStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SensorStatus? Status { get; set; }
         /// <summary>Version of sensor.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -45,12 +45,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.PrivateAccessSensor"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PrivateAccessSensor"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PrivateAccessSensor CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PrivateAccessSensor CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PrivateAccessSensor();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PrivateAccessSensor();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -64,7 +64,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
                 { "isAuditMode", n => { IsAuditMode = n.GetBoolValue(); } },
                 { "isBreakglassEnabled", n => { IsBreakglassEnabled = n.GetBoolValue(); } },
                 { "machineName", n => { MachineName = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SensorStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SensorStatus>(); } },
                 { "version", n => { Version = n.GetStringValue(); } },
             };
         }
@@ -80,7 +80,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             writer.WriteBoolValue("isAuditMode", IsAuditMode);
             writer.WriteBoolValue("isBreakglassEnabled", IsBreakglassEnabled);
             writer.WriteStringValue("machineName", MachineName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SensorStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SensorStatus>("status", Status);
             writer.WriteStringValue("version", Version);
         }
     }

@@ -5,60 +5,60 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SynchronizationJob : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Entity, IParsable
+    public partial class SynchronizationJob : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The bulk upload operation for the job.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.BulkUpload? BulkUpload { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.BulkUpload? BulkUpload { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.BulkUpload BulkUpload { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.BulkUpload BulkUpload { get; set; }
 #endif
         /// <summary>Connector data store linkage records contained by the job. During public preview, retrieve an individual connection using a known objectId, or delete it to clear its cached linkage. Collection listing isn&apos;t supported and returns 400 Bad Request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ObjectConnection>? ObjectConnections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ObjectConnection>? ObjectConnections { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ObjectConnection> ObjectConnections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ObjectConnection> ObjectConnections { get; set; }
 #endif
         /// <summary>Schedule used to run the job. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationSchedule? Schedule { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationSchedule? Schedule { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationSchedule Schedule { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationSchedule Schedule { get; set; }
 #endif
         /// <summary>The synchronization schema configured for the job.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationSchema? Schema { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationSchema? Schema { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationSchema Schema { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationSchema Schema { get; set; }
 #endif
         /// <summary>Status of the job, which includes when the job was last run, current job state, and errors.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationStatus? Status { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationStatus Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationStatus Status { get; set; }
 #endif
         /// <summary>Settings associated with the job. Some settings are inherited from the template.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.KeyValuePair>? SynchronizationJobSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.KeyValuePair>? SynchronizationJobSettings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.KeyValuePair> SynchronizationJobSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.KeyValuePair> SynchronizationJobSettings { get; set; }
 #endif
         /// <summary>Identifier of the synchronization template this job is based on.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -71,12 +71,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationJob"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationJob"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationJob CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationJob CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationJob();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationJob();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -86,12 +86,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "bulkUpload", n => { BulkUpload = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.BulkUpload>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.BulkUpload.CreateFromDiscriminatorValue); } },
-                { "objectConnections", n => { ObjectConnections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ObjectConnection>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ObjectConnection.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "schedule", n => { Schedule = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationSchedule>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationSchedule.CreateFromDiscriminatorValue); } },
-                { "schema", n => { Schema = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationSchema>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationSchema.CreateFromDiscriminatorValue); } },
-                { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationStatus>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationStatus.CreateFromDiscriminatorValue); } },
-                { "synchronizationJobSettings", n => { SynchronizationJobSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "bulkUpload", n => { BulkUpload = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.BulkUpload>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.BulkUpload.CreateFromDiscriminatorValue); } },
+                { "objectConnections", n => { ObjectConnections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ObjectConnection>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ObjectConnection.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "schedule", n => { Schedule = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationSchedule>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationSchedule.CreateFromDiscriminatorValue); } },
+                { "schema", n => { Schema = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationSchema>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationSchema.CreateFromDiscriminatorValue); } },
+                { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationStatus>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationStatus.CreateFromDiscriminatorValue); } },
+                { "synchronizationJobSettings", n => { SynchronizationJobSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "templateId", n => { TemplateId = n.GetStringValue(); } },
             };
         }
@@ -103,12 +103,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.BulkUpload>("bulkUpload", BulkUpload);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ObjectConnection>("objectConnections", ObjectConnections);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationSchedule>("schedule", Schedule);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationSchema>("schema", Schema);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.SynchronizationStatus>("status", Status);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.KeyValuePair>("synchronizationJobSettings", SynchronizationJobSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.BulkUpload>("bulkUpload", BulkUpload);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ObjectConnection>("objectConnections", ObjectConnections);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationSchedule>("schedule", Schedule);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationSchema>("schema", Schema);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.SynchronizationStatus>("status", Status);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.KeyValuePair>("synchronizationJobSettings", SynchronizationJobSettings);
             writer.WriteStringValue("templateId", TemplateId);
         }
     }

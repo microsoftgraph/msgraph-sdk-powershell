@@ -5,29 +5,29 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Remote assistance settings for the account
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class RemoteAssistanceSettings : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class RemoteAssistanceSettings : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Indicates if sessions to unenrolled devices are allowed for the account. This setting is configurable by the admin. Default value is false.</summary>
         public bool? AllowSessionsToUnenrolledDevices { get; set; }
         /// <summary>Indicates if sessions to block chat function. This setting is configurable by the admin. Default value is false.</summary>
         public bool? BlockChat { get; set; }
         /// <summary>State of remote assistance for the account</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAssistanceState? RemoteAssistanceState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAssistanceState? RemoteAssistanceState { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAssistanceSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAssistanceSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAssistanceSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAssistanceSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAssistanceSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAssistanceSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             {
                 { "allowSessionsToUnenrolledDevices", n => { AllowSessionsToUnenrolledDevices = n.GetBoolValue(); } },
                 { "blockChat", n => { BlockChat = n.GetBoolValue(); } },
-                { "remoteAssistanceState", n => { RemoteAssistanceState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAssistanceState>(); } },
+                { "remoteAssistanceState", n => { RemoteAssistanceState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAssistanceState>(); } },
             };
         }
         /// <summary>
@@ -52,7 +52,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             base.Serialize(writer);
             writer.WriteBoolValue("allowSessionsToUnenrolledDevices", AllowSessionsToUnenrolledDevices);
             writer.WriteBoolValue("blockChat", BlockChat);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAssistanceState>("remoteAssistanceState", RemoteAssistanceState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAssistanceState>("remoteAssistanceState", RemoteAssistanceState);
         }
     }
 }

@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The endpoint privilege management elevation result entity representing a single elevation action on a client device.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class PrivilegeManagementElevation : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class PrivilegeManagementElevation : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The certificate payload of the application. This is computed by hashing the certificate information on the client. Example: 32c220482c68413fbf8290e3b1e49b0a85901cfcd62ab0738760568a2a6e8a50</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -46,7 +46,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string DeviceName { get; set; }
 #endif
         /// <summary>Indicates the type of elevation occured</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrivilegeManagementElevationType? ElevationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrivilegeManagementElevationType? ElevationType { get; set; }
         /// <summary>The date and time when the application was elevated. Example:2014-01-01T00:00:00Z</summary>
         public DateTimeOffset? EventDateTime { get; set; }
         /// <summary>The file description of the application. This value is set by the creator of the application. Example: Editor of multiple coding languages.</summary>
@@ -122,7 +122,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string PolicyName { get; set; }
 #endif
         /// <summary>Indicates the type of elevated process</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrivilegeManagementProcessType? ProcessType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrivilegeManagementProcessType? ProcessType { get; set; }
         /// <summary>The product name of the application. This value is set by the creator of the application. Example: Visual Studio</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -152,16 +152,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string Upn { get; set; }
 #endif
         /// <summary>The type of user account on Windows that was used to performed the elevation.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrivilegeManagementEndUserType? UserType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrivilegeManagementEndUserType? UserType { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrivilegeManagementElevation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrivilegeManagementElevation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrivilegeManagementElevation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrivilegeManagementElevation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrivilegeManagementElevation();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrivilegeManagementElevation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -175,7 +175,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "companyName", n => { CompanyName = n.GetStringValue(); } },
                 { "deviceId", n => { DeviceId = n.GetStringValue(); } },
                 { "deviceName", n => { DeviceName = n.GetStringValue(); } },
-                { "elevationType", n => { ElevationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrivilegeManagementElevationType>(); } },
+                { "elevationType", n => { ElevationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrivilegeManagementElevationType>(); } },
                 { "eventDateTime", n => { EventDateTime = n.GetDateTimeOffsetValue(); } },
                 { "fileDescription", n => { FileDescription = n.GetStringValue(); } },
                 { "filePath", n => { FilePath = n.GetStringValue(); } },
@@ -186,13 +186,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "parentProcessName", n => { ParentProcessName = n.GetStringValue(); } },
                 { "policyId", n => { PolicyId = n.GetStringValue(); } },
                 { "policyName", n => { PolicyName = n.GetStringValue(); } },
-                { "processType", n => { ProcessType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrivilegeManagementProcessType>(); } },
+                { "processType", n => { ProcessType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrivilegeManagementProcessType>(); } },
                 { "productName", n => { ProductName = n.GetStringValue(); } },
                 { "result", n => { Result = n.GetIntValue(); } },
                 { "ruleId", n => { RuleId = n.GetStringValue(); } },
                 { "systemInitiatedElevation", n => { SystemInitiatedElevation = n.GetBoolValue(); } },
                 { "upn", n => { Upn = n.GetStringValue(); } },
-                { "userType", n => { UserType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrivilegeManagementEndUserType>(); } },
+                { "userType", n => { UserType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrivilegeManagementEndUserType>(); } },
             };
         }
         /// <summary>
@@ -207,7 +207,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("companyName", CompanyName);
             writer.WriteStringValue("deviceId", DeviceId);
             writer.WriteStringValue("deviceName", DeviceName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrivilegeManagementElevationType>("elevationType", ElevationType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrivilegeManagementElevationType>("elevationType", ElevationType);
             writer.WriteDateTimeOffsetValue("eventDateTime", EventDateTime);
             writer.WriteStringValue("fileDescription", FileDescription);
             writer.WriteStringValue("filePath", FilePath);
@@ -218,13 +218,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("parentProcessName", ParentProcessName);
             writer.WriteStringValue("policyId", PolicyId);
             writer.WriteStringValue("policyName", PolicyName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrivilegeManagementProcessType>("processType", ProcessType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrivilegeManagementProcessType>("processType", ProcessType);
             writer.WriteStringValue("productName", ProductName);
             writer.WriteIntValue("result", Result);
             writer.WriteStringValue("ruleId", RuleId);
             writer.WriteBoolValue("systemInitiatedElevation", SystemInitiatedElevation);
             writer.WriteStringValue("upn", Upn);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrivilegeManagementEndUserType>("userType", UserType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrivilegeManagementEndUserType>("userType", UserType);
         }
     }
 }

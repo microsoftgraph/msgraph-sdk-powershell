@@ -5,41 +5,41 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// A pool represents a group of embedded SIM activation codes.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class EmbeddedSIMActivationCodePool : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class EmbeddedSIMActivationCodePool : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The total count of activation codes which belong to this pool.</summary>
         public int? ActivationCodeCount { get; set; }
         /// <summary>The activation codes which belong to this pool. This navigation property is used to post activation codes to Intune but cannot be used to read activation codes from Intune.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMActivationCode>? ActivationCodes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMActivationCode>? ActivationCodes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMActivationCode> ActivationCodes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMActivationCode> ActivationCodes { get; set; }
 #endif
         /// <summary>Navigational property to a list of targets to which this pool is assigned.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePoolAssignment>? Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePoolAssignment>? Assignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePoolAssignment> Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePoolAssignment> Assignments { get; set; }
 #endif
         /// <summary>The time the embedded SIM activation code pool was created. Generated service side.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>Navigational property to a list of device states for this pool.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMDeviceState>? DeviceStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMDeviceState>? DeviceStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMDeviceState> DeviceStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMDeviceState> DeviceStates { get; set; }
 #endif
         /// <summary>The admin defined name of the embedded SIM activation code pool.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -54,12 +54,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePool"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePool"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePool CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePool CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePool();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePool();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -70,10 +70,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "activationCodeCount", n => { ActivationCodeCount = n.GetIntValue(); } },
-                { "activationCodes", n => { ActivationCodes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMActivationCode>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMActivationCode.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePoolAssignment>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePoolAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "activationCodes", n => { ActivationCodes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMActivationCode>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMActivationCode.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePoolAssignment>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePoolAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "deviceStates", n => { DeviceStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMDeviceState>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMDeviceState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceStates", n => { DeviceStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMDeviceState>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMDeviceState.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "modifiedDateTime", n => { ModifiedDateTime = n.GetDateTimeOffsetValue(); } },
             };
@@ -87,10 +87,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteIntValue("activationCodeCount", ActivationCodeCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMActivationCode>("activationCodes", ActivationCodes);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePoolAssignment>("assignments", Assignments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMActivationCode>("activationCodes", ActivationCodes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMActivationCodePoolAssignment>("assignments", Assignments);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EmbeddedSIMDeviceState>("deviceStates", DeviceStates);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EmbeddedSIMDeviceState>("deviceStates", DeviceStates);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateTimeOffsetValue("modifiedDateTime", ModifiedDateTime);
         }

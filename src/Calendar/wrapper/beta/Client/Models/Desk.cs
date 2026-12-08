@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Desk : global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Place, IParsable
+    public partial class Desk : global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Place, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The name of the display device (for example, monitor or projector) that is available at the desk.</summary>
@@ -21,33 +21,33 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         public string DisplayDeviceName { get; set; }
 #endif
         /// <summary>The heightAdjustableState property</summary>
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceFeatureEnablement? HeightAdjustableState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceFeatureEnablement? HeightAdjustableState { get; set; }
         /// <summary>The mailbox object id and email address that are associated with the desk.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.MailboxDetails? MailboxDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.MailboxDetails? MailboxDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.MailboxDetails MailboxDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.MailboxDetails MailboxDetails { get; set; }
 #endif
         /// <summary>The mode of the desk. The supported modes are:assignedPlaceMode - Desks that are assigned to a user.reservablePlaceMode - Desks that can be booked in advance using desk reservation tools.dropInPlaceMode - First come, first served desks. When you plug into a peripheral on one of these desks, the desk is booked for you, assuming the peripheral is associated with the desk in the Microsoft Teams Rooms pro management portal.unavailablePlaceMode - Desks that are taken down for maintenance or marked as not reservable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceMode? Mode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceMode? Mode { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceMode Mode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceMode Mode { get; set; }
 #endif
         /// <summary>Service plans associated with the desk.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceServicePlanInfo>? ServicePlans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceServicePlanInfo>? ServicePlans { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceServicePlanInfo> ServicePlans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceServicePlanInfo> ServicePlans { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Desk"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Desk"/> and sets the default values.
         /// </summary>
         public Desk() : base()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Desk"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Desk"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Desk CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Desk CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Desk();
+            return new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Desk();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -72,10 +72,10 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "displayDeviceName", n => { DisplayDeviceName = n.GetStringValue(); } },
-                { "heightAdjustableState", n => { HeightAdjustableState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceFeatureEnablement>(); } },
-                { "mailboxDetails", n => { MailboxDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.MailboxDetails>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.MailboxDetails.CreateFromDiscriminatorValue); } },
-                { "mode", n => { Mode = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceMode>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceMode.CreateFromDiscriminatorValue); } },
-                { "servicePlans", n => { ServicePlans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceServicePlanInfo>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceServicePlanInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "heightAdjustableState", n => { HeightAdjustableState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceFeatureEnablement>(); } },
+                { "mailboxDetails", n => { MailboxDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.MailboxDetails>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.MailboxDetails.CreateFromDiscriminatorValue); } },
+                { "mode", n => { Mode = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceMode>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceMode.CreateFromDiscriminatorValue); } },
+                { "servicePlans", n => { ServicePlans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceServicePlanInfo>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceServicePlanInfo.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -87,10 +87,10 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("displayDeviceName", DisplayDeviceName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceFeatureEnablement>("heightAdjustableState", HeightAdjustableState);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.MailboxDetails>("mailboxDetails", MailboxDetails);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceMode>("mode", Mode);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceServicePlanInfo>("servicePlans", ServicePlans);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceFeatureEnablement>("heightAdjustableState", HeightAdjustableState);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.MailboxDetails>("mailboxDetails", MailboxDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceMode>("mode", Mode);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceServicePlanInfo>("servicePlans", ServicePlans);
         }
     }
 }

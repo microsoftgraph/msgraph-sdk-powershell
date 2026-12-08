@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WorkbookRange : global::Microsoft.Graph.PowerShell.Files.Client.Models.Entity, IParsable
+    public partial class WorkbookRange : global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Represents the range reference in A1-style. Address value contains the Sheet reference (for example, Sheet1!A1:B4). Read-only.</summary>
@@ -39,10 +39,10 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>Returns a format object, encapsulating the range&apos;s font, fill, borders, alignment, and other properties. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFormat? Format { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFormat? Format { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFormat Format { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFormat Format { get; set; }
 #endif
         /// <summary>Represents the formula in A1-style notation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -87,10 +87,10 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>The worksheet containing the current range. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeSort? Sort { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeSort? Sort { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeSort Sort { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeSort Sort { get; set; }
 #endif
         /// <summary>Text values of the specified range. The text value doesn&apos;t depend on the cell width. The # sign substitution that happens in Excel UI doesn&apos;t affect the text value returned by the API. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -119,20 +119,20 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>The worksheet containing the current range. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookWorksheet? Worksheet { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookWorksheet? Worksheet { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookWorksheet Worksheet { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookWorksheet Worksheet { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRange"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRange"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRange CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRange CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRange();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRange();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -148,7 +148,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
                 { "columnCount", n => { ColumnCount = n.GetIntValue(); } },
                 { "columnHidden", n => { ColumnHidden = n.GetBoolValue(); } },
                 { "columnIndex", n => { ColumnIndex = n.GetIntValue(); } },
-                { "format", n => { Format = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFormat>(global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFormat.CreateFromDiscriminatorValue); } },
+                { "format", n => { Format = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFormat>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFormat.CreateFromDiscriminatorValue); } },
                 { "formulas", n => { Formulas = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
                 { "formulasLocal", n => { FormulasLocal = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
                 { "formulasR1C1", n => { FormulasR1C1 = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
@@ -157,11 +157,11 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
                 { "rowCount", n => { RowCount = n.GetIntValue(); } },
                 { "rowHidden", n => { RowHidden = n.GetBoolValue(); } },
                 { "rowIndex", n => { RowIndex = n.GetIntValue(); } },
-                { "sort", n => { Sort = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeSort>(global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeSort.CreateFromDiscriminatorValue); } },
+                { "sort", n => { Sort = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeSort>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeSort.CreateFromDiscriminatorValue); } },
                 { "text", n => { Text = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
                 { "valueTypes", n => { ValueTypes = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
                 { "values", n => { Values = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
-                { "worksheet", n => { Worksheet = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookWorksheet>(global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookWorksheet.CreateFromDiscriminatorValue); } },
+                { "worksheet", n => { Worksheet = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookWorksheet>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookWorksheet.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -178,7 +178,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             writer.WriteIntValue("columnCount", ColumnCount);
             writer.WriteBoolValue("columnHidden", ColumnHidden);
             writer.WriteIntValue("columnIndex", ColumnIndex);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeFormat>("format", Format);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeFormat>("format", Format);
             writer.WriteObjectValue<UntypedNode>("formulas", Formulas);
             writer.WriteObjectValue<UntypedNode>("formulasLocal", FormulasLocal);
             writer.WriteObjectValue<UntypedNode>("formulasR1C1", FormulasR1C1);
@@ -187,11 +187,11 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             writer.WriteIntValue("rowCount", RowCount);
             writer.WriteBoolValue("rowHidden", RowHidden);
             writer.WriteIntValue("rowIndex", RowIndex);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeSort>("sort", Sort);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeSort>("sort", Sort);
             writer.WriteObjectValue<UntypedNode>("text", Text);
             writer.WriteObjectValue<UntypedNode>("values", Values);
             writer.WriteObjectValue<UntypedNode>("valueTypes", ValueTypes);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookWorksheet>("worksheet", Worksheet);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookWorksheet>("worksheet", Worksheet);
         }
     }
 }

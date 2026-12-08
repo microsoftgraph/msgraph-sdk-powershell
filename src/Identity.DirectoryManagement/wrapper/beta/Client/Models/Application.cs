@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Application : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject, IParsable
+    public partial class Application : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Specifies settings for an application that implements a web API.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ApiApplication? Api { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ApiApplication? Api { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ApiApplication Api { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ApiApplication Api { get; set; }
 #endif
         /// <summary>The unique identifier for the application that is assigned by Microsoft Entra ID. Not nullable. Read-only. Alternate key. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -31,42 +31,42 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The appManagementPolicy applied to this application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AppManagementPolicy>? AppManagementPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AppManagementPolicy>? AppManagementPolicies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AppManagementPolicy> AppManagementPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AppManagementPolicy> AppManagementPolicies { get; set; }
 #endif
         /// <summary>The collection of roles defined for the application. With app role assignments, these roles can be assigned to users, groups, or service principals associated with other applications. Not nullable. App roles and exposed delegated permission scopes (api.oauth2PermissionScopes) share a default limit of 700 permission definitions per application. Enabled and disabled definitions both count. This limit is separate from the aggregate 1,200-entry application manifest limit and from app role assignment limits. For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AppRole>? AppRoles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AppRole>? AppRoles { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AppRole> AppRoles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AppRole> AppRoles { get; set; }
 #endif
         /// <summary>The collection of breaking change behaviors related to token issuance that are configured for the application. Authentication behaviors are unset by default (null) and must be explicitly enabled or disabled. Nullable. Requires $select to retrieve.  For more information about authentication behaviors, see Manage application authenticationBehaviors to avoid unverified use of email claims for user identification or authorization.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AuthenticationBehaviors? AuthenticationBehaviors { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AuthenticationBehaviors? AuthenticationBehaviors { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AuthenticationBehaviors AuthenticationBehaviors { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AuthenticationBehaviors AuthenticationBehaviors { get; set; }
 #endif
         /// <summary>Specifies the certification status of the application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Certification? Certification { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Certification? Certification { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Certification Certification { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Certification Certification { get; set; }
 #endif
         /// <summary>The connectorGroup the application is using with Microsoft Entra application proxy. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ConnectorGroup? ConnectorGroup { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ConnectorGroup? ConnectorGroup { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ConnectorGroup ConnectorGroup { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ConnectorGroup ConnectorGroup { get; set; }
 #endif
         /// <summary>The appId of the application that created this application. Set internally by Microsoft Entra ID. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -81,10 +81,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Supports $filter (/$count eq 0, /$count ne 0). Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject? CreatedOnBehalfOf { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject? CreatedOnBehalfOf { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject CreatedOnBehalfOf { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject CreatedOnBehalfOf { get; set; }
 #endif
         /// <summary>The default redirect URI. If specified and there&apos;s no explicit redirect URI in the sign-in request for SAML and OIDC flows, Microsoft Entra ID sends the token to this redirect URI. Microsoft Entra ID also sends the token to this default URI in SAML IdP-initiated single sign-on. The value must match one of the configured redirect URIs for the application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -121,18 +121,18 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Read-only. Nullable. Supports $expand and $filter (/$count eq 0, /$count ne 0).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ExtensionProperty>? ExtensionProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ExtensionProperty>? ExtensionProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ExtensionProperty> ExtensionProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ExtensionProperty> ExtensionProperties { get; set; }
 #endif
         /// <summary>Federated identities for applications. Supports $expand and $filter (startsWith, /$count eq 0, /$count ne 0).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FederatedIdentityCredential>? FederatedIdentityCredentials { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FederatedIdentityCredential>? FederatedIdentityCredentials { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FederatedIdentityCredential> FederatedIdentityCredentials { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FederatedIdentityCredential> FederatedIdentityCredentials { get; set; }
 #endif
         /// <summary>Configures the groups claim issued in a user or OAuth 2.0 access token that the application expects. To set this attribute, use one of the following string values: None, SecurityGroup (for security groups and Microsoft Entra roles), All (this gets all security groups, distribution groups, and Microsoft Entra directory roles that the signed-in user is a member of).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -145,18 +145,18 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The homeRealmDiscoveryPolicies property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.HomeRealmDiscoveryPolicy>? HomeRealmDiscoveryPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.HomeRealmDiscoveryPolicy>? HomeRealmDiscoveryPolicies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.HomeRealmDiscoveryPolicy> HomeRealmDiscoveryPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.HomeRealmDiscoveryPolicy> HomeRealmDiscoveryPolicies { get; set; }
 #endif
         /// <summary>The identifierUriConfiguration property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ApplicationIdentifierUriConfiguration? IdentifierUriConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ApplicationIdentifierUriConfiguration? IdentifierUriConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ApplicationIdentifierUriConfiguration IdentifierUriConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ApplicationIdentifierUriConfiguration IdentifierUriConfiguration { get; set; }
 #endif
         /// <summary>Also known as App ID URI, this value is set when an application is used as a resource app. The identifierUris acts as the prefix for the scopes you reference in your API&apos;s code, and it must be globally unique across Microsoft Entra ID. For more information on valid identifierUris patterns and best practices, see Microsoft Entra application registration security best practices. Not nullable. Supports $filter (eq, ne, ge, le, startsWith).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -169,18 +169,18 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The idJag property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.IdJagApplicationConfiguration? IdJag { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.IdJagApplicationConfiguration? IdJag { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.IdJagApplicationConfiguration IdJag { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.IdJagApplicationConfiguration IdJag { get; set; }
 #endif
         /// <summary>Basic profile information of the application, such as it&apos;s marketing, support, terms of service, and privacy statement URLs. The terms of service and privacy statement are surfaced to users through the user consent experience. For more information, see How to: Add Terms of service and privacy statement for registered Microsoft Entra apps. Supports $filter (eq, ne, not, ge, le, and eq on null values).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.InformationalUrl? Info { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.InformationalUrl? Info { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.InformationalUrl Info { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.InformationalUrl Info { get; set; }
 #endif
         /// <summary>Specifies whether this application supports device authentication without a user. The default is false.</summary>
         public bool? IsDeviceOnlyAuthSupported { get; set; }
@@ -193,10 +193,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The collection of key credentials associated with the application. Not nullable. Supports $filter (eq, not, ge, le).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.KeyCredential>? KeyCredentials { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.KeyCredential>? KeyCredentials { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.KeyCredential> KeyCredentials { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.KeyCredential> KeyCredentials { get; set; }
 #endif
         /// <summary>The main logo for the application. Not nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -215,7 +215,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public List<Guid?> ManagerApplications { get; set; }
 #endif
         /// <summary>Specifies whether the Native Authentication APIs are enabled for the application. The possible values are: noneand all. Default is none. For more information, see Native Authentication.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.NativeAuthenticationApisEnabled? NativeAuthenticationApisEnabled { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.NativeAuthenticationApisEnabled? NativeAuthenticationApisEnabled { get; set; }
         /// <summary>Notes relevant for the management of the application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -227,50 +227,50 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Represents the set of properties required for configuring Application Proxy for this application. Configuring these properties allows you to publish your on-premises application for secure remote access.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesPublishing? OnPremisesPublishing { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesPublishing? OnPremisesPublishing { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesPublishing OnPremisesPublishing { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesPublishing OnPremisesPublishing { get; set; }
 #endif
         /// <summary>Application developers can configure optional claims in their Microsoft Entra applications to specify the claims that are sent to their application by the Microsoft security token service. For more information, see How to: Provide optional claims to your app.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OptionalClaims? OptionalClaims { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OptionalClaims? OptionalClaims { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OptionalClaims OptionalClaims { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OptionalClaims OptionalClaims { get; set; }
 #endif
         /// <summary>Directory objects that are owners of this application. The owners are a set of nonadmin users or service principals allowed to modify this object. Read-only. Nullable. Supports $expand, $filter (/$count eq 0, /$count ne 0, /$count eq 1, /$count ne 1), and $select nested in $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject>? Owners { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject>? Owners { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject> Owners { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject> Owners { get; set; }
 #endif
         /// <summary>Specifies parental control settings for an application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ParentalControlSettings? ParentalControlSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ParentalControlSettings? ParentalControlSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ParentalControlSettings ParentalControlSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ParentalControlSettings ParentalControlSettings { get; set; }
 #endif
         /// <summary>The collection of password credentials associated with the application. Not nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PasswordCredential>? PasswordCredentials { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PasswordCredential>? PasswordCredentials { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PasswordCredential> PasswordCredentials { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PasswordCredential> PasswordCredentials { get; set; }
 #endif
         /// <summary>Specifies settings for installed clients such as desktop or mobile devices.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PublicClientApplication? PublicClient { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PublicClientApplication? PublicClient { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PublicClientApplication PublicClient { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PublicClientApplication PublicClient { get; set; }
 #endif
         /// <summary>The verified publisher domain for the application. Read-only. Supports $filter (eq, ne, ge, le, startsWith).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -283,18 +283,18 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Specifies whether this application requires Microsoft Entra ID to verify the signed authentication requests.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RequestSignatureVerification? RequestSignatureVerification { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RequestSignatureVerification? RequestSignatureVerification { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RequestSignatureVerification RequestSignatureVerification { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RequestSignatureVerification RequestSignatureVerification { get; set; }
 #endif
         /// <summary>Specifies the resources that the application needs to access. This property also specifies the set of delegated permissions and application roles that it needs for each of those resources. This configuration of access to the required resources drives the consent experience. No more than 50 resource services (APIs) can be configured. Beginning mid-October 2021, the total number of required permissions must not exceed 400. For more information, see Limits on requested permissions per app. Not nullable. Supports $filter (eq, not, ge, le).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RequiredResourceAccess>? RequiredResourceAccess { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RequiredResourceAccess>? RequiredResourceAccess { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RequiredResourceAccess> RequiredResourceAccess { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RequiredResourceAccess> RequiredResourceAccess { get; set; }
 #endif
         /// <summary>The URL where the service exposes SAML metadata for federation. This property is valid only for single-tenant applications. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -315,10 +315,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Specifies whether sensitive properties of a multitenant application should be locked for editing after the application is provisioned in a tenant. Nullable. null by default.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePrincipalLockConfiguration? ServicePrincipalLockConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePrincipalLockConfiguration? ServicePrincipalLockConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePrincipalLockConfiguration ServicePrincipalLockConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePrincipalLockConfiguration ServicePrincipalLockConfiguration { get; set; }
 #endif
         /// <summary>Specifies the Microsoft accounts that are supported for the current application. The possible values are: AzureADMyOrg (default), AzureADMultipleOrgs, AzureADandPersonalMicrosoftAccount, and PersonalMicrosoftAccount. See more in the table. The value of this object also limits the number of permissions an app can request. For more information, see Limits on requested permissions per app. The value for this property has implications on other app object properties. As a result, if you change this property, you may need to change other properties first. For more information, see Validation differences for signInAudience.Supports $filter (eq, ne, not).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -331,26 +331,26 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The signInAudienceRestrictions property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SignInAudienceRestrictionsBase? SignInAudienceRestrictions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SignInAudienceRestrictionsBase? SignInAudienceRestrictions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SignInAudienceRestrictionsBase SignInAudienceRestrictions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SignInAudienceRestrictionsBase SignInAudienceRestrictions { get; set; }
 #endif
         /// <summary>Specifies settings for a single-page application, including sign out URLs and redirect URIs for authorization codes and access tokens.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SpaApplication? Spa { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SpaApplication? Spa { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SpaApplication Spa { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SpaApplication Spa { get; set; }
 #endif
         /// <summary>Represents the capability for Microsoft Entra identity synchronization through the Microsoft Graph API.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Synchronization? Synchronization { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Synchronization? Synchronization { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Synchronization Synchronization { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Synchronization Synchronization { get; set; }
 #endif
         /// <summary>Custom strings that can be used to categorize and identify the application. Not nullable. Strings added here also appear in the tags property of any associated service principals.Supports $filter (eq, not, ge, le, startsWith) and $search.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -365,18 +365,18 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The tokenIssuancePolicies property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TokenIssuancePolicy>? TokenIssuancePolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TokenIssuancePolicy>? TokenIssuancePolicies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TokenIssuancePolicy> TokenIssuancePolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TokenIssuancePolicy> TokenIssuancePolicies { get; set; }
 #endif
         /// <summary>The tokenLifetimePolicies assigned to this application. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TokenLifetimePolicy>? TokenLifetimePolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TokenLifetimePolicy>? TokenLifetimePolicies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TokenLifetimePolicy> TokenLifetimePolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TokenLifetimePolicy> TokenLifetimePolicies { get; set; }
 #endif
         /// <summary>The unique identifier that can be assigned to an application and used as an alternate key. Immutable. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -389,29 +389,29 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Specifies the verified publisher of the application. For more information about how publisher verification helps support application security, trustworthiness, and compliance, see Publisher verification.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.VerifiedPublisher? VerifiedPublisher { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.VerifiedPublisher? VerifiedPublisher { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.VerifiedPublisher VerifiedPublisher { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.VerifiedPublisher VerifiedPublisher { get; set; }
 #endif
         /// <summary>Specifies settings for a web application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WebApplication? Web { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WebApplication? Web { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WebApplication Web { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WebApplication Web { get; set; }
 #endif
         /// <summary>Specifies settings for apps running Microsoft Windows and published in the Microsoft Store or Xbox games store.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WindowsApplication? Windows { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WindowsApplication? Windows { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WindowsApplication Windows { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WindowsApplication Windows { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Application"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Application"/> and sets the default values.
         /// </summary>
         public Application() : base()
         {
@@ -420,12 +420,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Application"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Application"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Application CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Application CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Application();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Application();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -435,61 +435,61 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "api", n => { Api = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ApiApplication>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ApiApplication.CreateFromDiscriminatorValue); } },
+                { "api", n => { Api = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ApiApplication>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ApiApplication.CreateFromDiscriminatorValue); } },
                 { "appId", n => { AppId = n.GetStringValue(); } },
-                { "appManagementPolicies", n => { AppManagementPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AppManagementPolicy>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AppManagementPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "appRoles", n => { AppRoles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AppRole>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AppRole.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "authenticationBehaviors", n => { AuthenticationBehaviors = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AuthenticationBehaviors>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AuthenticationBehaviors.CreateFromDiscriminatorValue); } },
-                { "certification", n => { Certification = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Certification>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Certification.CreateFromDiscriminatorValue); } },
-                { "connectorGroup", n => { ConnectorGroup = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ConnectorGroup>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ConnectorGroup.CreateFromDiscriminatorValue); } },
+                { "appManagementPolicies", n => { AppManagementPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AppManagementPolicy>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AppManagementPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "appRoles", n => { AppRoles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AppRole>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AppRole.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "authenticationBehaviors", n => { AuthenticationBehaviors = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AuthenticationBehaviors>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AuthenticationBehaviors.CreateFromDiscriminatorValue); } },
+                { "certification", n => { Certification = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Certification>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Certification.CreateFromDiscriminatorValue); } },
+                { "connectorGroup", n => { ConnectorGroup = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ConnectorGroup>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ConnectorGroup.CreateFromDiscriminatorValue); } },
                 { "createdByAppId", n => { CreatedByAppId = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "createdOnBehalfOf", n => { CreatedOnBehalfOf = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject.CreateFromDiscriminatorValue); } },
+                { "createdOnBehalfOf", n => { CreatedOnBehalfOf = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject.CreateFromDiscriminatorValue); } },
                 { "defaultRedirectUri", n => { DefaultRedirectUri = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "disabledByMicrosoftStatus", n => { DisabledByMicrosoftStatus = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "extensionProperties", n => { ExtensionProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ExtensionProperty>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ExtensionProperty.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "federatedIdentityCredentials", n => { FederatedIdentityCredentials = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FederatedIdentityCredential>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FederatedIdentityCredential.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "extensionProperties", n => { ExtensionProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ExtensionProperty>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ExtensionProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "federatedIdentityCredentials", n => { FederatedIdentityCredentials = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FederatedIdentityCredential>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FederatedIdentityCredential.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "groupMembershipClaims", n => { GroupMembershipClaims = n.GetStringValue(); } },
-                { "homeRealmDiscoveryPolicies", n => { HomeRealmDiscoveryPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.HomeRealmDiscoveryPolicy>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.HomeRealmDiscoveryPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "idJag", n => { IdJag = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.IdJagApplicationConfiguration>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.IdJagApplicationConfiguration.CreateFromDiscriminatorValue); } },
-                { "identifierUriConfiguration", n => { IdentifierUriConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ApplicationIdentifierUriConfiguration>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ApplicationIdentifierUriConfiguration.CreateFromDiscriminatorValue); } },
+                { "homeRealmDiscoveryPolicies", n => { HomeRealmDiscoveryPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.HomeRealmDiscoveryPolicy>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.HomeRealmDiscoveryPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "idJag", n => { IdJag = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.IdJagApplicationConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.IdJagApplicationConfiguration.CreateFromDiscriminatorValue); } },
+                { "identifierUriConfiguration", n => { IdentifierUriConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ApplicationIdentifierUriConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ApplicationIdentifierUriConfiguration.CreateFromDiscriminatorValue); } },
                 { "identifierUris", n => { IdentifierUris = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "info", n => { Info = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.InformationalUrl>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.InformationalUrl.CreateFromDiscriminatorValue); } },
+                { "info", n => { Info = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.InformationalUrl>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.InformationalUrl.CreateFromDiscriminatorValue); } },
                 { "isDeviceOnlyAuthSupported", n => { IsDeviceOnlyAuthSupported = n.GetBoolValue(); } },
                 { "isDisabled", n => { IsDisabled = n.GetBoolValue(); } },
                 { "isFallbackPublicClient", n => { IsFallbackPublicClient = n.GetBoolValue(); } },
                 { "isHardDeleteProtectionEnabled", n => { IsHardDeleteProtectionEnabled = n.GetBoolValue(); } },
-                { "keyCredentials", n => { KeyCredentials = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.KeyCredential>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.KeyCredential.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "keyCredentials", n => { KeyCredentials = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.KeyCredential>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.KeyCredential.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "logo", n => { Logo = n.GetByteArrayValue(); } },
                 { "managerApplications", n => { ManagerApplications = n.GetCollectionOfPrimitiveValues<Guid?>()?.AsList(); } },
-                { "nativeAuthenticationApisEnabled", n => { NativeAuthenticationApisEnabled = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.NativeAuthenticationApisEnabled>(); } },
+                { "nativeAuthenticationApisEnabled", n => { NativeAuthenticationApisEnabled = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.NativeAuthenticationApisEnabled>(); } },
                 { "notes", n => { Notes = n.GetStringValue(); } },
-                { "onPremisesPublishing", n => { OnPremisesPublishing = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesPublishing>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesPublishing.CreateFromDiscriminatorValue); } },
-                { "optionalClaims", n => { OptionalClaims = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OptionalClaims>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OptionalClaims.CreateFromDiscriminatorValue); } },
-                { "owners", n => { Owners = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "parentalControlSettings", n => { ParentalControlSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ParentalControlSettings>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ParentalControlSettings.CreateFromDiscriminatorValue); } },
-                { "passwordCredentials", n => { PasswordCredentials = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PasswordCredential>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PasswordCredential.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "publicClient", n => { PublicClient = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PublicClientApplication>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PublicClientApplication.CreateFromDiscriminatorValue); } },
+                { "onPremisesPublishing", n => { OnPremisesPublishing = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesPublishing>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesPublishing.CreateFromDiscriminatorValue); } },
+                { "optionalClaims", n => { OptionalClaims = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OptionalClaims>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OptionalClaims.CreateFromDiscriminatorValue); } },
+                { "owners", n => { Owners = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "parentalControlSettings", n => { ParentalControlSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ParentalControlSettings>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ParentalControlSettings.CreateFromDiscriminatorValue); } },
+                { "passwordCredentials", n => { PasswordCredentials = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PasswordCredential>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PasswordCredential.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "publicClient", n => { PublicClient = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PublicClientApplication>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PublicClientApplication.CreateFromDiscriminatorValue); } },
                 { "publisherDomain", n => { PublisherDomain = n.GetStringValue(); } },
-                { "requestSignatureVerification", n => { RequestSignatureVerification = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RequestSignatureVerification>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RequestSignatureVerification.CreateFromDiscriminatorValue); } },
-                { "requiredResourceAccess", n => { RequiredResourceAccess = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RequiredResourceAccess>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RequiredResourceAccess.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "requestSignatureVerification", n => { RequestSignatureVerification = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RequestSignatureVerification>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RequestSignatureVerification.CreateFromDiscriminatorValue); } },
+                { "requiredResourceAccess", n => { RequiredResourceAccess = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RequiredResourceAccess>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RequiredResourceAccess.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "samlMetadataUrl", n => { SamlMetadataUrl = n.GetStringValue(); } },
                 { "serviceManagementReference", n => { ServiceManagementReference = n.GetStringValue(); } },
-                { "servicePrincipalLockConfiguration", n => { ServicePrincipalLockConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePrincipalLockConfiguration>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePrincipalLockConfiguration.CreateFromDiscriminatorValue); } },
+                { "servicePrincipalLockConfiguration", n => { ServicePrincipalLockConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePrincipalLockConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePrincipalLockConfiguration.CreateFromDiscriminatorValue); } },
                 { "signInAudience", n => { SignInAudience = n.GetStringValue(); } },
-                { "signInAudienceRestrictions", n => { SignInAudienceRestrictions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SignInAudienceRestrictionsBase>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SignInAudienceRestrictionsBase.CreateFromDiscriminatorValue); } },
-                { "spa", n => { Spa = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SpaApplication>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SpaApplication.CreateFromDiscriminatorValue); } },
-                { "synchronization", n => { Synchronization = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Synchronization>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Synchronization.CreateFromDiscriminatorValue); } },
+                { "signInAudienceRestrictions", n => { SignInAudienceRestrictions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SignInAudienceRestrictionsBase>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SignInAudienceRestrictionsBase.CreateFromDiscriminatorValue); } },
+                { "spa", n => { Spa = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SpaApplication>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SpaApplication.CreateFromDiscriminatorValue); } },
+                { "synchronization", n => { Synchronization = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Synchronization>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Synchronization.CreateFromDiscriminatorValue); } },
                 { "tags", n => { Tags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "tokenEncryptionKeyId", n => { TokenEncryptionKeyId = n.GetGuidValue(); } },
-                { "tokenIssuancePolicies", n => { TokenIssuancePolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TokenIssuancePolicy>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TokenIssuancePolicy.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "tokenLifetimePolicies", n => { TokenLifetimePolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TokenLifetimePolicy>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TokenLifetimePolicy.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "tokenIssuancePolicies", n => { TokenIssuancePolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TokenIssuancePolicy>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TokenIssuancePolicy.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "tokenLifetimePolicies", n => { TokenLifetimePolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TokenLifetimePolicy>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TokenLifetimePolicy.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "uniqueName", n => { UniqueName = n.GetStringValue(); } },
-                { "verifiedPublisher", n => { VerifiedPublisher = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.VerifiedPublisher>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.VerifiedPublisher.CreateFromDiscriminatorValue); } },
-                { "web", n => { Web = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WebApplication>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WebApplication.CreateFromDiscriminatorValue); } },
-                { "windows", n => { Windows = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WindowsApplication>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WindowsApplication.CreateFromDiscriminatorValue); } },
+                { "verifiedPublisher", n => { VerifiedPublisher = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.VerifiedPublisher>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.VerifiedPublisher.CreateFromDiscriminatorValue); } },
+                { "web", n => { Web = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WebApplication>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WebApplication.CreateFromDiscriminatorValue); } },
+                { "windows", n => { Windows = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WindowsApplication>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WindowsApplication.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -500,61 +500,61 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ApiApplication>("api", Api);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ApiApplication>("api", Api);
             writer.WriteStringValue("appId", AppId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AppManagementPolicy>("appManagementPolicies", AppManagementPolicies);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AppRole>("appRoles", AppRoles);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.AuthenticationBehaviors>("authenticationBehaviors", AuthenticationBehaviors);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Certification>("certification", Certification);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ConnectorGroup>("connectorGroup", ConnectorGroup);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AppManagementPolicy>("appManagementPolicies", AppManagementPolicies);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AppRole>("appRoles", AppRoles);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.AuthenticationBehaviors>("authenticationBehaviors", AuthenticationBehaviors);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Certification>("certification", Certification);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ConnectorGroup>("connectorGroup", ConnectorGroup);
             writer.WriteStringValue("createdByAppId", CreatedByAppId);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject>("createdOnBehalfOf", CreatedOnBehalfOf);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject>("createdOnBehalfOf", CreatedOnBehalfOf);
             writer.WriteStringValue("defaultRedirectUri", DefaultRedirectUri);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("disabledByMicrosoftStatus", DisabledByMicrosoftStatus);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ExtensionProperty>("extensionProperties", ExtensionProperties);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FederatedIdentityCredential>("federatedIdentityCredentials", FederatedIdentityCredentials);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ExtensionProperty>("extensionProperties", ExtensionProperties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FederatedIdentityCredential>("federatedIdentityCredentials", FederatedIdentityCredentials);
             writer.WriteStringValue("groupMembershipClaims", GroupMembershipClaims);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.HomeRealmDiscoveryPolicy>("homeRealmDiscoveryPolicies", HomeRealmDiscoveryPolicies);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ApplicationIdentifierUriConfiguration>("identifierUriConfiguration", IdentifierUriConfiguration);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.HomeRealmDiscoveryPolicy>("homeRealmDiscoveryPolicies", HomeRealmDiscoveryPolicies);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ApplicationIdentifierUriConfiguration>("identifierUriConfiguration", IdentifierUriConfiguration);
             writer.WriteCollectionOfPrimitiveValues<string>("identifierUris", IdentifierUris);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.IdJagApplicationConfiguration>("idJag", IdJag);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.InformationalUrl>("info", Info);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.IdJagApplicationConfiguration>("idJag", IdJag);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.InformationalUrl>("info", Info);
             writer.WriteBoolValue("isDeviceOnlyAuthSupported", IsDeviceOnlyAuthSupported);
             writer.WriteBoolValue("isDisabled", IsDisabled);
             writer.WriteBoolValue("isFallbackPublicClient", IsFallbackPublicClient);
             writer.WriteBoolValue("isHardDeleteProtectionEnabled", IsHardDeleteProtectionEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.KeyCredential>("keyCredentials", KeyCredentials);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.KeyCredential>("keyCredentials", KeyCredentials);
             writer.WriteByteArrayValue("logo", Logo);
             writer.WriteCollectionOfPrimitiveValues<Guid?>("managerApplications", ManagerApplications);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.NativeAuthenticationApisEnabled>("nativeAuthenticationApisEnabled", NativeAuthenticationApisEnabled);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.NativeAuthenticationApisEnabled>("nativeAuthenticationApisEnabled", NativeAuthenticationApisEnabled);
             writer.WriteStringValue("notes", Notes);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnPremisesPublishing>("onPremisesPublishing", OnPremisesPublishing);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OptionalClaims>("optionalClaims", OptionalClaims);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject>("owners", Owners);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ParentalControlSettings>("parentalControlSettings", ParentalControlSettings);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PasswordCredential>("passwordCredentials", PasswordCredentials);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PublicClientApplication>("publicClient", PublicClient);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnPremisesPublishing>("onPremisesPublishing", OnPremisesPublishing);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OptionalClaims>("optionalClaims", OptionalClaims);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject>("owners", Owners);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ParentalControlSettings>("parentalControlSettings", ParentalControlSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PasswordCredential>("passwordCredentials", PasswordCredentials);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PublicClientApplication>("publicClient", PublicClient);
             writer.WriteStringValue("publisherDomain", PublisherDomain);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RequestSignatureVerification>("requestSignatureVerification", RequestSignatureVerification);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RequiredResourceAccess>("requiredResourceAccess", RequiredResourceAccess);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RequestSignatureVerification>("requestSignatureVerification", RequestSignatureVerification);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RequiredResourceAccess>("requiredResourceAccess", RequiredResourceAccess);
             writer.WriteStringValue("samlMetadataUrl", SamlMetadataUrl);
             writer.WriteStringValue("serviceManagementReference", ServiceManagementReference);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePrincipalLockConfiguration>("servicePrincipalLockConfiguration", ServicePrincipalLockConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePrincipalLockConfiguration>("servicePrincipalLockConfiguration", ServicePrincipalLockConfiguration);
             writer.WriteStringValue("signInAudience", SignInAudience);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SignInAudienceRestrictionsBase>("signInAudienceRestrictions", SignInAudienceRestrictions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SpaApplication>("spa", Spa);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Synchronization>("synchronization", Synchronization);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SignInAudienceRestrictionsBase>("signInAudienceRestrictions", SignInAudienceRestrictions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SpaApplication>("spa", Spa);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Synchronization>("synchronization", Synchronization);
             writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
             writer.WriteGuidValue("tokenEncryptionKeyId", TokenEncryptionKeyId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TokenIssuancePolicy>("tokenIssuancePolicies", TokenIssuancePolicies);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.TokenLifetimePolicy>("tokenLifetimePolicies", TokenLifetimePolicies);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TokenIssuancePolicy>("tokenIssuancePolicies", TokenIssuancePolicies);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.TokenLifetimePolicy>("tokenLifetimePolicies", TokenLifetimePolicies);
             writer.WriteStringValue("uniqueName", UniqueName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.VerifiedPublisher>("verifiedPublisher", VerifiedPublisher);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WebApplication>("web", Web);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WindowsApplication>("windows", Windows);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.VerifiedPublisher>("verifiedPublisher", VerifiedPublisher);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WebApplication>("web", Web);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WindowsApplication>("windows", Windows);
         }
     }
 }

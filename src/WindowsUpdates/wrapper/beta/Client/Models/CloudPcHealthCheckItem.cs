@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -41,9 +41,9 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The result property</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.CloudPcConnectivityEventResult? Result { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.CloudPcConnectivityEventResult? Result { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.CloudPcHealthCheckItem"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.CloudPcHealthCheckItem"/> and sets the default values.
         /// </summary>
         public CloudPcHealthCheckItem()
         {
@@ -52,12 +52,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.CloudPcHealthCheckItem"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.CloudPcHealthCheckItem"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.CloudPcHealthCheckItem CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.CloudPcHealthCheckItem CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.CloudPcHealthCheckItem();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.CloudPcHealthCheckItem();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -71,7 +71,7 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "lastHealthCheckDateTime", n => { LastHealthCheckDateTime = n.GetDateTimeOffsetValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "result", n => { Result = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.CloudPcConnectivityEventResult>(); } },
+                { "result", n => { Result = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.CloudPcConnectivityEventResult>(); } },
             };
         }
         /// <summary>
@@ -85,7 +85,7 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateTimeOffsetValue("lastHealthCheckDateTime", LastHealthCheckDateTime);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.CloudPcConnectivityEventResult>("result", Result);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.CloudPcConnectivityEventResult>("result", Result);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

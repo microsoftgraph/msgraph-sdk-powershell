@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,10 +15,10 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>The actions property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DlpActionInfo>? Actions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DlpActionInfo>? Actions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DlpActionInfo> Actions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DlpActionInfo> Actions { get; set; }
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string RuleId { get; set; }
 #endif
         /// <summary>The ruleMode property</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.RuleMode? RuleMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RuleMode? RuleMode { get; set; }
         /// <summary>The ruleName property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string RuleName { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.MatchingDlpRule"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MatchingDlpRule"/> and sets the default values.
         /// </summary>
         public MatchingDlpRule()
         {
@@ -78,12 +78,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.MatchingDlpRule"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MatchingDlpRule"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Sites.Client.Models.MatchingDlpRule CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MatchingDlpRule CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.MatchingDlpRule();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MatchingDlpRule();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -93,14 +93,14 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "actions", n => { Actions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DlpActionInfo>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.DlpActionInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "actions", n => { Actions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DlpActionInfo>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DlpActionInfo.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isMostRestrictive", n => { IsMostRestrictive = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "policyId", n => { PolicyId = n.GetStringValue(); } },
                 { "policyName", n => { PolicyName = n.GetStringValue(); } },
                 { "priority", n => { Priority = n.GetIntValue(); } },
                 { "ruleId", n => { RuleId = n.GetStringValue(); } },
-                { "ruleMode", n => { RuleMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RuleMode>(); } },
+                { "ruleMode", n => { RuleMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RuleMode>(); } },
                 { "ruleName", n => { RuleName = n.GetStringValue(); } },
             };
         }
@@ -111,14 +111,14 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DlpActionInfo>("actions", Actions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DlpActionInfo>("actions", Actions);
             writer.WriteBoolValue("isMostRestrictive", IsMostRestrictive);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("policyId", PolicyId);
             writer.WriteStringValue("policyName", PolicyName);
             writer.WriteIntValue("priority", Priority);
             writer.WriteStringValue("ruleId", RuleId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RuleMode>("ruleMode", RuleMode);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RuleMode>("ruleMode", RuleMode);
             writer.WriteStringValue("ruleName", RuleName);
             writer.WriteAdditionalData(AdditionalData);
         }

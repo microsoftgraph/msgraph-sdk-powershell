@@ -5,21 +5,21 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models
 {
     /// <summary>
     /// Event representing an general failure.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DeviceManagementTroubleshootingEvent : global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Entity, IParsable
+    public partial class DeviceManagementTroubleshootingEvent : global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Entity, IParsable
     {
         /// <summary>A set of string key and string value pairs which provides additional information on the Troubleshooting event</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.KeyValuePair>? AdditionalInformation { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.KeyValuePair>? AdditionalInformation { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.KeyValuePair> AdditionalInformation { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.KeyValuePair> AdditionalInformation { get; set; }
 #endif
         /// <summary>Id used for tracing the failure in the service.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -42,24 +42,24 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>Object containing detailed information about the error and its remediation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DeviceManagementTroubleshootingErrorDetails? TroubleshootingErrorDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DeviceManagementTroubleshootingErrorDetails? TroubleshootingErrorDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DeviceManagementTroubleshootingErrorDetails TroubleshootingErrorDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DeviceManagementTroubleshootingErrorDetails TroubleshootingErrorDetails { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DeviceManagementTroubleshootingEvent"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DeviceManagementTroubleshootingEvent"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DeviceManagementTroubleshootingEvent CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DeviceManagementTroubleshootingEvent CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.mobileAppTroubleshootingEvent" => new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MobileAppTroubleshootingEvent(),
-                _ => new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DeviceManagementTroubleshootingEvent(),
+                "#microsoft.graph.mobileAppTroubleshootingEvent" => new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MobileAppTroubleshootingEvent(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DeviceManagementTroubleshootingEvent(),
             };
         }
         /// <summary>
@@ -70,11 +70,11 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "additionalInformation", n => { AdditionalInformation = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "additionalInformation", n => { AdditionalInformation = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "correlationId", n => { CorrelationId = n.GetStringValue(); } },
                 { "eventDateTime", n => { EventDateTime = n.GetDateTimeOffsetValue(); } },
                 { "eventName", n => { EventName = n.GetStringValue(); } },
-                { "troubleshootingErrorDetails", n => { TroubleshootingErrorDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DeviceManagementTroubleshootingErrorDetails>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DeviceManagementTroubleshootingErrorDetails.CreateFromDiscriminatorValue); } },
+                { "troubleshootingErrorDetails", n => { TroubleshootingErrorDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DeviceManagementTroubleshootingErrorDetails>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DeviceManagementTroubleshootingErrorDetails.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -85,11 +85,11 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.KeyValuePair>("additionalInformation", AdditionalInformation);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.KeyValuePair>("additionalInformation", AdditionalInformation);
             writer.WriteStringValue("correlationId", CorrelationId);
             writer.WriteDateTimeOffsetValue("eventDateTime", EventDateTime);
             writer.WriteStringValue("eventName", EventName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DeviceManagementTroubleshootingErrorDetails>("troubleshootingErrorDetails", TroubleshootingErrorDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DeviceManagementTroubleshootingErrorDetails>("troubleshootingErrorDetails", TroubleshootingErrorDetails);
         }
     }
 }

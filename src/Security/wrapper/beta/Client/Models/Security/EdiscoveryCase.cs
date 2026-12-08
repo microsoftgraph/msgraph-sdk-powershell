@@ -5,38 +5,38 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EdiscoveryCase : global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Case, IParsable
+    public partial class EdiscoveryCase : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Case, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Returns a list of ediscoveryCaseMember objects associated to this case.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseMember>? CaseMembers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseMember>? CaseMembers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseMember> CaseMembers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseMember> CaseMembers { get; set; }
 #endif
         /// <summary>The user who closed the case.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentitySet? ClosedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IdentitySet? ClosedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentitySet ClosedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IdentitySet ClosedBy { get; set; }
 #endif
         /// <summary>The date and time when the case was closed. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z</summary>
         public DateTimeOffset? ClosedDateTime { get; set; }
         /// <summary>Returns a list of case ediscoveryCustodian objects for this case.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCustodian>? Custodians { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCustodian>? Custodians { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCustodian> Custodians { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCustodian> Custodians { get; set; }
 #endif
         /// <summary>The external case number for customer reference.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,61 +49,61 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Returns a list of case eDiscoveryHoldPolicy objects for this case.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryHoldPolicy>? LegalHolds { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryHoldPolicy>? LegalHolds { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryHoldPolicy> LegalHolds { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryHoldPolicy> LegalHolds { get; set; }
 #endif
         /// <summary>Returns a list of case ediscoveryNoncustodialDataSource objects for this case.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryNoncustodialDataSource>? NoncustodialDataSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryNoncustodialDataSource>? NoncustodialDataSources { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryNoncustodialDataSource> NoncustodialDataSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryNoncustodialDataSource> NoncustodialDataSources { get; set; }
 #endif
         /// <summary>Returns a list of case caseOperation objects for this case.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseOperation>? Operations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseOperation>? Operations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseOperation> Operations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseOperation> Operations { get; set; }
 #endif
         /// <summary>Returns a list of eDiscoveryReviewSet objects in the case.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryReviewSet>? ReviewSets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryReviewSet>? ReviewSets { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryReviewSet> ReviewSets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryReviewSet> ReviewSets { get; set; }
 #endif
         /// <summary>Returns a list of eDiscoverySearch objects associated with this case.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoverySearch>? Searches { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoverySearch>? Searches { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoverySearch> Searches { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoverySearch> Searches { get; set; }
 #endif
         /// <summary>Returns a list of eDIscoverySettings objects in the case.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseSettings? Settings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseSettings? Settings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseSettings Settings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseSettings Settings { get; set; }
 #endif
         /// <summary>Returns a list of ediscoveryReviewTag objects associated to this case.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryReviewTag>? Tags { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryReviewTag>? Tags { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryReviewTag> Tags { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryReviewTag> Tags { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCase"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCase"/> and sets the default values.
         /// </summary>
         public EdiscoveryCase() : base()
         {
@@ -112,12 +112,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCase();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCase();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -127,18 +127,18 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "caseMembers", n => { CaseMembers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseMember>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseMember.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "closedBy", n => { ClosedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "caseMembers", n => { CaseMembers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseMember>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseMember.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "closedBy", n => { ClosedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "closedDateTime", n => { ClosedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "custodians", n => { Custodians = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCustodian>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCustodian.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "custodians", n => { Custodians = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCustodian>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCustodian.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "externalId", n => { ExternalId = n.GetStringValue(); } },
-                { "legalHolds", n => { LegalHolds = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryHoldPolicy>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryHoldPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "noncustodialDataSources", n => { NoncustodialDataSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryNoncustodialDataSource>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryNoncustodialDataSource.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "operations", n => { Operations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseOperation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseOperation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "reviewSets", n => { ReviewSets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryReviewSet>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryReviewSet.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "searches", n => { Searches = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoverySearch>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoverySearch.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseSettings>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseSettings.CreateFromDiscriminatorValue); } },
-                { "tags", n => { Tags = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryReviewTag>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryReviewTag.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "legalHolds", n => { LegalHolds = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryHoldPolicy>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryHoldPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "noncustodialDataSources", n => { NoncustodialDataSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryNoncustodialDataSource>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryNoncustodialDataSource.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "operations", n => { Operations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseOperation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseOperation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "reviewSets", n => { ReviewSets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryReviewSet>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryReviewSet.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "searches", n => { Searches = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoverySearch>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoverySearch.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseSettings>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseSettings.CreateFromDiscriminatorValue); } },
+                { "tags", n => { Tags = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryReviewTag>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryReviewTag.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -149,18 +149,18 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseMember>("caseMembers", CaseMembers);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentitySet>("closedBy", ClosedBy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseMember>("caseMembers", CaseMembers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IdentitySet>("closedBy", ClosedBy);
             writer.WriteDateTimeOffsetValue("closedDateTime", ClosedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCustodian>("custodians", Custodians);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCustodian>("custodians", Custodians);
             writer.WriteStringValue("externalId", ExternalId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryHoldPolicy>("legalHolds", LegalHolds);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryNoncustodialDataSource>("noncustodialDataSources", NoncustodialDataSources);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseOperation>("operations", Operations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryReviewSet>("reviewSets", ReviewSets);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoverySearch>("searches", Searches);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseSettings>("settings", Settings);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryReviewTag>("tags", Tags);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryHoldPolicy>("legalHolds", LegalHolds);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryNoncustodialDataSource>("noncustodialDataSources", NoncustodialDataSources);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseOperation>("operations", Operations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryReviewSet>("reviewSets", ReviewSets);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoverySearch>("searches", Searches);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseSettings>("settings", Settings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryReviewTag>("tags", Tags);
         }
     }
 }

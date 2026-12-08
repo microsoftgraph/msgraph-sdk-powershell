@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class B2cIdentityUserFlow : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlow, IParsable
+    public partial class B2cIdentityUserFlow : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlow, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Configuration for enabling an API connector for use as part of the user flow. You can only obtain the value of this object using Get userFlowApiConnectorConfiguration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowApiConnectorConfiguration? ApiConnectorConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowApiConnectorConfiguration? ApiConnectorConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowApiConnectorConfiguration ApiConnectorConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowApiConnectorConfiguration ApiConnectorConfiguration { get; set; }
 #endif
         /// <summary>Indicates the default language of the b2cIdentityUserFlow that is used when no ui_locale tag is specified in the request. This field is RFC 5646 compliant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -31,46 +31,46 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The identity providers included in the user flow.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProvider>? IdentityProviders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProvider>? IdentityProviders { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProvider> IdentityProviders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProvider> IdentityProviders { get; set; }
 #endif
         /// <summary>The property that determines whether language customization is enabled within the B2C user flow. Language customization is not enabled by default for B2C user flows.</summary>
         public bool? IsLanguageCustomizationEnabled { get; set; }
         /// <summary>The languages supported for customization within the user flow. Language customization is not enabled by default in B2C user flows.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration>? Languages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration>? Languages { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration> Languages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration> Languages { get; set; }
 #endif
         /// <summary>The user attribute assignments included in the user flow.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttributeAssignment>? UserAttributeAssignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttributeAssignment>? UserAttributeAssignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttributeAssignment> UserAttributeAssignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttributeAssignment> UserAttributeAssignments { get; set; }
 #endif
         /// <summary>The identity providers included in the user flow.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProviderBase>? UserFlowIdentityProviders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProviderBase>? UserFlowIdentityProviders { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProviderBase> UserFlowIdentityProviders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProviderBase> UserFlowIdentityProviders { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2cIdentityUserFlow"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2cIdentityUserFlow"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2cIdentityUserFlow CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2cIdentityUserFlow CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2cIdentityUserFlow();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2cIdentityUserFlow();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -80,13 +80,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "apiConnectorConfiguration", n => { ApiConnectorConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowApiConnectorConfiguration>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowApiConnectorConfiguration.CreateFromDiscriminatorValue); } },
+                { "apiConnectorConfiguration", n => { ApiConnectorConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowApiConnectorConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowApiConnectorConfiguration.CreateFromDiscriminatorValue); } },
                 { "defaultLanguageTag", n => { DefaultLanguageTag = n.GetStringValue(); } },
-                { "identityProviders", n => { IdentityProviders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProvider>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProvider.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "identityProviders", n => { IdentityProviders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProvider>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProvider.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isLanguageCustomizationEnabled", n => { IsLanguageCustomizationEnabled = n.GetBoolValue(); } },
-                { "languages", n => { Languages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "userAttributeAssignments", n => { UserAttributeAssignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttributeAssignment>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttributeAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "userFlowIdentityProviders", n => { UserFlowIdentityProviders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProviderBase>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProviderBase.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "languages", n => { Languages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userAttributeAssignments", n => { UserAttributeAssignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttributeAssignment>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttributeAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userFlowIdentityProviders", n => { UserFlowIdentityProviders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProviderBase>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProviderBase.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -97,13 +97,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowApiConnectorConfiguration>("apiConnectorConfiguration", ApiConnectorConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowApiConnectorConfiguration>("apiConnectorConfiguration", ApiConnectorConfiguration);
             writer.WriteStringValue("defaultLanguageTag", DefaultLanguageTag);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProvider>("identityProviders", IdentityProviders);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProvider>("identityProviders", IdentityProviders);
             writer.WriteBoolValue("isLanguageCustomizationEnabled", IsLanguageCustomizationEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration>("languages", Languages);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityUserFlowAttributeAssignment>("userAttributeAssignments", UserAttributeAssignments);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProviderBase>("userFlowIdentityProviders", UserFlowIdentityProviders);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.UserFlowLanguageConfiguration>("languages", Languages);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityUserFlowAttributeAssignment>("userAttributeAssignments", UserAttributeAssignments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProviderBase>("userFlowIdentityProviders", UserFlowIdentityProviders);
         }
     }
 }

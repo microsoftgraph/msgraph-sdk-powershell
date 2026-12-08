@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models
 {
     /// <summary>
     /// Represents the Validation status of the device membership targets. The set/get EnrollmentTimeDeviceMembershipTarget API validates the device membership targets specified by the admin to ensure that they exist, that they are of the proper type, and any other target requirements are met such as that the Intune Device Provisioning First Party App is an owner of the target.
@@ -32,9 +32,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         public string TargetId { get; set; }
 #endif
         /// <summary>Represents the Validation error of the device membership target.The API will validate the device membership targets specified by the admin to ensure that they exist, that they are of the proper type, and any other target requirements are met such as that the Intune Device Provisioning First Party App is an owner of the target.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetValidationErrorCode? TargetValidationErrorCode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetValidationErrorCode? TargetValidationErrorCode { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus"/> and sets the default values.
         /// </summary>
         public EnrollmentTimeDeviceMembershipTargetStatus()
         {
@@ -43,12 +43,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -60,7 +60,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "targetId", n => { TargetId = n.GetStringValue(); } },
-                { "targetValidationErrorCode", n => { TargetValidationErrorCode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetValidationErrorCode>(); } },
+                { "targetValidationErrorCode", n => { TargetValidationErrorCode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetValidationErrorCode>(); } },
             };
         }
         /// <summary>
@@ -72,7 +72,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("targetId", TargetId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetValidationErrorCode>("targetValidationErrorCode", TargetValidationErrorCode);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetValidationErrorCode>("targetValidationErrorCode", TargetValidationErrorCode);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

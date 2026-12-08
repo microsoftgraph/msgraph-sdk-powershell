@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>A collection of error details.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicErrorDetail>? Details { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicErrorDetail>? Details { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicErrorDetail> Details { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicErrorDetail> Details { get; set; }
 #endif
         /// <summary>The error message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -55,7 +55,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         public string Target { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicInnerError"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicInnerError"/> and sets the default values.
         /// </summary>
         public PublicInnerError()
         {
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicInnerError"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicInnerError"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicInnerError CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicInnerError CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicInnerError();
+            return new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicInnerError();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -80,7 +80,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "code", n => { Code = n.GetStringValue(); } },
-                { "details", n => { Details = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicErrorDetail>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicErrorDetail.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "details", n => { Details = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicErrorDetail>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicErrorDetail.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "message", n => { Message = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "target", n => { Target = n.GetStringValue(); } },
@@ -94,7 +94,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("code", Code);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicErrorDetail>("details", Details);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicErrorDetail>("details", Details);
             writer.WriteStringValue("message", Message);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("target", Target);

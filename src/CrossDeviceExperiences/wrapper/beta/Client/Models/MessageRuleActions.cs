@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -35,23 +35,23 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>The email addresses of the recipients to which a message should be forwarded as an attachment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>? ForwardAsAttachmentTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>? ForwardAsAttachmentTo { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient> ForwardAsAttachmentTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient> ForwardAsAttachmentTo { get; set; }
 #endif
         /// <summary>The email addresses of the recipients to which a message should be forwarded.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>? ForwardTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>? ForwardTo { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient> ForwardTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient> ForwardTo { get; set; }
 #endif
         /// <summary>Indicates whether a message should be marked as read.</summary>
         public bool? MarkAsRead { get; set; }
         /// <summary>Sets the importance of the message, which can be: low, normal, high.</summary>
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Importance? MarkImportance { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Importance? MarkImportance { get; set; }
         /// <summary>The ID of the folder that a message will be moved to.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -73,15 +73,15 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>The email address to which a message should be redirected.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>? RedirectTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>? RedirectTo { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient> RedirectTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient> RedirectTo { get; set; }
 #endif
         /// <summary>Indicates whether subsequent rules should be evaluated.</summary>
         public bool? StopProcessingRules { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.MessageRuleActions"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.MessageRuleActions"/> and sets the default values.
         /// </summary>
         public MessageRuleActions()
         {
@@ -90,12 +90,12 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.MessageRuleActions"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.MessageRuleActions"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.MessageRuleActions CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.MessageRuleActions CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.MessageRuleActions();
+            return new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.MessageRuleActions();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -108,14 +108,14 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
                 { "assignCategories", n => { AssignCategories = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "copyToFolder", n => { CopyToFolder = n.GetStringValue(); } },
                 { "delete", n => { Delete = n.GetBoolValue(); } },
-                { "forwardAsAttachmentTo", n => { ForwardAsAttachmentTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "forwardTo", n => { ForwardTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "forwardAsAttachmentTo", n => { ForwardAsAttachmentTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "forwardTo", n => { ForwardTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "markAsRead", n => { MarkAsRead = n.GetBoolValue(); } },
-                { "markImportance", n => { MarkImportance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Importance>(); } },
+                { "markImportance", n => { MarkImportance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Importance>(); } },
                 { "moveToFolder", n => { MoveToFolder = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "permanentDelete", n => { PermanentDelete = n.GetBoolValue(); } },
-                { "redirectTo", n => { RedirectTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "redirectTo", n => { RedirectTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "stopProcessingRules", n => { StopProcessingRules = n.GetBoolValue(); } },
             };
         }
@@ -129,14 +129,14 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
             writer.WriteCollectionOfPrimitiveValues<string>("assignCategories", AssignCategories);
             writer.WriteStringValue("copyToFolder", CopyToFolder);
             writer.WriteBoolValue("delete", Delete);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>("forwardAsAttachmentTo", ForwardAsAttachmentTo);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>("forwardTo", ForwardTo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>("forwardAsAttachmentTo", ForwardAsAttachmentTo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>("forwardTo", ForwardTo);
             writer.WriteBoolValue("markAsRead", MarkAsRead);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Importance>("markImportance", MarkImportance);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Importance>("markImportance", MarkImportance);
             writer.WriteStringValue("moveToFolder", MoveToFolder);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteBoolValue("permanentDelete", PermanentDelete);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Recipient>("redirectTo", RedirectTo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Recipient>("redirectTo", RedirectTo);
             writer.WriteBoolValue("stopProcessingRules", StopProcessingRules);
             writer.WriteAdditionalData(AdditionalData);
         }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,50 +17,50 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>A comment was added to the item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.CommentAction? Comment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.CommentAction? Comment { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.CommentAction Comment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.CommentAction Comment { get; set; }
 #endif
         /// <summary>An item was created.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.CreateAction? Create { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.CreateAction? Create { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.CreateAction Create { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.CreateAction Create { get; set; }
 #endif
         /// <summary>An item was deleted.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DeleteAction? Delete { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DeleteAction? Delete { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DeleteAction Delete { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DeleteAction Delete { get; set; }
 #endif
         /// <summary>An item was edited.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.EditAction? Edit { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.EditAction? Edit { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.EditAction Edit { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.EditAction Edit { get; set; }
 #endif
         /// <summary>A user was mentioned in the item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MentionAction? Mention { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MentionAction? Mention { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MentionAction Mention { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MentionAction Mention { get; set; }
 #endif
         /// <summary>An item was moved.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MoveAction? Move { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MoveAction? Move { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MoveAction Move { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MoveAction Move { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -73,37 +73,37 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>An item was renamed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.RenameAction? Rename { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.RenameAction? Rename { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.RenameAction Rename { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.RenameAction Rename { get; set; }
 #endif
         /// <summary>An item was restored.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.RestoreAction? Restore { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.RestoreAction? Restore { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.RestoreAction Restore { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.RestoreAction Restore { get; set; }
 #endif
         /// <summary>An item was shared.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ShareAction? Share { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ShareAction? Share { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ShareAction Share { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ShareAction Share { get; set; }
 #endif
         /// <summary>An item was versioned.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.VersionAction? Version { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.VersionAction? Version { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.VersionAction Version { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.VersionAction Version { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ItemActionSet"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ItemActionSet"/> and sets the default values.
         /// </summary>
         public ItemActionSet()
         {
@@ -112,12 +112,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ItemActionSet"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ItemActionSet"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ItemActionSet CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ItemActionSet CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ItemActionSet();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ItemActionSet();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -127,17 +127,17 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "comment", n => { Comment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.CommentAction>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.CommentAction.CreateFromDiscriminatorValue); } },
-                { "create", n => { Create = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.CreateAction>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.CreateAction.CreateFromDiscriminatorValue); } },
-                { "delete", n => { Delete = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DeleteAction>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DeleteAction.CreateFromDiscriminatorValue); } },
-                { "edit", n => { Edit = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.EditAction>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.EditAction.CreateFromDiscriminatorValue); } },
-                { "mention", n => { Mention = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MentionAction>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MentionAction.CreateFromDiscriminatorValue); } },
-                { "move", n => { Move = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MoveAction>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MoveAction.CreateFromDiscriminatorValue); } },
+                { "comment", n => { Comment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.CommentAction>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.CommentAction.CreateFromDiscriminatorValue); } },
+                { "create", n => { Create = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.CreateAction>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.CreateAction.CreateFromDiscriminatorValue); } },
+                { "delete", n => { Delete = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DeleteAction>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DeleteAction.CreateFromDiscriminatorValue); } },
+                { "edit", n => { Edit = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.EditAction>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.EditAction.CreateFromDiscriminatorValue); } },
+                { "mention", n => { Mention = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MentionAction>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MentionAction.CreateFromDiscriminatorValue); } },
+                { "move", n => { Move = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MoveAction>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MoveAction.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "rename", n => { Rename = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.RenameAction>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.RenameAction.CreateFromDiscriminatorValue); } },
-                { "restore", n => { Restore = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.RestoreAction>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.RestoreAction.CreateFromDiscriminatorValue); } },
-                { "share", n => { Share = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ShareAction>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ShareAction.CreateFromDiscriminatorValue); } },
-                { "version", n => { Version = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.VersionAction>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.VersionAction.CreateFromDiscriminatorValue); } },
+                { "rename", n => { Rename = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.RenameAction>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.RenameAction.CreateFromDiscriminatorValue); } },
+                { "restore", n => { Restore = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.RestoreAction>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.RestoreAction.CreateFromDiscriminatorValue); } },
+                { "share", n => { Share = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ShareAction>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ShareAction.CreateFromDiscriminatorValue); } },
+                { "version", n => { Version = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.VersionAction>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.VersionAction.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -147,17 +147,17 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.CommentAction>("comment", Comment);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.CreateAction>("create", Create);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DeleteAction>("delete", Delete);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.EditAction>("edit", Edit);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MentionAction>("mention", Mention);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MoveAction>("move", Move);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.CommentAction>("comment", Comment);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.CreateAction>("create", Create);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DeleteAction>("delete", Delete);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.EditAction>("edit", Edit);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MentionAction>("mention", Mention);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MoveAction>("move", Move);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.RenameAction>("rename", Rename);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.RestoreAction>("restore", Restore);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ShareAction>("share", Share);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.VersionAction>("version", Version);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.RenameAction>("rename", Rename);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.RestoreAction>("restore", Restore);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ShareAction>("share", Share);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.VersionAction>("version", Version);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

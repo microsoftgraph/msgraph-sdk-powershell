@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PersonName : global::Microsoft.Graph.PowerShell.Groups.Client.Models.ItemFacet, IParsable
+    public partial class PersonName : global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ItemFacet, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Provides an ordered rendering of firstName and lastName depending on the locale of the user or their device.</summary>
@@ -79,10 +79,10 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>Guidance on how to pronounce the users name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PersonNamePronounciation? Pronunciation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PersonNamePronounciation? Pronunciation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PersonNamePronounciation Pronunciation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PersonNamePronounciation Pronunciation { get; set; }
 #endif
         /// <summary>Designators used after the users name (eg: PhD.)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -101,7 +101,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         public string Title { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.PersonName"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PersonName"/> and sets the default values.
         /// </summary>
         public PersonName() : base()
         {
@@ -110,12 +110,12 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.PersonName"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PersonName"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Groups.Client.Models.PersonName CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PersonName CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Groups.Client.Models.PersonName();
+            return new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PersonName();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -133,7 +133,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
                 { "maiden", n => { Maiden = n.GetStringValue(); } },
                 { "middle", n => { Middle = n.GetStringValue(); } },
                 { "nickname", n => { Nickname = n.GetStringValue(); } },
-                { "pronunciation", n => { Pronunciation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PersonNamePronounciation>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.PersonNamePronounciation.CreateFromDiscriminatorValue); } },
+                { "pronunciation", n => { Pronunciation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PersonNamePronounciation>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PersonNamePronounciation.CreateFromDiscriminatorValue); } },
                 { "suffix", n => { Suffix = n.GetStringValue(); } },
                 { "title", n => { Title = n.GetStringValue(); } },
             };
@@ -154,7 +154,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
             writer.WriteStringValue("maiden", Maiden);
             writer.WriteStringValue("middle", Middle);
             writer.WriteStringValue("nickname", Nickname);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PersonNamePronounciation>("pronunciation", Pronunciation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PersonNamePronounciation>("pronunciation", Pronunciation);
             writer.WriteStringValue("suffix", Suffix);
             writer.WriteStringValue("title", Title);
         }

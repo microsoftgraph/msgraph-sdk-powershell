@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     /// <summary>
     /// Represents a query against the unified audit log.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class AuditLogQuery : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class AuditLogQuery : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     {
         /// <summary>The administrative units tagged to an audit log record.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -74,18 +74,18 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>An individual audit log record.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecord>? Records { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecord>? Records { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecord> Records { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecord> Records { get; set; }
 #endif
         /// <summary>The type of operation indicated by the record. For the list of member values, see auditLogRecordType.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecordType?>? RecordTypeFilters { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecordType?>? RecordTypeFilters { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecordType?> RecordTypeFilters { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecordType?> RecordTypeFilters { get; set; }
 #endif
         /// <summary>The serviceFilters property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -96,7 +96,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public List<string> ServiceFilters { get; set; }
 #endif
         /// <summary>Describes the current status of the query. The possible values are: notStarted, running, succeeded, failed, cancelled, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogQueryStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogQueryStatus? Status { get; set; }
         /// <summary>The UPN (user principal name) of the user who performed the action (specified in the operation property) that resulted in the record being logged; for example, myname@mydomain_name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -108,12 +108,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogQuery"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogQuery"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogQuery CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogQuery CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogQuery();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogQuery();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -134,10 +134,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "objectIdFilters", n => { ObjectIdFilters = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "operationFilters", n => { OperationFilters = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "recordCountLimit", n => { RecordCountLimit = n.GetLongValue(); } },
-                { "recordTypeFilters", n => { RecordTypeFilters = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecordType>()?.AsList(); } },
-                { "records", n => { Records = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecord>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecord.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "recordTypeFilters", n => { RecordTypeFilters = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecordType>()?.AsList(); } },
+                { "records", n => { Records = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecord>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecord.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "serviceFilters", n => { ServiceFilters = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogQueryStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogQueryStatus>(); } },
                 { "userPrincipalNameFilters", n => { UserPrincipalNameFilters = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
@@ -157,10 +157,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteStringValue("keywordFilter", KeywordFilter);
             writer.WriteCollectionOfPrimitiveValues<string>("objectIdFilters", ObjectIdFilters);
             writer.WriteCollectionOfPrimitiveValues<string>("operationFilters", OperationFilters);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecord>("records", Records);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecordType>("recordTypeFilters", RecordTypeFilters);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecord>("records", Records);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecordType>("recordTypeFilters", RecordTypeFilters);
             writer.WriteCollectionOfPrimitiveValues<string>("serviceFilters", ServiceFilters);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogQueryStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogQueryStatus>("status", Status);
             writer.WriteCollectionOfPrimitiveValues<string>("userPrincipalNameFilters", UserPrincipalNameFilters);
         }
     }

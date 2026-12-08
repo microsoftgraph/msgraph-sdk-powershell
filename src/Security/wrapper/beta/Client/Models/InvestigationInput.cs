@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     /// <summary>
     /// An addressable reference to an external resource or keyword, contained only by an investigation session and shared as session context across its agent runs. It does not identify the exact input consumed by an individual run. The referenced resource remains external. Inherited id is server-owned, stable and unique within the containing session. New input ids are persisted GUIDs. Historical immutable input records retain deterministic parent-and-slot GUIDs without rewriting stored business identifiers.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class InvestigationInput : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class InvestigationInput : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     {
         /// <summary>The display name populated by the service when available. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -22,7 +22,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string DisplayName { get; private set; }
 #endif
         /// <summary>Kind of external resource identifier or keyword supplied to a playbook.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationInputType? Kind { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationInputType? Kind { get; set; }
         /// <summary>The type-specific resource identifier or keyword text. Required when creating a session and immutable afterward.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -34,12 +34,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationInput"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationInput"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationInput CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationInput CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationInput();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationInput();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -50,7 +50,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "kind", n => { Kind = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationInputType>(); } },
+                { "kind", n => { Kind = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationInputType>(); } },
                 { "value", n => { Value = n.GetStringValue(); } },
             };
         }
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationInputType>("kind", Kind);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationInputType>("kind", Kind);
             writer.WriteStringValue("value", Value);
         }
     }

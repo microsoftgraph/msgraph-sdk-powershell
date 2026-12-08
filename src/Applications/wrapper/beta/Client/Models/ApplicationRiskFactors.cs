@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,26 +17,26 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>Provides information about the application&apos;s adherence to security frameworks, certifications, and industry compliance standards.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationSecurityCompliance? Compliance { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationSecurityCompliance? Compliance { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationSecurityCompliance Compliance { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationSecurityCompliance Compliance { get; set; }
 #endif
         /// <summary>Contains general business, operational, and data handling details that influence the application&apos;s risk assessment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorGeneralInfo? General { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorGeneralInfo? General { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorGeneralInfo General { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorGeneralInfo General { get; set; }
 #endif
         /// <summary>Provides legal and regulatory compliance information, including data ownership, retention, and GDPR adherence.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfo? Legal { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfo? Legal { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfo Legal { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfo Legal { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,13 +49,13 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>Contains information related to the application&apos;s security posture, such as encryption, authentication, and vulnerability management practices.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorSecurityInfo? Security { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorSecurityInfo? Security { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorSecurityInfo Security { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorSecurityInfo Security { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactors"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactors"/> and sets the default values.
         /// </summary>
         public ApplicationRiskFactors()
         {
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactors"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactors"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactors CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactors CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactors();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactors();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -79,11 +79,11 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "compliance", n => { Compliance = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationSecurityCompliance>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationSecurityCompliance.CreateFromDiscriminatorValue); } },
-                { "general", n => { General = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorGeneralInfo>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorGeneralInfo.CreateFromDiscriminatorValue); } },
-                { "legal", n => { Legal = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfo>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfo.CreateFromDiscriminatorValue); } },
+                { "compliance", n => { Compliance = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationSecurityCompliance>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationSecurityCompliance.CreateFromDiscriminatorValue); } },
+                { "general", n => { General = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorGeneralInfo>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorGeneralInfo.CreateFromDiscriminatorValue); } },
+                { "legal", n => { Legal = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfo>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfo.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "security", n => { Security = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorSecurityInfo>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorSecurityInfo.CreateFromDiscriminatorValue); } },
+                { "security", n => { Security = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorSecurityInfo>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorSecurityInfo.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -93,11 +93,11 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationSecurityCompliance>("compliance", Compliance);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorGeneralInfo>("general", General);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfo>("legal", Legal);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationSecurityCompliance>("compliance", Compliance);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorGeneralInfo>("general", General);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfo>("legal", Legal);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorSecurityInfo>("security", Security);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorSecurityInfo>("security", Security);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

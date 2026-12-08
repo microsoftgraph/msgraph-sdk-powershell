@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,7 +15,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The fallback identity provider to be used in case no primary identity provider can be used for guest invitation redemption. The possible values are: defaultConfiguredIdp, emailOneTimePasscode, or microsoftAccount.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2bIdentityProvidersType? FallbackIdentityProvider { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2bIdentityProvidersType? FallbackIdentityProvider { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -27,13 +27,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Collection of identity providers in priority order of preference to be used for guest invitation redemption. The possible values are: azureActiveDirectory, externalFederation, or socialIdentityProviders.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2bIdentityProvidersType?>? PrimaryIdentityProviderPrecedenceOrder { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2bIdentityProvidersType?>? PrimaryIdentityProviderPrecedenceOrder { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2bIdentityProvidersType?> PrimaryIdentityProviderPrecedenceOrder { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2bIdentityProvidersType?> PrimaryIdentityProviderPrecedenceOrder { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InvitationRedemptionIdentityProviderConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InvitationRedemptionIdentityProviderConfiguration"/> and sets the default values.
         /// </summary>
         public InvitationRedemptionIdentityProviderConfiguration()
         {
@@ -42,16 +42,16 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InvitationRedemptionIdentityProviderConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InvitationRedemptionIdentityProviderConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InvitationRedemptionIdentityProviderConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InvitationRedemptionIdentityProviderConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.defaultInvitationRedemptionIdentityProviderConfiguration" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DefaultInvitationRedemptionIdentityProviderConfiguration(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InvitationRedemptionIdentityProviderConfiguration(),
+                "#microsoft.graph.defaultInvitationRedemptionIdentityProviderConfiguration" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DefaultInvitationRedemptionIdentityProviderConfiguration(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InvitationRedemptionIdentityProviderConfiguration(),
             };
         }
         /// <summary>
@@ -62,9 +62,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "fallbackIdentityProvider", n => { FallbackIdentityProvider = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2bIdentityProvidersType>(); } },
+                { "fallbackIdentityProvider", n => { FallbackIdentityProvider = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2bIdentityProvidersType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "primaryIdentityProviderPrecedenceOrder", n => { PrimaryIdentityProviderPrecedenceOrder = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2bIdentityProvidersType>()?.AsList(); } },
+                { "primaryIdentityProviderPrecedenceOrder", n => { PrimaryIdentityProviderPrecedenceOrder = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2bIdentityProvidersType>()?.AsList(); } },
             };
         }
         /// <summary>
@@ -74,9 +74,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2bIdentityProvidersType>("fallbackIdentityProvider", FallbackIdentityProvider);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2bIdentityProvidersType>("fallbackIdentityProvider", FallbackIdentityProvider);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.B2bIdentityProvidersType>("primaryIdentityProviderPrecedenceOrder", PrimaryIdentityProviderPrecedenceOrder);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.B2bIdentityProvidersType>("primaryIdentityProviderPrecedenceOrder", PrimaryIdentityProviderPrecedenceOrder);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

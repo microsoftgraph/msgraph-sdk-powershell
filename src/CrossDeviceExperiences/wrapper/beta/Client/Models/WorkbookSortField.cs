@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -35,10 +35,10 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>Represents the icon that is the target of the condition if the sorting is on the cell&apos;s icon.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.WorkbookIcon? Icon { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.WorkbookIcon? Icon { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.WorkbookIcon Icon { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.WorkbookIcon Icon { get; set; }
 #endif
         /// <summary>Represents the column (or row, depending on the sort orientation) that the condition is on. Represented as an offset from the first column (or row).</summary>
         public int? Key { get; set; }
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         public string SortOn { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.WorkbookSortField"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.WorkbookSortField"/> and sets the default values.
         /// </summary>
         public WorkbookSortField()
         {
@@ -68,12 +68,12 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.WorkbookSortField"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.WorkbookSortField"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.WorkbookSortField CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.WorkbookSortField CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.WorkbookSortField();
+            return new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.WorkbookSortField();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -86,7 +86,7 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
                 { "ascending", n => { Ascending = n.GetBoolValue(); } },
                 { "color", n => { Color = n.GetStringValue(); } },
                 { "dataOption", n => { DataOption = n.GetStringValue(); } },
-                { "icon", n => { Icon = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.WorkbookIcon>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.WorkbookIcon.CreateFromDiscriminatorValue); } },
+                { "icon", n => { Icon = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.WorkbookIcon>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.WorkbookIcon.CreateFromDiscriminatorValue); } },
                 { "key", n => { Key = n.GetIntValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "sortOn", n => { SortOn = n.GetStringValue(); } },
@@ -102,7 +102,7 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
             writer.WriteBoolValue("ascending", Ascending);
             writer.WriteStringValue("color", Color);
             writer.WriteStringValue("dataOption", DataOption);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.WorkbookIcon>("icon", Icon);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.WorkbookIcon>("icon", Icon);
             writer.WriteIntValue("key", Key);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("sortOn", SortOn);

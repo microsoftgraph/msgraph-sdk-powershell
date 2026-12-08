@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     /// <summary>
     /// Hardware information of a given device.
@@ -46,11 +46,11 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string DeviceFullQualifiedDomainName { get; set; }
 #endif
         /// <summary>The deviceGuardLocalSystemAuthorityCredentialGuardState property</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceGuardLocalSystemAuthorityCredentialGuardState? DeviceGuardLocalSystemAuthorityCredentialGuardState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceGuardLocalSystemAuthorityCredentialGuardState? DeviceGuardLocalSystemAuthorityCredentialGuardState { get; set; }
         /// <summary>The deviceGuardVirtualizationBasedSecurityHardwareRequirementState property</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceGuardVirtualizationBasedSecurityHardwareRequirementState? DeviceGuardVirtualizationBasedSecurityHardwareRequirementState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceGuardVirtualizationBasedSecurityHardwareRequirementState? DeviceGuardVirtualizationBasedSecurityHardwareRequirementState { get; set; }
         /// <summary>The deviceGuardVirtualizationBasedSecurityState property</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceGuardVirtualizationBasedSecurityState? DeviceGuardVirtualizationBasedSecurityState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceGuardVirtualizationBasedSecurityState? DeviceGuardVirtualizationBasedSecurityState { get; set; }
         /// <summary>A standard error code indicating the last error, or 0 indicating no error (default). The update frequency of this property is daily. Note this property is currently supported only for Windows based Device based subscription licensing. Valid values 0 to 2147483647</summary>
         public int? DeviceLicensingLastErrorCode { get; set; }
         /// <summary>Error text message as a descripition for deviceLicensingLastErrorCode. The update frequency of this property is daily. Note this property is currently supported only for Windows based Device based subscription licensing.</summary>
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string DeviceLicensingLastErrorDescription { get; set; }
 #endif
         /// <summary>Indicates the device licensing status after Windows device based subscription has been enabled.</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceLicensingStatus? DeviceLicensingStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceLicensingStatus? DeviceLicensingStatus { get; set; }
         /// <summary>eSIM identifier</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -182,10 +182,10 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>All users on the shared Apple device</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharedAppleDeviceUser>? SharedDeviceCachedUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharedAppleDeviceUser>? SharedDeviceCachedUsers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharedAppleDeviceUser> SharedDeviceCachedUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharedAppleDeviceUser> SharedDeviceCachedUsers { get; set; }
 #endif
         /// <summary>SubnetAddress</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -254,7 +254,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public List<string> WiredIPv4Addresses { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareInformation"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareInformation"/> and sets the default values.
         /// </summary>
         public HardwareInformation()
         {
@@ -263,12 +263,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareInformation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareInformation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareInformation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareInformation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareInformation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareInformation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -284,12 +284,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
                 { "batterySerialNumber", n => { BatterySerialNumber = n.GetStringValue(); } },
                 { "cellularTechnology", n => { CellularTechnology = n.GetStringValue(); } },
                 { "deviceFullQualifiedDomainName", n => { DeviceFullQualifiedDomainName = n.GetStringValue(); } },
-                { "deviceGuardLocalSystemAuthorityCredentialGuardState", n => { DeviceGuardLocalSystemAuthorityCredentialGuardState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceGuardLocalSystemAuthorityCredentialGuardState>(); } },
-                { "deviceGuardVirtualizationBasedSecurityHardwareRequirementState", n => { DeviceGuardVirtualizationBasedSecurityHardwareRequirementState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceGuardVirtualizationBasedSecurityHardwareRequirementState>(); } },
-                { "deviceGuardVirtualizationBasedSecurityState", n => { DeviceGuardVirtualizationBasedSecurityState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceGuardVirtualizationBasedSecurityState>(); } },
+                { "deviceGuardLocalSystemAuthorityCredentialGuardState", n => { DeviceGuardLocalSystemAuthorityCredentialGuardState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceGuardLocalSystemAuthorityCredentialGuardState>(); } },
+                { "deviceGuardVirtualizationBasedSecurityHardwareRequirementState", n => { DeviceGuardVirtualizationBasedSecurityHardwareRequirementState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceGuardVirtualizationBasedSecurityHardwareRequirementState>(); } },
+                { "deviceGuardVirtualizationBasedSecurityState", n => { DeviceGuardVirtualizationBasedSecurityState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceGuardVirtualizationBasedSecurityState>(); } },
                 { "deviceLicensingLastErrorCode", n => { DeviceLicensingLastErrorCode = n.GetIntValue(); } },
                 { "deviceLicensingLastErrorDescription", n => { DeviceLicensingLastErrorDescription = n.GetStringValue(); } },
-                { "deviceLicensingStatus", n => { DeviceLicensingStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceLicensingStatus>(); } },
+                { "deviceLicensingStatus", n => { DeviceLicensingStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceLicensingStatus>(); } },
                 { "esimIdentifier", n => { EsimIdentifier = n.GetStringValue(); } },
                 { "freeStorageSpace", n => { FreeStorageSpace = n.GetLongValue(); } },
                 { "imei", n => { Imei = n.GetStringValue(); } },
@@ -309,7 +309,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
                 { "productName", n => { ProductName = n.GetStringValue(); } },
                 { "residentUsersCount", n => { ResidentUsersCount = n.GetIntValue(); } },
                 { "serialNumber", n => { SerialNumber = n.GetStringValue(); } },
-                { "sharedDeviceCachedUsers", n => { SharedDeviceCachedUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharedAppleDeviceUser>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharedAppleDeviceUser.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sharedDeviceCachedUsers", n => { SharedDeviceCachedUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharedAppleDeviceUser>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharedAppleDeviceUser.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "subnetAddress", n => { SubnetAddress = n.GetStringValue(); } },
                 { "subscriberCarrier", n => { SubscriberCarrier = n.GetStringValue(); } },
                 { "systemManagementBIOSVersion", n => { SystemManagementBIOSVersion = n.GetStringValue(); } },
@@ -334,12 +334,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             writer.WriteStringValue("batterySerialNumber", BatterySerialNumber);
             writer.WriteStringValue("cellularTechnology", CellularTechnology);
             writer.WriteStringValue("deviceFullQualifiedDomainName", DeviceFullQualifiedDomainName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceGuardLocalSystemAuthorityCredentialGuardState>("deviceGuardLocalSystemAuthorityCredentialGuardState", DeviceGuardLocalSystemAuthorityCredentialGuardState);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceGuardVirtualizationBasedSecurityHardwareRequirementState>("deviceGuardVirtualizationBasedSecurityHardwareRequirementState", DeviceGuardVirtualizationBasedSecurityHardwareRequirementState);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceGuardVirtualizationBasedSecurityState>("deviceGuardVirtualizationBasedSecurityState", DeviceGuardVirtualizationBasedSecurityState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceGuardLocalSystemAuthorityCredentialGuardState>("deviceGuardLocalSystemAuthorityCredentialGuardState", DeviceGuardLocalSystemAuthorityCredentialGuardState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceGuardVirtualizationBasedSecurityHardwareRequirementState>("deviceGuardVirtualizationBasedSecurityHardwareRequirementState", DeviceGuardVirtualizationBasedSecurityHardwareRequirementState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceGuardVirtualizationBasedSecurityState>("deviceGuardVirtualizationBasedSecurityState", DeviceGuardVirtualizationBasedSecurityState);
             writer.WriteIntValue("deviceLicensingLastErrorCode", DeviceLicensingLastErrorCode);
             writer.WriteStringValue("deviceLicensingLastErrorDescription", DeviceLicensingLastErrorDescription);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceLicensingStatus>("deviceLicensingStatus", DeviceLicensingStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceLicensingStatus>("deviceLicensingStatus", DeviceLicensingStatus);
             writer.WriteStringValue("esimIdentifier", EsimIdentifier);
             writer.WriteLongValue("freeStorageSpace", FreeStorageSpace);
             writer.WriteStringValue("imei", Imei);
@@ -359,7 +359,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             writer.WriteStringValue("productName", ProductName);
             writer.WriteIntValue("residentUsersCount", ResidentUsersCount);
             writer.WriteStringValue("serialNumber", SerialNumber);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharedAppleDeviceUser>("sharedDeviceCachedUsers", SharedDeviceCachedUsers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharedAppleDeviceUser>("sharedDeviceCachedUsers", SharedDeviceCachedUsers);
             writer.WriteStringValue("subnetAddress", SubnetAddress);
             writer.WriteStringValue("subscriberCarrier", SubscriberCarrier);
             writer.WriteStringValue("systemManagementBIOSVersion", SystemManagementBIOSVersion);

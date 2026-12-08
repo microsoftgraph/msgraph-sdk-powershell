@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Prebuilt functions included with Microsoft Defender XDR advanced hunting.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaBuiltInFunction>? BuiltInFunctions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaBuiltInFunction>? BuiltInFunctions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaBuiltInFunction> BuiltInFunctions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaBuiltInFunction> BuiltInFunctions { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -33,13 +33,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Custom functions created by users, including shared functions accessible to all tenant users and personal functions visible only to their creator.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaSavedFunction>? SavedFunctions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaSavedFunction>? SavedFunctions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaSavedFunction> SavedFunctions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaSavedFunction> SavedFunctions { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaFunctions"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaFunctions"/> and sets the default values.
         /// </summary>
         public HuntingSchemaFunctions()
         {
@@ -48,12 +48,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaFunctions"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaFunctions"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaFunctions CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaFunctions CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaFunctions();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaFunctions();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,9 +63,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "builtInFunctions", n => { BuiltInFunctions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaBuiltInFunction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaBuiltInFunction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "builtInFunctions", n => { BuiltInFunctions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaBuiltInFunction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaBuiltInFunction.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "savedFunctions", n => { SavedFunctions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaSavedFunction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaSavedFunction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "savedFunctions", n => { SavedFunctions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaSavedFunction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaSavedFunction.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -75,9 +75,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaBuiltInFunction>("builtInFunctions", BuiltInFunctions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaBuiltInFunction>("builtInFunctions", BuiltInFunctions);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HuntingSchemaSavedFunction>("savedFunctions", SavedFunctions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HuntingSchemaSavedFunction>("savedFunctions", SavedFunctions);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

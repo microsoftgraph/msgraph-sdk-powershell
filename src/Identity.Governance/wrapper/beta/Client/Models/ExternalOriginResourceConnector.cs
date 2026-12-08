@@ -5,23 +5,23 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ExternalOriginResourceConnector : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class ExternalOriginResourceConnector : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The connectionInfo property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ConnectionInfo? ConnectionInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ConnectionInfo? ConnectionInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ConnectionInfo ConnectionInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ConnectionInfo ConnectionInfo { get; set; }
 #endif
         /// <summary>The connectorType property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ConnectorType? ConnectorType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ConnectorType? ConnectorType { get; set; }
         /// <summary>The identifier of the user or application that created the connector.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -61,12 +61,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ExternalOriginResourceConnector"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ExternalOriginResourceConnector"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ExternalOriginResourceConnector CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ExternalOriginResourceConnector CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ExternalOriginResourceConnector();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ExternalOriginResourceConnector();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,8 +76,8 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "connectionInfo", n => { ConnectionInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ConnectionInfo>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ConnectionInfo.CreateFromDiscriminatorValue); } },
-                { "connectorType", n => { ConnectorType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ConnectorType>(); } },
+                { "connectionInfo", n => { ConnectionInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ConnectionInfo>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ConnectionInfo.CreateFromDiscriminatorValue); } },
+                { "connectorType", n => { ConnectorType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ConnectorType>(); } },
                 { "createdBy", n => { CreatedBy = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
@@ -94,8 +94,8 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ConnectionInfo>("connectionInfo", ConnectionInfo);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ConnectorType>("connectorType", ConnectorType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ConnectionInfo>("connectionInfo", ConnectionInfo);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ConnectorType>("connectorType", ConnectorType);
             writer.WriteStringValue("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Event : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OutlookItem, IParsable
+    public partial class Event : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OutlookItem, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>true if the meeting organizer allows invitees to propose a new time when responding; otherwise false. Optional. Default is true.</summary>
@@ -17,26 +17,26 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The collection of FileAttachment, ItemAttachment, and referenceAttachment attachments for the event. Navigation property. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Attachment>? Attachments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Attachment>? Attachments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Attachment> Attachments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Attachment> Attachments { get; set; }
 #endif
         /// <summary>The collection of attendees for the event.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Attendee>? Attendees { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Attendee>? Attendees { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Attendee> Attendees { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Attendee> Attendees { get; set; }
 #endif
         /// <summary>The body of the message associated with the event. It can be in HTML or text format.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ItemBody? Body { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ItemBody? Body { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ItemBody Body { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ItemBody Body { get; set; }
 #endif
         /// <summary>The preview of the message associated with the event. It is in text format.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,10 +49,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The calendar that contains the event. Navigation property. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Calendar? Calendar { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Calendar? Calendar { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Calendar Calendar { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Calendar Calendar { get; set; }
 #endif
         /// <summary>Contains occurrenceId property values of canceled instances in a recurring series, if the event is the series master. Instances in a recurring series that are canceled are called cancelledOccurences.Returned only on $select in a Get operation which specifies the id of a series master event (that is, the seriesMasterId property value).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -65,26 +65,26 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The date, time, and time zone that the event ends. By default, the end time is in UTC.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone? End { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone? End { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone End { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone End { get; set; }
 #endif
         /// <summary>The exceptionOccurrences property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event>? ExceptionOccurrences { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event>? ExceptionOccurrences { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event> ExceptionOccurrences { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event> ExceptionOccurrences { get; set; }
 #endif
         /// <summary>The collection of open extensions defined for the event. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Extension>? Extensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Extension>? Extensions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Extension> Extensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Extension> Extensions { get; set; }
 #endif
         /// <summary>Set to true if the event has attachments.</summary>
         public bool? HasAttachments { get; set; }
@@ -99,14 +99,14 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public string ICalUId { get; set; }
 #endif
         /// <summary>The importance of the event. The possible values are: low, normal, high.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Importance? Importance { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Importance? Importance { get; set; }
         /// <summary>The occurrences of a recurring series, if the event is a series master. This property includes occurrences that are part of the recurrence pattern and exceptions that have been modified. It doesn&apos;t include occurrences that have been canceled from the series. Navigation property. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event>? Instances { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event>? Instances { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event> Instances { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event> Instances { get; set; }
 #endif
         /// <summary>Set to true if the event lasts all day. If true, regardless of whether it&apos;s a single-day or multi-day event, start and end time must be set to midnight and be in the same time zone.</summary>
         public bool? IsAllDay { get; set; }
@@ -123,26 +123,26 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The location of the event.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Location? Location { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Location? Location { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Location Location { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Location Location { get; set; }
 #endif
         /// <summary>The locations where the event is held or attended from. The location and locations properties always correspond with each other. If you update the location property, any prior locations in the locations collection would be removed and replaced by the new location value.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Location>? Locations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Location>? Locations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Location> Locations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Location> Locations { get; set; }
 #endif
         /// <summary>The collection of multi-value extended properties defined for the event. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
 #endif
         /// <summary>An identifier for an occurrence in a recurring event series. Null if the event isn&apos;t part of a recurring series.The format of the property value is OID.{seriesMasterId-value}.{occurrence-start-date}. The time zone for {occurrence-start-date} is the recurrenceTimeZone property defined for the corresponding recurrenceRange.This property can identify any occurrence in a recurring series, including an occurrence that has been modified or canceled. You can use this property to perform all operations supported by occurrences in the recurring series.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -155,13 +155,13 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Details for an attendee to join the meeting online. Default is null. Read-only. After you set the isOnlineMeeting and onlineMeetingProvider properties to enable a meeting online, Microsoft Graph initializes onlineMeeting. When set, the meeting remains available online, and you can&apos;t change the isOnlineMeeting, onlineMeetingProvider, and onlneMeeting properties again.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnlineMeetingInfo? OnlineMeeting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnlineMeetingInfo? OnlineMeeting { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnlineMeetingInfo OnlineMeeting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnlineMeetingInfo OnlineMeeting { get; set; }
 #endif
         /// <summary>Represents the online meeting service provider. By default, onlineMeetingProvider is unknown. The possible values are unknown, teamsForBusiness, skypeForBusiness, and skypeForConsumer. Optional.  After you set onlineMeetingProvider, Microsoft Graph initializes onlineMeeting. Subsequently you can&apos;t change onlineMeetingProvider again, and the meeting remains available online.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnlineMeetingProviderType? OnlineMeetingProvider { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnlineMeetingProviderType? OnlineMeetingProvider { get; set; }
         /// <summary>A URL for an online meeting. The property is set only when an organizer specifies in Outlook that an event is an online meeting such as Skype. Read-only.To access the URL to join an online meeting, use joinUrl which is exposed via the onlineMeeting property of the event. The onlineMeetingUrl property will be deprecated in the future.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -173,10 +173,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The organizer of the event.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Recipient? Organizer { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Recipient? Organizer { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Recipient Organizer { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Recipient Organizer { get; set; }
 #endif
         /// <summary>The end time zone that was set when the event was created. A value of tzone://Microsoft/Custom indicates that a legacy custom time zone was set in desktop Outlook.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -199,10 +199,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The recurrence pattern for the event.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PatternedRecurrence? Recurrence { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PatternedRecurrence? Recurrence { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PatternedRecurrence Recurrence { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PatternedRecurrence Recurrence { get; set; }
 #endif
         /// <summary>The number of minutes before the event start time that the reminder alert occurs.</summary>
         public int? ReminderMinutesBeforeStart { get; set; }
@@ -211,13 +211,13 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Indicates the type of response sent in response to an event message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ResponseStatus? ResponseStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ResponseStatus? ResponseStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ResponseStatus ResponseStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ResponseStatus ResponseStatus { get; set; }
 #endif
         /// <summary>The possible values are: normal, personal, private, confidential.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Sensitivity? Sensitivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Sensitivity? Sensitivity { get; set; }
         /// <summary>The ID for the recurring series master item, if this event is part of a recurring series.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -227,22 +227,22 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public string SeriesMasterId { get; set; }
 #endif
         /// <summary>The status to show. The possible values are: free, tentative, busy, oof, workingElsewhere, unknown.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FreeBusyStatus? ShowAs { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FreeBusyStatus? ShowAs { get; set; }
         /// <summary>The collection of single-value extended properties defined for the event. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
 #endif
         /// <summary>The start date, time, and time zone of the event. By default, the start time is in UTC.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone? Start { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone? Start { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone Start { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone Start { get; set; }
 #endif
         /// <summary>The text of the event&apos;s subject line.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -261,7 +261,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public string TransactionId { get; set; }
 #endif
         /// <summary>The event type. The possible values are: singleInstance, occurrence, exception, seriesMaster. Read-only</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EventType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EventType? Type { get; set; }
         /// <summary>A unique identifier for calendar events. For recurring events, the value is the same for the series master and all of its occurrences including exceptions.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -279,7 +279,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public string WebLink { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event"/> and sets the default values.
         /// </summary>
         public Event() : base()
         {
@@ -288,12 +288,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -304,49 +304,49 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "allowNewTimeProposals", n => { AllowNewTimeProposals = n.GetBoolValue(); } },
-                { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Attachment>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Attachment.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "attendees", n => { Attendees = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Attendee>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Attendee.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "body", n => { Body = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
+                { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Attachment>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Attachment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "attendees", n => { Attendees = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Attendee>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Attendee.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "body", n => { Body = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
                 { "bodyPreview", n => { BodyPreview = n.GetStringValue(); } },
-                { "calendar", n => { Calendar = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Calendar>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Calendar.CreateFromDiscriminatorValue); } },
+                { "calendar", n => { Calendar = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Calendar>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Calendar.CreateFromDiscriminatorValue); } },
                 { "cancelledOccurrences", n => { CancelledOccurrences = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "end", n => { End = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
-                { "exceptionOccurrences", n => { ExceptionOccurrences = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "extensions", n => { Extensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Extension>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Extension.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "end", n => { End = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "exceptionOccurrences", n => { ExceptionOccurrences = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "extensions", n => { Extensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Extension>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Extension.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "hasAttachments", n => { HasAttachments = n.GetBoolValue(); } },
                 { "hideAttendees", n => { HideAttendees = n.GetBoolValue(); } },
                 { "iCalUId", n => { ICalUId = n.GetStringValue(); } },
-                { "importance", n => { Importance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Importance>(); } },
-                { "instances", n => { Instances = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "importance", n => { Importance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Importance>(); } },
+                { "instances", n => { Instances = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isAllDay", n => { IsAllDay = n.GetBoolValue(); } },
                 { "isCancelled", n => { IsCancelled = n.GetBoolValue(); } },
                 { "isDraft", n => { IsDraft = n.GetBoolValue(); } },
                 { "isOnlineMeeting", n => { IsOnlineMeeting = n.GetBoolValue(); } },
                 { "isOrganizer", n => { IsOrganizer = n.GetBoolValue(); } },
                 { "isReminderOn", n => { IsReminderOn = n.GetBoolValue(); } },
-                { "location", n => { Location = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Location.CreateFromDiscriminatorValue); } },
-                { "locations", n => { Locations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Location.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "location", n => { Location = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Location.CreateFromDiscriminatorValue); } },
+                { "locations", n => { Locations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Location.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "occurrenceId", n => { OccurrenceId = n.GetStringValue(); } },
-                { "onlineMeeting", n => { OnlineMeeting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnlineMeetingInfo>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnlineMeetingInfo.CreateFromDiscriminatorValue); } },
-                { "onlineMeetingProvider", n => { OnlineMeetingProvider = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnlineMeetingProviderType>(); } },
+                { "onlineMeeting", n => { OnlineMeeting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnlineMeetingInfo>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnlineMeetingInfo.CreateFromDiscriminatorValue); } },
+                { "onlineMeetingProvider", n => { OnlineMeetingProvider = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnlineMeetingProviderType>(); } },
                 { "onlineMeetingUrl", n => { OnlineMeetingUrl = n.GetStringValue(); } },
-                { "organizer", n => { Organizer = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Recipient.CreateFromDiscriminatorValue); } },
+                { "organizer", n => { Organizer = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Recipient.CreateFromDiscriminatorValue); } },
                 { "originalEndTimeZone", n => { OriginalEndTimeZone = n.GetStringValue(); } },
                 { "originalStart", n => { OriginalStart = n.GetDateTimeOffsetValue(); } },
                 { "originalStartTimeZone", n => { OriginalStartTimeZone = n.GetStringValue(); } },
-                { "recurrence", n => { Recurrence = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PatternedRecurrence>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PatternedRecurrence.CreateFromDiscriminatorValue); } },
+                { "recurrence", n => { Recurrence = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PatternedRecurrence>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PatternedRecurrence.CreateFromDiscriminatorValue); } },
                 { "reminderMinutesBeforeStart", n => { ReminderMinutesBeforeStart = n.GetIntValue(); } },
                 { "responseRequested", n => { ResponseRequested = n.GetBoolValue(); } },
-                { "responseStatus", n => { ResponseStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ResponseStatus>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ResponseStatus.CreateFromDiscriminatorValue); } },
-                { "sensitivity", n => { Sensitivity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Sensitivity>(); } },
+                { "responseStatus", n => { ResponseStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ResponseStatus>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ResponseStatus.CreateFromDiscriminatorValue); } },
+                { "sensitivity", n => { Sensitivity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Sensitivity>(); } },
                 { "seriesMasterId", n => { SeriesMasterId = n.GetStringValue(); } },
-                { "showAs", n => { ShowAs = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FreeBusyStatus>(); } },
-                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "start", n => { Start = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "showAs", n => { ShowAs = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FreeBusyStatus>(); } },
+                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "start", n => { Start = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
                 { "subject", n => { Subject = n.GetStringValue(); } },
                 { "transactionId", n => { TransactionId = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EventType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EventType>(); } },
                 { "uid", n => { Uid = n.GetStringValue(); } },
                 { "webLink", n => { WebLink = n.GetStringValue(); } },
             };
@@ -360,49 +360,49 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteBoolValue("allowNewTimeProposals", AllowNewTimeProposals);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Attachment>("attachments", Attachments);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Attendee>("attendees", Attendees);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ItemBody>("body", Body);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Attachment>("attachments", Attachments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Attendee>("attendees", Attendees);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ItemBody>("body", Body);
             writer.WriteStringValue("bodyPreview", BodyPreview);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Calendar>("calendar", Calendar);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Calendar>("calendar", Calendar);
             writer.WriteCollectionOfPrimitiveValues<string>("cancelledOccurrences", CancelledOccurrences);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone>("end", End);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event>("exceptionOccurrences", ExceptionOccurrences);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Extension>("extensions", Extensions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone>("end", End);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event>("exceptionOccurrences", ExceptionOccurrences);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Extension>("extensions", Extensions);
             writer.WriteBoolValue("hasAttachments", HasAttachments);
             writer.WriteBoolValue("hideAttendees", HideAttendees);
             writer.WriteStringValue("iCalUId", ICalUId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Importance>("importance", Importance);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Event>("instances", Instances);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Importance>("importance", Importance);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Event>("instances", Instances);
             writer.WriteBoolValue("isAllDay", IsAllDay);
             writer.WriteBoolValue("isCancelled", IsCancelled);
             writer.WriteBoolValue("isDraft", IsDraft);
             writer.WriteBoolValue("isOnlineMeeting", IsOnlineMeeting);
             writer.WriteBoolValue("isOrganizer", IsOrganizer);
             writer.WriteBoolValue("isReminderOn", IsReminderOn);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Location>("location", Location);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Location>("locations", Locations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Location>("location", Location);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Location>("locations", Locations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
             writer.WriteStringValue("occurrenceId", OccurrenceId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnlineMeetingInfo>("onlineMeeting", OnlineMeeting);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OnlineMeetingProviderType>("onlineMeetingProvider", OnlineMeetingProvider);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnlineMeetingInfo>("onlineMeeting", OnlineMeeting);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OnlineMeetingProviderType>("onlineMeetingProvider", OnlineMeetingProvider);
             writer.WriteStringValue("onlineMeetingUrl", OnlineMeetingUrl);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Recipient>("organizer", Organizer);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Recipient>("organizer", Organizer);
             writer.WriteStringValue("originalEndTimeZone", OriginalEndTimeZone);
             writer.WriteDateTimeOffsetValue("originalStart", OriginalStart);
             writer.WriteStringValue("originalStartTimeZone", OriginalStartTimeZone);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.PatternedRecurrence>("recurrence", Recurrence);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.PatternedRecurrence>("recurrence", Recurrence);
             writer.WriteIntValue("reminderMinutesBeforeStart", ReminderMinutesBeforeStart);
             writer.WriteBoolValue("responseRequested", ResponseRequested);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ResponseStatus>("responseStatus", ResponseStatus);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Sensitivity>("sensitivity", Sensitivity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ResponseStatus>("responseStatus", ResponseStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Sensitivity>("sensitivity", Sensitivity);
             writer.WriteStringValue("seriesMasterId", SeriesMasterId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FreeBusyStatus>("showAs", ShowAs);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone>("start", Start);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FreeBusyStatus>("showAs", ShowAs);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DateTimeTimeZone>("start", Start);
             writer.WriteStringValue("subject", Subject);
             writer.WriteStringValue("transactionId", TransactionId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.EventType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.EventType>("type", Type);
             writer.WriteStringValue("uid", Uid);
             writer.WriteStringValue("webLink", WebLink);
         }

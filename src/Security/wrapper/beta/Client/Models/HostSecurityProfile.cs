@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class HostSecurityProfile : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class HostSecurityProfile : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The azureSubscriptionId property</summary>
@@ -49,10 +49,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The logonUsers property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonUser>? LogonUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonUser>? LogonUsers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonUser> LogonUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonUser> LogonUsers { get; set; }
 #endif
         /// <summary>The netBiosName property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -65,10 +65,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The networkInterfaces property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.NetworkInterface>? NetworkInterfaces { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NetworkInterface>? NetworkInterfaces { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.NetworkInterface> NetworkInterfaces { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NetworkInterface> NetworkInterfaces { get; set; }
 #endif
         /// <summary>The os property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -121,20 +121,20 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The vendorInformation property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.HostSecurityProfile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.HostSecurityProfile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.HostSecurityProfile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.HostSecurityProfile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.HostSecurityProfile();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.HostSecurityProfile();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -152,16 +152,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "isAzureAdRegistered", n => { IsAzureAdRegistered = n.GetBoolValue(); } },
                 { "isHybridAzureDomainJoined", n => { IsHybridAzureDomainJoined = n.GetBoolValue(); } },
                 { "lastSeenDateTime", n => { LastSeenDateTime = n.GetDateTimeOffsetValue(); } },
-                { "logonUsers", n => { LogonUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonUser>(global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonUser.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "logonUsers", n => { LogonUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonUser>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonUser.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "netBiosName", n => { NetBiosName = n.GetStringValue(); } },
-                { "networkInterfaces", n => { NetworkInterfaces = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.NetworkInterface>(global::Microsoft.Graph.PowerShell.Security.Client.Models.NetworkInterface.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "networkInterfaces", n => { NetworkInterfaces = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NetworkInterface>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NetworkInterface.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "os", n => { Os = n.GetStringValue(); } },
                 { "osVersion", n => { OsVersion = n.GetStringValue(); } },
                 { "parentHost", n => { ParentHost = n.GetStringValue(); } },
                 { "relatedHostIds", n => { RelatedHostIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "riskScore", n => { RiskScore = n.GetStringValue(); } },
                 { "tags", n => { Tags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
+                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -180,16 +180,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteBoolValue("isAzureAdRegistered", IsAzureAdRegistered);
             writer.WriteBoolValue("isHybridAzureDomainJoined", IsHybridAzureDomainJoined);
             writer.WriteDateTimeOffsetValue("lastSeenDateTime", LastSeenDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.LogonUser>("logonUsers", LogonUsers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LogonUser>("logonUsers", LogonUsers);
             writer.WriteStringValue("netBiosName", NetBiosName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.NetworkInterface>("networkInterfaces", NetworkInterfaces);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NetworkInterface>("networkInterfaces", NetworkInterfaces);
             writer.WriteStringValue("os", Os);
             writer.WriteStringValue("osVersion", OsVersion);
             writer.WriteStringValue("parentHost", ParentHost);
             writer.WriteCollectionOfPrimitiveValues<string>("relatedHostIds", RelatedHostIds);
             writer.WriteStringValue("riskScore", RiskScore);
             writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
         }
     }
 }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -35,10 +35,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The networkAdapters property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.NetworkAdapter>? NetworkAdapters { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.NetworkAdapter>? NetworkAdapters { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.NetworkAdapter> NetworkAdapters { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.NetworkAdapter> NetworkAdapters { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,7 +49,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SensorSettings"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SensorSettings"/> and sets the default values.
         /// </summary>
         public SensorSettings()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SensorSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SensorSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SensorSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SensorSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SensorSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SensorSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,7 +76,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "domainControllerDnsNames", n => { DomainControllerDnsNames = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "isDelayedDeploymentEnabled", n => { IsDelayedDeploymentEnabled = n.GetBoolValue(); } },
-                { "networkAdapters", n => { NetworkAdapters = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.NetworkAdapter>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.NetworkAdapter.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "networkAdapters", n => { NetworkAdapters = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.NetworkAdapter>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.NetworkAdapter.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
         }
@@ -90,7 +90,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteStringValue("description", Description);
             writer.WriteCollectionOfPrimitiveValues<string>("domainControllerDnsNames", DomainControllerDnsNames);
             writer.WriteBoolValue("isDelayedDeploymentEnabled", IsDelayedDeploymentEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.NetworkAdapter>("networkAdapters", NetworkAdapters);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.NetworkAdapter>("networkAdapters", NetworkAdapters);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);
         }

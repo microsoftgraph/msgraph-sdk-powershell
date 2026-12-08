@@ -5,23 +5,23 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ListItemVersion : global::Microsoft.Graph.PowerShell.Sites.Client.Models.BaseItemVersion, IParsable
+    public partial class ListItemVersion : global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.BaseItemVersion, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>A collection of the fields and values for this version of the list item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.FieldValueSet? Fields { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.FieldValueSet? Fields { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.FieldValueSet Fields { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.FieldValueSet Fields { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.ListItemVersion"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ListItemVersion"/> and sets the default values.
         /// </summary>
         public ListItemVersion() : base()
         {
@@ -30,16 +30,16 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.ListItemVersion"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ListItemVersion"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Sites.Client.Models.ListItemVersion CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ListItemVersion CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.documentSetVersion" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.DocumentSetVersion(),
-                _ => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.ListItemVersion(),
+                "#microsoft.graph.documentSetVersion" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DocumentSetVersion(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ListItemVersion(),
             };
         }
         /// <summary>
@@ -50,7 +50,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "fields", n => { Fields = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.FieldValueSet>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.FieldValueSet.CreateFromDiscriminatorValue); } },
+                { "fields", n => { Fields = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.FieldValueSet>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.FieldValueSet.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.FieldValueSet>("fields", Fields);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.FieldValueSet>("fields", Fields);
         }
     }
 }

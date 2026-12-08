@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -13,7 +13,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
     #pragma warning restore CS1591
     {
         /// <summary>Indicates the action taken based on filtering policies. The possible values are: block, allow, unknownFutureValue, bypass, alert. Use the Prefer: include-unknown-enum-members request header to get the following values from this evolvable enum: bypass , alert.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.FilteringPolicyAction? Action { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.FilteringPolicyAction? Action { get; set; }
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Represents the version of the Global Secure Access (GSA) client agent software. Supports $filter (eq) and $orderby.</summary>
@@ -27,18 +27,18 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>Destination Application ID accessed in Azure AD during the transaction. Supports $filter (eq) and $orderby.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ApplicationSnapshot? ApplicationSnapshot { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ApplicationSnapshot? ApplicationSnapshot { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ApplicationSnapshot ApplicationSnapshot { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ApplicationSnapshot ApplicationSnapshot { get; set; }
 #endif
         /// <summary>Contains metadata about the cloud application involved in the network transaction, such as application name, category, and risk level. Supports $filter (eq) and $orderby.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.CloudApplicationMetadata? CloudApplicationMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.CloudApplicationMetadata? CloudApplicationMetadata { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.CloudApplicationMetadata CloudApplicationMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.CloudApplicationMetadata CloudApplicationMetadata { get; set; }
 #endif
         /// <summary>Represents a unique identifier assigned to a connection. Supports $filter (eq) and $orderby.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -87,21 +87,21 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>The destination FQDN&apos;s Web Category (e.g., Gambling). Supports $filter (eq) and $orderby.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.WebCategory? DestinationWebCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.WebCategory? DestinationWebCategory { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.WebCategory DestinationWebCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.WebCategory DestinationWebCategory { get; set; }
 #endif
         /// <summary>Represents the device associated with the network traffic, providing details about the hardware or virtual machine involved in the transaction.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Device? Device { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Device? Device { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Device Device { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Device Device { get; set; }
 #endif
         /// <summary>Represents the category classification of a device within a network infrastructure. The possible values are: client, branch, unknownFutureValue. Supports $filter (eq) and $orderby.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.DeviceCategory? DeviceCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.DeviceCategory? DeviceCategory { get; set; }
         /// <summary>Represents a unique identifier assigned to a device within a network infrastructure. Supports $filter (eq) and $orderby.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -145,13 +145,13 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>Represents the headers included in a network request or response. Supports $filter (eq) and $orderby.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Headers? Headers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Headers? Headers { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Headers Headers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Headers Headers { get; set; }
 #endif
         /// <summary>The HTTP method inspected in the intercepted HTTP traffic. Supports $filter (eq) and $orderby.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.HttpMethod? HttpMethod { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.HttpMethod? HttpMethod { get; set; }
         /// <summary>The process initiating the traffic transaction. Supports $filter (eq) and $orderby.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -161,7 +161,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         public string InitiatingProcessName { get; set; }
 #endif
         /// <summary>Represents the networking protocol used for communication. The possible values are: ip, icmp, igmp, ggp, ipv4, tcp, pup, udp, idp, ipv6, ipv6RoutingHeader, ipv6FragmentHeader, ipSecEncapsulatingSecurityPayload, ipSecAuthenticationHeader, icmpV6, ipv6NoNextHeader, ipv6DestinationOptions, nd, raw, ipx, spx, spxII, unknownFutureValue. Supports $filter (eq) and $orderby.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol? NetworkProtocol { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol? NetworkProtocol { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -171,7 +171,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         public string OdataType { get; set; }
 #endif
         /// <summary>Indication if traffic was successfully processed. The possible values are: success, failure, unknownFutureValue. Supports $filter (eq) and $orderby.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkTrafficOperationStatus? OperationStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkTrafficOperationStatus? OperationStatus { get; set; }
         /// <summary>Represents a unique identifier assigned to a policy. Supports $filter (eq) and $orderby.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -215,10 +215,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>Details about private access traffic. Supports $filter (eq) and $orderby.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails? PrivateAccessDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails? PrivateAccessDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails PrivateAccessDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails PrivateAccessDetails { get; set; }
 #endif
         /// <summary>Represents the total number of bytes received in a network communication or data transfer. Supports $filter (eq) and $orderby.</summary>
         public long? ReceivedBytes { get; set; }
@@ -277,7 +277,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         public string ThreatType { get; set; }
 #endif
         /// <summary>The trafficType property</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TrafficType? TrafficType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TrafficType? TrafficType { get; set; }
         /// <summary>Represents a unique identifier assigned to a specific transaction or operation. Key. Supports $filter (eq) and $orderby.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -287,14 +287,14 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         public string TransactionId { get; set; }
 #endif
         /// <summary>Represents the transport protocol used for communication. The possible values are: ip, icmp, igmp, ggp, ipv4, tcp, pup, udp, idp, ipv6, ipv6RoutingHeader, ipv6FragmentHeader, ipSecEncapsulatingSecurityPayload, ipSecAuthenticationHeader, icmpV6, ipv6NoNextHeader, ipv6DestinationOptions, nd, raw, ipx, spx, spxII, unknownFutureValue. Supports $filter (eq) and $orderby.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol? TransportProtocol { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol? TransportProtocol { get; set; }
         /// <summary>Represents the user associated with the network traffic, providing details about the individual or account initiating the transaction.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.User? User { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.User? User { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.User User { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.User User { get; set; }
 #endif
         /// <summary>Represents a unique identifier assigned to a user. Supports $filter (eq) and $orderby.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -321,7 +321,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         public List<string> VendorNames { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkAccessTraffic"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkAccessTraffic"/> and sets the default values.
         /// </summary>
         public NetworkAccessTraffic()
         {
@@ -330,12 +330,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkAccessTraffic"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkAccessTraffic"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkAccessTraffic CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkAccessTraffic CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkAccessTraffic();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkAccessTraffic();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -345,10 +345,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "action", n => { Action = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.FilteringPolicyAction>(); } },
+                { "action", n => { Action = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.FilteringPolicyAction>(); } },
                 { "agentVersion", n => { AgentVersion = n.GetStringValue(); } },
-                { "applicationSnapshot", n => { ApplicationSnapshot = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ApplicationSnapshot>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ApplicationSnapshot.CreateFromDiscriminatorValue); } },
-                { "cloudApplicationMetadata", n => { CloudApplicationMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.CloudApplicationMetadata>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.CloudApplicationMetadata.CreateFromDiscriminatorValue); } },
+                { "applicationSnapshot", n => { ApplicationSnapshot = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ApplicationSnapshot>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ApplicationSnapshot.CreateFromDiscriminatorValue); } },
+                { "cloudApplicationMetadata", n => { CloudApplicationMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.CloudApplicationMetadata>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.CloudApplicationMetadata.CreateFromDiscriminatorValue); } },
                 { "connectionId", n => { ConnectionId = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
@@ -356,26 +356,26 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
                 { "destinationIp", n => { DestinationIp = n.GetStringValue(); } },
                 { "destinationPort", n => { DestinationPort = n.GetIntValue(); } },
                 { "destinationUrl", n => { DestinationUrl = n.GetStringValue(); } },
-                { "destinationWebCategory", n => { DestinationWebCategory = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.WebCategory>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.WebCategory.CreateFromDiscriminatorValue); } },
-                { "device", n => { Device = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Device>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Device.CreateFromDiscriminatorValue); } },
-                { "deviceCategory", n => { DeviceCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.DeviceCategory>(); } },
+                { "destinationWebCategory", n => { DestinationWebCategory = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.WebCategory>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.WebCategory.CreateFromDiscriminatorValue); } },
+                { "device", n => { Device = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Device>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Device.CreateFromDiscriminatorValue); } },
+                { "deviceCategory", n => { DeviceCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.DeviceCategory>(); } },
                 { "deviceId", n => { DeviceId = n.GetStringValue(); } },
                 { "deviceOperatingSystem", n => { DeviceOperatingSystem = n.GetStringValue(); } },
                 { "deviceOperatingSystemVersion", n => { DeviceOperatingSystemVersion = n.GetStringValue(); } },
                 { "filteringProfileId", n => { FilteringProfileId = n.GetStringValue(); } },
                 { "filteringProfileName", n => { FilteringProfileName = n.GetStringValue(); } },
-                { "headers", n => { Headers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Headers>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Headers.CreateFromDiscriminatorValue); } },
-                { "httpMethod", n => { HttpMethod = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.HttpMethod>(); } },
+                { "headers", n => { Headers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Headers>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Headers.CreateFromDiscriminatorValue); } },
+                { "httpMethod", n => { HttpMethod = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.HttpMethod>(); } },
                 { "initiatingProcessName", n => { InitiatingProcessName = n.GetStringValue(); } },
-                { "networkProtocol", n => { NetworkProtocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol>(); } },
+                { "networkProtocol", n => { NetworkProtocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "operationStatus", n => { OperationStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkTrafficOperationStatus>(); } },
+                { "operationStatus", n => { OperationStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkTrafficOperationStatus>(); } },
                 { "policyId", n => { PolicyId = n.GetStringValue(); } },
                 { "policyName", n => { PolicyName = n.GetStringValue(); } },
                 { "policyRuleId", n => { PolicyRuleId = n.GetStringValue(); } },
                 { "policyRuleName", n => { PolicyRuleName = n.GetStringValue(); } },
                 { "popProcessingRegion", n => { PopProcessingRegion = n.GetStringValue(); } },
-                { "privateAccessDetails", n => { PrivateAccessDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails.CreateFromDiscriminatorValue); } },
+                { "privateAccessDetails", n => { PrivateAccessDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails.CreateFromDiscriminatorValue); } },
                 { "receivedBytes", n => { ReceivedBytes = n.GetLongValue(); } },
                 { "remoteNetworkId", n => { RemoteNetworkId = n.GetStringValue(); } },
                 { "resourceTenantId", n => { ResourceTenantId = n.GetStringValue(); } },
@@ -386,10 +386,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
                 { "sourcePort", n => { SourcePort = n.GetIntValue(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
                 { "threatType", n => { ThreatType = n.GetStringValue(); } },
-                { "trafficType", n => { TrafficType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TrafficType>(); } },
+                { "trafficType", n => { TrafficType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TrafficType>(); } },
                 { "transactionId", n => { TransactionId = n.GetStringValue(); } },
-                { "transportProtocol", n => { TransportProtocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol>(); } },
-                { "user", n => { User = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.User>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.User.CreateFromDiscriminatorValue); } },
+                { "transportProtocol", n => { TransportProtocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol>(); } },
+                { "user", n => { User = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.User>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.User.CreateFromDiscriminatorValue); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
                 { "vendorNames", n => { VendorNames = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -402,10 +402,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.FilteringPolicyAction>("action", Action);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.FilteringPolicyAction>("action", Action);
             writer.WriteStringValue("agentVersion", AgentVersion);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ApplicationSnapshot>("applicationSnapshot", ApplicationSnapshot);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.CloudApplicationMetadata>("cloudApplicationMetadata", CloudApplicationMetadata);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ApplicationSnapshot>("applicationSnapshot", ApplicationSnapshot);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.CloudApplicationMetadata>("cloudApplicationMetadata", CloudApplicationMetadata);
             writer.WriteStringValue("connectionId", ConnectionId);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
@@ -413,26 +413,26 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
             writer.WriteStringValue("destinationIp", DestinationIp);
             writer.WriteIntValue("destinationPort", DestinationPort);
             writer.WriteStringValue("destinationUrl", DestinationUrl);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.WebCategory>("destinationWebCategory", DestinationWebCategory);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Device>("device", Device);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.DeviceCategory>("deviceCategory", DeviceCategory);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.WebCategory>("destinationWebCategory", DestinationWebCategory);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Device>("device", Device);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.DeviceCategory>("deviceCategory", DeviceCategory);
             writer.WriteStringValue("deviceId", DeviceId);
             writer.WriteStringValue("deviceOperatingSystem", DeviceOperatingSystem);
             writer.WriteStringValue("deviceOperatingSystemVersion", DeviceOperatingSystemVersion);
             writer.WriteStringValue("filteringProfileId", FilteringProfileId);
             writer.WriteStringValue("filteringProfileName", FilteringProfileName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Headers>("headers", Headers);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.HttpMethod>("httpMethod", HttpMethod);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Headers>("headers", Headers);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.HttpMethod>("httpMethod", HttpMethod);
             writer.WriteStringValue("initiatingProcessName", InitiatingProcessName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol>("networkProtocol", NetworkProtocol);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol>("networkProtocol", NetworkProtocol);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkTrafficOperationStatus>("operationStatus", OperationStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkTrafficOperationStatus>("operationStatus", OperationStatus);
             writer.WriteStringValue("policyId", PolicyId);
             writer.WriteStringValue("policyName", PolicyName);
             writer.WriteStringValue("policyRuleId", PolicyRuleId);
             writer.WriteStringValue("policyRuleName", PolicyRuleName);
             writer.WriteStringValue("popProcessingRegion", PopProcessingRegion);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails>("privateAccessDetails", PrivateAccessDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PrivateAccessDetails>("privateAccessDetails", PrivateAccessDetails);
             writer.WriteLongValue("receivedBytes", ReceivedBytes);
             writer.WriteStringValue("remoteNetworkId", RemoteNetworkId);
             writer.WriteStringValue("resourceTenantId", ResourceTenantId);
@@ -443,10 +443,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
             writer.WriteIntValue("sourcePort", SourcePort);
             writer.WriteStringValue("tenantId", TenantId);
             writer.WriteStringValue("threatType", ThreatType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TrafficType>("trafficType", TrafficType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TrafficType>("trafficType", TrafficType);
             writer.WriteStringValue("transactionId", TransactionId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol>("transportProtocol", TransportProtocol);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.User>("user", User);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.NetworkingProtocol>("transportProtocol", TransportProtocol);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.User>("user", User);
             writer.WriteStringValue("userId", UserId);
             writer.WriteStringValue("userPrincipalName", UserPrincipalName);
             writer.WriteCollectionOfPrimitiveValues<string>("vendorNames", VendorNames);

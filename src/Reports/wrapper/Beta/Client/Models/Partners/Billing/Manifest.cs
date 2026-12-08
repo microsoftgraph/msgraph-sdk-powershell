@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Partners.Billing
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Manifest : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class Manifest : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The total file count for this partner tenant ID.</summary>
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing
         /// <summary>A collection of blob objects that contain details of all the files for the partner tenant ID.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing.Blob>? Blobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Partners.Billing.Blob>? Blobs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing.Blob> Blobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Partners.Billing.Blob> Blobs { get; set; }
 #endif
         /// <summary>The date and time when a manifest resource was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -83,12 +83,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing.Manifest"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Partners.Billing.Manifest"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing.Manifest CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Partners.Billing.Manifest CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing.Manifest();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Partners.Billing.Manifest();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -99,7 +99,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "blobCount", n => { BlobCount = n.GetIntValue(); } },
-                { "blobs", n => { Blobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing.Blob>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing.Blob.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "blobs", n => { Blobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Partners.Billing.Blob>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Partners.Billing.Blob.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "dataFormat", n => { DataFormat = n.GetStringValue(); } },
                 { "eTag", n => { ETag = n.GetStringValue(); } },
@@ -119,7 +119,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteIntValue("blobCount", BlobCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing.Blob>("blobs", Blobs);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Partners.Billing.Blob>("blobs", Blobs);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("dataFormat", DataFormat);
             writer.WriteStringValue("eTag", ETag);

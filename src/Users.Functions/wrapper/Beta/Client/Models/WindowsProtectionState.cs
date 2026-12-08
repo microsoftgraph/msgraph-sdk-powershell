@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models
 {
     /// <summary>
     /// Device protection status entity.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class WindowsProtectionState : global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Entity, IParsable
+    public partial class WindowsProtectionState : global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Entity, IParsable
     {
         /// <summary>Current anti malware version</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -26,13 +26,13 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>Device malware list</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsDeviceMalwareState>? DetectedMalwareState { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsDeviceMalwareState>? DetectedMalwareState { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsDeviceMalwareState> DetectedMalwareState { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsDeviceMalwareState> DetectedMalwareState { get; set; }
 #endif
         /// <summary>Indicates device&apos;s health state. Possible values are: clean, fullScanPending, rebootPending, manualStepsPending, offlineScanPending, critical. Possible values are: clean, fullScanPending, rebootPending, manualStepsPending, offlineScanPending, critical.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsDeviceHealthState? DeviceState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsDeviceHealthState? DeviceState { get; set; }
         /// <summary>Current endpoint protection engine&apos;s version</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -74,7 +74,7 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>When TRUE indicates network inspection system enabled, when FALSE indicates network inspection system is not enabled. Defaults to setting on client device.</summary>
         public bool? NetworkInspectionSystemEnabled { get; set; }
         /// <summary>Product Status of Windows Defender Antivirus. Possible values are: noStatus, serviceNotRunning, serviceStartedWithoutMalwareProtection, pendingFullScanDueToThreatAction, pendingRebootDueToThreatAction, pendingManualStepsDueToThreatAction, avSignaturesOutOfDate, asSignaturesOutOfDate, noQuickScanHappenedForSpecifiedPeriod, noFullScanHappenedForSpecifiedPeriod, systemInitiatedScanInProgress, systemInitiatedCleanInProgress, samplesPendingSubmission, productRunningInEvaluationMode, productRunningInNonGenuineMode, productExpired, offlineScanRequired, serviceShutdownAsPartOfSystemShutdown, threatRemediationFailedCritically, threatRemediationFailedNonCritically, noStatusFlagsSet, platformOutOfDate, platformUpdateInProgress, platformAboutToBeOutdated, signatureOrPlatformEndOfLifeIsPastOrIsImpending, windowsSModeSignaturesInUseOnNonWin10SInstall. Possible values are: noStatus, serviceNotRunning, serviceStartedWithoutMalwareProtection, pendingFullScanDueToThreatAction, pendingRebootDueToThreatAction, pendingManualStepsDueToThreatAction, avSignaturesOutOfDate, asSignaturesOutOfDate, noQuickScanHappenedForSpecifiedPeriod, noFullScanHappenedForSpecifiedPeriod, systemInitiatedScanInProgress, systemInitiatedCleanInProgress, samplesPendingSubmission, productRunningInEvaluationMode, productRunningInNonGenuineMode, productExpired, offlineScanRequired, serviceShutdownAsPartOfSystemShutdown, threatRemediationFailedCritically, threatRemediationFailedNonCritically, noStatusFlagsSet, platformOutOfDate, platformUpdateInProgress, platformAboutToBeOutdated, signatureOrPlatformEndOfLifeIsPastOrIsImpending, windowsSModeSignaturesInUseOnNonWin10SInstall.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsDefenderProductStatus? ProductStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsDefenderProductStatus? ProductStatus { get; set; }
         /// <summary>When TRUE indicates quick scan is overdue, when FALSE indicates quick scan is not overdue. Defaults to setting on client device.</summary>
         public bool? QuickScanOverdue { get; set; }
         /// <summary>When TRUE indicates real time protection is enabled, when FALSE indicates real time protection is not enabled. Defaults to setting on client device.</summary>
@@ -96,12 +96,12 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsProtectionState"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsProtectionState"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsProtectionState CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsProtectionState CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsProtectionState();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsProtectionState();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -113,8 +113,8 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
             {
                 { "antiMalwareVersion", n => { AntiMalwareVersion = n.GetStringValue(); } },
                 { "controlledConfigurationEnabled", n => { ControlledConfigurationEnabled = n.GetBoolValue(); } },
-                { "detectedMalwareState", n => { DetectedMalwareState = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsDeviceMalwareState>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsDeviceMalwareState.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "deviceState", n => { DeviceState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsDeviceHealthState>(); } },
+                { "detectedMalwareState", n => { DetectedMalwareState = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsDeviceMalwareState>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsDeviceMalwareState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceState", n => { DeviceState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsDeviceHealthState>(); } },
                 { "engineVersion", n => { EngineVersion = n.GetStringValue(); } },
                 { "fullScanOverdue", n => { FullScanOverdue = n.GetBoolValue(); } },
                 { "fullScanRequired", n => { FullScanRequired = n.GetBoolValue(); } },
@@ -126,7 +126,7 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
                 { "lastReportedDateTime", n => { LastReportedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "malwareProtectionEnabled", n => { MalwareProtectionEnabled = n.GetBoolValue(); } },
                 { "networkInspectionSystemEnabled", n => { NetworkInspectionSystemEnabled = n.GetBoolValue(); } },
-                { "productStatus", n => { ProductStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsDefenderProductStatus>(); } },
+                { "productStatus", n => { ProductStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsDefenderProductStatus>(); } },
                 { "quickScanOverdue", n => { QuickScanOverdue = n.GetBoolValue(); } },
                 { "realTimeProtectionEnabled", n => { RealTimeProtectionEnabled = n.GetBoolValue(); } },
                 { "rebootRequired", n => { RebootRequired = n.GetBoolValue(); } },
@@ -145,8 +145,8 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("antiMalwareVersion", AntiMalwareVersion);
             writer.WriteBoolValue("controlledConfigurationEnabled", ControlledConfigurationEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsDeviceMalwareState>("detectedMalwareState", DetectedMalwareState);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsDeviceHealthState>("deviceState", DeviceState);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsDeviceMalwareState>("detectedMalwareState", DetectedMalwareState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsDeviceHealthState>("deviceState", DeviceState);
             writer.WriteStringValue("engineVersion", EngineVersion);
             writer.WriteBoolValue("fullScanOverdue", FullScanOverdue);
             writer.WriteBoolValue("fullScanRequired", FullScanRequired);
@@ -158,7 +158,7 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
             writer.WriteDateTimeOffsetValue("lastReportedDateTime", LastReportedDateTime);
             writer.WriteBoolValue("malwareProtectionEnabled", MalwareProtectionEnabled);
             writer.WriteBoolValue("networkInspectionSystemEnabled", NetworkInspectionSystemEnabled);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.WindowsDefenderProductStatus>("productStatus", ProductStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.WindowsDefenderProductStatus>("productStatus", ProductStatus);
             writer.WriteBoolValue("quickScanOverdue", QuickScanOverdue);
             writer.WriteBoolValue("realTimeProtectionEnabled", RealTimeProtectionEnabled);
             writer.WriteBoolValue("rebootRequired", RebootRequired);

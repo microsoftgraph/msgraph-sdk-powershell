@@ -5,78 +5,78 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Planner.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Planner.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Planner : global::Microsoft.Graph.PowerShell.Planner.Client.Models.Entity, IParsable
+    public partial class Planner : global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Read-only. Nullable. Returns a collection of the specified buckets</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerBucket>? Buckets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerBucket>? Buckets { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerBucket> Buckets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerBucket> Buckets { get; set; }
 #endif
         /// <summary>Read-only. Nullable. Returns a collection of the specified goals</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerGoal>? Goals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerGoal>? Goals { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerGoal> Goals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerGoal> Goals { get; set; }
 #endif
         /// <summary>Read-only. Nullable. Returns a collection of the specified plans</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerPlan>? Plans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerPlan>? Plans { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerPlan> Plans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerPlan> Plans { get; set; }
 #endif
         /// <summary>Read-only. Nullable. The collection of plans in the Planner Unified plans Graph API.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.Plan>? PlansV2 { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Plan>? PlansV2 { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.Plan> PlansV2 { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Plan> PlansV2 { get; set; }
 #endif
         /// <summary>Read-only. Nullable. Returns a collection of the specified rosters</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerRoster>? Rosters { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerRoster>? Rosters { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerRoster> Rosters { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerRoster> Rosters { get; set; }
 #endif
         /// <summary>Read-only. Nullable. Returns a collection of the specified tasks</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerTask>? Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerTask>? Tasks { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerTask> Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerTask> Tasks { get; set; }
 #endif
         /// <summary>Read-only. Nullable. The collection of tasks in the Planner Unified plans Graph API.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.TaskObject>? TasksV2 { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.TaskObject>? TasksV2 { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.TaskObject> TasksV2 { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.TaskObject> TasksV2 { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Planner.Client.Models.Planner"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Planner"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Planner.Client.Models.Planner CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Planner CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Planner.Client.Models.Planner();
+            return new global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Planner();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -86,13 +86,13 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "buckets", n => { Buckets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerBucket>(global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerBucket.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "goals", n => { Goals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerGoal>(global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerGoal.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "plans", n => { Plans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerPlan>(global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerPlan.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "plans_v2", n => { PlansV2 = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.Plan>(global::Microsoft.Graph.PowerShell.Planner.Client.Models.Plan.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "rosters", n => { Rosters = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerRoster>(global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerRoster.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerTask>(global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerTask.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "tasks_v2", n => { TasksV2 = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.TaskObject>(global::Microsoft.Graph.PowerShell.Planner.Client.Models.TaskObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "buckets", n => { Buckets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerBucket>(global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerBucket.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "goals", n => { Goals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerGoal>(global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerGoal.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "plans", n => { Plans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerPlan>(global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerPlan.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "plans_v2", n => { PlansV2 = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Plan>(global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Plan.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "rosters", n => { Rosters = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerRoster>(global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerRoster.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerTask>(global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerTask.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "tasks_v2", n => { TasksV2 = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.TaskObject>(global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.TaskObject.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -103,13 +103,13 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerBucket>("buckets", Buckets);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerGoal>("goals", Goals);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerPlan>("plans", Plans);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.Plan>("plans_v2", PlansV2);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerRoster>("rosters", Rosters);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerTask>("tasks", Tasks);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.TaskObject>("tasks_v2", TasksV2);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerBucket>("buckets", Buckets);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerGoal>("goals", Goals);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerPlan>("plans", Plans);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Plan>("plans_v2", PlansV2);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerRoster>("rosters", Rosters);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerTask>("tasks", Tasks);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.TaskObject>("tasks_v2", TasksV2);
         }
     }
 }

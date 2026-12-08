@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The application property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.Application? Application { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Application? Application { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.Application Application { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Application Application { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,7 +49,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string TenantId { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsAppActivity"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsAppActivity"/> and sets the default values.
         /// </summary>
         public SignInEventsAppActivity()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsAppActivity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsAppActivity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsAppActivity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsAppActivity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsAppActivity();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsAppActivity();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,7 +74,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "appId", n => { AppId = n.GetStringValue(); } },
-                { "application", n => { Application = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.Application>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.Application.CreateFromDiscriminatorValue); } },
+                { "application", n => { Application = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Application>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Application.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "signInCount", n => { SignInCount = n.GetIntValue(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
@@ -88,7 +88,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("appId", AppId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.Application>("application", Application);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Application>("application", Application);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteIntValue("signInCount", SignInCount);
             writer.WriteStringValue("tenantId", TenantId);

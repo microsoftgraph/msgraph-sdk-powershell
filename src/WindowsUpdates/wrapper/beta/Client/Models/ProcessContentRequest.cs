@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,52 +15,52 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>The activityMetadata property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ActivityMetadata? ActivityMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ActivityMetadata? ActivityMetadata { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ActivityMetadata ActivityMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ActivityMetadata ActivityMetadata { get; set; }
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The content entries to process. Use processConversationMetadata for prompts and responses and processFileMetadata for files. For the ContentActivity API only, use contentActivityMetadata for DLP enforcement results or evaluationIncompleteActivityMetadata when policy evaluation couldn&apos;t be completed. The ContentActivity-specific types aren&apos;t supported by the processContent or processContentAsync APIs. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProcessContentMetadataBase>? ContentEntries { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProcessContentMetadataBase>? ContentEntries { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProcessContentMetadataBase> ContentEntries { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProcessContentMetadataBase> ContentEntries { get; set; }
 #endif
         /// <summary>The contextMetadata property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContextMetadata? ContextMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContextMetadata? ContextMetadata { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContextMetadata ContextMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContextMetadata ContextMetadata { get; set; }
 #endif
         /// <summary>The deviceMetadata property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DeviceMetadata? DeviceMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DeviceMetadata? DeviceMetadata { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DeviceMetadata DeviceMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DeviceMetadata DeviceMetadata { get; set; }
 #endif
         /// <summary>Specifies the evaluation context for the request. Optional generally; required for the tenant-scoped processContent action, where type must be agent. When omitted from other actions, the request uses the default tenant evaluation context.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.EvaluationScope? EvaluationScope { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.EvaluationScope? EvaluationScope { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.EvaluationScope EvaluationScope { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.EvaluationScope EvaluationScope { get; set; }
 #endif
         /// <summary>The integratedAppMetadata property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.IntegratedApplicationMetadata? IntegratedAppMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.IntegratedApplicationMetadata? IntegratedAppMetadata { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.IntegratedApplicationMetadata IntegratedAppMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.IntegratedApplicationMetadata IntegratedAppMetadata { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -73,13 +73,13 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>Metadata about the protected application. For an agent request, applicationLocation must be a policyLocationAgent. Required for agent requests; otherwise optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProtectedApplicationMetadata? ProtectedAppMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProtectedApplicationMetadata? ProtectedAppMetadata { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProtectedApplicationMetadata ProtectedAppMetadata { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProtectedApplicationMetadata ProtectedAppMetadata { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProcessContentRequest"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProcessContentRequest"/> and sets the default values.
         /// </summary>
         public ProcessContentRequest()
         {
@@ -88,12 +88,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProcessContentRequest"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProcessContentRequest"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProcessContentRequest CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProcessContentRequest CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProcessContentRequest();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProcessContentRequest();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -103,14 +103,14 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "activityMetadata", n => { ActivityMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ActivityMetadata>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ActivityMetadata.CreateFromDiscriminatorValue); } },
-                { "contentEntries", n => { ContentEntries = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProcessContentMetadataBase>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProcessContentMetadataBase.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "contextMetadata", n => { ContextMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContextMetadata>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContextMetadata.CreateFromDiscriminatorValue); } },
-                { "deviceMetadata", n => { DeviceMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DeviceMetadata>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DeviceMetadata.CreateFromDiscriminatorValue); } },
-                { "evaluationScope", n => { EvaluationScope = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.EvaluationScope>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.EvaluationScope.CreateFromDiscriminatorValue); } },
-                { "integratedAppMetadata", n => { IntegratedAppMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.IntegratedApplicationMetadata>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.IntegratedApplicationMetadata.CreateFromDiscriminatorValue); } },
+                { "activityMetadata", n => { ActivityMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ActivityMetadata>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ActivityMetadata.CreateFromDiscriminatorValue); } },
+                { "contentEntries", n => { ContentEntries = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProcessContentMetadataBase>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProcessContentMetadataBase.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "contextMetadata", n => { ContextMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContextMetadata>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContextMetadata.CreateFromDiscriminatorValue); } },
+                { "deviceMetadata", n => { DeviceMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DeviceMetadata>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DeviceMetadata.CreateFromDiscriminatorValue); } },
+                { "evaluationScope", n => { EvaluationScope = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.EvaluationScope>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.EvaluationScope.CreateFromDiscriminatorValue); } },
+                { "integratedAppMetadata", n => { IntegratedAppMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.IntegratedApplicationMetadata>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.IntegratedApplicationMetadata.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "protectedAppMetadata", n => { ProtectedAppMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProtectedApplicationMetadata>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProtectedApplicationMetadata.CreateFromDiscriminatorValue); } },
+                { "protectedAppMetadata", n => { ProtectedAppMetadata = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProtectedApplicationMetadata>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProtectedApplicationMetadata.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -120,14 +120,14 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ActivityMetadata>("activityMetadata", ActivityMetadata);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProcessContentMetadataBase>("contentEntries", ContentEntries);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContextMetadata>("contextMetadata", ContextMetadata);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DeviceMetadata>("deviceMetadata", DeviceMetadata);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.EvaluationScope>("evaluationScope", EvaluationScope);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.IntegratedApplicationMetadata>("integratedAppMetadata", IntegratedAppMetadata);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ActivityMetadata>("activityMetadata", ActivityMetadata);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProcessContentMetadataBase>("contentEntries", ContentEntries);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContextMetadata>("contextMetadata", ContextMetadata);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DeviceMetadata>("deviceMetadata", DeviceMetadata);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.EvaluationScope>("evaluationScope", EvaluationScope);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.IntegratedApplicationMetadata>("integratedAppMetadata", IntegratedAppMetadata);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ProtectedApplicationMetadata>("protectedAppMetadata", ProtectedAppMetadata);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ProtectedApplicationMetadata>("protectedAppMetadata", ProtectedAppMetadata);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

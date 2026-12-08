@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>The countStatistics property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupCountStatistics? CountStatistics { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupCountStatistics? CountStatistics { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupCountStatistics CountStatistics { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupCountStatistics CountStatistics { get; set; }
 #endif
         /// <summary>The display name of the backup policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupPolicyReport"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupPolicyReport"/> and sets the default values.
         /// </summary>
         public BackupPolicyReport()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupPolicyReport"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupPolicyReport"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupPolicyReport CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupPolicyReport CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupPolicyReport();
+            return new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupPolicyReport();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -72,7 +72,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "backupPolicyId", n => { BackupPolicyId = n.GetStringValue(); } },
-                { "countStatistics", n => { CountStatistics = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupCountStatistics>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupCountStatistics.CreateFromDiscriminatorValue); } },
+                { "countStatistics", n => { CountStatistics = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupCountStatistics>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupCountStatistics.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
@@ -85,7 +85,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("backupPolicyId", BackupPolicyId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupCountStatistics>("countStatistics", CountStatistics);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupCountStatistics>("countStatistics", CountStatistics);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);

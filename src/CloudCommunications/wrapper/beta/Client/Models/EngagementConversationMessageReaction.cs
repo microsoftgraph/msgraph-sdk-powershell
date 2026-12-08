@@ -5,35 +5,35 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models
 {
     /// <summary>
     /// A reaction to a conversation message.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class EngagementConversationMessageReaction : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Entity, IParsable
+    public partial class EngagementConversationMessageReaction : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Entity, IParsable
     {
         /// <summary>Date and time when the reaction was added. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CreatedDateTime { get; private set; }
         /// <summary>The reactionBy property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet? ReactionBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet? ReactionBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet ReactionBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet ReactionBy { get; set; }
 #endif
         /// <summary>Types of reactions to conversation messages.</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessageReactionType? ReactionType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessageReactionType? ReactionType { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessageReaction"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessageReaction"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessageReaction CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessageReaction CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessageReaction();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessageReaction();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -44,8 +44,8 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "reactionBy", n => { ReactionBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet.CreateFromDiscriminatorValue); } },
-                { "reactionType", n => { ReactionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessageReactionType>(); } },
+                { "reactionBy", n => { ReactionBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet.CreateFromDiscriminatorValue); } },
+                { "reactionType", n => { ReactionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessageReactionType>(); } },
             };
         }
         /// <summary>
@@ -56,8 +56,8 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet>("reactionBy", ReactionBy);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationMessageReactionType>("reactionType", ReactionType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet>("reactionBy", ReactionBy);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationMessageReactionType>("reactionType", ReactionType);
         }
     }
 }

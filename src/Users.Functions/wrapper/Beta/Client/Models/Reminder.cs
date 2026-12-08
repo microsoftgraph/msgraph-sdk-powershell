@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>The date, time and time zone that the event ends.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone? EventEndTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone? EventEndTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone EventEndTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone EventEndTime { get; set; }
 #endif
         /// <summary>The unique ID of the event. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,18 +41,18 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>The location of the event.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Location? EventLocation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Location? EventLocation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Location EventLocation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Location EventLocation { get; set; }
 #endif
         /// <summary>The date, time, and time zone that the event starts.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone? EventStartTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone? EventStartTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone EventStartTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone EventStartTime { get; set; }
 #endif
         /// <summary>The text of the event&apos;s subject line.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -81,13 +81,13 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>The date, time, and time zone that the reminder is set to occur.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone? ReminderFireTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone? ReminderFireTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone ReminderFireTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone ReminderFireTime { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Reminder"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Reminder"/> and sets the default values.
         /// </summary>
         public Reminder()
         {
@@ -96,12 +96,12 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Reminder"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Reminder"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Reminder CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Reminder CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Reminder();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Reminder();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -112,14 +112,14 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "changeKey", n => { ChangeKey = n.GetStringValue(); } },
-                { "eventEndTime", n => { EventEndTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "eventEndTime", n => { EventEndTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
                 { "eventId", n => { EventId = n.GetStringValue(); } },
-                { "eventLocation", n => { EventLocation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Location.CreateFromDiscriminatorValue); } },
-                { "eventStartTime", n => { EventStartTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "eventLocation", n => { EventLocation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Location.CreateFromDiscriminatorValue); } },
+                { "eventStartTime", n => { EventStartTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
                 { "eventSubject", n => { EventSubject = n.GetStringValue(); } },
                 { "eventWebLink", n => { EventWebLink = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "reminderFireTime", n => { ReminderFireTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "reminderFireTime", n => { ReminderFireTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -130,14 +130,14 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("changeKey", ChangeKey);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>("eventEndTime", EventEndTime);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>("eventEndTime", EventEndTime);
             writer.WriteStringValue("eventId", EventId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Location>("eventLocation", EventLocation);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>("eventStartTime", EventStartTime);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Location>("eventLocation", EventLocation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>("eventStartTime", EventStartTime);
             writer.WriteStringValue("eventSubject", EventSubject);
             writer.WriteStringValue("eventWebLink", EventWebLink);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DateTimeTimeZone>("reminderFireTime", ReminderFireTime);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DateTimeTimeZone>("reminderFireTime", ReminderFireTime);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

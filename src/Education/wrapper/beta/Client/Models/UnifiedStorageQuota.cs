@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class UnifiedStorageQuota : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class UnifiedStorageQuota : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The deleted property</summary>
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>The familyMembersUsage property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.FamilyMemberStorageQuota>? FamilyMembersUsage { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.FamilyMemberStorageQuota>? FamilyMembersUsage { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.FamilyMemberStorageQuota> FamilyMembersUsage { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.FamilyMemberStorageQuota> FamilyMembersUsage { get; set; }
 #endif
         /// <summary>The isPooledStorageEnabled property</summary>
         public bool? IsPooledStorageEnabled { get; set; }
@@ -37,10 +37,10 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>The breakdown of services contributing to the user&apos;s quota usage.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.ServiceStorageQuotaBreakdown>? Services { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ServiceStorageQuotaBreakdown>? Services { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.ServiceStorageQuotaBreakdown> Services { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ServiceStorageQuotaBreakdown> Services { get; set; }
 #endif
         /// <summary>Indicates the state of the storage space. The possible values are: normal, nearing, critical, full, and overLimit.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -57,12 +57,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.UnifiedStorageQuota"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.UnifiedStorageQuota"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.UnifiedStorageQuota CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.UnifiedStorageQuota CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.UnifiedStorageQuota();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.UnifiedStorageQuota();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,11 +73,11 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "deleted", n => { Deleted = n.GetLongValue(); } },
-                { "familyMembersUsage", n => { FamilyMembersUsage = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.FamilyMemberStorageQuota>(global::Microsoft.Graph.PowerShell.Education.Client.Models.FamilyMemberStorageQuota.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "familyMembersUsage", n => { FamilyMembersUsage = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.FamilyMemberStorageQuota>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.FamilyMemberStorageQuota.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isPooledStorageEnabled", n => { IsPooledStorageEnabled = n.GetBoolValue(); } },
                 { "manageWebUrl", n => { ManageWebUrl = n.GetStringValue(); } },
                 { "remaining", n => { Remaining = n.GetLongValue(); } },
-                { "services", n => { Services = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.ServiceStorageQuotaBreakdown>(global::Microsoft.Graph.PowerShell.Education.Client.Models.ServiceStorageQuotaBreakdown.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "services", n => { Services = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ServiceStorageQuotaBreakdown>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ServiceStorageQuotaBreakdown.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "state", n => { State = n.GetStringValue(); } },
                 { "total", n => { Total = n.GetLongValue(); } },
                 { "used", n => { Used = n.GetLongValue(); } },
@@ -92,11 +92,11 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteLongValue("deleted", Deleted);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.FamilyMemberStorageQuota>("familyMembersUsage", FamilyMembersUsage);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.FamilyMemberStorageQuota>("familyMembersUsage", FamilyMembersUsage);
             writer.WriteBoolValue("isPooledStorageEnabled", IsPooledStorageEnabled);
             writer.WriteStringValue("manageWebUrl", ManageWebUrl);
             writer.WriteLongValue("remaining", Remaining);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.ServiceStorageQuotaBreakdown>("services", Services);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ServiceStorageQuotaBreakdown>("services", Services);
             writer.WriteStringValue("state", State);
             writer.WriteLongValue("total", Total);
             writer.WriteLongValue("used", Used);

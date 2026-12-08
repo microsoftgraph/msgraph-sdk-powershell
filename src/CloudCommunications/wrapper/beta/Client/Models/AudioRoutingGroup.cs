@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AudioRoutingGroup : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Entity, IParsable
+    public partial class AudioRoutingGroup : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>List of receiving participant ids.</summary>
@@ -21,7 +21,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         public List<string> Receivers { get; set; }
 #endif
         /// <summary>The routingMode property</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RoutingMode? RoutingMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RoutingMode? RoutingMode { get; set; }
         /// <summary>List of source participant ids.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -33,12 +33,12 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.AudioRoutingGroup"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.AudioRoutingGroup"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.AudioRoutingGroup CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.AudioRoutingGroup CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.AudioRoutingGroup();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.AudioRoutingGroup();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -49,7 +49,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "receivers", n => { Receivers = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "routingMode", n => { RoutingMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RoutingMode>(); } },
+                { "routingMode", n => { RoutingMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RoutingMode>(); } },
                 { "sources", n => { Sources = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteCollectionOfPrimitiveValues<string>("receivers", Receivers);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RoutingMode>("routingMode", RoutingMode);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RoutingMode>("routingMode", RoutingMode);
             writer.WriteCollectionOfPrimitiveValues<string>("sources", Sources);
         }
     }

@@ -5,46 +5,46 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Teamwork : global::Microsoft.Graph.PowerShell.Teams.Client.Models.Entity, IParsable
+    public partial class Teamwork : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>A collection of deleted chats.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DeletedChat>? DeletedChats { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DeletedChat>? DeletedChats { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DeletedChat> DeletedChats { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DeletedChat> DeletedChats { get; set; }
 #endif
         /// <summary>A collection of deleted teams.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DeletedTeam>? DeletedTeams { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DeletedTeam>? DeletedTeams { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DeletedTeam> DeletedTeams { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DeletedTeam> DeletedTeams { get; set; }
 #endif
         /// <summary>The Teams devices provisioned for the tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDevice>? Devices { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDevice>? Devices { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDevice> Devices { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDevice> Devices { get; set; }
 #endif
         /// <summary>Indicates whether Microsoft Teams is enabled for the organization.</summary>
         public bool? IsTeamsEnabled { get; set; }
         /// <summary>The messaging functionality, including custom emojis.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkMessaging? Messaging { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkMessaging? Messaging { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkMessaging Messaging { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkMessaging Messaging { get; set; }
 #endif
         /// <summary>Represents the region of the organization or the tenant. The region value can be any region supported by the Teams payload. The possible values are: Americas, Europe and MiddleEast, Asia Pacific, UAE, Australia, Brazil, Canada, Switzerland, Germany, France, India, Japan, South Korea, Norway, Singapore, United Kingdom, South Africa, Sweden, Qatar, Poland, Italy, Israel, Spain, Mexico, USGov Community Cloud, USGov Community Cloud High, USGov Department of Defense, and China.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -57,36 +57,36 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>Represents tenant-wide settings for all Teams apps in the tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamsAppSettings? TeamsAppSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamsAppSettings? TeamsAppSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamsAppSettings TeamsAppSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamsAppSettings TeamsAppSettings { get; set; }
 #endif
         /// <summary>The templates associated with a team.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamTemplate>? TeamTemplates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamTemplate>? TeamTemplates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamTemplate> TeamTemplates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamTemplate> TeamTemplates { get; set; }
 #endif
         /// <summary>A workforce integration with shifts.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegration>? WorkforceIntegrations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegration>? WorkforceIntegrations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegration> WorkforceIntegrations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegration> WorkforceIntegrations { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.Teamwork"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Teamwork"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.Teamwork CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Teamwork CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.Teamwork();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Teamwork();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -96,15 +96,15 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "deletedChats", n => { DeletedChats = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DeletedChat>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.DeletedChat.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "deletedTeams", n => { DeletedTeams = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DeletedTeam>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.DeletedTeam.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "devices", n => { Devices = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDevice>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDevice.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deletedChats", n => { DeletedChats = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DeletedChat>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DeletedChat.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deletedTeams", n => { DeletedTeams = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DeletedTeam>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DeletedTeam.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "devices", n => { Devices = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDevice>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDevice.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isTeamsEnabled", n => { IsTeamsEnabled = n.GetBoolValue(); } },
-                { "messaging", n => { Messaging = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkMessaging>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkMessaging.CreateFromDiscriminatorValue); } },
+                { "messaging", n => { Messaging = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkMessaging>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkMessaging.CreateFromDiscriminatorValue); } },
                 { "region", n => { Region = n.GetStringValue(); } },
-                { "teamTemplates", n => { TeamTemplates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamTemplate>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamTemplate.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "teamsAppSettings", n => { TeamsAppSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamsAppSettings>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamsAppSettings.CreateFromDiscriminatorValue); } },
-                { "workforceIntegrations", n => { WorkforceIntegrations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegration>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegration.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "teamTemplates", n => { TeamTemplates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamTemplate>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamTemplate.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "teamsAppSettings", n => { TeamsAppSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamsAppSettings>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamsAppSettings.CreateFromDiscriminatorValue); } },
+                { "workforceIntegrations", n => { WorkforceIntegrations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegration>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegration.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -115,15 +115,15 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DeletedChat>("deletedChats", DeletedChats);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DeletedTeam>("deletedTeams", DeletedTeams);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDevice>("devices", Devices);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DeletedChat>("deletedChats", DeletedChats);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DeletedTeam>("deletedTeams", DeletedTeams);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDevice>("devices", Devices);
             writer.WriteBoolValue("isTeamsEnabled", IsTeamsEnabled);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkMessaging>("messaging", Messaging);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkMessaging>("messaging", Messaging);
             writer.WriteStringValue("region", Region);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamsAppSettings>("teamsAppSettings", TeamsAppSettings);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamTemplate>("teamTemplates", TeamTemplates);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegration>("workforceIntegrations", WorkforceIntegrations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamsAppSettings>("teamsAppSettings", TeamsAppSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamTemplate>("teamTemplates", TeamTemplates);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegration>("workforceIntegrations", WorkforceIntegrations);
         }
     }
 }

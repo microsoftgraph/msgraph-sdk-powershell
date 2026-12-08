@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EdiscoveryCaseMember : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class EdiscoveryCaseMember : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The display name of the eDiscovery case member. Allowed only for case members of type roleGroup.</summary>
@@ -21,7 +21,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string DisplayName { get; set; }
 #endif
         /// <summary>Specifies the recipient type of the eDiscovery case member. The possible values are: user, roleGroup, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RecipientType? RecipientType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RecipientType? RecipientType { get; set; }
         /// <summary>The smtp address of the eDiscovery case member. Allowed only for case members of type user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -33,12 +33,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseMember"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseMember"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseMember CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseMember CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCaseMember();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCaseMember();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -49,7 +49,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "recipientType", n => { RecipientType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RecipientType>(); } },
+                { "recipientType", n => { RecipientType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RecipientType>(); } },
                 { "smtpAddress", n => { SmtpAddress = n.GetStringValue(); } },
             };
         }
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RecipientType>("recipientType", RecipientType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RecipientType>("recipientType", RecipientType);
             writer.WriteStringValue("smtpAddress", SmtpAddress);
         }
     }

@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     /// <summary>
     /// Represents a booked appointment of a service by a customer in a business.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class BookingAppointment : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Entity, IParsable
+    public partial class BookingAppointment : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Entity, IParsable
     {
         /// <summary>Additional information that is sent to the customer when an appointment is confirmed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -58,10 +58,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>Represents location information for the bookingCustomer who is booking the appointment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Location? CustomerLocation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Location? CustomerLocation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Location CustomerLocation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Location CustomerLocation { get; set; }
 #endif
         /// <summary>The customer&apos;s name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -90,10 +90,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>A collection of the customer properties for an appointment. An appointment will contain a list of customer information and each unit will indicate the properties of a customer who is part of that appointment. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCustomerInformationBase>? Customers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCustomerInformationBase>? Customers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCustomerInformationBase> Customers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCustomerInformationBase> Customers { get; set; }
 #endif
         /// <summary>The time zone of the customer. For a list of possible values, see dateTimeTimeZone.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -108,10 +108,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>The end property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone? End { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone? End { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone End { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone End { get; set; }
 #endif
         /// <summary>The current number of customers in the appointment.</summary>
         public int? FilledAttendeesCount { get; private set; }
@@ -120,10 +120,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>The date, time, and time zone of the invoice for this appointment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone? InvoiceDate { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone? InvoiceDate { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone InvoiceDate { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone InvoiceDate { get; set; }
 #endif
         /// <summary>The ID of the invoice.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -134,7 +134,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         public string InvoiceId { get; set; }
 #endif
         /// <summary>The invoiceStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingInvoiceStatus? InvoiceStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingInvoiceStatus? InvoiceStatus { get; set; }
         /// <summary>The URL of the invoice in Microsoft Bookings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -176,14 +176,14 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>The regular price for an appointment for the specified bookingService.</summary>
         public double? Price { get; set; }
         /// <summary>Represents the type of pricing of a booking service.</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingPriceType? PriceType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingPriceType? PriceType { get; set; }
         /// <summary>The collection of customer reminders sent for this appointment. The value of this property is available only when reading this bookingAppointment by its ID.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingReminder>? Reminders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingReminder>? Reminders { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingReminder> Reminders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingReminder> Reminders { get; set; }
 #endif
         /// <summary>Another tracking ID for the appointment, if the appointment was created directly by the customer on the scheduling page, as opposed to by a staff member on behalf of customer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -204,10 +204,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>The location where the service is delivered.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Location? ServiceLocation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Location? ServiceLocation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Location ServiceLocation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Location ServiceLocation { get; set; }
 #endif
         /// <summary>The name of the bookingService associated with this appointment.This property is optional when creating a new appointment. If not specified, it is computed from the service associated with the appointment by the serviceId property.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -238,20 +238,20 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>The start property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone? Start { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone? Start { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone Start { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone Start { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingAppointment"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingAppointment"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingAppointment CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingAppointment CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingAppointment();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingAppointment();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -267,19 +267,19 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "customerEmailAddress", n => { CustomerEmailAddress = n.GetStringValue(); } },
                 { "customerId", n => { CustomerId = n.GetStringValue(); } },
-                { "customerLocation", n => { CustomerLocation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Location.CreateFromDiscriminatorValue); } },
+                { "customerLocation", n => { CustomerLocation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Location.CreateFromDiscriminatorValue); } },
                 { "customerName", n => { CustomerName = n.GetStringValue(); } },
                 { "customerNotes", n => { CustomerNotes = n.GetStringValue(); } },
                 { "customerPhone", n => { CustomerPhone = n.GetStringValue(); } },
                 { "customerTimeZone", n => { CustomerTimeZone = n.GetStringValue(); } },
-                { "customers", n => { Customers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCustomerInformationBase>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCustomerInformationBase.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "customers", n => { Customers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCustomerInformationBase>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCustomerInformationBase.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "duration", n => { Duration = n.GetTimeSpanValue(); } },
-                { "end", n => { End = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "end", n => { End = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
                 { "filledAttendeesCount", n => { FilledAttendeesCount = n.GetIntValue(); } },
                 { "invoiceAmount", n => { InvoiceAmount = n.GetDoubleValue(); } },
-                { "invoiceDate", n => { InvoiceDate = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "invoiceDate", n => { InvoiceDate = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
                 { "invoiceId", n => { InvoiceId = n.GetStringValue(); } },
-                { "invoiceStatus", n => { InvoiceStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingInvoiceStatus>(); } },
+                { "invoiceStatus", n => { InvoiceStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingInvoiceStatus>(); } },
                 { "invoiceUrl", n => { InvoiceUrl = n.GetStringValue(); } },
                 { "isCustomerAllowedToManageBooking", n => { IsCustomerAllowedToManageBooking = n.GetBoolValue(); } },
                 { "isLocationOnline", n => { IsLocationOnline = n.GetBoolValue(); } },
@@ -291,16 +291,16 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
                 { "postBuffer", n => { PostBuffer = n.GetTimeSpanValue(); } },
                 { "preBuffer", n => { PreBuffer = n.GetTimeSpanValue(); } },
                 { "price", n => { Price = n.GetDoubleValue(); } },
-                { "priceType", n => { PriceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingPriceType>(); } },
-                { "reminders", n => { Reminders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingReminder>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingReminder.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "priceType", n => { PriceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingPriceType>(); } },
+                { "reminders", n => { Reminders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingReminder>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingReminder.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "selfServiceAppointmentId", n => { SelfServiceAppointmentId = n.GetStringValue(); } },
                 { "serviceId", n => { ServiceId = n.GetStringValue(); } },
-                { "serviceLocation", n => { ServiceLocation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Location.CreateFromDiscriminatorValue); } },
+                { "serviceLocation", n => { ServiceLocation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Location.CreateFromDiscriminatorValue); } },
                 { "serviceName", n => { ServiceName = n.GetStringValue(); } },
                 { "serviceNotes", n => { ServiceNotes = n.GetStringValue(); } },
                 { "smsNotificationsEnabled", n => { SmsNotificationsEnabled = n.GetBoolValue(); } },
                 { "staffMemberIds", n => { StaffMemberIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "start", n => { Start = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "start", n => { Start = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -317,17 +317,17 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("customerEmailAddress", CustomerEmailAddress);
             writer.WriteStringValue("customerId", CustomerId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Location>("customerLocation", CustomerLocation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Location>("customerLocation", CustomerLocation);
             writer.WriteStringValue("customerName", CustomerName);
             writer.WriteStringValue("customerNotes", CustomerNotes);
             writer.WriteStringValue("customerPhone", CustomerPhone);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCustomerInformationBase>("customers", Customers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCustomerInformationBase>("customers", Customers);
             writer.WriteStringValue("customerTimeZone", CustomerTimeZone);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone>("end", End);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone>("end", End);
             writer.WriteDoubleValue("invoiceAmount", InvoiceAmount);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone>("invoiceDate", InvoiceDate);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone>("invoiceDate", InvoiceDate);
             writer.WriteStringValue("invoiceId", InvoiceId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingInvoiceStatus>("invoiceStatus", InvoiceStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingInvoiceStatus>("invoiceStatus", InvoiceStatus);
             writer.WriteStringValue("invoiceUrl", InvoiceUrl);
             writer.WriteBoolValue("isCustomerAllowedToManageBooking", IsCustomerAllowedToManageBooking);
             writer.WriteBoolValue("isLocationOnline", IsLocationOnline);
@@ -339,16 +339,16 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
             writer.WriteTimeSpanValue("postBuffer", PostBuffer);
             writer.WriteTimeSpanValue("preBuffer", PreBuffer);
             writer.WriteDoubleValue("price", Price);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingPriceType>("priceType", PriceType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingReminder>("reminders", Reminders);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingPriceType>("priceType", PriceType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingReminder>("reminders", Reminders);
             writer.WriteStringValue("selfServiceAppointmentId", SelfServiceAppointmentId);
             writer.WriteStringValue("serviceId", ServiceId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Location>("serviceLocation", ServiceLocation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Location>("serviceLocation", ServiceLocation);
             writer.WriteStringValue("serviceName", ServiceName);
             writer.WriteStringValue("serviceNotes", ServiceNotes);
             writer.WriteBoolValue("smsNotificationsEnabled", SmsNotificationsEnabled);
             writer.WriteCollectionOfPrimitiveValues<string>("staffMemberIds", StaffMemberIds);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DateTimeTimeZone>("start", Start);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DateTimeTimeZone>("start", Start);
         }
     }
 }

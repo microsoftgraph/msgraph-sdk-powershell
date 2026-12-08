@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class HealthIssue : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class HealthIssue : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Contains additional information about the issue, such as a list of items to fix.</summary>
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public List<string> DomainNames { get; set; }
 #endif
         /// <summary>The type of the health issue. The possible values are: sensor, global, unknownFutureValue. For a list of all health issues and their identifiers, see Microsoft Defender for Identity health issues.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HealthIssueType? HealthIssueType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HealthIssueType? HealthIssueType { get; set; }
         /// <summary>The type identifier of the health issue. For a list of all health issues and their identifiers, see Microsoft Defender for Identity health issues.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -83,18 +83,18 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public List<string> SensorDNSNames { get; set; }
 #endif
         /// <summary>The severity of the health issue. The possible values are: low, medium, high, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HealthIssueSeverity? Severity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HealthIssueSeverity? Severity { get; set; }
         /// <summary>The status of the health issue. The possible values are: open, closed, suppressed, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HealthIssueStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HealthIssueStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HealthIssue"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HealthIssue"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HealthIssue CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HealthIssue CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HealthIssue();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HealthIssue();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -109,14 +109,14 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "domainNames", n => { DomainNames = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "healthIssueType", n => { HealthIssueType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HealthIssueType>(); } },
+                { "healthIssueType", n => { HealthIssueType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HealthIssueType>(); } },
                 { "issueTypeId", n => { IssueTypeId = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "recommendations", n => { Recommendations = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "recommendedActionCommands", n => { RecommendedActionCommands = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "sensorDNSNames", n => { SensorDNSNames = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HealthIssueSeverity>(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HealthIssueStatus>(); } },
+                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HealthIssueSeverity>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HealthIssueStatus>(); } },
             };
         }
         /// <summary>
@@ -132,14 +132,14 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteCollectionOfPrimitiveValues<string>("domainNames", DomainNames);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HealthIssueType>("healthIssueType", HealthIssueType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HealthIssueType>("healthIssueType", HealthIssueType);
             writer.WriteStringValue("issueTypeId", IssueTypeId);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteCollectionOfPrimitiveValues<string>("recommendations", Recommendations);
             writer.WriteCollectionOfPrimitiveValues<string>("recommendedActionCommands", RecommendedActionCommands);
             writer.WriteCollectionOfPrimitiveValues<string>("sensorDNSNames", SensorDNSNames);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HealthIssueSeverity>("severity", Severity);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HealthIssueStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HealthIssueSeverity>("severity", Severity);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HealthIssueStatus>("status", Status);
         }
     }
 }

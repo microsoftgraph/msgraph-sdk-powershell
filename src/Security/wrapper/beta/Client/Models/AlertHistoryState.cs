@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public List<string> Comments { get; set; }
 #endif
         /// <summary>Analyst feedback on the alert in this update. The possible values are: unknown, truePositive, falsePositive, benignPositive.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.AlertFeedback? Feedback { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AlertFeedback? Feedback { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -49,7 +49,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Alert status value (if updated). The possible values are: unknown, newAlert, inProgress, resolved, dismissed.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.AlertStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AlertStatus? Status { get; set; }
         /// <summary>Date and time of the alert update. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z</summary>
         public DateTimeOffset? UpdatedDateTime { get; set; }
         /// <summary>UPN of the signed-in user that updated the alert (taken from the bearer token - if in user/delegated auth mode).</summary>
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string User { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.AlertHistoryState"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AlertHistoryState"/> and sets the default values.
         /// </summary>
         public AlertHistoryState()
         {
@@ -70,12 +70,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.AlertHistoryState"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AlertHistoryState"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.AlertHistoryState CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AlertHistoryState CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.AlertHistoryState();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AlertHistoryState();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -88,9 +88,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "appId", n => { AppId = n.GetStringValue(); } },
                 { "assignedTo", n => { AssignedTo = n.GetStringValue(); } },
                 { "comments", n => { Comments = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "feedback", n => { Feedback = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.AlertFeedback>(); } },
+                { "feedback", n => { Feedback = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AlertFeedback>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.AlertStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AlertStatus>(); } },
                 { "updatedDateTime", n => { UpdatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "user", n => { User = n.GetStringValue(); } },
             };
@@ -105,9 +105,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteStringValue("appId", AppId);
             writer.WriteStringValue("assignedTo", AssignedTo);
             writer.WriteCollectionOfPrimitiveValues<string>("comments", Comments);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.AlertFeedback>("feedback", Feedback);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AlertFeedback>("feedback", Feedback);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.AlertStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AlertStatus>("status", Status);
             writer.WriteDateTimeOffsetValue("updatedDateTime", UpdatedDateTime);
             writer.WriteStringValue("user", User);
             writer.WriteAdditionalData(AdditionalData);

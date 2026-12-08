@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -33,10 +33,10 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         /// <summary>The properties property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType? Properties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType? Properties { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType Properties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType Properties { get; set; }
 #endif
         /// <summary>Name of the resource type.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         public string ResourceType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.BaselineResource"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.BaselineResource"/> and sets the default values.
         /// </summary>
         public BaselineResource()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.BaselineResource"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.BaselineResource"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.BaselineResource CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.BaselineResource CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.BaselineResource();
+            return new global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.BaselineResource();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,7 +73,7 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "properties", n => { Properties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType>(global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType.CreateFromDiscriminatorValue); } },
+                { "properties", n => { Properties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType>(global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType.CreateFromDiscriminatorValue); } },
                 { "resourceType", n => { ResourceType = n.GetStringValue(); } },
             };
         }
@@ -86,7 +86,7 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType>("properties", Properties);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType>("properties", Properties);
             writer.WriteStringValue("resourceType", ResourceType);
             writer.WriteAdditionalData(AdditionalData);
         }

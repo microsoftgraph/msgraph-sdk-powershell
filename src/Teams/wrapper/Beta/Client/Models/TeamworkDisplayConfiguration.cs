@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,20 +17,20 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>The list of configured displays. Applicable only for Microsoft Teams Rooms devices.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkConfiguredPeripheral>? ConfiguredDisplays { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkConfiguredPeripheral>? ConfiguredDisplays { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkConfiguredPeripheral> ConfiguredDisplays { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkConfiguredPeripheral> ConfiguredDisplays { get; set; }
 #endif
         /// <summary>Total number of connected displays, including the inbuilt display. Applicable only for Teams Rooms devices.</summary>
         public int? DisplayCount { get; set; }
         /// <summary>Configuration for the inbuilt display. Not applicable for Teams Rooms devices.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDisplayScreenConfiguration? InBuiltDisplayScreenConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDisplayScreenConfiguration? InBuiltDisplayScreenConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDisplayScreenConfiguration InBuiltDisplayScreenConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDisplayScreenConfiguration InBuiltDisplayScreenConfiguration { get; set; }
 #endif
         /// <summary>True if content duplication is allowed. Applicable only for Teams Rooms devices.</summary>
         public bool? IsContentDuplicationAllowed { get; set; }
@@ -45,7 +45,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDisplayConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDisplayConfiguration"/> and sets the default values.
         /// </summary>
         public TeamworkDisplayConfiguration()
         {
@@ -54,12 +54,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDisplayConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDisplayConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDisplayConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDisplayConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDisplayConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDisplayConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -69,9 +69,9 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "configuredDisplays", n => { ConfiguredDisplays = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkConfiguredPeripheral>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkConfiguredPeripheral.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "configuredDisplays", n => { ConfiguredDisplays = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkConfiguredPeripheral>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkConfiguredPeripheral.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "displayCount", n => { DisplayCount = n.GetIntValue(); } },
-                { "inBuiltDisplayScreenConfiguration", n => { InBuiltDisplayScreenConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDisplayScreenConfiguration>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDisplayScreenConfiguration.CreateFromDiscriminatorValue); } },
+                { "inBuiltDisplayScreenConfiguration", n => { InBuiltDisplayScreenConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDisplayScreenConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDisplayScreenConfiguration.CreateFromDiscriminatorValue); } },
                 { "isContentDuplicationAllowed", n => { IsContentDuplicationAllowed = n.GetBoolValue(); } },
                 { "isDualDisplayModeEnabled", n => { IsDualDisplayModeEnabled = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
@@ -84,9 +84,9 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkConfiguredPeripheral>("configuredDisplays", ConfiguredDisplays);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkConfiguredPeripheral>("configuredDisplays", ConfiguredDisplays);
             writer.WriteIntValue("displayCount", DisplayCount);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDisplayScreenConfiguration>("inBuiltDisplayScreenConfiguration", InBuiltDisplayScreenConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDisplayScreenConfiguration>("inBuiltDisplayScreenConfiguration", InBuiltDisplayScreenConfiguration);
             writer.WriteBoolValue("isContentDuplicationAllowed", IsContentDuplicationAllowed);
             writer.WriteBoolValue("isDualDisplayModeEnabled", IsDualDisplayModeEnabled);
             writer.WriteStringValue("@odata.type", OdataType);

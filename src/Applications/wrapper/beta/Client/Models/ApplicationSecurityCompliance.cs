@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -19,9 +19,9 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>Indicates whether the application complies with the Children’s Online Privacy Protection Act (COPPA).</summary>
         public bool? Coppa { get; set; }
         /// <summary>Specifies the Cloud Security Alliance (CSA) Security, Trust &amp; Assurance Registry (STAR) certification level. The possible values are: none, attestation, certification, continuousMonitoring, cStarAssessment, selfAssessment, notSupported, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.CsaStarLevel? CsaStar { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.CsaStarLevel? CsaStar { get; set; }
         /// <summary>Specifies the Federal Risk and Authorization Management Program (FedRAMP) certification level. The possible values are: none, high, liSaas, low, moderate, notSupported, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.FedRampLevel? FedRamp { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.FedRampLevel? FedRamp { get; set; }
         /// <summary>Indicates whether the application complies with the Family Educational Rights and Privacy Act (FERPA).</summary>
         public bool? Ferpa { get; set; }
         /// <summary>Indicates whether the application meets Federal Financial Institutions Examination Council (FFIEC) requirements.</summary>
@@ -63,7 +63,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Specifies the Payment Card Industry (PCI) Data Security Standard (DSS) version the application complies with. The possible values are: none, v321, v4, notSupported, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.PciVersion? Pci { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PciVersion? Pci { get; set; }
         /// <summary>Indicates whether the application complies with the EU–U.S. Privacy Shield framework for cross-border data transfers.</summary>
         public bool? PrivacyShield { get; set; }
         /// <summary>Indicates whether the application previously adhered to the U.S.–EU Safe Harbor data transfer framework.</summary>
@@ -83,7 +83,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>Indicates whether the application complies with U.S. Trade Representative (USTR) data and trade protection requirements.</summary>
         public bool? Ustr { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationSecurityCompliance"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationSecurityCompliance"/> and sets the default values.
         /// </summary>
         public ApplicationSecurityCompliance()
         {
@@ -92,12 +92,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationSecurityCompliance"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationSecurityCompliance"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationSecurityCompliance CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationSecurityCompliance CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationSecurityCompliance();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationSecurityCompliance();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -109,8 +109,8 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             {
                 { "cobit", n => { Cobit = n.GetBoolValue(); } },
                 { "coppa", n => { Coppa = n.GetBoolValue(); } },
-                { "csaStar", n => { CsaStar = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.CsaStarLevel>(); } },
-                { "fedRamp", n => { FedRamp = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.FedRampLevel>(); } },
+                { "csaStar", n => { CsaStar = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.CsaStarLevel>(); } },
+                { "fedRamp", n => { FedRamp = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.FedRampLevel>(); } },
                 { "ferpa", n => { Ferpa = n.GetBoolValue(); } },
                 { "ffiec", n => { Ffiec = n.GetBoolValue(); } },
                 { "finra", n => { Finra = n.GetBoolValue(); } },
@@ -128,7 +128,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
                 { "itar", n => { Itar = n.GetBoolValue(); } },
                 { "jerichoForumCommandments", n => { JerichoForumCommandments = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "pci", n => { Pci = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.PciVersion>(); } },
+                { "pci", n => { Pci = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PciVersion>(); } },
                 { "privacyShield", n => { PrivacyShield = n.GetBoolValue(); } },
                 { "safeHarbor", n => { SafeHarbor = n.GetBoolValue(); } },
                 { "soc1", n => { Soc1 = n.GetBoolValue(); } },
@@ -149,8 +149,8 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("cobit", Cobit);
             writer.WriteBoolValue("coppa", Coppa);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.CsaStarLevel>("csaStar", CsaStar);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.FedRampLevel>("fedRamp", FedRamp);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.CsaStarLevel>("csaStar", CsaStar);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.FedRampLevel>("fedRamp", FedRamp);
             writer.WriteBoolValue("ferpa", Ferpa);
             writer.WriteBoolValue("ffiec", Ffiec);
             writer.WriteBoolValue("finra", Finra);
@@ -168,7 +168,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             writer.WriteBoolValue("itar", Itar);
             writer.WriteBoolValue("jerichoForumCommandments", JerichoForumCommandments);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.PciVersion>("pci", Pci);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PciVersion>("pci", Pci);
             writer.WriteBoolValue("privacyShield", PrivacyShield);
             writer.WriteBoolValue("safeHarbor", SafeHarbor);
             writer.WriteBoolValue("soc1", Soc1);

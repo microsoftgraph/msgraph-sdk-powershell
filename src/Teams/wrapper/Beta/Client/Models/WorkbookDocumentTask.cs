@@ -5,54 +5,54 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WorkbookDocumentTask : global::Microsoft.Graph.PowerShell.Teams.Client.Models.Entity, IParsable
+    public partial class WorkbookDocumentTask : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>A collection of user identities the task is assigned to.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity>? Assignees { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity>? Assignees { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity> Assignees { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity> Assignees { get; set; }
 #endif
         /// <summary>A collection of task change histories.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookDocumentTaskChange>? Changes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookDocumentTaskChange>? Changes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookDocumentTaskChange> Changes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookDocumentTaskChange> Changes { get; set; }
 #endif
         /// <summary>The comment that the task is associated with.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookComment? Comment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookComment? Comment { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookComment Comment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookComment Comment { get; set; }
 #endif
         /// <summary>The identity of the user who completed the task. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity? CompletedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity? CompletedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity CompletedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity CompletedBy { get; set; }
 #endif
         /// <summary>Date and time when the task was completed. Nullable. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CompletedDateTime { get; set; }
         /// <summary>A user identity that creates the task. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity CreatedBy { get; set; }
 #endif
         /// <summary>Date and time when the task was created. Nullable. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -63,10 +63,10 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>Start and due date of the task. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookDocumentTaskSchedule? StartAndDueDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookDocumentTaskSchedule? StartAndDueDateTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookDocumentTaskSchedule StartAndDueDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookDocumentTaskSchedule StartAndDueDateTime { get; set; }
 #endif
         /// <summary>The title of the task.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -79,12 +79,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookDocumentTask"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookDocumentTask"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookDocumentTask CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookDocumentTask CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookDocumentTask();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookDocumentTask();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -94,16 +94,16 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignees", n => { Assignees = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "changes", n => { Changes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookDocumentTaskChange>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookDocumentTaskChange.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "comment", n => { Comment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookComment>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookComment.CreateFromDiscriminatorValue); } },
-                { "completedBy", n => { CompletedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity.CreateFromDiscriminatorValue); } },
+                { "assignees", n => { Assignees = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "changes", n => { Changes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookDocumentTaskChange>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookDocumentTaskChange.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "comment", n => { Comment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookComment>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookComment.CreateFromDiscriminatorValue); } },
+                { "completedBy", n => { CompletedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity.CreateFromDiscriminatorValue); } },
                 { "completedDateTime", n => { CompletedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "percentComplete", n => { PercentComplete = n.GetIntValue(); } },
                 { "priority", n => { Priority = n.GetIntValue(); } },
-                { "startAndDueDateTime", n => { StartAndDueDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookDocumentTaskSchedule>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookDocumentTaskSchedule.CreateFromDiscriminatorValue); } },
+                { "startAndDueDateTime", n => { StartAndDueDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookDocumentTaskSchedule>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookDocumentTaskSchedule.CreateFromDiscriminatorValue); } },
                 { "title", n => { Title = n.GetStringValue(); } },
             };
         }
@@ -115,16 +115,16 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity>("assignees", Assignees);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookDocumentTaskChange>("changes", Changes);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookComment>("comment", Comment);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity>("completedBy", CompletedBy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity>("assignees", Assignees);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookDocumentTaskChange>("changes", Changes);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookComment>("comment", Comment);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity>("completedBy", CompletedBy);
             writer.WriteDateTimeOffsetValue("completedDateTime", CompletedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookEmailIdentity>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookEmailIdentity>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteIntValue("percentComplete", PercentComplete);
             writer.WriteIntValue("priority", Priority);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkbookDocumentTaskSchedule>("startAndDueDateTime", StartAndDueDateTime);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkbookDocumentTaskSchedule>("startAndDueDateTime", StartAndDueDateTime);
             writer.WriteStringValue("title", Title);
         }
     }

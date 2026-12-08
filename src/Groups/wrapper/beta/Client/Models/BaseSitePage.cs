@@ -5,22 +5,22 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class BaseSitePage : global::Microsoft.Graph.PowerShell.Groups.Client.Models.BaseItem, IParsable
+    public partial class BaseSitePage : global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.BaseItem, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The name of the page layout of the page. The possible values are: microsoftReserved, article, home, unknownFutureValue, newsLink. Use the Prefer: include-unknown-enum-members request header to get the following members in this evolvable enum: newsLink.</summary>
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PageLayoutType? PageLayout { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PageLayoutType? PageLayout { get; set; }
         /// <summary>The publishing status and the MM.mm version of the page.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PublicationFacet? PublishingState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PublicationFacet? PublishingState { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PublicationFacet PublishingState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PublicationFacet PublishingState { get; set; }
 #endif
         /// <summary>Title of the sitePage.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -31,7 +31,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         public string Title { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.BaseSitePage"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.BaseSitePage"/> and sets the default values.
         /// </summary>
         public BaseSitePage() : base()
         {
@@ -40,16 +40,16 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.BaseSitePage"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.BaseSitePage"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Groups.Client.Models.BaseSitePage CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.BaseSitePage CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.pageTemplate" => new global::Microsoft.Graph.PowerShell.Groups.Client.Models.PageTemplate(),
-                _ => new global::Microsoft.Graph.PowerShell.Groups.Client.Models.BaseSitePage(),
+                "#microsoft.graph.pageTemplate" => new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PageTemplate(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.BaseSitePage(),
             };
         }
         /// <summary>
@@ -60,8 +60,8 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "pageLayout", n => { PageLayout = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PageLayoutType>(); } },
-                { "publishingState", n => { PublishingState = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PublicationFacet>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.PublicationFacet.CreateFromDiscriminatorValue); } },
+                { "pageLayout", n => { PageLayout = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PageLayoutType>(); } },
+                { "publishingState", n => { PublishingState = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PublicationFacet>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PublicationFacet.CreateFromDiscriminatorValue); } },
                 { "title", n => { Title = n.GetStringValue(); } },
             };
         }
@@ -73,8 +73,8 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PageLayoutType>("pageLayout", PageLayout);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PublicationFacet>("publishingState", PublishingState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PageLayoutType>("pageLayout", PageLayout);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PublicationFacet>("publishingState", PublishingState);
             writer.WriteStringValue("title", Title);
         }
     }

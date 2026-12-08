@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Prompt : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class Prompt : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Input content to the prompt.</summary>
@@ -25,28 +25,28 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         /// <summary>Collection of evaluations</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Evaluation>? Evaluations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Evaluation>? Evaluations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Evaluation> Evaluations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Evaluation> Evaluations { get; set; }
 #endif
         /// <summary>Not implemented.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Dictionary? Inputs { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Dictionary? Inputs { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Dictionary Inputs { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Dictionary Inputs { get; set; }
 #endif
         /// <summary>Last modified time.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Skill Input descriptor.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.SkillInputDescriptor>? SkillInputDescriptors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.SkillInputDescriptor>? SkillInputDescriptors { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.SkillInputDescriptor> SkillInputDescriptors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.SkillInputDescriptor> SkillInputDescriptors { get; set; }
 #endif
         /// <summary>Skill name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -57,16 +57,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         public string SkillName { get; set; }
 #endif
         /// <summary>The type property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PromptType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PromptType? Type { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Prompt"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Prompt"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Prompt CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Prompt CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Prompt();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Prompt();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -78,12 +78,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
             {
                 { "content", n => { Content = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "evaluations", n => { Evaluations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Evaluation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Evaluation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "inputs", n => { Inputs = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Dictionary>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Dictionary.CreateFromDiscriminatorValue); } },
+                { "evaluations", n => { Evaluations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Evaluation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Evaluation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "inputs", n => { Inputs = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Dictionary>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Dictionary.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "skillInputDescriptors", n => { SkillInputDescriptors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.SkillInputDescriptor>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.SkillInputDescriptor.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "skillInputDescriptors", n => { SkillInputDescriptors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.SkillInputDescriptor>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.SkillInputDescriptor.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "skillName", n => { SkillName = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PromptType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PromptType>(); } },
             };
         }
         /// <summary>
@@ -96,12 +96,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
             base.Serialize(writer);
             writer.WriteStringValue("content", Content);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Evaluation>("evaluations", Evaluations);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Dictionary>("inputs", Inputs);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Evaluation>("evaluations", Evaluations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Dictionary>("inputs", Inputs);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.SkillInputDescriptor>("skillInputDescriptors", SkillInputDescriptors);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.SkillInputDescriptor>("skillInputDescriptors", SkillInputDescriptors);
             writer.WriteStringValue("skillName", SkillName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PromptType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PromptType>("type", Type);
         }
     }
 }

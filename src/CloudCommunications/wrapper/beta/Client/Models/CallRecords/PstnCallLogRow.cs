@@ -5,15 +5,15 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PstnCallLogRow : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.CallLogRow, IParsable
+    public partial class PstnCallLogRow : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.CallLogRow, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The source of the call duration data. If the call uses a third-party telecommunications operator via the Operator Connect Program, the operator may provide their own call duration data. In this case, the property value is operator. Otherwise, the value is microsoft.</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnCallDurationSource? CallDurationSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnCallDurationSource? CallDurationSource { get; set; }
         /// <summary>Number of the user or bot who received the call (E.164).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -163,12 +163,12 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnCallLogRow"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnCallLogRow"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnCallLogRow CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnCallLogRow CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnCallLogRow();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnCallLogRow();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -178,7 +178,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "callDurationSource", n => { CallDurationSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnCallDurationSource>(); } },
+                { "callDurationSource", n => { CallDurationSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnCallDurationSource>(); } },
                 { "callId", n => { CallId = n.GetStringValue(); } },
                 { "callType", n => { CallType = n.GetStringValue(); } },
                 { "calleeNumber", n => { CalleeNumber = n.GetStringValue(); } },
@@ -211,7 +211,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnCallDurationSource>("callDurationSource", CallDurationSource);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnCallDurationSource>("callDurationSource", CallDurationSource);
             writer.WriteStringValue("calleeNumber", CalleeNumber);
             writer.WriteStringValue("callerNumber", CallerNumber);
             writer.WriteStringValue("callId", CallId);

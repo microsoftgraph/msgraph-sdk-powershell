@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,7 +23,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string ApplicabilityEvaluationError { get; set; }
 #endif
         /// <summary>The appliedPolicyEffects property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.PolicyEffect? AppliedPolicyEffects { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PolicyEffect? AppliedPolicyEffects { get; set; }
         /// <summary>The assignedPolicyDisplayName property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -51,10 +51,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The fetchDetails property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.FetchDetail>? FetchDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FetchDetail>? FetchDetails { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.FetchDetail> FetchDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FetchDetail> FetchDetails { get; set; }
 #endif
         /// <summary>The isApplicable property</summary>
         public bool? IsApplicable { get; set; }
@@ -95,7 +95,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string PolicyVersion { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.PolicyEvaluationDetail"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PolicyEvaluationDetail"/> and sets the default values.
         /// </summary>
         public PolicyEvaluationDetail()
         {
@@ -104,12 +104,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.PolicyEvaluationDetail"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PolicyEvaluationDetail"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Reports.Client.Models.PolicyEvaluationDetail CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PolicyEvaluationDetail CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.PolicyEvaluationDetail();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PolicyEvaluationDetail();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -120,11 +120,11 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "applicabilityEvaluationError", n => { ApplicabilityEvaluationError = n.GetStringValue(); } },
-                { "appliedPolicyEffects", n => { AppliedPolicyEffects = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.PolicyEffect>(); } },
+                { "appliedPolicyEffects", n => { AppliedPolicyEffects = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PolicyEffect>(); } },
                 { "assignedPolicyDisplayName", n => { AssignedPolicyDisplayName = n.GetStringValue(); } },
                 { "assignmentUniqueName", n => { AssignmentUniqueName = n.GetStringValue(); } },
                 { "evaluationError", n => { EvaluationError = n.GetStringValue(); } },
-                { "fetchDetails", n => { FetchDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.FetchDetail>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.FetchDetail.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "fetchDetails", n => { FetchDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FetchDetail>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FetchDetail.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isApplicable", n => { IsApplicable = n.GetBoolValue(); } },
                 { "isCompliant", n => { IsCompliant = n.GetBoolValue(); } },
                 { "isEnforced", n => { IsEnforced = n.GetBoolValue(); } },
@@ -142,11 +142,11 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("applicabilityEvaluationError", ApplicabilityEvaluationError);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.PolicyEffect>("appliedPolicyEffects", AppliedPolicyEffects);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PolicyEffect>("appliedPolicyEffects", AppliedPolicyEffects);
             writer.WriteStringValue("assignedPolicyDisplayName", AssignedPolicyDisplayName);
             writer.WriteStringValue("assignmentUniqueName", AssignmentUniqueName);
             writer.WriteStringValue("evaluationError", EvaluationError);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.FetchDetail>("fetchDetails", FetchDetails);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FetchDetail>("fetchDetails", FetchDetails);
             writer.WriteBoolValue("isApplicable", IsApplicable);
             writer.WriteBoolValue("isCompliant", IsCompliant);
             writer.WriteBoolValue("isEnforced", IsEnforced);

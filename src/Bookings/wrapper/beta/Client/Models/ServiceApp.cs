@@ -5,46 +5,46 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ServiceApp : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Entity, IParsable
+    public partial class ServiceApp : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The Entra ID application ID.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity? Application { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity? Application { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity Application { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity Application { get; set; }
 #endif
         /// <summary>Timestamp of the effective activation of the service app.</summary>
         public DateTimeOffset? EffectiveDateTime { get; set; }
         /// <summary>Identity of the person who last modified the entity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>Timestamp of the last modification of the entity.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Timestamp of the creation of the service app entity.</summary>
         public DateTimeOffset? RegistrationDateTime { get; set; }
         /// <summary>The status of the service app. This value indicates whether or not the application can be used to control the backup service. The possible values are: inactive, active, pendingActive, pendingInactive, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ServiceAppStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ServiceAppStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ServiceApp"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ServiceApp"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ServiceApp CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ServiceApp CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ServiceApp();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ServiceApp();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -54,12 +54,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "application", n => { Application = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity.CreateFromDiscriminatorValue); } },
+                { "application", n => { Application = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity.CreateFromDiscriminatorValue); } },
                 { "effectiveDateTime", n => { EffectiveDateTime = n.GetDateTimeOffsetValue(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "registrationDateTime", n => { RegistrationDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ServiceAppStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ServiceAppStatus>(); } },
             };
         }
         /// <summary>
@@ -70,12 +70,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity>("application", Application);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity>("application", Application);
             writer.WriteDateTimeOffsetValue("effectiveDateTime", EffectiveDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteDateTimeOffsetValue("registrationDateTime", RegistrationDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ServiceAppStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ServiceAppStatus>("status", Status);
         }
     }
 }

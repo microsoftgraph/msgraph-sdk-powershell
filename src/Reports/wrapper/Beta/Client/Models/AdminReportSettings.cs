@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AdminReportSettings : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class AdminReportSettings : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>If set to true, all reports conceal user information such as usernames, groups, and sites. If false, all reports show identifiable information. This property represents a setting in the Microsoft 365 admin center. Required.</summary>
@@ -17,20 +17,20 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>A container for SharePoint-specific report settings. Access the SharePoint API usage report metrics through the operations defined on the sharePointReportSettings resource type.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SharePointReportSettings? SharePoint { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SharePointReportSettings? SharePoint { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SharePointReportSettings SharePoint { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SharePointReportSettings SharePoint { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AdminReportSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AdminReportSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AdminReportSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AdminReportSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AdminReportSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AdminReportSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -41,7 +41,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "displayConcealedNames", n => { DisplayConcealedNames = n.GetBoolValue(); } },
-                { "sharePoint", n => { SharePoint = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SharePointReportSettings>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SharePointReportSettings.CreateFromDiscriminatorValue); } },
+                { "sharePoint", n => { SharePoint = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SharePointReportSettings>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SharePointReportSettings.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -53,7 +53,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteBoolValue("displayConcealedNames", DisplayConcealedNames);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SharePointReportSettings>("sharePoint", SharePoint);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SharePointReportSettings>("sharePoint", SharePoint);
         }
     }
 }

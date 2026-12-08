@@ -154,7 +154,7 @@ public sealed class DirectoryObjectsDirectiveMigrationTests
                     _ => throw new InvalidOperationException(operation.Method),
                 }, naming.VerbName);
                 Assert.Equal(operation.Path.EndsWith("/$count", StringComparison.Ordinal)
-                    ? "MgDirectoryObjectCount" : "MgDirectoryObject", naming.Noun);
+                    ? ProfileNames.For("MgDirectoryObjectCount", profile) : ProfileNames.For("MgDirectoryObject", profile), naming.Noun);
             }
         }
     }
@@ -201,7 +201,7 @@ public sealed class DirectoryObjectsDirectiveMigrationTests
             var naming = Naming.Resolve(new OperationInfo(HttpMethod.Post, path, Kind: OperationKind.Action),
                 config, apiVersion: "beta");
             Assert.Equal("Invoke", naming.VerbName);
-            Assert.Equal("Mg" + noun, naming.Noun);
+            Assert.Equal(ProfileNames.For("Mg", "beta") + noun, naming.Noun);
             Assert.Null(CmdletConfigurator.TryGetOverriddenVerb(HttpMethod.Post, path, config, apiVersion: "beta"));
             Assert.Equal(noun, CmdletConfigurator.ApplyNounOverrides(HttpMethod.Post, path, noun, config, apiVersion: "beta"));
             Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Post, path, config, apiVersion: "beta"));
@@ -231,7 +231,7 @@ public sealed class DirectoryObjectsDirectiveMigrationTests
             var service = new PowerShellWrapperGenerationService(document, config, NullLogger.Instance, apiVersion: profile);
             await service.GenerateAsync(CancellationToken.None);
 
-            var patch = File.ReadAllText(Path.Combine(output, "UpdateMgDirectoryObject.g.cs"));
+            var patch = File.ReadAllText(Path.Combine(output, ProfileNames.For("UpdateMgDirectoryObject.g.cs", profile)));
             Assert.Single(Regex.Matches(patch, @"\.PatchAsync\("));
             Assert.DoesNotContain(".GetAsync(", patch);
             Assert.DoesNotContain("re-fetch", patch);

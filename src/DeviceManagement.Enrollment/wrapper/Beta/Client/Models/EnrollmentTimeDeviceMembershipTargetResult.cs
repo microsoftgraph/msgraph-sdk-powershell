@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models
 {
     /// <summary>
     /// The EnrollmentTimeDeviceMembershipTargetResult entity represents the results of the set/get EnrollmentTimeDeviceMembershipTarget request. The set/get EnrollmentTimeDeviceMembershipTarget API validates the device membership targets specified by the admin to ensure that they exist, that they are of the proper type, and any other target requirements are met such as that the Intune Device Provisioning First Party App is an owner of the target. Failures other than validation will result in 500 else validationSucceeded will be true or false if any of the validation fails for EnrollmentTimeDeviceMembershipTarget.
@@ -18,10 +18,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         /// <summary>A list of validation status of the memberships targetted to profile. This collection can contain a maximum of 1 elements.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus>? EnrollmentTimeDeviceMembershipTargetValidationStatuses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus>? EnrollmentTimeDeviceMembershipTargetValidationStatuses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus> EnrollmentTimeDeviceMembershipTargetValidationStatuses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus> EnrollmentTimeDeviceMembershipTargetValidationStatuses { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -34,7 +34,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         /// <summary>Indicates if validations succeeded for the device membership target. When &apos;true&apos;, the device membership target validation found no issues. When &apos;false&apos;, the device membership target validation found issues. default - false</summary>
         public bool? ValidationSucceeded { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetResult"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetResult"/> and sets the default values.
         /// </summary>
         public EnrollmentTimeDeviceMembershipTargetResult()
         {
@@ -43,12 +43,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetResult"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetResult"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetResult CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetResult CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetResult();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetResult();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -58,7 +58,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "enrollmentTimeDeviceMembershipTargetValidationStatuses", n => { EnrollmentTimeDeviceMembershipTargetValidationStatuses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "enrollmentTimeDeviceMembershipTargetValidationStatuses", n => { EnrollmentTimeDeviceMembershipTargetValidationStatuses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "validationSucceeded", n => { ValidationSucceeded = n.GetBoolValue(); } },
             };
@@ -70,7 +70,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus>("enrollmentTimeDeviceMembershipTargetValidationStatuses", EnrollmentTimeDeviceMembershipTargetValidationStatuses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetStatus>("enrollmentTimeDeviceMembershipTargetValidationStatuses", EnrollmentTimeDeviceMembershipTargetValidationStatuses);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteBoolValue("validationSucceeded", ValidationSucceeded);
             writer.WriteAdditionalData(AdditionalData);

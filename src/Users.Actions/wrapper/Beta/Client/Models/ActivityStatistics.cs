@@ -6,15 +6,15 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ActivityStatistics : global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Entity, IParsable
+    public partial class ActivityStatistics : global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The type of activity for which statistics are returned. The possible values are: call, chat, email, focus, and meeting.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.AnalyticsActivityType? Activity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.AnalyticsActivityType? Activity { get; set; }
         /// <summary>Total hours spent on the activity. The value is represented in ISO 8601 format for durations.</summary>
         public TimeSpan? Duration { get; set; }
         /// <summary>Date when the activity ended, expressed in ISO 8601 format for calendar dates. For example, the property value could be &apos;2019-07-03&apos; that follows the YYYY-MM-DD format.</summary>
@@ -32,12 +32,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ActivityStatistics"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ActivityStatistics"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ActivityStatistics CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ActivityStatistics CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ActivityStatistics();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ActivityStatistics();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "activity", n => { Activity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.AnalyticsActivityType>(); } },
+                { "activity", n => { Activity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.AnalyticsActivityType>(); } },
                 { "duration", n => { Duration = n.GetTimeSpanValue(); } },
                 { "endDate", n => { EndDate = n.GetDateValue(); } },
                 { "startDate", n => { StartDate = n.GetDateValue(); } },
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.AnalyticsActivityType>("activity", Activity);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.AnalyticsActivityType>("activity", Activity);
             writer.WriteTimeSpanValue("duration", Duration);
             writer.WriteDateValue("endDate", EndDate);
             writer.WriteDateValue("startDate", StartDate);

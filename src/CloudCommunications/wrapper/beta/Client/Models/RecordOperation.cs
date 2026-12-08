@@ -5,15 +5,15 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class RecordOperation : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommsOperation, IParsable
+    public partial class RecordOperation : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommsOperation, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The possible values are: operationCanceled, stopToneDetected, maxRecordDurationReached, initialSilenceTimeout, maxSilenceTimeout, playPromptFailed, playBeepFailed, mediaReceiveTimeout, unspecifiedError, none.</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RecordCompletionReason? CompletionReason { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RecordCompletionReason? CompletionReason { get; set; }
         /// <summary>The access token required to retrieve the recording.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -33,12 +33,12 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RecordOperation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RecordOperation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RecordOperation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RecordOperation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RecordOperation();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RecordOperation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -48,7 +48,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "completionReason", n => { CompletionReason = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RecordCompletionReason>(); } },
+                { "completionReason", n => { CompletionReason = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RecordCompletionReason>(); } },
                 { "recordingAccessToken", n => { RecordingAccessToken = n.GetStringValue(); } },
                 { "recordingLocation", n => { RecordingLocation = n.GetStringValue(); } },
             };
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RecordCompletionReason>("completionReason", CompletionReason);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RecordCompletionReason>("completionReason", CompletionReason);
             writer.WriteStringValue("recordingAccessToken", RecordingAccessToken);
             writer.WriteStringValue("recordingLocation", RecordingLocation);
         }

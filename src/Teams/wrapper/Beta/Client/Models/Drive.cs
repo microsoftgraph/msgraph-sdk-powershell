@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Drive : global::Microsoft.Graph.PowerShell.Teams.Client.Models.BaseItem, IParsable
+    public partial class Drive : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.BaseItem, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The list of recent activities that took place under this drive.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.ItemActivityOLD>? Activities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ItemActivityOLD>? Activities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.ItemActivityOLD> Activities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ItemActivityOLD> Activities { get; set; }
 #endif
         /// <summary>Collection of bundles (albums and multi-select-shared sets of items). Only in personal OneDrive.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>? Bundles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>? Bundles { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem> Bundles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem> Bundles { get; set; }
 #endif
         /// <summary>Describes the type of drive represented by this resource. OneDrive personal drives return personal. OneDrive for Business returns business. SharePoint document libraries return documentLibrary. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,85 +39,85 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>The list of items the user is following. Only in OneDrive for Business.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>? Following { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>? Following { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem> Following { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem> Following { get; set; }
 #endif
         /// <summary>All items contained in the drive. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>? Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>? Items { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem> Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem> Items { get; set; }
 #endif
         /// <summary>For drives in SharePoint, the underlying document library list. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.List? List { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.List? List { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.List List { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.List List { get; set; }
 #endif
         /// <summary>Optional. The user account that owns the drive. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet? Owner { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet? Owner { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet Owner { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet Owner { get; set; }
 #endif
         /// <summary>Optional. Information about the drive&apos;s storage space quota. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.Quota? Quota { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Quota? Quota { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.Quota Quota { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Quota Quota { get; set; }
 #endif
         /// <summary>The root folder of the drive. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem? Root { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem? Root { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem Root { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem Root { get; set; }
 #endif
         /// <summary>The settings associated with the drive. Read-only. This property isn&apos;t returned by default and must be selected using the $select query parameter.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveSettings? Settings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveSettings? Settings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveSettings Settings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveSettings Settings { get; set; }
 #endif
         /// <summary>The sharePointIds property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.SharepointIds? SharePointIds { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SharepointIds? SharePointIds { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.SharepointIds SharePointIds { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SharepointIds SharePointIds { get; set; }
 #endif
         /// <summary>Collection of common folders available in OneDrive. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>? Special { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>? Special { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem> Special { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem> Special { get; set; }
 #endif
         /// <summary>If present, indicates that it&apos;s a system-managed drive. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.SystemFacet? System { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SystemFacet? System { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.SystemFacet System { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SystemFacet System { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.Drive"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Drive"/> and sets the default values.
         /// </summary>
         public Drive() : base()
         {
@@ -126,12 +126,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.Drive"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Drive"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.Drive CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Drive CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.Drive();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Drive();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -141,19 +141,19 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "activities", n => { Activities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.ItemActivityOLD>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.ItemActivityOLD.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "bundles", n => { Bundles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "activities", n => { Activities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ItemActivityOLD>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ItemActivityOLD.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "bundles", n => { Bundles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "driveType", n => { DriveType = n.GetStringValue(); } },
-                { "following", n => { Following = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "list", n => { List = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.List>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.List.CreateFromDiscriminatorValue); } },
-                { "owner", n => { Owner = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
-                { "quota", n => { Quota = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.Quota>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.Quota.CreateFromDiscriminatorValue); } },
-                { "root", n => { Root = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem.CreateFromDiscriminatorValue); } },
-                { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveSettings>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveSettings.CreateFromDiscriminatorValue); } },
-                { "sharePointIds", n => { SharePointIds = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SharepointIds>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.SharepointIds.CreateFromDiscriminatorValue); } },
-                { "special", n => { Special = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "system", n => { System = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SystemFacet>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.SystemFacet.CreateFromDiscriminatorValue); } },
+                { "following", n => { Following = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "list", n => { List = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.List>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.List.CreateFromDiscriminatorValue); } },
+                { "owner", n => { Owner = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "quota", n => { Quota = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Quota>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Quota.CreateFromDiscriminatorValue); } },
+                { "root", n => { Root = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem.CreateFromDiscriminatorValue); } },
+                { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveSettings>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveSettings.CreateFromDiscriminatorValue); } },
+                { "sharePointIds", n => { SharePointIds = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SharepointIds>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SharepointIds.CreateFromDiscriminatorValue); } },
+                { "special", n => { Special = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "system", n => { System = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SystemFacet>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SystemFacet.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -164,19 +164,19 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.ItemActivityOLD>("activities", Activities);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>("bundles", Bundles);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ItemActivityOLD>("activities", Activities);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>("bundles", Bundles);
             writer.WriteStringValue("driveType", DriveType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>("following", Following);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>("items", Items);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.List>("list", List);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet>("owner", Owner);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.Quota>("quota", Quota);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>("root", Root);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveSettings>("settings", Settings);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SharepointIds>("sharePointIds", SharePointIds);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.DriveItem>("special", Special);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SystemFacet>("system", System);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>("following", Following);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>("items", Items);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.List>("list", List);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet>("owner", Owner);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Quota>("quota", Quota);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>("root", Root);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveSettings>("settings", Settings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SharepointIds>("sharePointIds", SharePointIds);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DriveItem>("special", Special);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SystemFacet>("system", System);
         }
     }
 }

@@ -5,15 +5,15 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CloudPcCloudApp : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class CloudPcCloudApp : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The error code if publishing, unpublishing, or resetting a cloud app fails. The possible values are: cloudAppQuotaExceeded, cloudPcLicenseNotFound, internalServerError, appDiscoveryFailed, unknownFutureValue, iconPathInvalid, filePathInvalid. Use the Prefer: include-unknown-enum-members request header to get the following values in this evolvable enum: iconPathInvalid, filePathInvalid. The default value is null. Supports $filter, $select, $orderBy. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudAppActionFailedErrorCode? ActionFailedErrorCode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudAppActionFailedErrorCode? ActionFailedErrorCode { get; set; }
         /// <summary>The error message when the IT admin failed to publish, unpublish, update, or reset a cloud app. For example: &apos;Publish failed because it exceeds the 500 cloud apps limitation under the policy. You need to unpublish some cloud apps under this policy in order to publish this cloud app again.&apos; Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -27,13 +27,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The appDetail property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudAppDetail? AppDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudAppDetail? AppDetail { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudAppDetail AppDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudAppDetail AppDetail { get; set; }
 #endif
         /// <summary>The appStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudAppStatus? AppStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudAppStatus? AppStatus { get; set; }
         /// <summary>Indicates whether this cloud app is available to end users through the end-user portal or the Windows App. The default value is false. It changes to true if the cloud app is successfully published, and reverts to false when the admin unpublishes the cloud app. Supports $filter, $select, and $orderBy.</summary>
         public bool? AvailableToUser { get; set; }
         /// <summary>The description associated with the cloud app. The maximum allowed length for this property is 512 characters. Supports $filter, $select, and $orderBy.</summary>
@@ -81,12 +81,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudApp"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudApp"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudApp CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudApp CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudApp();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudApp();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -96,11 +96,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "actionFailedErrorCode", n => { ActionFailedErrorCode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudAppActionFailedErrorCode>(); } },
+                { "actionFailedErrorCode", n => { ActionFailedErrorCode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudAppActionFailedErrorCode>(); } },
                 { "actionFailedErrorMessage", n => { ActionFailedErrorMessage = n.GetStringValue(); } },
                 { "addedDateTime", n => { AddedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "appDetail", n => { AppDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudAppDetail>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudAppDetail.CreateFromDiscriminatorValue); } },
-                { "appStatus", n => { AppStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudAppStatus>(); } },
+                { "appDetail", n => { AppDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudAppDetail>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudAppDetail.CreateFromDiscriminatorValue); } },
+                { "appStatus", n => { AppStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudAppStatus>(); } },
                 { "availableToUser", n => { AvailableToUser = n.GetBoolValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "discoveredAppName", n => { DiscoveredAppName = n.GetStringValue(); } },
@@ -118,11 +118,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudAppActionFailedErrorCode>("actionFailedErrorCode", ActionFailedErrorCode);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudAppActionFailedErrorCode>("actionFailedErrorCode", ActionFailedErrorCode);
             writer.WriteStringValue("actionFailedErrorMessage", ActionFailedErrorMessage);
             writer.WriteDateTimeOffsetValue("addedDateTime", AddedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudAppDetail>("appDetail", AppDetail);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcCloudAppStatus>("appStatus", AppStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudAppDetail>("appDetail", AppDetail);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcCloudAppStatus>("appStatus", AppStatus);
             writer.WriteBoolValue("availableToUser", AvailableToUser);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("discoveredAppName", DiscoveredAppName);

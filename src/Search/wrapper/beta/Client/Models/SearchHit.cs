@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -53,10 +53,10 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>The resource property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity? Resource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity? Resource { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity Resource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity Resource { get; set; }
 #endif
         /// <summary>ID of the result template for rendering the search result. This ID must map to a display layout in the resultTemplates dictionary, included in the searchResponse as well.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -79,18 +79,18 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>The sensitivity label applied to the search result resource, or null if the resource has no sensitivity label.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.SensitivityLabelInfo? SensitivityLabel { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SensitivityLabelInfo? SensitivityLabel { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.SensitivityLabelInfo SensitivityLabel { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SensitivityLabelInfo SensitivityLabel { get; set; }
 #endif
         /// <summary>The source property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity? Source { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity? Source { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity Source { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity Source { get; set; }
 #endif
         /// <summary>A summary of the result, if a summary is available.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -101,7 +101,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         public string Summary { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchHit"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchHit"/> and sets the default values.
         /// </summary>
         public SearchHit()
         {
@@ -110,12 +110,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchHit"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchHit"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchHit CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchHit CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchHit();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchHit();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -131,12 +131,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
                 { "isCollapsed", n => { IsCollapsed = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "rank", n => { Rank = n.GetIntValue(); } },
-                { "resource", n => { Resource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity>(global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity.CreateFromDiscriminatorValue); } },
+                { "resource", n => { Resource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity.CreateFromDiscriminatorValue); } },
                 { "resultTemplateId", n => { ResultTemplateId = n.GetStringValue(); } },
                 { "_score", n => { Score = n.GetIntValue(); } },
                 { "_summary", n => { SearchHitSummary = n.GetStringValue(); } },
-                { "sensitivityLabel", n => { SensitivityLabel = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.SensitivityLabelInfo>(global::Microsoft.Graph.PowerShell.Search.Client.Models.SensitivityLabelInfo.CreateFromDiscriminatorValue); } },
-                { "_source", n => { Source = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity>(global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity.CreateFromDiscriminatorValue); } },
+                { "sensitivityLabel", n => { SensitivityLabel = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SensitivityLabelInfo>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SensitivityLabelInfo.CreateFromDiscriminatorValue); } },
+                { "_source", n => { Source = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity.CreateFromDiscriminatorValue); } },
                 { "summary", n => { Summary = n.GetStringValue(); } },
             };
         }
@@ -153,12 +153,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
             writer.WriteBoolValue("isCollapsed", IsCollapsed);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteIntValue("rank", Rank);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity>("resource", Resource);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity>("resource", Resource);
             writer.WriteStringValue("resultTemplateId", ResultTemplateId);
             writer.WriteIntValue("_score", Score);
             writer.WriteStringValue("_summary", SearchHitSummary);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.SensitivityLabelInfo>("sensitivityLabel", SensitivityLabel);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity>("_source", Source);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SensitivityLabelInfo>("sensitivityLabel", SensitivityLabel);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity>("_source", Source);
             writer.WriteStringValue("summary", Summary);
             writer.WriteAdditionalData(AdditionalData);
         }

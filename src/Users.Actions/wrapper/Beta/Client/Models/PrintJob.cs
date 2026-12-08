@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PrintJob : global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Entity, IParsable
+    public partial class PrintJob : global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The acknowledgedDateTime property</summary>
@@ -19,18 +19,18 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>The configuration property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintJobConfiguration? Configuration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintJobConfiguration? Configuration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintJobConfiguration Configuration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintJobConfiguration Configuration { get; set; }
 #endif
         /// <summary>The createdBy property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.UserIdentity? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.UserIdentity? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.UserIdentity CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.UserIdentity CreatedBy { get; set; }
 #endif
         /// <summary>The DateTimeOffset when the job was created. Read-only.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -45,10 +45,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>The documents property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintDocument>? Documents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintDocument>? Documents { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintDocument> Documents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintDocument> Documents { get; set; }
 #endif
         /// <summary>The errorCode property</summary>
         public int? ErrorCode { get; set; }
@@ -73,28 +73,28 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>The status property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintJobStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintJobStatus? Status { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintJobStatus Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintJobStatus Status { get; set; }
 #endif
         /// <summary>A list of printTasks that were triggered by this print job.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintTask>? Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintTask>? Tasks { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintTask> Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintTask> Tasks { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintJob"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintJob"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintJob CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintJob CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintJob();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintJob();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -106,17 +106,17 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
             {
                 { "acknowledgedDateTime", n => { AcknowledgedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "completedDateTime", n => { CompletedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "configuration", n => { Configuration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintJobConfiguration>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintJobConfiguration.CreateFromDiscriminatorValue); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.UserIdentity>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.UserIdentity.CreateFromDiscriminatorValue); } },
+                { "configuration", n => { Configuration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintJobConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintJobConfiguration.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.UserIdentity>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.UserIdentity.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "documents", n => { Documents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintDocument>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintDocument.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "documents", n => { Documents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintDocument>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintDocument.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "errorCode", n => { ErrorCode = n.GetIntValue(); } },
                 { "isFetchable", n => { IsFetchable = n.GetBoolValue(); } },
                 { "redirectedFrom", n => { RedirectedFrom = n.GetStringValue(); } },
                 { "redirectedTo", n => { RedirectedTo = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintJobStatus>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintJobStatus.CreateFromDiscriminatorValue); } },
-                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintTask>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintTask.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintJobStatus>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintJobStatus.CreateFromDiscriminatorValue); } },
+                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintTask>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintTask.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -129,17 +129,17 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("acknowledgedDateTime", AcknowledgedDateTime);
             writer.WriteDateTimeOffsetValue("completedDateTime", CompletedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintJobConfiguration>("configuration", Configuration);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.UserIdentity>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintJobConfiguration>("configuration", Configuration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.UserIdentity>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintDocument>("documents", Documents);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintDocument>("documents", Documents);
             writer.WriteIntValue("errorCode", ErrorCode);
             writer.WriteBoolValue("isFetchable", IsFetchable);
             writer.WriteStringValue("redirectedFrom", RedirectedFrom);
             writer.WriteStringValue("redirectedTo", RedirectedTo);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintJobStatus>("status", Status);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.PrintTask>("tasks", Tasks);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintJobStatus>("status", Status);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.PrintTask>("tasks", Tasks);
         }
     }
 }

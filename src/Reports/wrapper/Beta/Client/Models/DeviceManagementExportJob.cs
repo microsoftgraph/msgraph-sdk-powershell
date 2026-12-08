@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     /// <summary>
     /// Entity representing a job to export a report.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DeviceManagementExportJob : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class DeviceManagementExportJob : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     {
         /// <summary>Time that the exported report expires.</summary>
         public DateTimeOffset? ExpirationDateTime { get; set; }
@@ -24,9 +24,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string Filter { get; set; }
 #endif
         /// <summary>Possible values for the file format of a report to be exported.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementReportFileFormat? Format { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementReportFileFormat? Format { get; set; }
         /// <summary>Configures how the requested export job is localized.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementExportJobLocalizationType? LocalizationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementExportJobLocalizationType? LocalizationType { get; set; }
         /// <summary>Name of the report. The maximum length allowed for this property is 2000 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string SnapshotId { get; set; }
 #endif
         /// <summary>Possible statuses associated with a generated report.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementReportStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementReportStatus? Status { get; set; }
         /// <summary>Temporary location of the exported report.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -74,12 +74,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementExportJob"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementExportJob"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementExportJob CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementExportJob CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementExportJob();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementExportJob();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -91,14 +91,14 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             {
                 { "expirationDateTime", n => { ExpirationDateTime = n.GetDateTimeOffsetValue(); } },
                 { "filter", n => { Filter = n.GetStringValue(); } },
-                { "format", n => { Format = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementReportFileFormat>(); } },
-                { "localizationType", n => { LocalizationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementExportJobLocalizationType>(); } },
+                { "format", n => { Format = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementReportFileFormat>(); } },
+                { "localizationType", n => { LocalizationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementExportJobLocalizationType>(); } },
                 { "reportName", n => { ReportName = n.GetStringValue(); } },
                 { "requestDateTime", n => { RequestDateTime = n.GetDateTimeOffsetValue(); } },
                 { "search", n => { Search = n.GetStringValue(); } },
                 { "select", n => { Select = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "snapshotId", n => { SnapshotId = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementReportStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementReportStatus>(); } },
                 { "url", n => { Url = n.GetStringValue(); } },
             };
         }
@@ -112,14 +112,14 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("expirationDateTime", ExpirationDateTime);
             writer.WriteStringValue("filter", Filter);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementReportFileFormat>("format", Format);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementExportJobLocalizationType>("localizationType", LocalizationType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementReportFileFormat>("format", Format);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementExportJobLocalizationType>("localizationType", LocalizationType);
             writer.WriteStringValue("reportName", ReportName);
             writer.WriteDateTimeOffsetValue("requestDateTime", RequestDateTime);
             writer.WriteStringValue("search", Search);
             writer.WriteCollectionOfPrimitiveValues<string>("select", Select);
             writer.WriteStringValue("snapshotId", SnapshotId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementReportStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementReportStatus>("status", Status);
             writer.WriteStringValue("url", Url);
         }
     }

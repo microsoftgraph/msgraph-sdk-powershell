@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AuthenticationStrengthPolicy : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PolicyDeletableItem, IParsable
+    public partial class AuthenticationStrengthPolicy : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PolicyDeletableItem, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>A collection of authentication method modes that are required be used to satify this authentication strength.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationMethodModes?>? AllowedCombinations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationMethodModes?>? AllowedCombinations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationMethodModes?> AllowedCombinations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationMethodModes?> AllowedCombinations { get; set; }
 #endif
         /// <summary>Settings that may be used to require specific types or instances of an authentication method to be used when authenticating with a specified combination of authentication methods.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationCombinationConfiguration>? CombinationConfigurations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationCombinationConfiguration>? CombinationConfigurations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationCombinationConfiguration> CombinationConfigurations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationCombinationConfiguration> CombinationConfigurations { get; set; }
 #endif
         /// <summary>The datetime when this policy was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -57,11 +57,11 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The datetime when this policy was last modified.</summary>
         public DateTimeOffset? ModifiedDateTime { get; set; }
         /// <summary>The policyType property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthPolicyType? PolicyType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthPolicyType? PolicyType { get; set; }
         /// <summary>The requirementsSatisfied property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthRequirements? RequirementsSatisfied { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthRequirements? RequirementsSatisfied { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthPolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthPolicy"/> and sets the default values.
         /// </summary>
         public AuthenticationStrengthPolicy() : base()
         {
@@ -70,12 +70,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -85,15 +85,15 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "allowedCombinations", n => { AllowedCombinations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationMethodModes>()?.AsList(); } },
-                { "combinationConfigurations", n => { CombinationConfigurations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationCombinationConfiguration>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationCombinationConfiguration.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "allowedCombinations", n => { AllowedCombinations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationMethodModes>()?.AsList(); } },
+                { "combinationConfigurations", n => { CombinationConfigurations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationCombinationConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationCombinationConfiguration.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "modifiedDateTime", n => { ModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "policyType", n => { PolicyType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthPolicyType>(); } },
-                { "requirementsSatisfied", n => { RequirementsSatisfied = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthRequirements>(); } },
+                { "policyType", n => { PolicyType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthPolicyType>(); } },
+                { "requirementsSatisfied", n => { RequirementsSatisfied = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthRequirements>(); } },
             };
         }
         /// <summary>
@@ -104,15 +104,15 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationMethodModes>("allowedCombinations", AllowedCombinations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationCombinationConfiguration>("combinationConfigurations", CombinationConfigurations);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationMethodModes>("allowedCombinations", AllowedCombinations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationCombinationConfiguration>("combinationConfigurations", CombinationConfigurations);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("id", Id);
             writer.WriteDateTimeOffsetValue("modifiedDateTime", ModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthPolicyType>("policyType", PolicyType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationStrengthRequirements>("requirementsSatisfied", RequirementsSatisfied);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthPolicyType>("policyType", PolicyType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationStrengthRequirements>("requirementsSatisfied", RequirementsSatisfied);
         }
     }
 }

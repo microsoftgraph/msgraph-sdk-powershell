@@ -5,32 +5,32 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class InferenceClassificationOverride : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class InferenceClassificationOverride : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Specifies how incoming messages from a specific sender should always be classified as. The possible values are: focused, other.</summary>
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.InferenceClassificationType? ClassifyAs { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.InferenceClassificationType? ClassifyAs { get; set; }
         /// <summary>The email address information of the sender for whom the override is created.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EmailAddress? SenderEmailAddress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EmailAddress? SenderEmailAddress { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EmailAddress SenderEmailAddress { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EmailAddress SenderEmailAddress { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.InferenceClassificationOverride"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.InferenceClassificationOverride"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.InferenceClassificationOverride CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.InferenceClassificationOverride CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.InferenceClassificationOverride();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.InferenceClassificationOverride();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -40,8 +40,8 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "classifyAs", n => { ClassifyAs = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.InferenceClassificationType>(); } },
-                { "senderEmailAddress", n => { SenderEmailAddress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EmailAddress>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EmailAddress.CreateFromDiscriminatorValue); } },
+                { "classifyAs", n => { ClassifyAs = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.InferenceClassificationType>(); } },
+                { "senderEmailAddress", n => { SenderEmailAddress = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EmailAddress>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EmailAddress.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -52,8 +52,8 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.InferenceClassificationType>("classifyAs", ClassifyAs);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EmailAddress>("senderEmailAddress", SenderEmailAddress);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.InferenceClassificationType>("classifyAs", ClassifyAs);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EmailAddress>("senderEmailAddress", SenderEmailAddress);
         }
     }
 }

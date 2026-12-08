@@ -353,15 +353,15 @@ public sealed class IdentityGovernanceDirectiveMigrationTests
     public void PrefixRenameAppliesWithoutDerivedDataAndDoesNotLeakToOtherBranches(string profile)
     {
         var config = Config(useCollisionData: false);
-        Assert.Equal("MgEntitlementManagementAccessPackage", Naming.Resolve(
+        Assert.Equal(ProfileNames.For("MgEntitlementManagementAccessPackage", profile), Naming.Resolve(
             new OperationInfo(HttpMethod.Get, EntitlementManagement + "/accessPackages"), config, apiVersion: profile).Noun);
-        Assert.Equal("MgEntitlementManagementAccessPackageGetApplicablePolicyRequirements", Naming.Resolve(
+        Assert.Equal(ProfileNames.For("MgEntitlementManagementAccessPackageGetApplicablePolicyRequirements", profile), Naming.Resolve(
             new OperationInfo(HttpMethod.Post, EntitlementManagement + "/accessPackages/{accessPackage-id}/getApplicablePolicyRequirements",
                 Kind: OperationKind.Action), config, apiVersion: profile).Noun);
-        Assert.Equal("MgEntitlementManagementAccessPackageFilterByCurrentUserWithOn", Naming.Resolve(
+        Assert.Equal(ProfileNames.For("MgEntitlementManagementAccessPackageFilterByCurrentUserWithOn", profile), Naming.Resolve(
             new OperationInfo(HttpMethod.Get, EntitlementManagement + "/accessPackages/filterByCurrentUser(on='{on}')",
                 Kind: OperationKind.Function), config, apiVersion: profile).Noun);
-        Assert.Equal("MgIdentityGovernanceAccessReviewDefinition", Naming.Resolve(
+        Assert.Equal(ProfileNames.For("MgIdentityGovernanceAccessReviewDefinition", profile), Naming.Resolve(
             new OperationInfo(HttpMethod.Get, "/identityGovernance/accessReviews/definitions"), config, apiVersion: profile).Noun);
         Assert.Equal("IdentityGovernanceEntitlementManagementOther", CmdletConfigurator.ApplyNounOverrides(
             HttpMethod.Get, EntitlementManagement + "Other", "IdentityGovernanceEntitlementManagementOther", config, apiVersion: profile));
@@ -385,8 +385,8 @@ public sealed class IdentityGovernanceDirectiveMigrationTests
             root + "/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}"), Config(), apiVersion: "beta");
         var nested = Naming.Resolve(new OperationInfo(HttpMethod.Patch,
             root + "/resources/{governanceResource-id}/roleAssignmentRequests/{governanceRoleAssignmentRequest-id}"), Config(), apiVersion: "beta");
-        Assert.Equal("MgPrivilegedAccessRoleAssignmentRequest", direct.Noun);
-        Assert.Equal("MgPrivilegedAccessResourceRoleAssignmentRequest", nested.Noun);
+        Assert.Equal(ProfileNames.For("MgPrivilegedAccessRoleAssignmentRequest", "beta"), direct.Noun);
+        Assert.Equal(ProfileNames.For("MgPrivilegedAccessResourceRoleAssignmentRequest", "beta"), nested.Noun);
         Assert.NotEqual(direct.ClassName, nested.ClassName);
     }
 
@@ -401,7 +401,7 @@ public sealed class IdentityGovernanceDirectiveMigrationTests
     [InlineData("/privilegedRoles/{privilegedRole-id}/assignments/{privilegedRoleAssignment-id}", "MgPrivilegedRoleRoleAssignment")]
     public void BetaLegacyRootAndNestedAssignmentRenamesHaveNoRepeatedEntityNames(string path, string expectedNoun)
     {
-        Assert.Equal(expectedNoun, Naming.Resolve(new OperationInfo(HttpMethod.Get, path), Config(), apiVersion: "beta").Noun);
+        Assert.Equal(ProfileNames.For(expectedNoun, "beta"), Naming.Resolve(new OperationInfo(HttpMethod.Get, path), Config(), apiVersion: "beta").Noun);
     }
 
     [Theory]
@@ -410,7 +410,7 @@ public sealed class IdentityGovernanceDirectiveMigrationTests
     [InlineData("DELETE", "/privilegedRoleAssignments/{privilegedRoleAssignment-id}")]
     public void StandaloneAssignmentMutationNamesAreNotChangedByTheGetOnlyRename(string method, string path)
     {
-        Assert.Equal("MgPrivilegedRoleAssignment", Naming.Resolve(new OperationInfo(new HttpMethod(method), path), Config(), apiVersion: "beta").Noun);
+        Assert.Equal(ProfileNames.For("MgPrivilegedRoleAssignment", "beta"), Naming.Resolve(new OperationInfo(new HttpMethod(method), path), Config(), apiVersion: "beta").Noun);
     }
 
     [Theory]
@@ -456,10 +456,10 @@ public sealed class IdentityGovernanceDirectiveMigrationTests
         {
             await new PowerShellWrapperGenerationService(document, Config() with { OutputPath = output }, NullLogger.Instance, apiVersion: profile)
                 .GenerateAsync(TestContext.Current.CancellationToken);
-            var source = File.ReadAllText(Path.Combine(output, $"{expectedVerb}{expectedNoun}.g.cs"));
+            var source = File.ReadAllText(Path.Combine(output, $"{expectedVerb}{ProfileNames.For(expectedNoun, profile)}.g.cs"));
             Assert.Contains($"[GraphRoute(\"{method}\", \"{path}\"", source, StringComparison.Ordinal);
             var verbsClass = expectedVerb == "Update" ? "VerbsData" : "VerbsCommon";
-            Assert.Contains($"[Cmdlet({verbsClass}.{expectedVerb}, \"{expectedNoun}\"", source, StringComparison.Ordinal);
+            Assert.Contains($"[Cmdlet({verbsClass}.{expectedVerb}, \"{ProfileNames.For(expectedNoun, profile)}\"", source, StringComparison.Ordinal);
         }
         finally
         {
@@ -494,18 +494,18 @@ public sealed class IdentityGovernanceDirectiveMigrationTests
             await new PowerShellWrapperGenerationService(document, Config(useCollisionData) with { OutputPath = output }, NullLogger.Instance, apiVersion: profile)
                 .GenerateAsync(TestContext.Current.CancellationToken);
             var files = Directory.GetFiles(output, "*.g.cs").Select(Path.GetFileName).ToArray();
-            Assert.Contains("GetMgEntitlementManagementSetting.g.cs", files);
-            Assert.Contains("UpdateMgEntitlementManagementSetting.g.cs", files);
-            Assert.DoesNotContain("RemoveMgEntitlementManagementSetting.g.cs", files);
+            Assert.Contains(ProfileNames.For("GetMgEntitlementManagementSetting.g.cs", profile), files);
+            Assert.Contains(ProfileNames.For("UpdateMgEntitlementManagementSetting.g.cs", profile), files);
+            Assert.DoesNotContain(ProfileNames.For("RemoveMgEntitlementManagementSetting.g.cs", profile), files);
             Assert.DoesNotContain(files, f => f!.Contains("IdentityGovernanceEntitlementManagement", StringComparison.Ordinal));
             if (profile == "beta")
             {
-                Assert.Contains("GetMgPrivilegedRoleRoleAssignment.g.cs", files);
-                Assert.DoesNotContain("GetMgPrivilegedRoleAssignment.g.cs", files);
-                Assert.Contains("NewMgPrivilegedRoleAssignment.g.cs", files);
-                Assert.Contains("GetMgEntitlementManagementAccessPackageResource.g.cs", files);
-                Assert.DoesNotContain("NewMgEntitlementManagementAccessPackageResource.g.cs", files);
-                var dispatcher = File.ReadAllText(Path.Combine(output, "GetMgPrivilegedRoleRoleAssignment.g.cs"));
+                Assert.Contains(ProfileNames.For("GetMgPrivilegedRoleRoleAssignment.g.cs", profile), files);
+                Assert.DoesNotContain(ProfileNames.For("GetMgPrivilegedRoleAssignment.g.cs", profile), files);
+                Assert.Contains(ProfileNames.For("NewMgPrivilegedRoleAssignment.g.cs", profile), files);
+                Assert.Contains(ProfileNames.For("GetMgEntitlementManagementAccessPackageResource.g.cs", profile), files);
+                Assert.DoesNotContain(ProfileNames.For("NewMgEntitlementManagementAccessPackageResource.g.cs", profile), files);
+                var dispatcher = File.ReadAllText(Path.Combine(output, ProfileNames.For("GetMgPrivilegedRoleRoleAssignment.g.cs", profile)));
                 Assert.Matches(@"DefaultParameterSetName\s*=\s*""StandaloneList""", dispatcher);
                 foreach (var set in new[] { "StandaloneList", "StandaloneGet", "RoleList", "RoleGet" })
                     Assert.Matches($@"ParameterSetName\s*=\s*""{set}""", dispatcher);
@@ -517,8 +517,8 @@ public sealed class IdentityGovernanceDirectiveMigrationTests
             }
             else
             {
-                Assert.Contains("GetMgEntitlementManagementAccessPackage.g.cs", files);
-                Assert.DoesNotContain("GetMgEntitlementManagementCatalogAccessPackage.g.cs", files);
+                Assert.Contains(ProfileNames.For("GetMgEntitlementManagementAccessPackage.g.cs", profile), files);
+                Assert.DoesNotContain(ProfileNames.For("GetMgEntitlementManagementCatalogAccessPackage.g.cs", profile), files);
             }
         }
         finally
@@ -561,16 +561,16 @@ public sealed class IdentityGovernanceDirectiveMigrationTests
             {
                 foreach (var noun in new[] { "ProgramControl", "ProgramAssociatedControl" })
                     foreach (var verb in new[] { "New", "Update" })
-                        Assert.True(File.Exists(Path.Combine(output, $"{verb}Mg{noun}.g.cs")));
-                Assert.True(File.Exists(Path.Combine(output, "InvokeMgIdentityGovernanceRoleManagementAlertRefresh.g.cs")));
-                Assert.True(File.Exists(Path.Combine(output, "InvokeMgIdentityGovernanceRoleManagementAlertRefreshByScope.g.cs")));
-                var associatedCreate = File.ReadAllText(Path.Combine(output, "NewMgProgramAssociatedControl.g.cs"));
+                        Assert.True(File.Exists(Path.Combine(output, ProfileNames.For($"{verb}Mg{noun}.g.cs", profile))));
+                Assert.True(File.Exists(Path.Combine(output, ProfileNames.For("InvokeMgIdentityGovernanceRoleManagementAlertRefresh.g.cs", profile))));
+                Assert.True(File.Exists(Path.Combine(output, ProfileNames.For("InvokeMgIdentityGovernanceRoleManagementAlertRefreshByScope.g.cs", profile))));
+                var associatedCreate = File.ReadAllText(Path.Combine(output, ProfileNames.For("NewMgProgramAssociatedControl.g.cs", profile)));
                 Assert.Contains("body.ProgramId = ProgramId1;", associatedCreate, StringComparison.Ordinal);
                 Assert.Contains("client.Programs[ProgramId].Controls.PostAsync", associatedCreate, StringComparison.Ordinal);
-                var associatedUpdate = File.ReadAllText(Path.Combine(output, "UpdateMgProgramAssociatedControl.g.cs"));
+                var associatedUpdate = File.ReadAllText(Path.Combine(output, ProfileNames.For("UpdateMgProgramAssociatedControl.g.cs", profile)));
                 Assert.Contains("body.ProgramId = ProgramId1;", associatedUpdate, StringComparison.Ordinal);
                 Assert.Contains("client.Programs[ProgramId].Controls[ProgramControlId].PatchAsync", associatedUpdate, StringComparison.Ordinal);
-                var scopedRefresh = File.ReadAllText(Path.Combine(output, "InvokeMgIdentityGovernanceRoleManagementAlertRefreshByScope.g.cs"));
+                var scopedRefresh = File.ReadAllText(Path.Combine(output, ProfileNames.For("InvokeMgIdentityGovernanceRoleManagementAlertRefreshByScope.g.cs", profile)));
                 Assert.Contains("ScopeId", scopedRefresh, StringComparison.Ordinal);
                 Assert.Contains("ScopeType", scopedRefresh, StringComparison.Ordinal);
             }
@@ -667,7 +667,7 @@ public sealed class IdentityGovernanceDirectiveMigrationTests
         Assert.Equal("EntitlementManagementSetting", CmdletConfigurator.ApplyNounOverrides(HttpMethod.Get,
             EntitlementManagement + "/settings", "IdentityGovernanceEntitlementManagementSetting",
             config, apiVersion: profile));
-        Assert.Equal("MgEntitlementManagementSetting", Naming.Resolve(new OperationInfo(HttpMethod.Get,
+        Assert.Equal(ProfileNames.For("MgEntitlementManagementSetting", profile), Naming.Resolve(new OperationInfo(HttpMethod.Get,
             EntitlementManagement + "/settings"), config, apiVersion: profile).Noun);
         Assert.Null(CmdletConfigurator.TryGetOverriddenVerb(HttpMethod.Get, "/privilegedRoleAssignments",
             config, apiVersion: profile));

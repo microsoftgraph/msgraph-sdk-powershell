@@ -5,46 +5,46 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BusinessScenario.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class BusinessScenarioPlanner : global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.Entity, IParsable
+    public partial class BusinessScenarioPlanner : global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The configuration of Planner plans that will be created for the scenario.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerPlanConfiguration? PlanConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerPlanConfiguration? PlanConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerPlanConfiguration PlanConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerPlanConfiguration PlanConfiguration { get; set; }
 #endif
         /// <summary>The configuration of Planner tasks that will be created for the scenario.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerTaskConfiguration? TaskConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerTaskConfiguration? TaskConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerTaskConfiguration TaskConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerTaskConfiguration TaskConfiguration { get; set; }
 #endif
         /// <summary>The Planner tasks for the scenario.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.BusinessScenarioTask>? Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.BusinessScenarioTask>? Tasks { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.BusinessScenarioTask> Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.BusinessScenarioTask> Tasks { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.BusinessScenarioPlanner"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.BusinessScenarioPlanner"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.BusinessScenarioPlanner CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.BusinessScenarioPlanner CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.BusinessScenarioPlanner();
+            return new global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.BusinessScenarioPlanner();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -54,9 +54,9 @@ namespace Microsoft.Graph.PowerShell.BusinessScenario.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "planConfiguration", n => { PlanConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerPlanConfiguration>(global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerPlanConfiguration.CreateFromDiscriminatorValue); } },
-                { "taskConfiguration", n => { TaskConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerTaskConfiguration>(global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerTaskConfiguration.CreateFromDiscriminatorValue); } },
-                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.BusinessScenarioTask>(global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.BusinessScenarioTask.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "planConfiguration", n => { PlanConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerPlanConfiguration>(global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerPlanConfiguration.CreateFromDiscriminatorValue); } },
+                { "taskConfiguration", n => { TaskConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerTaskConfiguration>(global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerTaskConfiguration.CreateFromDiscriminatorValue); } },
+                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.BusinessScenarioTask>(global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.BusinessScenarioTask.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -67,9 +67,9 @@ namespace Microsoft.Graph.PowerShell.BusinessScenario.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerPlanConfiguration>("planConfiguration", PlanConfiguration);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerTaskConfiguration>("taskConfiguration", TaskConfiguration);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.BusinessScenarioTask>("tasks", Tasks);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerPlanConfiguration>("planConfiguration", PlanConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerTaskConfiguration>("taskConfiguration", TaskConfiguration);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.BusinessScenarioTask>("tasks", Tasks);
         }
     }
 }

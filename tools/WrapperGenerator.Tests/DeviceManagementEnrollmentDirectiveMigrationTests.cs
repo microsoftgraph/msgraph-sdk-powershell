@@ -210,7 +210,7 @@ public sealed class DeviceManagementEnrollmentDirectiveMigrationTests
                 new GeneratorConfig("Test.Client", output, useCollisionData),
                 NullLogger.Instance, apiVersion: profile).GenerateAsync(TestContext.Current.CancellationToken);
             var source = await File.ReadAllTextAsync(Path.Combine(output,
-                "UpdateMgDeviceManagementConditionalAccessSetting.g.cs"));
+                ProfileNames.For("UpdateMgDeviceManagementConditionalAccessSetting.g.cs", profile)));
             Assert.Single(Regex.Matches(source, @"\.PatchAsync\("));
             Assert.DoesNotContain(".GetAsync(", source);
             Assert.DoesNotContain("if (result is null)", source);

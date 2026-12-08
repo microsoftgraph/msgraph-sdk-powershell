@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,7 +23,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string AdditionalDetails { get; set; }
 #endif
         /// <summary>Categorizes the error code. Possible values are failure, nonServiceFailure, success, unknownFutureValue</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningStatusErrorCategory? ErrorCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningStatusErrorCategory? ErrorCategory { get; set; }
         /// <summary>Unique error code if any occurred. Learn more</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -57,7 +57,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string RecommendedAction { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningErrorInfo"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningErrorInfo"/> and sets the default values.
         /// </summary>
         public ProvisioningErrorInfo()
         {
@@ -66,12 +66,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningErrorInfo"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningErrorInfo"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningErrorInfo CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningErrorInfo CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningErrorInfo();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningErrorInfo();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -82,7 +82,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "additionalDetails", n => { AdditionalDetails = n.GetStringValue(); } },
-                { "errorCategory", n => { ErrorCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningStatusErrorCategory>(); } },
+                { "errorCategory", n => { ErrorCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningStatusErrorCategory>(); } },
                 { "errorCode", n => { ErrorCode = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "reason", n => { Reason = n.GetStringValue(); } },
@@ -97,7 +97,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("additionalDetails", AdditionalDetails);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningStatusErrorCategory>("errorCategory", ErrorCategory);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningStatusErrorCategory>("errorCategory", ErrorCategory);
             writer.WriteStringValue("errorCode", ErrorCode);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("reason", Reason);

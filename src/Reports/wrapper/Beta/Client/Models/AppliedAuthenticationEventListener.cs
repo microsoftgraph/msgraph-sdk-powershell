@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,7 +15,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The type of authentication event that triggered the custom authentication extension request. The possible values are: tokenIssuanceStart, pageRenderStart, unknownFutureValue, attributeCollectionStart, attributeCollectionSubmit, emailOtpSend, passwordSubmit, passwordUpdate. Use the Prefer: include-unknown-enum-members request header to get the following values in this evolvable enum: attributeCollectionStart, attributeCollectionSubmit, emailOtpSend, passwordSubmit, passwordUpdate.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationEventType? EventType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationEventType? EventType { get; set; }
         /// <summary>ID of the authentication event listener that was executed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -27,10 +27,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The result from the listening client, such as an Azure Logic App and Azure Functions, of this authentication event.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationEventHandlerResult? HandlerResult { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationEventHandlerResult? HandlerResult { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationEventHandlerResult HandlerResult { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationEventHandlerResult HandlerResult { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,7 +41,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedAuthenticationEventListener"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedAuthenticationEventListener"/> and sets the default values.
         /// </summary>
         public AppliedAuthenticationEventListener()
         {
@@ -50,12 +50,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedAuthenticationEventListener"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedAuthenticationEventListener"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedAuthenticationEventListener CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedAuthenticationEventListener CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedAuthenticationEventListener();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedAuthenticationEventListener();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -65,9 +65,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "eventType", n => { EventType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationEventType>(); } },
+                { "eventType", n => { EventType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationEventType>(); } },
                 { "executedListenerId", n => { ExecutedListenerId = n.GetStringValue(); } },
-                { "handlerResult", n => { HandlerResult = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationEventHandlerResult>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationEventHandlerResult.CreateFromDiscriminatorValue); } },
+                { "handlerResult", n => { HandlerResult = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationEventHandlerResult>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationEventHandlerResult.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
         }
@@ -78,9 +78,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationEventType>("eventType", EventType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationEventType>("eventType", EventType);
             writer.WriteStringValue("executedListenerId", ExecutedListenerId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationEventHandlerResult>("handlerResult", HandlerResult);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationEventHandlerResult>("handlerResult", HandlerResult);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);
         }

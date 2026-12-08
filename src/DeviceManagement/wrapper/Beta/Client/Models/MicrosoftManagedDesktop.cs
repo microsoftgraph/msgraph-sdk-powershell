@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,7 +15,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Indicates the provisioning policy associated with Microsoft Managed Desktop settings. The possible values are: notManaged, premiumManaged, standardManaged, starterManaged, unknownFutureValue. The default value is notManaged.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftManagedDesktopType? ManagedType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftManagedDesktopType? ManagedType { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -33,9 +33,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string Profile { get; set; }
 #endif
         /// <summary>Indicates whether the provisioning policy enables Microsoft Managed Desktop and, if enabled, specifies the type of plan managing the device. The possible values are: notManaged, premiumManaged, standardManaged, starterManaged, unknownFutureValue. The type property is deprecated and will stop returning data on January 31, 2024. Going forward, use the managedType property.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftManagedDesktopType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftManagedDesktopType? Type { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftManagedDesktop"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftManagedDesktop"/> and sets the default values.
         /// </summary>
         public MicrosoftManagedDesktop()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftManagedDesktop"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftManagedDesktop"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftManagedDesktop CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftManagedDesktop CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftManagedDesktop();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftManagedDesktop();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,10 +59,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "managedType", n => { ManagedType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftManagedDesktopType>(); } },
+                { "managedType", n => { ManagedType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftManagedDesktopType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "profile", n => { Profile = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftManagedDesktopType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftManagedDesktopType>(); } },
             };
         }
         /// <summary>
@@ -72,10 +72,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftManagedDesktopType>("managedType", ManagedType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftManagedDesktopType>("managedType", ManagedType);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("profile", Profile);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftManagedDesktopType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftManagedDesktopType>("type", Type);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

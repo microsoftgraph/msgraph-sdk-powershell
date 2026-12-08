@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Policy : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Entity, IParsable
+    public partial class Policy : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Description.</summary>
@@ -31,10 +31,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>Represents the definition of the policy ruleset that makes up the core definition of a policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PolicyRule>? PolicyRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PolicyRule>? PolicyRules { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PolicyRule> PolicyRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PolicyRule> PolicyRules { get; set; }
 #endif
         /// <summary>Version.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,20 +47,20 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Policy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Policy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Policy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Policy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.networkaccess.cloudFirewallPolicy" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.CloudFirewallPolicy(),
-                "#microsoft.graph.networkaccess.filteringPolicy" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.FilteringPolicy(),
-                "#microsoft.graph.networkaccess.forwardingPolicy" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ForwardingPolicy(),
-                "#microsoft.graph.networkaccess.threatIntelligencePolicy" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ThreatIntelligencePolicy(),
-                "#microsoft.graph.networkaccess.tlsInspectionPolicy" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TlsInspectionPolicy(),
-                _ => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Policy(),
+                "#microsoft.graph.networkaccess.cloudFirewallPolicy" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.CloudFirewallPolicy(),
+                "#microsoft.graph.networkaccess.filteringPolicy" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.FilteringPolicy(),
+                "#microsoft.graph.networkaccess.forwardingPolicy" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ForwardingPolicy(),
+                "#microsoft.graph.networkaccess.threatIntelligencePolicy" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ThreatIntelligencePolicy(),
+                "#microsoft.graph.networkaccess.tlsInspectionPolicy" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TlsInspectionPolicy(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Policy(),
             };
         }
         /// <summary>
@@ -73,7 +73,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
             {
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "policyRules", n => { PolicyRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PolicyRule>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PolicyRule.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "policyRules", n => { PolicyRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PolicyRule>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PolicyRule.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "version", n => { Version = n.GetStringValue(); } },
             };
         }
@@ -87,7 +87,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
             base.Serialize(writer);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("name", Name);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.PolicyRule>("policyRules", PolicyRules);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.PolicyRule>("policyRules", PolicyRules);
             writer.WriteStringValue("version", Version);
         }
     }

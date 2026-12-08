@@ -5,24 +5,24 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     /// <summary>
     /// Open investigation provenance extending shared user, application, and device identities with the recorded agent principal. This computed parent provenance grants no execution credentials or cross-tenant authorization.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class InvestigationIdentitySet : global::Microsoft.Graph.PowerShell.Security.Client.Models.IdentitySet, IParsable
+    public partial class InvestigationIdentitySet : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.IdentitySet, IParsable
     {
         /// <summary>The initiating agent principal, when recorded by the service.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Identity? Agent { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Identity? Agent { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Identity Agent { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Identity Agent { get; private set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationIdentitySet"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationIdentitySet"/> and sets the default values.
         /// </summary>
         public InvestigationIdentitySet() : base()
         {
@@ -31,12 +31,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationIdentitySet"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationIdentitySet"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationIdentitySet CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationIdentitySet CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationIdentitySet();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationIdentitySet();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -46,7 +46,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "agent", n => { Agent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Identity.CreateFromDiscriminatorValue); } },
+                { "agent", n => { Agent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Identity.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>

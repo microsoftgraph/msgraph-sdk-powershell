@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Planner.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Planner.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -33,9 +33,9 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Type of the mentioned entity. The possible values are: user, application, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Planner.Client.Models.ChatMentionType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.ChatMentionType? Type { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Planner.Client.Models.ChatMention"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.ChatMention"/> and sets the default values.
         /// </summary>
         public ChatMention()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Planner.Client.Models.ChatMention"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.ChatMention"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Planner.Client.Models.ChatMention CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.ChatMention CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Planner.Client.Models.ChatMention();
+            return new global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.ChatMention();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Models
                 { "index", n => { Index = n.GetIntValue(); } },
                 { "mentioned", n => { Mentioned = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Planner.Client.Models.ChatMentionType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.ChatMentionType>(); } },
             };
         }
         /// <summary>
@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Models
             writer.WriteIntValue("index", Index);
             writer.WriteStringValue("mentioned", Mentioned);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Planner.Client.Models.ChatMentionType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.ChatMentionType>("type", Type);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

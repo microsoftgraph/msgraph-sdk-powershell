@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>Required and non-null when ServicePrincipal ID-JAG configuration is supplied. Maps enabled Entra clients to their Resource Authorization Server client identifiers. This is the only supported ID-JAG child on agentIdentityBlueprintPrincipal and agentIdentity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdJagEnabledClient>? EnabledClients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdJagEnabledClient>? EnabledClients { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdJagEnabledClient> EnabledClients { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdJagEnabledClient> EnabledClients { get; set; }
 #endif
         /// <summary>Required and non-null when ID-JAG configuration is supplied on a base ServicePrincipal. Indicates whether ID-JAG issuance is enabled for this tenant-local resource. Not supported on agentIdentityBlueprintPrincipal or agentIdentity; returned as null and rejected on write.</summary>
         public bool? IsEnabled { get; set; }
@@ -33,7 +33,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.IdJagServicePrincipalConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdJagServicePrincipalConfiguration"/> and sets the default values.
         /// </summary>
         public IdJagServicePrincipalConfiguration()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.IdJagServicePrincipalConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdJagServicePrincipalConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Files.Client.Models.IdJagServicePrincipalConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdJagServicePrincipalConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.IdJagServicePrincipalConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdJagServicePrincipalConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -57,7 +57,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "enabledClients", n => { EnabledClients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdJagEnabledClient>(global::Microsoft.Graph.PowerShell.Files.Client.Models.IdJagEnabledClient.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "enabledClients", n => { EnabledClients = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdJagEnabledClient>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdJagEnabledClient.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdJagEnabledClient>("enabledClients", EnabledClients);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdJagEnabledClient>("enabledClients", EnabledClients);
             writer.WriteBoolValue("isEnabled", IsEnabled);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);

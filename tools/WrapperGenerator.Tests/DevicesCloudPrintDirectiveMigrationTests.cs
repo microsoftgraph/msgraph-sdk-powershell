@@ -155,7 +155,7 @@ public sealed class DevicesCloudPrintDirectiveMigrationTests
             new OperationInfo(HttpMethod.Post, "/print/printers/create", Kind: OperationKind.Action),
             config, apiVersion: profile);
         Assert.Equal(profile == "v1.0" && useCollisionData ? "New" : "Invoke", naming.VerbName);
-        Assert.Equal(profile == "v1.0" && useCollisionData ? "MgPrintPrinter" : "MgPrinterCreate", naming.Noun);
+        Assert.Equal(profile == "v1.0" && useCollisionData ? ProfileNames.For("MgPrintPrinter", profile) : ProfileNames.For("MgPrinterCreate", profile), naming.Noun);
         if (profile == "v1.0" && useCollisionData)
         {
             Assert.True(DerivedCollisionResolutions.IsSuppressed(profile, HttpMethod.Post, "/print/printers"));
@@ -186,7 +186,7 @@ public sealed class DevicesCloudPrintDirectiveMigrationTests
                 Assert.DoesNotContain("GetRequestAdapter()", source);
                 Assert.DoesNotContain(".BaseAddress =", source);
             }
-            var action = File.ReadAllText(Path.Combine(output, actionFile));
+            var action = File.ReadAllText(Path.Combine(output, ProfileNames.For(actionFile, profile)));
             Assert.Contains("[GraphRoute(\"POST\", \"/print/printers/create\")]", action);
             Assert.Contains("SupportsShouldProcess = true", action);
             Assert.Contains("CreatePostRequestBody", action);
@@ -194,7 +194,7 @@ public sealed class DevicesCloudPrintDirectiveMigrationTests
                 action.IndexOf("GetRequestAdapter(", StringComparison.Ordinal));
             foreach (var noun in new[] { "Group", "User" })
             {
-                var deletion = File.ReadAllText(Path.Combine(output, $"RemoveMgPrintShareAllowed{noun}ByRef.g.cs"));
+                var deletion = File.ReadAllText(Path.Combine(output, ProfileNames.For($"RemoveMgPrintShareAllowed{noun}ByRef.g.cs", profile)));
                 Assert.Contains("[Parameter(Mandatory = true, Position = 1,", deletion);
                 Assert.Contains("[ValidateNotNullOrEmpty]", deletion);
                 Assert.Contains("public string QueryId { get; set; }", deletion);

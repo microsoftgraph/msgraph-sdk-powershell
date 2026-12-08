@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AgreementFileProperties : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class AgreementFileProperties : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The date time representing when the file was created. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Data that represents the terms of use PDF document. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AgreementFileData? FileData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AgreementFileData? FileData { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AgreementFileData FileData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AgreementFileData FileData { get; set; }
 #endif
         /// <summary>Name of the agreement file (for example, TOU.pdf). Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -53,18 +53,18 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AgreementFileProperties"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AgreementFileProperties"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AgreementFileProperties CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AgreementFileProperties CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.agreementFile" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AgreementFile(),
-                "#microsoft.graph.agreementFileLocalization" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AgreementFileLocalization(),
-                "#microsoft.graph.agreementFileVersion" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AgreementFileVersion(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AgreementFileProperties(),
+                "#microsoft.graph.agreementFile" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AgreementFile(),
+                "#microsoft.graph.agreementFileLocalization" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AgreementFileLocalization(),
+                "#microsoft.graph.agreementFileVersion" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AgreementFileVersion(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AgreementFileProperties(),
             };
         }
         /// <summary>
@@ -77,7 +77,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             {
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "fileData", n => { FileData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AgreementFileData>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AgreementFileData.CreateFromDiscriminatorValue); } },
+                { "fileData", n => { FileData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AgreementFileData>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AgreementFileData.CreateFromDiscriminatorValue); } },
                 { "fileName", n => { FileName = n.GetStringValue(); } },
                 { "isDefault", n => { IsDefault = n.GetBoolValue(); } },
                 { "isMajorVersion", n => { IsMajorVersion = n.GetBoolValue(); } },
@@ -94,7 +94,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AgreementFileData>("fileData", FileData);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AgreementFileData>("fileData", FileData);
             writer.WriteStringValue("fileName", FileName);
             writer.WriteBoolValue("isDefault", IsDefault);
             writer.WriteBoolValue("isMajorVersion", IsMajorVersion);

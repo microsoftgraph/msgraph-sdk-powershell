@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,98 +17,98 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>File actions that allow files identified by file hash columns in the hunting-query results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileAction>? AllowFiles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileAction>? AllowFiles { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileAction> AllowFiles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileAction> AllowFiles { get; set; }
 #endif
         /// <summary>File actions that block files identified by file hash columns in the hunting-query results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileAction>? BlockFiles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileAction>? BlockFiles { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileAction> BlockFiles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileAction> BlockFiles { get; set; }
 #endif
         /// <summary>Device actions that collect investigation packages from devices identified in the hunting-query results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction>? CollectInvestigationPackages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction>? CollectInvestigationPackages { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction> CollectInvestigationPackages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction> CollectInvestigationPackages { get; set; }
 #endif
         /// <summary>Account actions that disable users identified by account SID columns in the hunting-query results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountSidAction>? DisableUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountSidAction>? DisableUsers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountSidAction> DisableUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountSidAction> DisableUsers { get; set; }
 #endif
         /// <summary>Account actions that force password resets for users identified by account SID columns in the hunting-query results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountSidAction>? ForceUserPasswordResets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountSidAction>? ForceUserPasswordResets { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountSidAction> ForceUserPasswordResets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountSidAction> ForceUserPasswordResets { get; set; }
 #endif
         /// <summary>Email actions that permanently delete messages identified in the hunting-query results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>? HardDeleteEmails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>? HardDeleteEmails { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction> HardDeleteEmails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction> HardDeleteEmails { get; set; }
 #endif
         /// <summary>Device actions that initiate investigations on devices identified in the hunting-query results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction>? InitiateInvestigations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction>? InitiateInvestigations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction> InitiateInvestigations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction> InitiateInvestigations { get; set; }
 #endif
         /// <summary>Device actions that isolate devices identified in the hunting-query results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IsolateDeviceAction>? IsolateDevices { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IsolateDeviceAction>? IsolateDevices { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IsolateDeviceAction> IsolateDevices { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IsolateDeviceAction> IsolateDevices { get; set; }
 #endif
         /// <summary>Account actions that mark users as compromised when they&apos;re identified by Microsoft Entra object ID columns in the hunting-query results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountObjectIdAction>? MarkUsersAsCompromised { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountObjectIdAction>? MarkUsersAsCompromised { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountObjectIdAction> MarkUsersAsCompromised { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountObjectIdAction> MarkUsersAsCompromised { get; set; }
 #endif
         /// <summary>Email actions that move messages identified in the hunting-query results to Deleted Items.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>? MoveEmailsToDeletedItems { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>? MoveEmailsToDeletedItems { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction> MoveEmailsToDeletedItems { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction> MoveEmailsToDeletedItems { get; set; }
 #endif
         /// <summary>Email actions that move messages identified in the hunting-query results to the Inbox.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>? MoveEmailsToInbox { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>? MoveEmailsToInbox { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction> MoveEmailsToInbox { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction> MoveEmailsToInbox { get; set; }
 #endif
         /// <summary>Email actions that move messages identified in the hunting-query results to Junk Email.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>? MoveEmailsToJunk { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>? MoveEmailsToJunk { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction> MoveEmailsToJunk { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction> MoveEmailsToJunk { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -121,37 +121,37 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Device actions that restrict app execution on devices identified in the hunting-query results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction>? RestrictAppExecutions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction>? RestrictAppExecutions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction> RestrictAppExecutions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction> RestrictAppExecutions { get; set; }
 #endif
         /// <summary>Device actions that run antivirus scans on devices identified in the hunting-query results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction>? RunAntivirusScans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction>? RunAntivirusScans { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction> RunAntivirusScans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction> RunAntivirusScans { get; set; }
 #endif
         /// <summary>Email actions that soft-delete messages identified in the hunting-query results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>? SoftDeleteEmails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>? SoftDeleteEmails { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction> SoftDeleteEmails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction> SoftDeleteEmails { get; set; }
 #endif
         /// <summary>File actions that stop running files and quarantine them on devices identified in the hunting-query results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.StopAndQuarantineFileAction>? StopAndQuarantineFiles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.StopAndQuarantineFileAction>? StopAndQuarantineFiles { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.StopAndQuarantineFileAction> StopAndQuarantineFiles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.StopAndQuarantineFileAction> StopAndQuarantineFiles { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AutomatedActionSet"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AutomatedActionSet"/> and sets the default values.
         /// </summary>
         public AutomatedActionSet()
         {
@@ -160,12 +160,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AutomatedActionSet"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AutomatedActionSet"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AutomatedActionSet CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AutomatedActionSet CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AutomatedActionSet();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AutomatedActionSet();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -175,23 +175,23 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "allowFiles", n => { AllowFiles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "blockFiles", n => { BlockFiles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "collectInvestigationPackages", n => { CollectInvestigationPackages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "disableUsers", n => { DisableUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountSidAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountSidAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "forceUserPasswordResets", n => { ForceUserPasswordResets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountSidAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountSidAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "hardDeleteEmails", n => { HardDeleteEmails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "initiateInvestigations", n => { InitiateInvestigations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "isolateDevices", n => { IsolateDevices = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IsolateDeviceAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IsolateDeviceAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "markUsersAsCompromised", n => { MarkUsersAsCompromised = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountObjectIdAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountObjectIdAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "moveEmailsToDeletedItems", n => { MoveEmailsToDeletedItems = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "moveEmailsToInbox", n => { MoveEmailsToInbox = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "moveEmailsToJunk", n => { MoveEmailsToJunk = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "allowFiles", n => { AllowFiles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "blockFiles", n => { BlockFiles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "collectInvestigationPackages", n => { CollectInvestigationPackages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "disableUsers", n => { DisableUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountSidAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountSidAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "forceUserPasswordResets", n => { ForceUserPasswordResets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountSidAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountSidAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "hardDeleteEmails", n => { HardDeleteEmails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "initiateInvestigations", n => { InitiateInvestigations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "isolateDevices", n => { IsolateDevices = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IsolateDeviceAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IsolateDeviceAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "markUsersAsCompromised", n => { MarkUsersAsCompromised = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountObjectIdAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountObjectIdAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "moveEmailsToDeletedItems", n => { MoveEmailsToDeletedItems = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "moveEmailsToInbox", n => { MoveEmailsToInbox = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "moveEmailsToJunk", n => { MoveEmailsToJunk = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "restrictAppExecutions", n => { RestrictAppExecutions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "runAntivirusScans", n => { RunAntivirusScans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "softDeleteEmails", n => { SoftDeleteEmails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "stopAndQuarantineFiles", n => { StopAndQuarantineFiles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.StopAndQuarantineFileAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.StopAndQuarantineFileAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "restrictAppExecutions", n => { RestrictAppExecutions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "runAntivirusScans", n => { RunAntivirusScans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "softDeleteEmails", n => { SoftDeleteEmails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "stopAndQuarantineFiles", n => { StopAndQuarantineFiles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.StopAndQuarantineFileAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.StopAndQuarantineFileAction.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -201,23 +201,23 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileAction>("allowFiles", AllowFiles);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileAction>("blockFiles", BlockFiles);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction>("collectInvestigationPackages", CollectInvestigationPackages);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountSidAction>("disableUsers", DisableUsers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountSidAction>("forceUserPasswordResets", ForceUserPasswordResets);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>("hardDeleteEmails", HardDeleteEmails);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction>("initiateInvestigations", InitiateInvestigations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IsolateDeviceAction>("isolateDevices", IsolateDevices);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountObjectIdAction>("markUsersAsCompromised", MarkUsersAsCompromised);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>("moveEmailsToDeletedItems", MoveEmailsToDeletedItems);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>("moveEmailsToInbox", MoveEmailsToInbox);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>("moveEmailsToJunk", MoveEmailsToJunk);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileAction>("allowFiles", AllowFiles);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileAction>("blockFiles", BlockFiles);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction>("collectInvestigationPackages", CollectInvestigationPackages);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountSidAction>("disableUsers", DisableUsers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountSidAction>("forceUserPasswordResets", ForceUserPasswordResets);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>("hardDeleteEmails", HardDeleteEmails);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction>("initiateInvestigations", InitiateInvestigations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IsolateDeviceAction>("isolateDevices", IsolateDevices);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountObjectIdAction>("markUsersAsCompromised", MarkUsersAsCompromised);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>("moveEmailsToDeletedItems", MoveEmailsToDeletedItems);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>("moveEmailsToInbox", MoveEmailsToInbox);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>("moveEmailsToJunk", MoveEmailsToJunk);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction>("restrictAppExecutions", RestrictAppExecutions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DeviceAction>("runAntivirusScans", RunAntivirusScans);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailAction>("softDeleteEmails", SoftDeleteEmails);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.StopAndQuarantineFileAction>("stopAndQuarantineFiles", StopAndQuarantineFiles);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction>("restrictAppExecutions", RestrictAppExecutions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DeviceAction>("runAntivirusScans", RunAntivirusScans);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailAction>("softDeleteEmails", SoftDeleteEmails);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.StopAndQuarantineFileAction>("stopAndQuarantineFiles", StopAndQuarantineFiles);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

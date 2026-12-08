@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     /// <summary>
     /// Entity representing the configuration of a cached report.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DeviceManagementCachedReportConfiguration : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class DeviceManagementCachedReportConfiguration : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     {
         /// <summary>Time that the cached report expires.</summary>
         public DateTimeOffset? ExpirationDateTime { get; set; }
@@ -58,16 +58,16 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public List<string> Select { get; set; }
 #endif
         /// <summary>Possible statuses associated with a generated report.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementReportStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementReportStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementCachedReportConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementCachedReportConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementCachedReportConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementCachedReportConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementCachedReportConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementCachedReportConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -84,7 +84,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 { "orderBy", n => { OrderBy = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "reportName", n => { ReportName = n.GetStringValue(); } },
                 { "select", n => { Select = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementReportStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementReportStatus>(); } },
             };
         }
         /// <summary>
@@ -102,7 +102,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             writer.WriteCollectionOfPrimitiveValues<string>("orderBy", OrderBy);
             writer.WriteStringValue("reportName", ReportName);
             writer.WriteCollectionOfPrimitiveValues<string>("select", Select);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DeviceManagementReportStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DeviceManagementReportStatus>("status", Status);
         }
     }
 }

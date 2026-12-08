@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         public string Description { get; set; }
 #endif
         /// <summary>The displayType property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSettingDisplayType? DisplayType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSettingDisplayType? DisplayType { get; set; }
         /// <summary>Hint for the plugin</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         public string OdataType { get; set; }
 #endif
         /// <summary>The settingValue property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSettingType? SettingValue { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSettingType? SettingValue { get; set; }
         /// <summary>Value</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -85,7 +85,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         public string Value { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSetting"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSetting"/> and sets the default values.
         /// </summary>
         public PluginSetting()
         {
@@ -94,12 +94,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSetting"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSetting"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSetting CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSetting CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSetting();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSetting();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -112,13 +112,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
                 { "acceptableValues", n => { AcceptableValues = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "defaultValue", n => { DefaultValue = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "displayType", n => { DisplayType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSettingDisplayType>(); } },
+                { "displayType", n => { DisplayType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSettingDisplayType>(); } },
                 { "hintText", n => { HintText = n.GetStringValue(); } },
                 { "isRequired", n => { IsRequired = n.GetBoolValue(); } },
                 { "label", n => { Label = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "settingValue", n => { SettingValue = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSettingType>(); } },
+                { "settingValue", n => { SettingValue = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSettingType>(); } },
                 { "value", n => { Value = n.GetStringValue(); } },
             };
         }
@@ -132,13 +132,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
             writer.WriteCollectionOfPrimitiveValues<string>("acceptableValues", AcceptableValues);
             writer.WriteStringValue("defaultValue", DefaultValue);
             writer.WriteStringValue("description", Description);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSettingDisplayType>("displayType", DisplayType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSettingDisplayType>("displayType", DisplayType);
             writer.WriteStringValue("hintText", HintText);
             writer.WriteBoolValue("isRequired", IsRequired);
             writer.WriteStringValue("label", Label);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.PluginSettingType>("settingValue", SettingValue);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.PluginSettingType>("settingValue", SettingValue);
             writer.WriteStringValue("value", Value);
             writer.WriteAdditionalData(AdditionalData);
         }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models
 {
     /// <summary>
     /// The summarized information associated with managed device app installation status.
@@ -32,9 +32,9 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Indicates the type of execution status of the device management script. This status provides insights into whether the script has been successfully executed, encountered errors, or is pending execution.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DeviceManagementScriptRunState? SummarizedAppState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DeviceManagementScriptRunState? SummarizedAppState { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ManagedDeviceSummarizedAppState"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ManagedDeviceSummarizedAppState"/> and sets the default values.
         /// </summary>
         public ManagedDeviceSummarizedAppState()
         {
@@ -43,12 +43,12 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ManagedDeviceSummarizedAppState"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ManagedDeviceSummarizedAppState"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ManagedDeviceSummarizedAppState CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ManagedDeviceSummarizedAppState CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ManagedDeviceSummarizedAppState();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ManagedDeviceSummarizedAppState();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -60,7 +60,7 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
             {
                 { "deviceId", n => { DeviceId = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "summarizedAppState", n => { SummarizedAppState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DeviceManagementScriptRunState>(); } },
+                { "summarizedAppState", n => { SummarizedAppState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DeviceManagementScriptRunState>(); } },
             };
         }
         /// <summary>
@@ -72,7 +72,7 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("deviceId", DeviceId);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DeviceManagementScriptRunState>("summarizedAppState", SummarizedAppState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DeviceManagementScriptRunState>("summarizedAppState", SummarizedAppState);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

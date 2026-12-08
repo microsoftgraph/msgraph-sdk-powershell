@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class RecycleBinItem : global::Microsoft.Graph.PowerShell.Groups.Client.Models.BaseItem, IParsable
+    public partial class RecycleBinItem : global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.BaseItem, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Date and time when the item was deleted. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
@@ -25,7 +25,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>Size of the item in bytes.</summary>
         public long? Size { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.RecycleBinItem"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.RecycleBinItem"/> and sets the default values.
         /// </summary>
         public RecycleBinItem() : base()
         {
@@ -34,12 +34,12 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.RecycleBinItem"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.RecycleBinItem"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Groups.Client.Models.RecycleBinItem CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.RecycleBinItem CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Groups.Client.Models.RecycleBinItem();
+            return new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.RecycleBinItem();
         }
         /// <summary>
         /// The deserialization information for the current model

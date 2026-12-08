@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,50 +17,50 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>The approval property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalSolution? Approval { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalSolution? Approval { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalSolution Approval { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalSolution Approval { get; set; }
 #endif
         /// <summary>The backupRestore property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BackupRestoreRoot? BackupRestore { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BackupRestoreRoot? BackupRestore { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BackupRestoreRoot BackupRestore { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BackupRestoreRoot BackupRestore { get; set; }
 #endif
         /// <summary>A collection of businesses in Microsoft Bookings. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingBusiness>? BookingBusinesses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingBusiness>? BookingBusinesses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingBusiness> BookingBusinesses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingBusiness> BookingBusinesses { get; set; }
 #endif
         /// <summary>A collection of monetary currencies supported by a bookingBusiness. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCurrency>? BookingCurrencies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCurrency>? BookingCurrencies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCurrency> BookingCurrencies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCurrency> BookingCurrencies { get; set; }
 #endif
         /// <summary>A collection of scenarios that contain relevant data and configuration information for a specific problem domain.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenario>? BusinessScenarios { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenario>? BusinessScenarios { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenario> BusinessScenarios { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenario> BusinessScenarios { get; set; }
 #endif
         /// <summary>The migrations property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MigrationsRoot? Migrations { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MigrationsRoot? Migrations { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MigrationsRoot Migrations { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MigrationsRoot Migrations { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -73,21 +73,21 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>Container for SharePoint resources that include cross-organization migration operations.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointRoot? SharePoint { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointRoot? SharePoint { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointRoot SharePoint { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointRoot SharePoint { get; set; }
 #endif
         /// <summary>A collection of virtual events.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventsRoot? VirtualEvents { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventsRoot? VirtualEvents { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventsRoot VirtualEvents { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventsRoot VirtualEvents { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SolutionsRoot"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SolutionsRoot"/> and sets the default values.
         /// </summary>
         public SolutionsRoot()
         {
@@ -96,12 +96,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SolutionsRoot"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SolutionsRoot"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SolutionsRoot CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SolutionsRoot CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SolutionsRoot();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SolutionsRoot();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -111,15 +111,15 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "approval", n => { Approval = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalSolution>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalSolution.CreateFromDiscriminatorValue); } },
-                { "backupRestore", n => { BackupRestore = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BackupRestoreRoot>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BackupRestoreRoot.CreateFromDiscriminatorValue); } },
-                { "bookingBusinesses", n => { BookingBusinesses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingBusiness>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingBusiness.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "bookingCurrencies", n => { BookingCurrencies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCurrency>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCurrency.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "businessScenarios", n => { BusinessScenarios = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenario>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenario.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "migrations", n => { Migrations = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MigrationsRoot>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MigrationsRoot.CreateFromDiscriminatorValue); } },
+                { "approval", n => { Approval = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalSolution>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalSolution.CreateFromDiscriminatorValue); } },
+                { "backupRestore", n => { BackupRestore = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BackupRestoreRoot>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BackupRestoreRoot.CreateFromDiscriminatorValue); } },
+                { "bookingBusinesses", n => { BookingBusinesses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingBusiness>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingBusiness.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "bookingCurrencies", n => { BookingCurrencies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCurrency>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCurrency.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "businessScenarios", n => { BusinessScenarios = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenario>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenario.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "migrations", n => { Migrations = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MigrationsRoot>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MigrationsRoot.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "sharePoint", n => { SharePoint = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointRoot>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointRoot.CreateFromDiscriminatorValue); } },
-                { "virtualEvents", n => { VirtualEvents = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventsRoot>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventsRoot.CreateFromDiscriminatorValue); } },
+                { "sharePoint", n => { SharePoint = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointRoot>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointRoot.CreateFromDiscriminatorValue); } },
+                { "virtualEvents", n => { VirtualEvents = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventsRoot>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventsRoot.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -129,15 +129,15 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ApprovalSolution>("approval", Approval);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BackupRestoreRoot>("backupRestore", BackupRestore);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingBusiness>("bookingBusinesses", BookingBusinesses);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCurrency>("bookingCurrencies", BookingCurrencies);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BusinessScenario>("businessScenarios", BusinessScenarios);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MigrationsRoot>("migrations", Migrations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ApprovalSolution>("approval", Approval);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BackupRestoreRoot>("backupRestore", BackupRestore);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingBusiness>("bookingBusinesses", BookingBusinesses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCurrency>("bookingCurrencies", BookingCurrencies);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BusinessScenario>("businessScenarios", BusinessScenarios);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MigrationsRoot>("migrations", Migrations);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointRoot>("sharePoint", SharePoint);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventsRoot>("virtualEvents", VirtualEvents);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointRoot>("sharePoint", SharePoint);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventsRoot>("virtualEvents", VirtualEvents);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -27,13 +27,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Determines the users and groups that become local administrators on Microsoft Entra joined devices that they register.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceRegistrationMembership? RegisteringUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceRegistrationMembership? RegisteringUsers { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceRegistrationMembership RegisteringUsers { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceRegistrationMembership RegisteringUsers { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.LocalAdminSettings"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.LocalAdminSettings"/> and sets the default values.
         /// </summary>
         public LocalAdminSettings()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.LocalAdminSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.LocalAdminSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.LocalAdminSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.LocalAdminSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.LocalAdminSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.LocalAdminSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             {
                 { "enableGlobalAdmins", n => { EnableGlobalAdmins = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "registeringUsers", n => { RegisteringUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceRegistrationMembership>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceRegistrationMembership.CreateFromDiscriminatorValue); } },
+                { "registeringUsers", n => { RegisteringUsers = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceRegistrationMembership>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceRegistrationMembership.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -71,7 +71,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("enableGlobalAdmins", EnableGlobalAdmins);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DeviceRegistrationMembership>("registeringUsers", RegisteringUsers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DeviceRegistrationMembership>("registeringUsers", RegisteringUsers);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

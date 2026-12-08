@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ContentType : global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity, IParsable
+    public partial class ContentType : global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>List of canonical URLs for hub sites with which this content type is associated to. This contains all hub sites where this content type is queued to be enforced or is already enforced. Enforcing a content type means that the content type is applied to the lists in the enforced sites.</summary>
@@ -23,42 +23,42 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>Parent contentType from which this content type is derived.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentType? Base { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentType? Base { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentType Base { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentType Base { get; set; }
 #endif
         /// <summary>The collection of content types that are ancestors of this content type.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentType>? BaseTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentType>? BaseTypes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentType> BaseTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentType> BaseTypes { get; set; }
 #endif
         /// <summary>The collection of columns that are required by this content type.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnLink>? ColumnLinks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnLink>? ColumnLinks { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnLink> ColumnLinks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnLink> ColumnLinks { get; set; }
 #endif
         /// <summary>Column order information in a content type.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnDefinition>? ColumnPositions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnDefinition>? ColumnPositions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnDefinition> ColumnPositions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnDefinition> ColumnPositions { get; set; }
 #endif
         /// <summary>The collection of column definitions for this content type.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnDefinition>? Columns { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnDefinition>? Columns { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnDefinition> Columns { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnDefinition> Columns { get; set; }
 #endif
         /// <summary>The descriptive text for the item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -71,18 +71,18 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>Document Set metadata.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DocumentSet? DocumentSet { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DocumentSet? DocumentSet { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DocumentSet DocumentSet { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DocumentSet DocumentSet { get; set; }
 #endif
         /// <summary>Document template metadata. To make sure that documents have consistent content across a site and its subsites, you can associate a Word, Excel, or PowerPoint template with a site content type.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DocumentSetContent? DocumentTemplate { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DocumentSetContent? DocumentTemplate { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DocumentSetContent DocumentTemplate { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DocumentSetContent DocumentTemplate { get; set; }
 #endif
         /// <summary>The name of the group this content type belongs to. Helps organize related content types.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -97,10 +97,10 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>If this content type is inherited from another scope (like a site), provides a reference to the item where the content type is defined.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ItemReference? InheritedFrom { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ItemReference? InheritedFrom { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ItemReference InheritedFrom { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ItemReference InheritedFrom { get; set; }
 #endif
         /// <summary>Specifies if a content type is a built-in content type.</summary>
         public bool? IsBuiltIn { get; set; }
@@ -115,10 +115,10 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>Specifies the order in which the content type appears in the selection UI.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentTypeOrder? Order { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentTypeOrder? Order { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentTypeOrder Order { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentTypeOrder Order { get; set; }
 #endif
         /// <summary>The unique identifier of the content type.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -137,12 +137,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentType"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentType"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentType CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentType CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentType();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentType();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -153,20 +153,20 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "associatedHubsUrls", n => { AssociatedHubsUrls = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "base", n => { Base = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentType>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentType.CreateFromDiscriminatorValue); } },
-                { "baseTypes", n => { BaseTypes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentType>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentType.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "columnLinks", n => { ColumnLinks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnLink>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnLink.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "columnPositions", n => { ColumnPositions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnDefinition>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "columns", n => { Columns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnDefinition>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "base", n => { Base = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentType>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentType.CreateFromDiscriminatorValue); } },
+                { "baseTypes", n => { BaseTypes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentType>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentType.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "columnLinks", n => { ColumnLinks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnLink>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnLink.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "columnPositions", n => { ColumnPositions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnDefinition>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "columns", n => { Columns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnDefinition>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "documentSet", n => { DocumentSet = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DocumentSet>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DocumentSet.CreateFromDiscriminatorValue); } },
-                { "documentTemplate", n => { DocumentTemplate = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DocumentSetContent>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DocumentSetContent.CreateFromDiscriminatorValue); } },
+                { "documentSet", n => { DocumentSet = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DocumentSet>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DocumentSet.CreateFromDiscriminatorValue); } },
+                { "documentTemplate", n => { DocumentTemplate = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DocumentSetContent>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DocumentSetContent.CreateFromDiscriminatorValue); } },
                 { "group", n => { Group = n.GetStringValue(); } },
                 { "hidden", n => { Hidden = n.GetBoolValue(); } },
-                { "inheritedFrom", n => { InheritedFrom = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ItemReference>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ItemReference.CreateFromDiscriminatorValue); } },
+                { "inheritedFrom", n => { InheritedFrom = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ItemReference>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ItemReference.CreateFromDiscriminatorValue); } },
                 { "isBuiltIn", n => { IsBuiltIn = n.GetBoolValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "order", n => { Order = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentTypeOrder>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentTypeOrder.CreateFromDiscriminatorValue); } },
+                { "order", n => { Order = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentTypeOrder>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentTypeOrder.CreateFromDiscriminatorValue); } },
                 { "parentId", n => { ParentId = n.GetStringValue(); } },
                 { "propagateChanges", n => { PropagateChanges = n.GetBoolValue(); } },
                 { "readOnly", n => { ReadOnly = n.GetBoolValue(); } },
@@ -182,20 +182,20 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteCollectionOfPrimitiveValues<string>("associatedHubsUrls", AssociatedHubsUrls);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentType>("base", Base);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentType>("baseTypes", BaseTypes);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnLink>("columnLinks", ColumnLinks);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnDefinition>("columnPositions", ColumnPositions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ColumnDefinition>("columns", Columns);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentType>("base", Base);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentType>("baseTypes", BaseTypes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnLink>("columnLinks", ColumnLinks);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnDefinition>("columnPositions", ColumnPositions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ColumnDefinition>("columns", Columns);
             writer.WriteStringValue("description", Description);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DocumentSet>("documentSet", DocumentSet);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.DocumentSetContent>("documentTemplate", DocumentTemplate);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DocumentSet>("documentSet", DocumentSet);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.DocumentSetContent>("documentTemplate", DocumentTemplate);
             writer.WriteStringValue("group", Group);
             writer.WriteBoolValue("hidden", Hidden);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ItemReference>("inheritedFrom", InheritedFrom);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ItemReference>("inheritedFrom", InheritedFrom);
             writer.WriteBoolValue("isBuiltIn", IsBuiltIn);
             writer.WriteStringValue("name", Name);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContentTypeOrder>("order", Order);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContentTypeOrder>("order", Order);
             writer.WriteStringValue("parentId", ParentId);
             writer.WriteBoolValue("propagateChanges", PropagateChanges);
             writer.WriteBoolValue("readOnly", ReadOnly);

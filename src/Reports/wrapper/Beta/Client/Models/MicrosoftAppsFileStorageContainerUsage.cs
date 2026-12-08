@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class MicrosoftAppsFileStorageContainerUsage : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class MicrosoftAppsFileStorageContainerUsage : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The total number of active file storage containers across the tenant.</summary>
@@ -19,20 +19,20 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Storage usage data broken down by geographic location. Expandable using $expand=usageByDataLocation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MicrosoftAppsFileStorageContainerGeoUsage>? UsageByDataLocation { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MicrosoftAppsFileStorageContainerGeoUsage>? UsageByDataLocation { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MicrosoftAppsFileStorageContainerGeoUsage> UsageByDataLocation { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MicrosoftAppsFileStorageContainerGeoUsage> UsageByDataLocation { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.MicrosoftAppsFileStorageContainerUsage"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MicrosoftAppsFileStorageContainerUsage"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.MicrosoftAppsFileStorageContainerUsage CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MicrosoftAppsFileStorageContainerUsage CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.MicrosoftAppsFileStorageContainerUsage();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MicrosoftAppsFileStorageContainerUsage();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -44,7 +44,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             {
                 { "totalActiveContainerCount", n => { TotalActiveContainerCount = n.GetLongValue(); } },
                 { "totalActiveStorageUsedInBytes", n => { TotalActiveStorageUsedInBytes = n.GetLongValue(); } },
-                { "usageByDataLocation", n => { UsageByDataLocation = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MicrosoftAppsFileStorageContainerGeoUsage>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.MicrosoftAppsFileStorageContainerGeoUsage.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "usageByDataLocation", n => { UsageByDataLocation = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MicrosoftAppsFileStorageContainerGeoUsage>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MicrosoftAppsFileStorageContainerGeoUsage.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -55,7 +55,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MicrosoftAppsFileStorageContainerGeoUsage>("usageByDataLocation", UsageByDataLocation);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MicrosoftAppsFileStorageContainerGeoUsage>("usageByDataLocation", UsageByDataLocation);
         }
     }
 }

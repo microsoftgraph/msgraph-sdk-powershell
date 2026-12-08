@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PrinterBase : global::Microsoft.Graph.PowerShell.Groups.Client.Models.Entity, IParsable
+    public partial class PrinterBase : global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The capabilities of the printer/printerShare.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterCapabilities? Capabilities { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterCapabilities? Capabilities { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterCapabilities Capabilities { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterCapabilities Capabilities { get; set; }
 #endif
         /// <summary>The default print settings of printer/printerShare.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterDefaults? Defaults { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterDefaults? Defaults { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterDefaults Defaults { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterDefaults Defaults { get; set; }
 #endif
         /// <summary>The name of the printer/printerShare.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,18 +41,18 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>The list of jobs that are queued for printing by the printer/printerShare.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrintJob>? Jobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrintJob>? Jobs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrintJob> Jobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrintJob> Jobs { get; set; }
 #endif
         /// <summary>The physical and/or organizational location of the printer/printerShare.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterLocation? Location { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterLocation? Location { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterLocation Location { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterLocation Location { get; set; }
 #endif
         /// <summary>The manufacturer of the printer/printerShare.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -81,25 +81,25 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>The status property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterStatus? Status { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterStatus Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterStatus Status { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.printer" => new global::Microsoft.Graph.PowerShell.Groups.Client.Models.Printer(),
-                "#microsoft.graph.printerShare" => new global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterShare(),
-                _ => new global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterBase(),
+                "#microsoft.graph.printer" => new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.Printer(),
+                "#microsoft.graph.printerShare" => new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterShare(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterBase(),
             };
         }
         /// <summary>
@@ -110,16 +110,16 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "capabilities", n => { Capabilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterCapabilities>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterCapabilities.CreateFromDiscriminatorValue); } },
-                { "defaults", n => { Defaults = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterDefaults>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterDefaults.CreateFromDiscriminatorValue); } },
+                { "capabilities", n => { Capabilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterCapabilities>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterCapabilities.CreateFromDiscriminatorValue); } },
+                { "defaults", n => { Defaults = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterDefaults>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterDefaults.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "isAcceptingJobs", n => { IsAcceptingJobs = n.GetBoolValue(); } },
-                { "jobs", n => { Jobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrintJob>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrintJob.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "location", n => { Location = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterLocation>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterLocation.CreateFromDiscriminatorValue); } },
+                { "jobs", n => { Jobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrintJob>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrintJob.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "location", n => { Location = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterLocation>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterLocation.CreateFromDiscriminatorValue); } },
                 { "manufacturer", n => { Manufacturer = n.GetStringValue(); } },
                 { "model", n => { Model = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterStatus>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterStatus.CreateFromDiscriminatorValue); } },
+                { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterStatus>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterStatus.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -130,16 +130,16 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterCapabilities>("capabilities", Capabilities);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterDefaults>("defaults", Defaults);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterCapabilities>("capabilities", Capabilities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterDefaults>("defaults", Defaults);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteBoolValue("isAcceptingJobs", IsAcceptingJobs);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrintJob>("jobs", Jobs);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterLocation>("location", Location);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrintJob>("jobs", Jobs);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterLocation>("location", Location);
             writer.WriteStringValue("manufacturer", Manufacturer);
             writer.WriteStringValue("model", Model);
             writer.WriteStringValue("name", Name);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.PrinterStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.PrinterStatus>("status", Status);
         }
     }
 }

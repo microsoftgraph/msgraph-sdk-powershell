@@ -122,7 +122,7 @@ public sealed class UsersFunctionsDirectiveMigrationTests
         var naming = Naming.Resolve(new OperationInfo(operation.Method, path, Kind: OperationKind.Function),
             config, apiVersion: profile);
         Assert.Equal(verb, naming.VerbName);
-        Assert.Equal(noun, naming.Noun);
+        Assert.Equal(ProfileNames.For(noun, profile), naming.Noun);
     }
 
     [Theory]
@@ -136,7 +136,7 @@ public sealed class UsersFunctionsDirectiveMigrationTests
         const string path = "/users/{user-id}/getManagedAppPolicies()";
         var config = new GeneratorConfig("Test.Client", "unused", UseCollisionData: useCollisionData);
         Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Get, path, config, apiVersion: profile));
-        Assert.Equal(noun, Naming.Resolve(new OperationInfo(HttpMethod.Get, path, Kind: OperationKind.Function),
+        Assert.Equal(ProfileNames.For(noun, profile), Naming.Resolve(new OperationInfo(HttpMethod.Get, path, Kind: OperationKind.Function),
             config, apiVersion: profile).Noun);
     }
 
@@ -165,8 +165,8 @@ public sealed class UsersFunctionsDirectiveMigrationTests
             foreach (var path in document.Paths.Keys)
                 Assert.Single(sources, text => text.Contains($"[GraphRoute(\"GET\", \"{path}\")]", StringComparison.Ordinal));
             var neighbor = useCollisionData && profile == "v1.0"
-                ? "GetMgUserManagedAppPolicy.g.cs"
-                : "GetMgUserGetManagedAppPolicies.g.cs";
+                ? ProfileNames.For("GetMgUserManagedAppPolicy.g.cs", profile)
+                : ProfileNames.For("GetMgUserGetManagedAppPolicies.g.cs", profile);
             Assert.Contains(files, file => Path.GetFileName(file) == neighbor);
         }
         finally

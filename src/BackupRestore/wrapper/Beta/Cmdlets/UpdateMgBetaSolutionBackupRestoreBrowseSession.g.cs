@@ -1,0 +1,100 @@
+#nullable enable
+
+using System;
+using System.Linq;
+using System.Management.Automation;
+using System.Net.Http;
+using Microsoft.Graph.Wrapper.Runtime;
+using Microsoft.Graph.PowerShell.Beta.BackupRestore.Client;
+using Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models;
+using Microsoft.Kiota.Abstractions.Authentication;
+using Microsoft.Kiota.Http.HttpClientLibrary;
+
+namespace Microsoft.Graph.PowerShell.Beta.BackupRestore
+{
+    [GraphRoute("PATCH", "/solutions/backupRestore/browseSessions/{browseSessionBase-id}")]
+    [Cmdlet(VerbsData.Update, "MgBetaSolutionBackupRestoreBrowseSession", SupportsShouldProcess = true, ConfirmImpact = ConfirmImpact.Medium)]
+    [OutputType(typeof(Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BrowseSessionBase))]
+    public class UpdateMgBetaSolutionBackupRestoreBrowseSessionCommand : GraphClientCmdlet
+    {
+        [Parameter(Mandatory = true, Position = 0)]
+        public string BrowseSessionBaseId { get; set; } = string.Empty;
+
+        [Parameter(Mandatory = false)]
+        public string? BackupSizeInBytes { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public global::System.DateTimeOffset? CreatedDateTime { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public global::System.DateTimeOffset? ExpirationDateTime { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public global::System.DateTimeOffset? RestorePointDateTime { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public string? RestorePointId { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError? Error { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BrowseSessionStatus? Status { get; set; }
+
+
+
+
+
+
+        protected override void ProcessRecord()
+        {
+            if (!ShouldProcess(BrowseSessionBaseId, "Update"))
+                return;
+
+            var body = new Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BrowseSessionBase();
+
+    if (this.IsParameterBound(nameof(BackupSizeInBytes)))
+        body.BackupSizeInBytes = BackupSizeInBytes;
+
+    if (this.IsParameterBound(nameof(CreatedDateTime)))
+        body.CreatedDateTime = CreatedDateTime;
+
+    if (this.IsParameterBound(nameof(ExpirationDateTime)))
+        body.ExpirationDateTime = ExpirationDateTime;
+
+    if (this.IsParameterBound(nameof(RestorePointDateTime)))
+        body.RestorePointDateTime = RestorePointDateTime;
+
+    if (this.IsParameterBound(nameof(RestorePointId)))
+        body.RestorePointId = RestorePointId;
+
+    if (this.IsParameterBound(nameof(Error)))
+        body.Error = Error;
+
+    if (this.IsParameterBound(nameof(Status)))
+        body.Status = Status;
+
+
+        var requestAdapter = GetRequestAdapter("beta");
+        var client = new ApiClient(requestAdapter);
+
+            Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BrowseSessionBase? result;
+            try
+            {
+                result = client.Solutions.BackupRestore.BrowseSessions[BrowseSessionBaseId].PatchAsync(body, requestConfiguration =>
+                {
+
+                        AddRequestHeaders(requestConfiguration.Headers);
+                }).GetAwaiter().GetResult();
+            }
+            catch (Exception ex) when (ex is not PipelineStoppedException && ex is not OperationCanceledException)
+            {
+                ThrowGraphRequestFailed(ex, BrowseSessionBaseId);
+                return;
+            }
+
+            if (result is not null)
+                WriteObject(result);
+        }
+    }
+}

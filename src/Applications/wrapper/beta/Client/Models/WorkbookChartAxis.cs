@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WorkbookChartAxis : global::Microsoft.Graph.PowerShell.Applications.Client.Models.Entity, IParsable
+    public partial class WorkbookChartAxis : global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Represents the formatting of a chart object, which includes line and font formatting. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartAxisFormat? Format { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartAxisFormat? Format { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartAxisFormat Format { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartAxisFormat Format { get; set; }
 #endif
         /// <summary>Returns a gridlines object that represents the major gridlines for the specified axis. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartGridlines? MajorGridlines { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartGridlines? MajorGridlines { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartGridlines MajorGridlines { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartGridlines MajorGridlines { get; set; }
 #endif
         /// <summary>Represents the interval between two major tick marks. Can be set to a numeric value or an empty string.  The returned value is always a number.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -55,10 +55,10 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>Returns a Gridlines object that represents the minor gridlines for the specified axis. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartGridlines? MinorGridlines { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartGridlines? MinorGridlines { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartGridlines MinorGridlines { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartGridlines MinorGridlines { get; set; }
 #endif
         /// <summary>Represents the interval between two minor tick marks. &apos;Can be set to a numeric value or an empty string (for automatic axis values). The returned value is always a number.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -71,20 +71,20 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>Represents the axis title. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartAxisTitle? Title { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartAxisTitle? Title { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartAxisTitle Title { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartAxisTitle Title { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartAxis"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartAxis"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartAxis CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartAxis CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartAxis();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartAxis();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -94,14 +94,14 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "format", n => { Format = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartAxisFormat>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartAxisFormat.CreateFromDiscriminatorValue); } },
-                { "majorGridlines", n => { MajorGridlines = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartGridlines>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartGridlines.CreateFromDiscriminatorValue); } },
+                { "format", n => { Format = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartAxisFormat>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartAxisFormat.CreateFromDiscriminatorValue); } },
+                { "majorGridlines", n => { MajorGridlines = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartGridlines>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartGridlines.CreateFromDiscriminatorValue); } },
                 { "majorUnit", n => { MajorUnit = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
                 { "maximum", n => { Maximum = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
                 { "minimum", n => { Minimum = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
-                { "minorGridlines", n => { MinorGridlines = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartGridlines>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartGridlines.CreateFromDiscriminatorValue); } },
+                { "minorGridlines", n => { MinorGridlines = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartGridlines>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartGridlines.CreateFromDiscriminatorValue); } },
                 { "minorUnit", n => { MinorUnit = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
-                { "title", n => { Title = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartAxisTitle>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartAxisTitle.CreateFromDiscriminatorValue); } },
+                { "title", n => { Title = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartAxisTitle>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartAxisTitle.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -112,14 +112,14 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartAxisFormat>("format", Format);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartGridlines>("majorGridlines", MajorGridlines);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartAxisFormat>("format", Format);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartGridlines>("majorGridlines", MajorGridlines);
             writer.WriteObjectValue<UntypedNode>("majorUnit", MajorUnit);
             writer.WriteObjectValue<UntypedNode>("maximum", Maximum);
             writer.WriteObjectValue<UntypedNode>("minimum", Minimum);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartGridlines>("minorGridlines", MinorGridlines);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartGridlines>("minorGridlines", MinorGridlines);
             writer.WriteObjectValue<UntypedNode>("minorUnit", MinorUnit);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.WorkbookChartAxisTitle>("title", Title);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.WorkbookChartAxisTitle>("title", Title);
         }
     }
 }

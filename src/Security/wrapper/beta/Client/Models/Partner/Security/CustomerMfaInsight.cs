@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -19,9 +19,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
         /// <summary>The number of users that are compliant with the MFA requirements</summary>
         public long? CompliantNonAdminsCount { get; set; }
         /// <summary>The legacyPerUserMfaStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PolicyStatus? LegacyPerUserMfaStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PolicyStatus? LegacyPerUserMfaStatus { get; set; }
         /// <summary>The mfaConditionalAccessPolicyStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PolicyStatus? MfaConditionalAccessPolicyStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PolicyStatus? MfaConditionalAccessPolicyStatus { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -31,11 +31,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
         public string OdataType { get; set; }
 #endif
         /// <summary>The securityDefaultsStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PolicyStatus? SecurityDefaultsStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PolicyStatus? SecurityDefaultsStatus { get; set; }
         /// <summary>The total number of users in the tenant</summary>
         public long? TotalUsersCount { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.CustomerMfaInsight"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.CustomerMfaInsight"/> and sets the default values.
         /// </summary>
         public CustomerMfaInsight()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.CustomerMfaInsight"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.CustomerMfaInsight"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.CustomerMfaInsight CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.CustomerMfaInsight CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.CustomerMfaInsight();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.CustomerMfaInsight();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -61,10 +61,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
             {
                 { "compliantAdminsCount", n => { CompliantAdminsCount = n.GetLongValue(); } },
                 { "compliantNonAdminsCount", n => { CompliantNonAdminsCount = n.GetLongValue(); } },
-                { "legacyPerUserMfaStatus", n => { LegacyPerUserMfaStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PolicyStatus>(); } },
-                { "mfaConditionalAccessPolicyStatus", n => { MfaConditionalAccessPolicyStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PolicyStatus>(); } },
+                { "legacyPerUserMfaStatus", n => { LegacyPerUserMfaStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PolicyStatus>(); } },
+                { "mfaConditionalAccessPolicyStatus", n => { MfaConditionalAccessPolicyStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PolicyStatus>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "securityDefaultsStatus", n => { SecurityDefaultsStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PolicyStatus>(); } },
+                { "securityDefaultsStatus", n => { SecurityDefaultsStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PolicyStatus>(); } },
                 { "totalUsersCount", n => { TotalUsersCount = n.GetLongValue(); } },
             };
         }
@@ -77,10 +77,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteLongValue("compliantAdminsCount", CompliantAdminsCount);
             writer.WriteLongValue("compliantNonAdminsCount", CompliantNonAdminsCount);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PolicyStatus>("legacyPerUserMfaStatus", LegacyPerUserMfaStatus);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PolicyStatus>("mfaConditionalAccessPolicyStatus", MfaConditionalAccessPolicyStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PolicyStatus>("legacyPerUserMfaStatus", LegacyPerUserMfaStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PolicyStatus>("mfaConditionalAccessPolicyStatus", MfaConditionalAccessPolicyStatus);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Partner.Security.PolicyStatus>("securityDefaultsStatus", SecurityDefaultsStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Partner.Security.PolicyStatus>("securityDefaultsStatus", SecurityDefaultsStatus);
             writer.WriteLongValue("totalUsersCount", TotalUsersCount);
             writer.WriteAdditionalData(AdditionalData);
         }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AuthenticationFailure : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class AuthenticationFailure : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The count property</summary>
@@ -23,16 +23,16 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string Reason { get; set; }
 #endif
         /// <summary>The reasonCode property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationFailureReasonCode? ReasonCode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationFailureReasonCode? ReasonCode { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationFailure"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationFailure"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationFailure CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationFailure CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationFailure();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationFailure();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -44,7 +44,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             {
                 { "count", n => { Count = n.GetLongValue(); } },
                 { "reason", n => { Reason = n.GetStringValue(); } },
-                { "reasonCode", n => { ReasonCode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationFailureReasonCode>(); } },
+                { "reasonCode", n => { ReasonCode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationFailureReasonCode>(); } },
             };
         }
         /// <summary>
@@ -57,7 +57,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             base.Serialize(writer);
             writer.WriteLongValue("count", Count);
             writer.WriteStringValue("reason", Reason);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationFailureReasonCode>("reasonCode", ReasonCode);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationFailureReasonCode>("reasonCode", ReasonCode);
         }
     }
 }

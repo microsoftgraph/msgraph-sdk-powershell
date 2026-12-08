@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class OutlookTaskFolder : global::Microsoft.Graph.PowerShell.Sites.Client.Models.Entity, IParsable
+    public partial class OutlookTaskFolder : global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The version of the task folder.</summary>
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>The collection of multi-value extended properties defined for the task folder. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
 #endif
         /// <summary>The name of the task folder.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -43,28 +43,28 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>The collection of single-value extended properties defined for the task folder. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
 #endif
         /// <summary>The tasks in this task folder. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.OutlookTask>? Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.OutlookTask>? Tasks { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.OutlookTask> Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.OutlookTask> Tasks { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.OutlookTaskFolder"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.OutlookTaskFolder"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Sites.Client.Models.OutlookTaskFolder CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.OutlookTaskFolder CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.OutlookTaskFolder();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.OutlookTaskFolder();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,11 +76,11 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             {
                 { "changeKey", n => { ChangeKey = n.GetStringValue(); } },
                 { "isDefaultFolder", n => { IsDefaultFolder = n.GetBoolValue(); } },
-                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "parentGroupKey", n => { ParentGroupKey = n.GetGuidValue(); } },
-                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.OutlookTask>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.OutlookTask.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.OutlookTask>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.OutlookTask.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -93,11 +93,11 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("changeKey", ChangeKey);
             writer.WriteBoolValue("isDefaultFolder", IsDefaultFolder);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
             writer.WriteStringValue("name", Name);
             writer.WriteGuidValue("parentGroupKey", ParentGroupKey);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.OutlookTask>("tasks", Tasks);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.OutlookTask>("tasks", Tasks);
         }
     }
 }

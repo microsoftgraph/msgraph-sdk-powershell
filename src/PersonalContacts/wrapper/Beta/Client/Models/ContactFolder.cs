@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.PersonalContacts.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ContactFolder : global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.Entity, IParsable
+    public partial class ContactFolder : global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The collection of child folders in the folder. Navigation property. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.ContactFolder>? ChildFolders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.ContactFolder>? ChildFolders { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.ContactFolder> ChildFolders { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.ContactFolder> ChildFolders { get; set; }
 #endif
         /// <summary>The contacts in the folder. Navigation property. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.Contact>? Contacts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.Contact>? Contacts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.Contact> Contacts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.Contact> Contacts { get; set; }
 #endif
         /// <summary>The folder&apos;s display name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,10 +39,10 @@ namespace Microsoft.Graph.PowerShell.PersonalContacts.Client.Models
         /// <summary>The collection of multi-value extended properties defined for the contactFolder. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
 #endif
         /// <summary>The ID of the folder&apos;s parent folder.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -55,10 +55,10 @@ namespace Microsoft.Graph.PowerShell.PersonalContacts.Client.Models
         /// <summary>The collection of single-value extended properties defined for the contactFolder. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
 #endif
         /// <summary>The name of the folder if the folder is a recognized folder. Currently contacts is the only recognized contacts folder.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -71,12 +71,12 @@ namespace Microsoft.Graph.PowerShell.PersonalContacts.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.ContactFolder"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.ContactFolder"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.ContactFolder CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.ContactFolder CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.ContactFolder();
+            return new global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.ContactFolder();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -86,12 +86,12 @@ namespace Microsoft.Graph.PowerShell.PersonalContacts.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "childFolders", n => { ChildFolders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.ContactFolder>(global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.ContactFolder.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "contacts", n => { Contacts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.Contact>(global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.Contact.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "childFolders", n => { ChildFolders = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.ContactFolder>(global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.ContactFolder.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "contacts", n => { Contacts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.Contact>(global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.Contact.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "parentFolderId", n => { ParentFolderId = n.GetStringValue(); } },
-                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "wellKnownName", n => { WellKnownName = n.GetStringValue(); } },
             };
         }
@@ -103,12 +103,12 @@ namespace Microsoft.Graph.PowerShell.PersonalContacts.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.ContactFolder>("childFolders", ChildFolders);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.Contact>("contacts", Contacts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.ContactFolder>("childFolders", ChildFolders);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.Contact>("contacts", Contacts);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
             writer.WriteStringValue("parentFolderId", ParentFolderId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.PersonalContacts.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.PersonalContacts.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
             writer.WriteStringValue("wellKnownName", WellKnownName);
         }
     }

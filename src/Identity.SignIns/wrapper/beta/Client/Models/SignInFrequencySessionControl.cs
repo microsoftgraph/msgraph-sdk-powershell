@@ -5,23 +5,23 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SignInFrequencySessionControl : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessSessionControl, IParsable
+    public partial class SignInFrequencySessionControl : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessSessionControl, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The possible values are primaryAndSecondaryAuthentication, secondaryAuthentication, unknownFutureValue. This property isn&apos;t required when using frequencyInterval with the value of timeBased.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencyAuthenticationType? AuthenticationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencyAuthenticationType? AuthenticationType { get; set; }
         /// <summary>The possible values are timeBased, everyTime, unknownFutureValue. Sign-in frequency of everyTime is available for risky users, risky sign-ins, Intune device enrollment, any application, authentication context, and user actions. For more information, see Require reauthentication every time.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencyInterval? FrequencyInterval { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencyInterval? FrequencyInterval { get; set; }
         /// <summary>The possible values are: days, hours, or null if frequencyInterval is everyTime .</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SigninFrequencyType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SigninFrequencyType? Type { get; set; }
         /// <summary>The number of days or hours.</summary>
         public int? Value { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencySessionControl"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencySessionControl"/> and sets the default values.
         /// </summary>
         public SignInFrequencySessionControl() : base()
         {
@@ -30,12 +30,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencySessionControl"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencySessionControl"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencySessionControl CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencySessionControl CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencySessionControl();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencySessionControl();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -45,9 +45,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "authenticationType", n => { AuthenticationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencyAuthenticationType>(); } },
-                { "frequencyInterval", n => { FrequencyInterval = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencyInterval>(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SigninFrequencyType>(); } },
+                { "authenticationType", n => { AuthenticationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencyAuthenticationType>(); } },
+                { "frequencyInterval", n => { FrequencyInterval = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencyInterval>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SigninFrequencyType>(); } },
                 { "value", n => { Value = n.GetIntValue(); } },
             };
         }
@@ -59,9 +59,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencyAuthenticationType>("authenticationType", AuthenticationType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencyInterval>("frequencyInterval", FrequencyInterval);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SigninFrequencyType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencyAuthenticationType>("authenticationType", AuthenticationType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencyInterval>("frequencyInterval", FrequencyInterval);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SigninFrequencyType>("type", Type);
             writer.WriteIntValue("value", Value);
         }
     }

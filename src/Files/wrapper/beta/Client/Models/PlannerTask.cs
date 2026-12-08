@@ -6,11 +6,11 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PlannerTask : global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerDelta, IParsable
+    public partial class PlannerTask : global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerDelta, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The number of checklist items with value set to false, representing incomplete items.</summary>
@@ -18,26 +18,26 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>The categories to which the task is applied. See plannerAppliedCategories resource type for possible values.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAppliedCategories? AppliedCategories { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAppliedCategories? AppliedCategories { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAppliedCategories AppliedCategories { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAppliedCategories AppliedCategories { get; set; }
 #endif
         /// <summary>Read-only. Nullable. Contains information about who archived or unarchived the task and why.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerArchivalInfo? ArchivalInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerArchivalInfo? ArchivalInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerArchivalInfo ArchivalInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerArchivalInfo ArchivalInfo { get; set; }
 #endif
         /// <summary>Read-only. Nullable. Used to render the task correctly in the task board view when grouped by assignedTo.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAssignedToTaskBoardTaskFormat? AssignedToTaskBoardFormat { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAssignedToTaskBoardTaskFormat? AssignedToTaskBoardFormat { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAssignedToTaskBoardTaskFormat AssignedToTaskBoardFormat { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAssignedToTaskBoardTaskFormat AssignedToTaskBoardFormat { get; set; }
 #endif
         /// <summary>A hint that is used to order items of this type in a list view. For more information, see Using order hints in planner.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -50,10 +50,10 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>The set of assignees the task is assigned to.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAssignments? Assignments { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAssignments? Assignments { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAssignments Assignments { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAssignments Assignments { get; set; }
 #endif
         /// <summary>Bucket ID to which the task belongs. The bucket needs to be in the same plan as the task. The value of the bucketId property is 28 characters long and case-sensitive. Format validation is done on the service.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -66,20 +66,20 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>Read-only. Nullable. Used to render the task correctly in the task board view when grouped by bucket.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerBucketTaskBoardTaskFormat? BucketTaskBoardFormat { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerBucketTaskBoardTaskFormat? BucketTaskBoardFormat { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerBucketTaskBoardTaskFormat BucketTaskBoardFormat { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerBucketTaskBoardTaskFormat BucketTaskBoardFormat { get; set; }
 #endif
         /// <summary>The number of checklist items that are present on the task.</summary>
         public int? ChecklistItemCount { get; set; }
         /// <summary>The identity of the user that completed the task.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet? CompletedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet? CompletedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet CompletedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet CompletedBy { get; set; }
 #endif
         /// <summary>Read-only. The date and time at which the &apos;percentComplete&apos; of the task is set to &apos;100&apos;. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z</summary>
         public DateTimeOffset? CompletedDateTime { get; set; }
@@ -94,28 +94,28 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>The identity of the user who created the task.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet CreatedBy { get; set; }
 #endif
         /// <summary>Read-only. The date and time at which the task is created. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>Information about the origin of the task.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskCreation? CreationSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskCreation? CreationSource { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskCreation CreationSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskCreation CreationSource { get; set; }
 #endif
         /// <summary>Read-only. Nullable. More details about the task.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskDetails? Details { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskDetails? Details { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskDetails Details { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskDetails Details { get; set; }
 #endif
         /// <summary>The date and time at which the task is due. The timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z</summary>
         public DateTimeOffset? DueDateTime { get; set; }
@@ -140,20 +140,20 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>Read-only. User ID by which this is last modified.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>Read-only. Date and time at which this is last modified. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Read-only. Nullable. Chat messages associated with the task.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskChatMessage>? Messages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskChatMessage>? Messages { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskChatMessage> Messages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskChatMessage> Messages { get; set; }
 #endif
         /// <summary>The hint used to order items of this type in a list view. For more information, see Using order hints in planner.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -174,29 +174,29 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public string PlanId { get; set; }
 #endif
         /// <summary>The type of preview that shows up on the task. The possible values are: automatic, noPreview, checklist, description, reference.</summary>
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerPreviewType? PreviewType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerPreviewType? PreviewType { get; set; }
         /// <summary>The priority of the task. Valid values are between 0 and 10, inclusive. Larger values indicate lower priority. For example, 0 has the highest priority and 10 has the lowest priority. Currently, planner interprets values 0 and 1 as &apos;urgent&apos;, 2 and 3 and 4 as &apos;important&apos;, 5, 6, and 7 as &apos;medium&apos;, and 8, 9, and 10 as &apos;low&apos;. Currently, planner sets the value 1 for &apos;urgent&apos;, 3 for &apos;important&apos;, 5 for &apos;medium&apos;, and 9 for &apos;low&apos;.</summary>
         public int? Priority { get; set; }
         /// <summary>Read-only. Nullable. Used to render the task correctly in the task board view when grouped by progress.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerProgressTaskBoardTaskFormat? ProgressTaskBoardFormat { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerProgressTaskBoardTaskFormat? ProgressTaskBoardFormat { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerProgressTaskBoardTaskFormat ProgressTaskBoardFormat { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerProgressTaskBoardTaskFormat ProgressTaskBoardFormat { get; set; }
 #endif
         /// <summary>Defines active or inactive recurrence for the task. null when the recurrence has never been defined for the task.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskRecurrence? Recurrence { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskRecurrence? Recurrence { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskRecurrence Recurrence { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskRecurrence Recurrence { get; set; }
 #endif
         /// <summary>Number of external references that exist on the task.</summary>
         public int? ReferenceCount { get; set; }
         /// <summary>Indicates all the requirements specified on the plannerTask. The possible values are: none, checklistCompletion, unknownFutureValue, formCompletion, approvalCompletion. Read-only. Use the Prefer: include-unknown-enum-members request header to get the following values in this evolvable enum: formCompletion, approvalCompletion. The plannerTaskCompletionRequirementDetails in plannerTaskDetails has details of the requirements specified, if any.</summary>
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskCompletionRequirements? SpecifiedCompletionRequirements { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskCompletionRequirements? SpecifiedCompletionRequirements { get; set; }
         /// <summary>Date and time at which the task starts. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z</summary>
         public DateTimeOffset? StartDateTime { get; set; }
         /// <summary>Title of the task.</summary>
@@ -210,12 +210,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTask"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTask"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTask CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTask CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTask();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTask();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -226,21 +226,21 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "activeChecklistItemCount", n => { ActiveChecklistItemCount = n.GetIntValue(); } },
-                { "appliedCategories", n => { AppliedCategories = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAppliedCategories>(global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAppliedCategories.CreateFromDiscriminatorValue); } },
-                { "archivalInfo", n => { ArchivalInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerArchivalInfo>(global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerArchivalInfo.CreateFromDiscriminatorValue); } },
-                { "assignedToTaskBoardFormat", n => { AssignedToTaskBoardFormat = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAssignedToTaskBoardTaskFormat>(global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAssignedToTaskBoardTaskFormat.CreateFromDiscriminatorValue); } },
+                { "appliedCategories", n => { AppliedCategories = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAppliedCategories>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAppliedCategories.CreateFromDiscriminatorValue); } },
+                { "archivalInfo", n => { ArchivalInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerArchivalInfo>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerArchivalInfo.CreateFromDiscriminatorValue); } },
+                { "assignedToTaskBoardFormat", n => { AssignedToTaskBoardFormat = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAssignedToTaskBoardTaskFormat>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAssignedToTaskBoardTaskFormat.CreateFromDiscriminatorValue); } },
                 { "assigneePriority", n => { AssigneePriority = n.GetStringValue(); } },
-                { "assignments", n => { Assignments = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAssignments>(global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAssignments.CreateFromDiscriminatorValue); } },
+                { "assignments", n => { Assignments = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAssignments>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAssignments.CreateFromDiscriminatorValue); } },
                 { "bucketId", n => { BucketId = n.GetStringValue(); } },
-                { "bucketTaskBoardFormat", n => { BucketTaskBoardFormat = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerBucketTaskBoardTaskFormat>(global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerBucketTaskBoardTaskFormat.CreateFromDiscriminatorValue); } },
+                { "bucketTaskBoardFormat", n => { BucketTaskBoardFormat = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerBucketTaskBoardTaskFormat>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerBucketTaskBoardTaskFormat.CreateFromDiscriminatorValue); } },
                 { "checklistItemCount", n => { ChecklistItemCount = n.GetIntValue(); } },
-                { "completedBy", n => { CompletedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "completedBy", n => { CompletedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "completedDateTime", n => { CompletedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "conversationThreadId", n => { ConversationThreadId = n.GetStringValue(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "creationSource", n => { CreationSource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskCreation>(global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskCreation.CreateFromDiscriminatorValue); } },
-                { "details", n => { Details = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskDetails>(global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskDetails.CreateFromDiscriminatorValue); } },
+                { "creationSource", n => { CreationSource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskCreation>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskCreation.CreateFromDiscriminatorValue); } },
+                { "details", n => { Details = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskDetails>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskDetails.CreateFromDiscriminatorValue); } },
                 { "dueDateTime", n => { DueDateTime = n.GetDateTimeOffsetValue(); } },
                 { "goalIds", n => { GoalIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "hasChat", n => { HasChat = n.GetBoolValue(); } },
@@ -248,18 +248,18 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
                 { "isArchived", n => { IsArchived = n.GetBoolValue(); } },
                 { "isOnMyDay", n => { IsOnMyDay = n.GetBoolValue(); } },
                 { "isOnMyDayLastModifiedDate", n => { IsOnMyDayLastModifiedDate = n.GetDateValue(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "messages", n => { Messages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskChatMessage>(global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskChatMessage.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "messages", n => { Messages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskChatMessage>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskChatMessage.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "orderHint", n => { OrderHint = n.GetStringValue(); } },
                 { "percentComplete", n => { PercentComplete = n.GetIntValue(); } },
                 { "planId", n => { PlanId = n.GetStringValue(); } },
-                { "previewType", n => { PreviewType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerPreviewType>(); } },
+                { "previewType", n => { PreviewType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerPreviewType>(); } },
                 { "priority", n => { Priority = n.GetIntValue(); } },
-                { "progressTaskBoardFormat", n => { ProgressTaskBoardFormat = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerProgressTaskBoardTaskFormat>(global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerProgressTaskBoardTaskFormat.CreateFromDiscriminatorValue); } },
-                { "recurrence", n => { Recurrence = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskRecurrence>(global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskRecurrence.CreateFromDiscriminatorValue); } },
+                { "progressTaskBoardFormat", n => { ProgressTaskBoardFormat = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerProgressTaskBoardTaskFormat>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerProgressTaskBoardTaskFormat.CreateFromDiscriminatorValue); } },
+                { "recurrence", n => { Recurrence = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskRecurrence>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskRecurrence.CreateFromDiscriminatorValue); } },
                 { "referenceCount", n => { ReferenceCount = n.GetIntValue(); } },
-                { "specifiedCompletionRequirements", n => { SpecifiedCompletionRequirements = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskCompletionRequirements>(); } },
+                { "specifiedCompletionRequirements", n => { SpecifiedCompletionRequirements = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskCompletionRequirements>(); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
                 { "title", n => { Title = n.GetStringValue(); } },
             };
@@ -273,21 +273,21 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteIntValue("activeChecklistItemCount", ActiveChecklistItemCount);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAppliedCategories>("appliedCategories", AppliedCategories);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerArchivalInfo>("archivalInfo", ArchivalInfo);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAssignedToTaskBoardTaskFormat>("assignedToTaskBoardFormat", AssignedToTaskBoardFormat);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAppliedCategories>("appliedCategories", AppliedCategories);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerArchivalInfo>("archivalInfo", ArchivalInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAssignedToTaskBoardTaskFormat>("assignedToTaskBoardFormat", AssignedToTaskBoardFormat);
             writer.WriteStringValue("assigneePriority", AssigneePriority);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerAssignments>("assignments", Assignments);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerAssignments>("assignments", Assignments);
             writer.WriteStringValue("bucketId", BucketId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerBucketTaskBoardTaskFormat>("bucketTaskBoardFormat", BucketTaskBoardFormat);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerBucketTaskBoardTaskFormat>("bucketTaskBoardFormat", BucketTaskBoardFormat);
             writer.WriteIntValue("checklistItemCount", ChecklistItemCount);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet>("completedBy", CompletedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet>("completedBy", CompletedBy);
             writer.WriteDateTimeOffsetValue("completedDateTime", CompletedDateTime);
             writer.WriteStringValue("conversationThreadId", ConversationThreadId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskCreation>("creationSource", CreationSource);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskDetails>("details", Details);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskCreation>("creationSource", CreationSource);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskDetails>("details", Details);
             writer.WriteDateTimeOffsetValue("dueDateTime", DueDateTime);
             writer.WriteCollectionOfPrimitiveValues<string>("goalIds", GoalIds);
             writer.WriteBoolValue("hasChat", HasChat);
@@ -295,18 +295,18 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             writer.WriteBoolValue("isArchived", IsArchived);
             writer.WriteBoolValue("isOnMyDay", IsOnMyDay);
             writer.WriteDateValue("isOnMyDayLastModifiedDate", IsOnMyDayLastModifiedDate);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskChatMessage>("messages", Messages);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskChatMessage>("messages", Messages);
             writer.WriteStringValue("orderHint", OrderHint);
             writer.WriteIntValue("percentComplete", PercentComplete);
             writer.WriteStringValue("planId", PlanId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerPreviewType>("previewType", PreviewType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerPreviewType>("previewType", PreviewType);
             writer.WriteIntValue("priority", Priority);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerProgressTaskBoardTaskFormat>("progressTaskBoardFormat", ProgressTaskBoardFormat);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskRecurrence>("recurrence", Recurrence);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerProgressTaskBoardTaskFormat>("progressTaskBoardFormat", ProgressTaskBoardFormat);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskRecurrence>("recurrence", Recurrence);
             writer.WriteIntValue("referenceCount", ReferenceCount);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.PlannerTaskCompletionRequirements>("specifiedCompletionRequirements", SpecifiedCompletionRequirements);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.PlannerTaskCompletionRequirements>("specifiedCompletionRequirements", SpecifiedCompletionRequirements);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
             writer.WriteStringValue("title", Title);
         }

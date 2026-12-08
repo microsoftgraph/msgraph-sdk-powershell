@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -31,7 +31,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.Entity"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.Entity"/> and sets the default values.
         /// </summary>
         public Entity()
         {
@@ -40,68 +40,68 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.Entity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.Entity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.Entity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.Entity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.androidDeviceOwnerEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.AndroidDeviceOwnerEnrollmentProfile(),
-                "#microsoft.graph.androidForWorkEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.AndroidForWorkEnrollmentProfile(),
-                "#microsoft.graph.appleEnrollmentProfileAssignment" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.AppleEnrollmentProfileAssignment(),
-                "#microsoft.graph.appleUserInitiatedEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.AppleUserInitiatedEnrollmentProfile(),
-                "#microsoft.graph.approval" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.Approval(),
-                "#microsoft.graph.approvalStep" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.ApprovalStep(),
-                "#microsoft.graph.appScope" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.AppScope(),
-                "#microsoft.graph.authenticationContextClassReference" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.AuthenticationContextClassReference(),
-                "#microsoft.graph.customAppScope" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.CustomAppScope(),
-                "#microsoft.graph.depEnrollmentBaseProfile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepEnrollmentBaseProfile(),
-                "#microsoft.graph.depIOSEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepIOSEnrollmentProfile(),
-                "#microsoft.graph.depMacOSEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile(),
-                "#microsoft.graph.depOnboardingSetting" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepOnboardingSetting(),
-                "#microsoft.graph.depTvOSEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepTvOSEnrollmentProfile(),
-                "#microsoft.graph.depVisionOSEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DepVisionOSEnrollmentProfile(),
-                "#microsoft.graph.deviceEnrollmentConfiguration" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DeviceEnrollmentConfiguration(),
-                "#microsoft.graph.deviceManagementAutopilotEvent" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DeviceManagementAutopilotEvent(),
-                "#microsoft.graph.directoryObject" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DirectoryObject(),
-                "#microsoft.graph.directoryRoleManagementDeletedItemContainer" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.DirectoryRoleManagementDeletedItemContainer(),
-                "#microsoft.graph.enrollmentConfigurationAssignment" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentConfigurationAssignment(),
-                "#microsoft.graph.enrollmentProfile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentProfile(),
-                "#microsoft.graph.importedAppleDeviceIdentity" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentity(),
-                "#microsoft.graph.importedAppleDeviceIdentityResult" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentityResult(),
-                "#microsoft.graph.importedDeviceIdentity" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.ImportedDeviceIdentity(),
-                "#microsoft.graph.importedDeviceIdentityResult" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.ImportedDeviceIdentityResult(),
-                "#microsoft.graph.importedWindowsAutopilotDeviceIdentity" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.ImportedWindowsAutopilotDeviceIdentity(),
-                "#microsoft.graph.onPremisesConditionalAccessSettings" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.OnPremisesConditionalAccessSettings(),
-                "#microsoft.graph.rbacApplication" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.RbacApplication(),
-                "#microsoft.graph.rbacApplicationMultiple" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.RbacApplicationMultiple(),
-                "#microsoft.graph.request" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.Request(),
-                "#microsoft.graph.unifiedRbacApplication" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRbacApplication(),
-                "#microsoft.graph.unifiedRbacApplicationMultiple" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRbacApplicationMultiple(),
-                "#microsoft.graph.unifiedRbacResourceAction" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRbacResourceAction(),
-                "#microsoft.graph.unifiedRbacResourceNamespace" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRbacResourceNamespace(),
-                "#microsoft.graph.unifiedRbacResourceScope" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRbacResourceScope(),
-                "#microsoft.graph.unifiedRoleAssignment" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRoleAssignment(),
-                "#microsoft.graph.unifiedRoleAssignmentMultiple" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRoleAssignmentMultiple(),
-                "#microsoft.graph.unifiedRoleAssignmentSchedule" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRoleAssignmentSchedule(),
-                "#microsoft.graph.unifiedRoleAssignmentScheduleInstance" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRoleAssignmentScheduleInstance(),
-                "#microsoft.graph.unifiedRoleAssignmentScheduleRequest" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRoleAssignmentScheduleRequest(),
-                "#microsoft.graph.unifiedRoleDefinition" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRoleDefinition(),
-                "#microsoft.graph.unifiedRoleEligibilitySchedule" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRoleEligibilitySchedule(),
-                "#microsoft.graph.unifiedRoleEligibilityScheduleInstance" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRoleEligibilityScheduleInstance(),
-                "#microsoft.graph.unifiedRoleEligibilityScheduleRequest" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRoleEligibilityScheduleRequest(),
-                "#microsoft.graph.unifiedRoleScheduleBase" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRoleScheduleBase(),
-                "#microsoft.graph.unifiedRoleScheduleInstanceBase" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UnifiedRoleScheduleInstanceBase(),
-                "#microsoft.graph.userExperienceAnalyticsNotAutopilotReadyDevice" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.UserExperienceAnalyticsNotAutopilotReadyDevice(),
-                "#microsoft.graph.windowsAutopilotDeploymentProfile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.WindowsAutopilotDeploymentProfile(),
-                "#microsoft.graph.windowsAutopilotDeploymentProfileAssignment" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.WindowsAutopilotDeploymentProfileAssignment(),
-                "#microsoft.graph.windowsAutopilotDeviceIdentity" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.WindowsAutopilotDeviceIdentity(),
-                "#microsoft.graph.windowsAutopilotSettings" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.WindowsAutopilotSettings(),
-                "#microsoft.graph.windowsFeatureUpdateProfile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.WindowsFeatureUpdateProfile(),
-                "#microsoft.graph.windowsFeatureUpdateProfileAssignment" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.WindowsFeatureUpdateProfileAssignment(),
-                _ => new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.Entity(),
+                "#microsoft.graph.androidDeviceOwnerEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.AndroidDeviceOwnerEnrollmentProfile(),
+                "#microsoft.graph.androidForWorkEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.AndroidForWorkEnrollmentProfile(),
+                "#microsoft.graph.appleEnrollmentProfileAssignment" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.AppleEnrollmentProfileAssignment(),
+                "#microsoft.graph.appleUserInitiatedEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.AppleUserInitiatedEnrollmentProfile(),
+                "#microsoft.graph.approval" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.Approval(),
+                "#microsoft.graph.approvalStep" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.ApprovalStep(),
+                "#microsoft.graph.appScope" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.AppScope(),
+                "#microsoft.graph.authenticationContextClassReference" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.AuthenticationContextClassReference(),
+                "#microsoft.graph.customAppScope" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.CustomAppScope(),
+                "#microsoft.graph.depEnrollmentBaseProfile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepEnrollmentBaseProfile(),
+                "#microsoft.graph.depIOSEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepIOSEnrollmentProfile(),
+                "#microsoft.graph.depMacOSEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepMacOSEnrollmentProfile(),
+                "#microsoft.graph.depOnboardingSetting" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepOnboardingSetting(),
+                "#microsoft.graph.depTvOSEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepTvOSEnrollmentProfile(),
+                "#microsoft.graph.depVisionOSEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DepVisionOSEnrollmentProfile(),
+                "#microsoft.graph.deviceEnrollmentConfiguration" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DeviceEnrollmentConfiguration(),
+                "#microsoft.graph.deviceManagementAutopilotEvent" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DeviceManagementAutopilotEvent(),
+                "#microsoft.graph.directoryObject" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DirectoryObject(),
+                "#microsoft.graph.directoryRoleManagementDeletedItemContainer" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.DirectoryRoleManagementDeletedItemContainer(),
+                "#microsoft.graph.enrollmentConfigurationAssignment" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentConfigurationAssignment(),
+                "#microsoft.graph.enrollmentProfile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentProfile(),
+                "#microsoft.graph.importedAppleDeviceIdentity" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentity(),
+                "#microsoft.graph.importedAppleDeviceIdentityResult" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.ImportedAppleDeviceIdentityResult(),
+                "#microsoft.graph.importedDeviceIdentity" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.ImportedDeviceIdentity(),
+                "#microsoft.graph.importedDeviceIdentityResult" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.ImportedDeviceIdentityResult(),
+                "#microsoft.graph.importedWindowsAutopilotDeviceIdentity" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.ImportedWindowsAutopilotDeviceIdentity(),
+                "#microsoft.graph.onPremisesConditionalAccessSettings" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.OnPremisesConditionalAccessSettings(),
+                "#microsoft.graph.rbacApplication" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.RbacApplication(),
+                "#microsoft.graph.rbacApplicationMultiple" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.RbacApplicationMultiple(),
+                "#microsoft.graph.request" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.Request(),
+                "#microsoft.graph.unifiedRbacApplication" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRbacApplication(),
+                "#microsoft.graph.unifiedRbacApplicationMultiple" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRbacApplicationMultiple(),
+                "#microsoft.graph.unifiedRbacResourceAction" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRbacResourceAction(),
+                "#microsoft.graph.unifiedRbacResourceNamespace" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRbacResourceNamespace(),
+                "#microsoft.graph.unifiedRbacResourceScope" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRbacResourceScope(),
+                "#microsoft.graph.unifiedRoleAssignment" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRoleAssignment(),
+                "#microsoft.graph.unifiedRoleAssignmentMultiple" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRoleAssignmentMultiple(),
+                "#microsoft.graph.unifiedRoleAssignmentSchedule" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRoleAssignmentSchedule(),
+                "#microsoft.graph.unifiedRoleAssignmentScheduleInstance" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRoleAssignmentScheduleInstance(),
+                "#microsoft.graph.unifiedRoleAssignmentScheduleRequest" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRoleAssignmentScheduleRequest(),
+                "#microsoft.graph.unifiedRoleDefinition" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRoleDefinition(),
+                "#microsoft.graph.unifiedRoleEligibilitySchedule" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRoleEligibilitySchedule(),
+                "#microsoft.graph.unifiedRoleEligibilityScheduleInstance" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRoleEligibilityScheduleInstance(),
+                "#microsoft.graph.unifiedRoleEligibilityScheduleRequest" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRoleEligibilityScheduleRequest(),
+                "#microsoft.graph.unifiedRoleScheduleBase" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRoleScheduleBase(),
+                "#microsoft.graph.unifiedRoleScheduleInstanceBase" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UnifiedRoleScheduleInstanceBase(),
+                "#microsoft.graph.userExperienceAnalyticsNotAutopilotReadyDevice" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.UserExperienceAnalyticsNotAutopilotReadyDevice(),
+                "#microsoft.graph.windowsAutopilotDeploymentProfile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.WindowsAutopilotDeploymentProfile(),
+                "#microsoft.graph.windowsAutopilotDeploymentProfileAssignment" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.WindowsAutopilotDeploymentProfileAssignment(),
+                "#microsoft.graph.windowsAutopilotDeviceIdentity" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.WindowsAutopilotDeviceIdentity(),
+                "#microsoft.graph.windowsAutopilotSettings" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.WindowsAutopilotSettings(),
+                "#microsoft.graph.windowsFeatureUpdateProfile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.WindowsFeatureUpdateProfile(),
+                "#microsoft.graph.windowsFeatureUpdateProfileAssignment" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.WindowsFeatureUpdateProfileAssignment(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.Entity(),
             };
         }
         /// <summary>

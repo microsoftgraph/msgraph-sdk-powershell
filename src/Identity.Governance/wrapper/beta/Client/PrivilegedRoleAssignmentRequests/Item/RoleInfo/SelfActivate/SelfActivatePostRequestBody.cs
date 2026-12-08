@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedRoleAssignmentRequests.Item.RoleInfo.SelfActivate
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.PrivilegedRoleAssignmentRequests.Item.RoleInfo.SelfActivate
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedRoleAs
         public string TicketSystem { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedRoleAssignmentRequests.Item.RoleInfo.SelfActivate.SelfActivatePostRequestBody"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.PrivilegedRoleAssignmentRequests.Item.RoleInfo.SelfActivate.SelfActivatePostRequestBody"/> and sets the default values.
         /// </summary>
         public SelfActivatePostRequestBody()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedRoleAs
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedRoleAssignmentRequests.Item.RoleInfo.SelfActivate.SelfActivatePostRequestBody"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.PrivilegedRoleAssignmentRequests.Item.RoleInfo.SelfActivate.SelfActivatePostRequestBody"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedRoleAssignmentRequests.Item.RoleInfo.SelfActivate.SelfActivatePostRequestBody CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.PrivilegedRoleAssignmentRequests.Item.RoleInfo.SelfActivate.SelfActivatePostRequestBody CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.PrivilegedRoleAssignmentRequests.Item.RoleInfo.SelfActivate.SelfActivatePostRequestBody();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.PrivilegedRoleAssignmentRequests.Item.RoleInfo.SelfActivate.SelfActivatePostRequestBody();
         }
         /// <summary>
         /// The deserialization information for the current model

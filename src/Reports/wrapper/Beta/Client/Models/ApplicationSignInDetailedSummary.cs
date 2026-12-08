@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ApplicationSignInDetailedSummary : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class ApplicationSignInDetailedSummary : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
@@ -35,20 +35,20 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Details of the sign-in status.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInStatus? Status { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInStatus Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInStatus Status { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApplicationSignInDetailedSummary"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApplicationSignInDetailedSummary"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApplicationSignInDetailedSummary CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApplicationSignInDetailedSummary CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApplicationSignInDetailedSummary();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApplicationSignInDetailedSummary();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 { "appDisplayName", n => { AppDisplayName = n.GetStringValue(); } },
                 { "appId", n => { AppId = n.GetStringValue(); } },
                 { "signInCount", n => { SignInCount = n.GetLongValue(); } },
-                { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInStatus>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInStatus.CreateFromDiscriminatorValue); } },
+                { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInStatus>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInStatus.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -77,7 +77,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             writer.WriteStringValue("appDisplayName", AppDisplayName);
             writer.WriteStringValue("appId", AppId);
             writer.WriteLongValue("signInCount", SignInCount);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInStatus>("status", Status);
         }
     }
 }

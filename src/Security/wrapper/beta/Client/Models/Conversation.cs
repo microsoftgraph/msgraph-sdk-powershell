@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Conversation : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class Conversation : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Indicates whether any of the posts within this Conversation has at least one attachment. Supports $filter (eq, ne) and $search.</summary>
@@ -27,10 +27,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>A collection of all the conversation threads in the conversation. A navigation property. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.ConversationThread>? Threads { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ConversationThread>? Threads { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.ConversationThread> Threads { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ConversationThread> Threads { get; set; }
 #endif
         /// <summary>The topic of the conversation. This property can be set when the conversation is created, but it can&apos;t be updated.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -51,12 +51,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Conversation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Conversation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Conversation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Conversation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Conversation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Conversation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "hasAttachments", n => { HasAttachments = n.GetBoolValue(); } },
                 { "lastDeliveredDateTime", n => { LastDeliveredDateTime = n.GetDateTimeOffsetValue(); } },
                 { "preview", n => { Preview = n.GetStringValue(); } },
-                { "threads", n => { Threads = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.ConversationThread>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ConversationThread.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "threads", n => { Threads = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ConversationThread>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ConversationThread.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "topic", n => { Topic = n.GetStringValue(); } },
                 { "uniqueSenders", n => { UniqueSenders = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
@@ -85,7 +85,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteBoolValue("hasAttachments", HasAttachments);
             writer.WriteDateTimeOffsetValue("lastDeliveredDateTime", LastDeliveredDateTime);
             writer.WriteStringValue("preview", Preview);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.ConversationThread>("threads", Threads);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ConversationThread>("threads", Threads);
             writer.WriteStringValue("topic", Topic);
             writer.WriteCollectionOfPrimitiveValues<string>("uniqueSenders", UniqueSenders);
         }

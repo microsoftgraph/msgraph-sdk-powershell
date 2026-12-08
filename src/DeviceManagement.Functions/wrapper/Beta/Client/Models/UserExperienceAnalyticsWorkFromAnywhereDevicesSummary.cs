@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models
 {
     /// <summary>
     /// The user experience analytics Work From Anywhere metrics devices summary.
@@ -18,26 +18,26 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
         /// <summary>The user experience analytics work from anywhere Autopilot devices summary. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary? AutopilotDevicesSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary? AutopilotDevicesSummary { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary AutopilotDevicesSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary AutopilotDevicesSummary { get; set; }
 #endif
         /// <summary>The user experience analytics work from anywhere Cloud Identity devices summary. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudIdentityDevicesSummary? CloudIdentityDevicesSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudIdentityDevicesSummary? CloudIdentityDevicesSummary { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudIdentityDevicesSummary CloudIdentityDevicesSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudIdentityDevicesSummary CloudIdentityDevicesSummary { get; set; }
 #endif
         /// <summary>The user experience analytics work from anywhere Cloud management devices summary. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudManagementDevicesSummary? CloudManagementDevicesSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudManagementDevicesSummary? CloudManagementDevicesSummary { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudManagementDevicesSummary CloudManagementDevicesSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudManagementDevicesSummary CloudManagementDevicesSummary { get; set; }
 #endif
         /// <summary>Total number of co-managed devices. Read-only. Valid values -2147483648 to 2147483647</summary>
         public int? CoManagedDevices { get; set; }
@@ -68,15 +68,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
         /// <summary>The user experience analytics work from anywhere Windows 10 devices summary. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWindows10DevicesSummary? Windows10DevicesSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWindows10DevicesSummary? Windows10DevicesSummary { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWindows10DevicesSummary Windows10DevicesSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWindows10DevicesSummary Windows10DevicesSummary { get; set; }
 #endif
         /// <summary>The count of windows 10 devices that are Intune and co-managed. Read-only. Valid values -2147483648 to 2147483647</summary>
         public int? Windows10DevicesWithoutTenantAttach { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWorkFromAnywhereDevicesSummary"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWorkFromAnywhereDevicesSummary"/> and sets the default values.
         /// </summary>
         public UserExperienceAnalyticsWorkFromAnywhereDevicesSummary()
         {
@@ -85,12 +85,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWorkFromAnywhereDevicesSummary"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWorkFromAnywhereDevicesSummary"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWorkFromAnywhereDevicesSummary CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWorkFromAnywhereDevicesSummary CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWorkFromAnywhereDevicesSummary();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWorkFromAnywhereDevicesSummary();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -100,9 +100,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "autopilotDevicesSummary", n => { AutopilotDevicesSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary>(global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary.CreateFromDiscriminatorValue); } },
-                { "cloudIdentityDevicesSummary", n => { CloudIdentityDevicesSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudIdentityDevicesSummary>(global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudIdentityDevicesSummary.CreateFromDiscriminatorValue); } },
-                { "cloudManagementDevicesSummary", n => { CloudManagementDevicesSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudManagementDevicesSummary>(global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudManagementDevicesSummary.CreateFromDiscriminatorValue); } },
+                { "autopilotDevicesSummary", n => { AutopilotDevicesSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary.CreateFromDiscriminatorValue); } },
+                { "cloudIdentityDevicesSummary", n => { CloudIdentityDevicesSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudIdentityDevicesSummary>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudIdentityDevicesSummary.CreateFromDiscriminatorValue); } },
+                { "cloudManagementDevicesSummary", n => { CloudManagementDevicesSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudManagementDevicesSummary>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudManagementDevicesSummary.CreateFromDiscriminatorValue); } },
                 { "coManagedDevices", n => { CoManagedDevices = n.GetIntValue(); } },
                 { "devicesNotAutopilotRegistered", n => { DevicesNotAutopilotRegistered = n.GetIntValue(); } },
                 { "devicesWithoutAutopilotProfileAssigned", n => { DevicesWithoutAutopilotProfileAssigned = n.GetIntValue(); } },
@@ -113,7 +113,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
                 { "totalDevices", n => { TotalDevices = n.GetIntValue(); } },
                 { "unsupportedOSversionDevices", n => { UnsupportedOSversionDevices = n.GetIntValue(); } },
                 { "windows10Devices", n => { Windows10Devices = n.GetIntValue(); } },
-                { "windows10DevicesSummary", n => { Windows10DevicesSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWindows10DevicesSummary>(global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWindows10DevicesSummary.CreateFromDiscriminatorValue); } },
+                { "windows10DevicesSummary", n => { Windows10DevicesSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWindows10DevicesSummary>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWindows10DevicesSummary.CreateFromDiscriminatorValue); } },
                 { "windows10DevicesWithoutTenantAttach", n => { Windows10DevicesWithoutTenantAttach = n.GetIntValue(); } },
             };
         }
@@ -124,9 +124,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary>("autopilotDevicesSummary", AutopilotDevicesSummary);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudIdentityDevicesSummary>("cloudIdentityDevicesSummary", CloudIdentityDevicesSummary);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudManagementDevicesSummary>("cloudManagementDevicesSummary", CloudManagementDevicesSummary);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsAutopilotDevicesSummary>("autopilotDevicesSummary", AutopilotDevicesSummary);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudIdentityDevicesSummary>("cloudIdentityDevicesSummary", CloudIdentityDevicesSummary);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsCloudManagementDevicesSummary>("cloudManagementDevicesSummary", CloudManagementDevicesSummary);
             writer.WriteIntValue("coManagedDevices", CoManagedDevices);
             writer.WriteIntValue("devicesNotAutopilotRegistered", DevicesNotAutopilotRegistered);
             writer.WriteIntValue("devicesWithoutAutopilotProfileAssigned", DevicesWithoutAutopilotProfileAssigned);
@@ -137,7 +137,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
             writer.WriteIntValue("totalDevices", TotalDevices);
             writer.WriteIntValue("unsupportedOSversionDevices", UnsupportedOSversionDevices);
             writer.WriteIntValue("windows10Devices", Windows10Devices);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWindows10DevicesSummary>("windows10DevicesSummary", Windows10DevicesSummary);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.UserExperienceAnalyticsWindows10DevicesSummary>("windows10DevicesSummary", Windows10DevicesSummary);
             writer.WriteIntValue("windows10DevicesWithoutTenantAttach", Windows10DevicesWithoutTenantAttach);
             writer.WriteAdditionalData(AdditionalData);
         }

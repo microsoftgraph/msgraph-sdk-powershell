@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CredentialUserRegistrationDetails : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class CredentialUserRegistrationDetails : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Represents the authentication method that the user has registered. The possible values are: email, mobilePhone, officePhone,  securityQuestion (only used for self-service password reset), appNotification,  appCode, alternateMobilePhone (supported only in registration),  fido,  appPassword,  unknownFutureValue.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.RegistrationAuthMethod?>? AuthMethods { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.RegistrationAuthMethod?>? AuthMethods { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.RegistrationAuthMethod?> AuthMethods { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.RegistrationAuthMethod?> AuthMethods { get; set; }
 #endif
         /// <summary>Indicates whether the user is ready to perform self-service password reset or MFA.</summary>
         public bool? IsCapable { get; set; }
@@ -47,12 +47,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.CredentialUserRegistrationDetails"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CredentialUserRegistrationDetails"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.CredentialUserRegistrationDetails CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CredentialUserRegistrationDetails CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.CredentialUserRegistrationDetails();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CredentialUserRegistrationDetails();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "authMethods", n => { AuthMethods = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.RegistrationAuthMethod>()?.AsList(); } },
+                { "authMethods", n => { AuthMethods = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.RegistrationAuthMethod>()?.AsList(); } },
                 { "isCapable", n => { IsCapable = n.GetBoolValue(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
                 { "isMfaRegistered", n => { IsMfaRegistered = n.GetBoolValue(); } },
@@ -79,7 +79,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.RegistrationAuthMethod>("authMethods", AuthMethods);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.RegistrationAuthMethod>("authMethods", AuthMethods);
             writer.WriteBoolValue("isCapable", IsCapable);
             writer.WriteBoolValue("isEnabled", IsEnabled);
             writer.WriteBoolValue("isMfaRegistered", IsMfaRegistered);

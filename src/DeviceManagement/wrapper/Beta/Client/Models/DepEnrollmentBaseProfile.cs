@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The DepEnrollmentBaseProfile resource represents an Apple Device Enrollment Program (DEP) enrollment profile. This type of profile must be assigned to Apple DEP serial numbers before the corresponding devices can enroll via DEP.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DepEnrollmentBaseProfile : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EnrollmentProfile, IParsable
+    public partial class DepEnrollmentBaseProfile : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EnrollmentProfile, IParsable
     {
         /// <summary>Indicates if Apple id setup pane is disabled</summary>
         public bool? AppleIdDisabled { get; set; }
@@ -88,7 +88,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Indicates if the device will need to wait for configured confirmation</summary>
         public bool? WaitForDeviceConfiguredConfirmation { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DepEnrollmentBaseProfile"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DepEnrollmentBaseProfile"/> and sets the default values.
         /// </summary>
         public DepEnrollmentBaseProfile() : base()
         {
@@ -97,17 +97,17 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DepEnrollmentBaseProfile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DepEnrollmentBaseProfile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DepEnrollmentBaseProfile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DepEnrollmentBaseProfile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.depIOSEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DepIOSEnrollmentProfile(),
-                "#microsoft.graph.depMacOSEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DepMacOSEnrollmentProfile(),
-                _ => new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DepEnrollmentBaseProfile(),
+                "#microsoft.graph.depIOSEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DepIOSEnrollmentProfile(),
+                "#microsoft.graph.depMacOSEnrollmentProfile" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DepMacOSEnrollmentProfile(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DepEnrollmentBaseProfile(),
             };
         }
         /// <summary>

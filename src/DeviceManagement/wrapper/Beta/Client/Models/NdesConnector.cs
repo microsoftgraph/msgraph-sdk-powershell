@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Entity which represents an OnPrem Ndes connector.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class NdesConnector : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class NdesConnector : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The build version of the Ndes Connector.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -34,13 +34,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The collection of individual health check results for this connector. Each entry represents an independent health metric with its current status. Empty when the connector is disconnected or when health has not been evaluated yet. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorHealthCheck>? HealthChecks { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorHealthCheck>? HealthChecks { get; private set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorHealthCheck> HealthChecks { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorHealthCheck> HealthChecks { get; private set; }
 #endif
         /// <summary>The overall health status of the connector, representing the worst status across all individual health checks. This value is pre-computed on each connector upload and may be overridden to disconnected at read time if the connector has not connected recently. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.NdesConnectorHealthStatus? HealthStatus { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.NdesConnectorHealthStatus? HealthStatus { get; private set; }
         /// <summary>Last connection time for the Ndes Connector</summary>
         public DateTimeOffset? LastConnectionDateTime { get; set; }
         /// <summary>Name of the machine running on-prem certificate connector service.</summary>
@@ -60,16 +60,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public List<string> RoleScopeTagIds { get; set; }
 #endif
         /// <summary>The current status of the Ndes Connector.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.NdesConnectorState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.NdesConnectorState? State { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.NdesConnector"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.NdesConnector"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.NdesConnector CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.NdesConnector CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.NdesConnector();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.NdesConnector();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -82,12 +82,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "connectorVersion", n => { ConnectorVersion = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "enrolledDateTime", n => { EnrolledDateTime = n.GetDateTimeOffsetValue(); } },
-                { "healthChecks", n => { HealthChecks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorHealthCheck>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorHealthCheck.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "healthStatus", n => { HealthStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.NdesConnectorHealthStatus>(); } },
+                { "healthChecks", n => { HealthChecks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorHealthCheck>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorHealthCheck.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "healthStatus", n => { HealthStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.NdesConnectorHealthStatus>(); } },
                 { "lastConnectionDateTime", n => { LastConnectionDateTime = n.GetDateTimeOffsetValue(); } },
                 { "machineName", n => { MachineName = n.GetStringValue(); } },
                 { "roleScopeTagIds", n => { RoleScopeTagIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.NdesConnectorState>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.NdesConnectorState>(); } },
             };
         }
         /// <summary>
@@ -104,7 +104,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteDateTimeOffsetValue("lastConnectionDateTime", LastConnectionDateTime);
             writer.WriteStringValue("machineName", MachineName);
             writer.WriteCollectionOfPrimitiveValues<string>("roleScopeTagIds", RoleScopeTagIds);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.NdesConnectorState>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.NdesConnectorState>("state", State);
         }
     }
 }

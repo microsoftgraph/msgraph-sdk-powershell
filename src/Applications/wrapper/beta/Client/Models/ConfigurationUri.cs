@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -41,7 +41,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The usage property</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.UriUsageType? Usage { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.UriUsageType? Usage { get; set; }
         /// <summary>The suggested values for the URI. Developers may need to customize these values for their tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -51,7 +51,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public List<string> Values { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ConfigurationUri"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ConfigurationUri"/> and sets the default values.
         /// </summary>
         public ConfigurationUri()
         {
@@ -60,12 +60,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ConfigurationUri"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ConfigurationUri"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Applications.Client.Models.ConfigurationUri CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ConfigurationUri CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.ConfigurationUri();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ConfigurationUri();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -79,7 +79,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
                 { "examples", n => { Examples = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "isRequired", n => { IsRequired = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "usage", n => { Usage = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.UriUsageType>(); } },
+                { "usage", n => { Usage = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.UriUsageType>(); } },
                 { "values", n => { Values = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
@@ -94,7 +94,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             writer.WriteCollectionOfPrimitiveValues<string>("examples", Examples);
             writer.WriteBoolValue("isRequired", IsRequired);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.UriUsageType>("usage", Usage);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.UriUsageType>("usage", Usage);
             writer.WriteCollectionOfPrimitiveValues<string>("values", Values);
             writer.WriteAdditionalData(AdditionalData);
         }

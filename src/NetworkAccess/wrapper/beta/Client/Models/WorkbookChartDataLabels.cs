@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WorkbookChartDataLabels : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Entity, IParsable
+    public partial class WorkbookChartDataLabels : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Represents the format of chart data labels, which includes fill and font formatting. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookChartDataLabelFormat? Format { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookChartDataLabelFormat? Format { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookChartDataLabelFormat Format { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookChartDataLabelFormat Format { get; set; }
 #endif
         /// <summary>DataLabelPosition value that represents the position of the data label. The possible values are: None, Center, InsideEnd, InsideBase, OutsideEnd, Left, Right, Top, Bottom, BestFit, Callout.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -51,12 +51,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookChartDataLabels"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookChartDataLabels"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookChartDataLabels CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookChartDataLabels CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookChartDataLabels();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookChartDataLabels();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -66,7 +66,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "format", n => { Format = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookChartDataLabelFormat>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookChartDataLabelFormat.CreateFromDiscriminatorValue); } },
+                { "format", n => { Format = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookChartDataLabelFormat>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookChartDataLabelFormat.CreateFromDiscriminatorValue); } },
                 { "position", n => { Position = n.GetStringValue(); } },
                 { "separator", n => { Separator = n.GetStringValue(); } },
                 { "showBubbleSize", n => { ShowBubbleSize = n.GetBoolValue(); } },
@@ -85,7 +85,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookChartDataLabelFormat>("format", Format);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookChartDataLabelFormat>("format", Format);
             writer.WriteStringValue("position", Position);
             writer.WriteStringValue("separator", Separator);
             writer.WriteBoolValue("showBubbleSize", ShowBubbleSize);

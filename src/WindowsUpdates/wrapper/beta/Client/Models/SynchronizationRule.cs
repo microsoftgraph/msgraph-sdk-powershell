@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,20 +17,20 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>The names and identifiers of organizational units that are in scope for a synchronization rule. containerFilter and groupFilter are mutually exclusive properties that cannot be configured in the same request. Currently only supported for Azure AD Connect cloud sync scenarios.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContainerFilter? ContainerFilter { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContainerFilter? ContainerFilter { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContainerFilter ContainerFilter { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContainerFilter ContainerFilter { get; set; }
 #endif
         /// <summary>true if the synchronization rule can be customized; false if this rule is read-only and shouldn&apos;t be changed.</summary>
         public bool? Editable { get; set; }
         /// <summary>The names and identifiers of groups that are in scope for a synchronization rule. containerFilter and groupFilter are mutually exclusive properties that cannot be configured in the same request. Currently only supported for Azure AD Connect cloud sync scenarios.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.GroupFilter? GroupFilter { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.GroupFilter? GroupFilter { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.GroupFilter GroupFilter { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.GroupFilter GroupFilter { get; set; }
 #endif
         /// <summary>Synchronization rule identifier. Must be one of the identifiers recognized by the synchronization engine. Supported rule identifiers can be found in the synchronization template returned by the API.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -43,10 +43,10 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>Additional extension properties. Unless instructed explicitly by the support team, metadata values shouldn&apos;t be changed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.StringKeyStringValuePair>? Metadata { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.StringKeyStringValuePair>? Metadata { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.StringKeyStringValuePair> Metadata { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.StringKeyStringValuePair> Metadata { get; set; }
 #endif
         /// <summary>Human-readable name of the synchronization rule. Not nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -59,10 +59,10 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>Collection of object mappings supported by the rule. Tells the synchronization engine which objects should be synchronized.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ObjectMapping>? ObjectMappings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ObjectMapping>? ObjectMappings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ObjectMapping> ObjectMappings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ObjectMapping> ObjectMappings { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -91,7 +91,7 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         public string TargetDirectoryName { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.SynchronizationRule"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.SynchronizationRule"/> and sets the default values.
         /// </summary>
         public SynchronizationRule()
         {
@@ -100,12 +100,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.SynchronizationRule"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.SynchronizationRule"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.SynchronizationRule CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.SynchronizationRule CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.SynchronizationRule();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.SynchronizationRule();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -115,13 +115,13 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "containerFilter", n => { ContainerFilter = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContainerFilter>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContainerFilter.CreateFromDiscriminatorValue); } },
+                { "containerFilter", n => { ContainerFilter = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContainerFilter>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContainerFilter.CreateFromDiscriminatorValue); } },
                 { "editable", n => { Editable = n.GetBoolValue(); } },
-                { "groupFilter", n => { GroupFilter = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.GroupFilter>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.GroupFilter.CreateFromDiscriminatorValue); } },
+                { "groupFilter", n => { GroupFilter = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.GroupFilter>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.GroupFilter.CreateFromDiscriminatorValue); } },
                 { "id", n => { Id = n.GetStringValue(); } },
-                { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.StringKeyStringValuePair>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.StringKeyStringValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.StringKeyStringValuePair>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.StringKeyStringValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "objectMappings", n => { ObjectMappings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ObjectMapping>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ObjectMapping.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "objectMappings", n => { ObjectMappings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ObjectMapping>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ObjectMapping.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "priority", n => { Priority = n.GetIntValue(); } },
                 { "sourceDirectoryName", n => { SourceDirectoryName = n.GetStringValue(); } },
@@ -135,13 +135,13 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ContainerFilter>("containerFilter", ContainerFilter);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ContainerFilter>("containerFilter", ContainerFilter);
             writer.WriteBoolValue("editable", Editable);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.GroupFilter>("groupFilter", GroupFilter);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.GroupFilter>("groupFilter", GroupFilter);
             writer.WriteStringValue("id", Id);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.StringKeyStringValuePair>("metadata", Metadata);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.StringKeyStringValuePair>("metadata", Metadata);
             writer.WriteStringValue("name", Name);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.ObjectMapping>("objectMappings", ObjectMappings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.ObjectMapping>("objectMappings", ObjectMappings);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteIntValue("priority", Priority);
             writer.WriteStringValue("sourceDirectoryName", SourceDirectoryName);

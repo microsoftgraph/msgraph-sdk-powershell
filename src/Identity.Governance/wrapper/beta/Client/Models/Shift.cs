@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Shift : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ChangeTrackedEntity, IParsable
+    public partial class Shift : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ChangeTrackedEntity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Draft changes in the shift. Draft changes are only visible to managers. The changes are visible to employees when they&apos;re shared, which copies the changes from the draftShift to the sharedShift property.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftItem? DraftShift { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftItem? DraftShift { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftItem DraftShift { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftItem DraftShift { get; set; }
 #endif
         /// <summary>The shift is marked for deletion, a process that is finalized when the schedule is shared.</summary>
         public bool? IsStagedForDeletion { get; set; }
@@ -33,26 +33,26 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Information of the scheduling group the shift is part of.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SchedulingGroupInfo? SchedulingGroupInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.SchedulingGroupInfo? SchedulingGroupInfo { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SchedulingGroupInfo SchedulingGroupInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.SchedulingGroupInfo SchedulingGroupInfo { get; private set; }
 #endif
         /// <summary>The shared version of this shift that is viewable by both employees and managers. Updates to the sharedShift property send notifications to users in the Teams client.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftItem? SharedShift { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftItem? SharedShift { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftItem SharedShift { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftItem SharedShift { get; set; }
 #endif
         /// <summary>Information of the team that the shift is in.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftsTeamInfo? TeamInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftsTeamInfo? TeamInfo { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftsTeamInfo TeamInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftsTeamInfo TeamInfo { get; private set; }
 #endif
         /// <summary>ID of the user assigned to the shift. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -65,13 +65,13 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Information of the user assigned to the shift.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftsUserInfo? UserInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftsUserInfo? UserInfo { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftsUserInfo UserInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftsUserInfo UserInfo { get; private set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Shift"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Shift"/> and sets the default values.
         /// </summary>
         public Shift() : base()
         {
@@ -80,12 +80,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Shift"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Shift"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Shift CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Shift CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Shift();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Shift();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -95,14 +95,14 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "draftShift", n => { DraftShift = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftItem>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftItem.CreateFromDiscriminatorValue); } },
+                { "draftShift", n => { DraftShift = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftItem>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftItem.CreateFromDiscriminatorValue); } },
                 { "isStagedForDeletion", n => { IsStagedForDeletion = n.GetBoolValue(); } },
                 { "schedulingGroupId", n => { SchedulingGroupId = n.GetStringValue(); } },
-                { "schedulingGroupInfo", n => { SchedulingGroupInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SchedulingGroupInfo>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.SchedulingGroupInfo.CreateFromDiscriminatorValue); } },
-                { "sharedShift", n => { SharedShift = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftItem>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftItem.CreateFromDiscriminatorValue); } },
-                { "teamInfo", n => { TeamInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftsTeamInfo>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftsTeamInfo.CreateFromDiscriminatorValue); } },
+                { "schedulingGroupInfo", n => { SchedulingGroupInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.SchedulingGroupInfo>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.SchedulingGroupInfo.CreateFromDiscriminatorValue); } },
+                { "sharedShift", n => { SharedShift = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftItem>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftItem.CreateFromDiscriminatorValue); } },
+                { "teamInfo", n => { TeamInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftsTeamInfo>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftsTeamInfo.CreateFromDiscriminatorValue); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
-                { "userInfo", n => { UserInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftsUserInfo>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftsUserInfo.CreateFromDiscriminatorValue); } },
+                { "userInfo", n => { UserInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftsUserInfo>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftsUserInfo.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -113,10 +113,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftItem>("draftShift", DraftShift);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftItem>("draftShift", DraftShift);
             writer.WriteBoolValue("isStagedForDeletion", IsStagedForDeletion);
             writer.WriteStringValue("schedulingGroupId", SchedulingGroupId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ShiftItem>("sharedShift", SharedShift);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ShiftItem>("sharedShift", SharedShift);
             writer.WriteStringValue("userId", UserId);
         }
     }

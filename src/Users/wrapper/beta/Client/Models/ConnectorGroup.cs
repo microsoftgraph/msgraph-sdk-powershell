@@ -5,32 +5,32 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ConnectorGroup : global::Microsoft.Graph.PowerShell.Users.Client.Models.Entity, IParsable
+    public partial class ConnectorGroup : global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The applications property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Application>? Applications { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Application>? Applications { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Application> Applications { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Application> Applications { get; set; }
 #endif
         /// <summary>The connectorGroupType property</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ConnectorGroupType? ConnectorGroupType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ConnectorGroupType? ConnectorGroupType { get; set; }
         /// <summary>Indicates if the connectorGroup is the default connectorGroup. Only a single connector group can be the default connectorGroup and this is pre-set by the system. Read-only.</summary>
         public bool? IsDefault { get; set; }
         /// <summary>The members property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Connector>? Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Connector>? Members { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Connector> Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Connector> Members { get; set; }
 #endif
         /// <summary>The name associated with the connectorGroup.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,16 +41,16 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public string Name { get; set; }
 #endif
         /// <summary>The region the connectorGroup is assigned to and will optimize traffic for. This region can only be set if no connectors or applications are assigned to the connectorGroup. The possible values are: nam (for North America), eur (for Europe), aus (for Australia), asia (for Asia), ind (for India), and unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ConnectorGroupRegion? Region { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ConnectorGroupRegion? Region { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.ConnectorGroup"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ConnectorGroup"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Client.Models.ConnectorGroup CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ConnectorGroup CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.ConnectorGroup();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ConnectorGroup();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -60,12 +60,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "applications", n => { Applications = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Application>(global::Microsoft.Graph.PowerShell.Users.Client.Models.Application.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "connectorGroupType", n => { ConnectorGroupType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ConnectorGroupType>(); } },
+                { "applications", n => { Applications = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Application>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Application.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "connectorGroupType", n => { ConnectorGroupType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ConnectorGroupType>(); } },
                 { "isDefault", n => { IsDefault = n.GetBoolValue(); } },
-                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Connector>(global::Microsoft.Graph.PowerShell.Users.Client.Models.Connector.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Connector>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Connector.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "region", n => { Region = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ConnectorGroupRegion>(); } },
+                { "region", n => { Region = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ConnectorGroupRegion>(); } },
             };
         }
         /// <summary>
@@ -76,12 +76,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Application>("applications", Applications);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ConnectorGroupType>("connectorGroupType", ConnectorGroupType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Application>("applications", Applications);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ConnectorGroupType>("connectorGroupType", ConnectorGroupType);
             writer.WriteBoolValue("isDefault", IsDefault);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Connector>("members", Members);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Connector>("members", Members);
             writer.WriteStringValue("name", Name);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ConnectorGroupRegion>("region", Region);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ConnectorGroupRegion>("region", Region);
         }
     }
 }

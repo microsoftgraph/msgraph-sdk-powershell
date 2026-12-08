@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DataSourceContainer : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class DataSourceContainer : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Created date and time of the dataSourceContainer entity.</summary>
@@ -23,27 +23,27 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string DisplayName { get; set; }
 #endif
         /// <summary>The hold status of the dataSourceContainer. The possible values are: notApplied, applied, applying, removing, partial</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSourceHoldStatus? HoldStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSourceHoldStatus? HoldStatus { get; set; }
         /// <summary>Last modified date and time of the dataSourceContainer.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Date and time that the dataSourceContainer was released from the case.</summary>
         public DateTimeOffset? ReleasedDateTime { get; set; }
         /// <summary>Latest status of the dataSourceContainer. The possible values are: Active, Released.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSourceContainerStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSourceContainerStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSourceContainer"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSourceContainer"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSourceContainer CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSourceContainer CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.security.ediscoveryCustodian" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCustodian(),
-                "#microsoft.graph.security.ediscoveryNoncustodialDataSource" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryNoncustodialDataSource(),
-                _ => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSourceContainer(),
+                "#microsoft.graph.security.ediscoveryCustodian" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCustodian(),
+                "#microsoft.graph.security.ediscoveryNoncustodialDataSource" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryNoncustodialDataSource(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSourceContainer(),
             };
         }
         /// <summary>
@@ -56,10 +56,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             {
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "holdStatus", n => { HoldStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSourceHoldStatus>(); } },
+                { "holdStatus", n => { HoldStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSourceHoldStatus>(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "releasedDateTime", n => { ReleasedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSourceContainerStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSourceContainerStatus>(); } },
             };
         }
         /// <summary>
@@ -72,10 +72,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSourceHoldStatus>("holdStatus", HoldStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSourceHoldStatus>("holdStatus", HoldStatus);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteDateTimeOffsetValue("releasedDateTime", ReleasedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSourceContainerStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSourceContainerStatus>("status", Status);
         }
     }
 }

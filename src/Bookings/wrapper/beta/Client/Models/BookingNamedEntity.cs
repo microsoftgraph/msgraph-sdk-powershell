@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     /// <summary>
     /// Booking entities that provide a display name.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class BookingNamedEntity : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Entity, IParsable
+    public partial class BookingNamedEntity : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Entity, IParsable
     {
         /// <summary>A name for the derived entity, which interfaces with customers.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -24,20 +24,20 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingNamedEntity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingNamedEntity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingNamedEntity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingNamedEntity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.bookingBusiness" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingBusiness(),
-                "#microsoft.graph.bookingCustomer" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCustomer(),
-                "#microsoft.graph.bookingPerson" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingPerson(),
-                "#microsoft.graph.bookingService" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingService(),
-                "#microsoft.graph.bookingStaffMember" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingStaffMember(),
-                _ => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingNamedEntity(),
+                "#microsoft.graph.bookingBusiness" => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingBusiness(),
+                "#microsoft.graph.bookingCustomer" => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCustomer(),
+                "#microsoft.graph.bookingPerson" => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingPerson(),
+                "#microsoft.graph.bookingService" => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingService(),
+                "#microsoft.graph.bookingStaffMember" => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingStaffMember(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingNamedEntity(),
             };
         }
         /// <summary>

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ServicePrincipalSignInActivity : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class ServicePrincipalSignInActivity : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The globally unique appId (also called client ID on the Microsoft Entra admin center) of the credentialed resource application.</summary>
@@ -23,52 +23,52 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The sign-in activity reported as app-only authentication where the application acts as a client. Subject to the preview classification limitation described above.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity? ApplicationAuthenticationClientSignInActivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity? ApplicationAuthenticationClientSignInActivity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity ApplicationAuthenticationClientSignInActivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity ApplicationAuthenticationClientSignInActivity { get; set; }
 #endif
         /// <summary>The sign-in activity reported as app-only authentication where the application acts as a resource. Subject to the preview classification limitation described above.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity? ApplicationAuthenticationResourceSignInActivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity? ApplicationAuthenticationResourceSignInActivity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity ApplicationAuthenticationResourceSignInActivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity ApplicationAuthenticationResourceSignInActivity { get; set; }
 #endif
         /// <summary>The sign-in activity of the application in a delegated flow (user sign-in) where the application acts like a client.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity? DelegatedClientSignInActivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity? DelegatedClientSignInActivity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity DelegatedClientSignInActivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity DelegatedClientSignInActivity { get; set; }
 #endif
         /// <summary>The sign-in activity of the application in a delegated flow (user sign-in) where the application acts like a resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity? DelegatedResourceSignInActivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity? DelegatedResourceSignInActivity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity DelegatedResourceSignInActivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity DelegatedResourceSignInActivity { get; set; }
 #endif
         /// <summary>The most recent sign-in activity of the application across delegated or app-only flows where the application is used either as a client or resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity? LastSignInActivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity? LastSignInActivity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity LastSignInActivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity LastSignInActivity { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipalSignInActivity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipalSignInActivity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipalSignInActivity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipalSignInActivity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipalSignInActivity();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipalSignInActivity();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -79,11 +79,11 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "appId", n => { AppId = n.GetStringValue(); } },
-                { "applicationAuthenticationClientSignInActivity", n => { ApplicationAuthenticationClientSignInActivity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity.CreateFromDiscriminatorValue); } },
-                { "applicationAuthenticationResourceSignInActivity", n => { ApplicationAuthenticationResourceSignInActivity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity.CreateFromDiscriminatorValue); } },
-                { "delegatedClientSignInActivity", n => { DelegatedClientSignInActivity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity.CreateFromDiscriminatorValue); } },
-                { "delegatedResourceSignInActivity", n => { DelegatedResourceSignInActivity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity.CreateFromDiscriminatorValue); } },
-                { "lastSignInActivity", n => { LastSignInActivity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity.CreateFromDiscriminatorValue); } },
+                { "applicationAuthenticationClientSignInActivity", n => { ApplicationAuthenticationClientSignInActivity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity.CreateFromDiscriminatorValue); } },
+                { "applicationAuthenticationResourceSignInActivity", n => { ApplicationAuthenticationResourceSignInActivity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity.CreateFromDiscriminatorValue); } },
+                { "delegatedClientSignInActivity", n => { DelegatedClientSignInActivity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity.CreateFromDiscriminatorValue); } },
+                { "delegatedResourceSignInActivity", n => { DelegatedResourceSignInActivity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity.CreateFromDiscriminatorValue); } },
+                { "lastSignInActivity", n => { LastSignInActivity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -95,11 +95,11 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("appId", AppId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity>("applicationAuthenticationClientSignInActivity", ApplicationAuthenticationClientSignInActivity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity>("applicationAuthenticationResourceSignInActivity", ApplicationAuthenticationResourceSignInActivity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity>("delegatedClientSignInActivity", DelegatedClientSignInActivity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity>("delegatedResourceSignInActivity", DelegatedResourceSignInActivity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity>("lastSignInActivity", LastSignInActivity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity>("applicationAuthenticationClientSignInActivity", ApplicationAuthenticationClientSignInActivity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity>("applicationAuthenticationResourceSignInActivity", ApplicationAuthenticationResourceSignInActivity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity>("delegatedClientSignInActivity", DelegatedClientSignInActivity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity>("delegatedResourceSignInActivity", DelegatedResourceSignInActivity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity>("lastSignInActivity", LastSignInActivity);
         }
     }
 }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ProtectionUnitBase : global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.Entity, IParsable
+    public partial class ProtectionUnitBase : global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The retention period of the backup, in days.</summary>
@@ -25,28 +25,28 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>The identity of person who created the protection unit.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet CreatedBy { get; set; }
 #endif
         /// <summary>The time of creation of the protection unit.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>Contains error details if an error occurred while creating a protection unit.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError? Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError? Error { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError Error { get; set; }
 #endif
         /// <summary>The identity of person who last modified the protection unit.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>Timestamp of the last modification of this protection unit.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -55,10 +55,10 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>The retention period change to be applied to the protection unit.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RetentionPeriodChange? PendingRetentionPeriodChange { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RetentionPeriodChange? PendingRetentionPeriodChange { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RetentionPeriodChange PendingRetentionPeriodChange { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RetentionPeriodChange PendingRetentionPeriodChange { get; private set; }
 #endif
         /// <summary>The unique identifier of the protection policy based on which protection unit was created.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -69,24 +69,24 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         public string PolicyId { get; set; }
 #endif
         /// <summary>The protectionSources property</summary>
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionSource? ProtectionSources { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionSource? ProtectionSources { get; set; }
         /// <summary>The status of the protection unit. The possible values are: protectRequested, protected, unprotectRequested, unprotected, removeRequested, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.driveProtectionUnit" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DriveProtectionUnit(),
-                "#microsoft.graph.mailboxProtectionUnit" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnit(),
-                "#microsoft.graph.siteProtectionUnit" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.SiteProtectionUnit(),
-                _ => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase(),
+                "#microsoft.graph.driveProtectionUnit" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DriveProtectionUnit(),
+                "#microsoft.graph.mailboxProtectionUnit" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnit(),
+                "#microsoft.graph.siteProtectionUnit" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.SiteProtectionUnit(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitBase(),
             };
         }
         /// <summary>
@@ -99,16 +99,16 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             {
                 { "backupRetentionPeriodInDays", n => { BackupRetentionPeriodInDays = n.GetIntValue(); } },
                 { "billingPolicyId", n => { BillingPolicyId = n.GetStringValue(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "offboardRequestedDateTime", n => { OffboardRequestedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "pendingRetentionPeriodChange", n => { PendingRetentionPeriodChange = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RetentionPeriodChange>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RetentionPeriodChange.CreateFromDiscriminatorValue); } },
+                { "pendingRetentionPeriodChange", n => { PendingRetentionPeriodChange = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RetentionPeriodChange>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RetentionPeriodChange.CreateFromDiscriminatorValue); } },
                 { "policyId", n => { PolicyId = n.GetStringValue(); } },
-                { "protectionSources", n => { ProtectionSources = n.GetEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionSource>(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitStatus>(); } },
+                { "protectionSources", n => { ProtectionSources = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionSource>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitStatus>(); } },
             };
         }
         /// <summary>
@@ -121,15 +121,15 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             base.Serialize(writer);
             writer.WriteIntValue("backupRetentionPeriodInDays", BackupRetentionPeriodInDays);
             writer.WriteStringValue("billingPolicyId", BillingPolicyId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.PublicError>("error", Error);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.PublicError>("error", Error);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteDateTimeOffsetValue("offboardRequestedDateTime", OffboardRequestedDateTime);
             writer.WriteStringValue("policyId", PolicyId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionSource>("protectionSources", ProtectionSources);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionSource>("protectionSources", ProtectionSources);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitStatus>("status", Status);
         }
     }
 }

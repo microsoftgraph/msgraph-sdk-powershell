@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     /// <summary>
     /// The status of a long-running operation.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class LongRunningOperation : global::Microsoft.Graph.PowerShell.Users.Client.Models.Entity, IParsable
+    public partial class LongRunningOperation : global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Entity, IParsable
     {
         /// <summary>The start time of the operation. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -26,7 +26,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public string ResourceLocation { get; set; }
 #endif
         /// <summary>The status of the operation. The possible values are: notStarted, running, succeeded, failed, skipped, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.LongRunningOperationStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LongRunningOperationStatus? Status { get; set; }
         /// <summary>Details about the status of the operation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -38,16 +38,16 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.LongRunningOperation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LongRunningOperation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Client.Models.LongRunningOperation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LongRunningOperation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.richLongRunningOperation" => new global::Microsoft.Graph.PowerShell.Users.Client.Models.RichLongRunningOperation(),
-                _ => new global::Microsoft.Graph.PowerShell.Users.Client.Models.LongRunningOperation(),
+                "#microsoft.graph.richLongRunningOperation" => new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.RichLongRunningOperation(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LongRunningOperation(),
             };
         }
         /// <summary>
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastActionDateTime", n => { LastActionDateTime = n.GetDateTimeOffsetValue(); } },
                 { "resourceLocation", n => { ResourceLocation = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.LongRunningOperationStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LongRunningOperationStatus>(); } },
                 { "statusDetail", n => { StatusDetail = n.GetStringValue(); } },
             };
         }
@@ -76,7 +76,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDateTimeOffsetValue("lastActionDateTime", LastActionDateTime);
             writer.WriteStringValue("resourceLocation", ResourceLocation);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.LongRunningOperationStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.LongRunningOperationStatus>("status", Status);
             writer.WriteStringValue("statusDetail", StatusDetail);
         }
     }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Workspace : global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Place, IParsable
+    public partial class Workspace : global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Place, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The name or identifier of the building where the workspace is located.</summary>
@@ -51,10 +51,10 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>The mode for a workspace. The supported modes are:reservablePlaceMode - Workspaces that can be booked in advance using desk pool reservation tools.dropInPlaceMode - First come, first served desks. When you plug into a peripheral on one of these desks in the workspace, the desk is booked for you, assuming that the peripheral has been associated with the desk in the Microsoft Teams Rooms pro management portal.unavailablePlaceMode - Workspaces that are taken down for maintenance or marked as not reservable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceMode? Mode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceMode? Mode { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceMode Mode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceMode Mode { get; set; }
 #endif
         /// <summary>A short, friendly name for the workspace, often used for easier identification or display in the UI.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -65,7 +65,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         public string Nickname { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Workspace"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Workspace"/> and sets the default values.
         /// </summary>
         public Workspace() : base()
         {
@@ -74,12 +74,12 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Workspace"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Workspace"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Workspace CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Workspace CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Workspace();
+            return new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Workspace();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -95,7 +95,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
                 { "emailAddress", n => { EmailAddress = n.GetStringValue(); } },
                 { "floorLabel", n => { FloorLabel = n.GetStringValue(); } },
                 { "floorNumber", n => { FloorNumber = n.GetIntValue(); } },
-                { "mode", n => { Mode = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceMode>(global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceMode.CreateFromDiscriminatorValue); } },
+                { "mode", n => { Mode = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceMode>(global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceMode.CreateFromDiscriminatorValue); } },
                 { "nickname", n => { Nickname = n.GetStringValue(); } },
             };
         }
@@ -113,7 +113,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
             writer.WriteStringValue("emailAddress", EmailAddress);
             writer.WriteStringValue("floorLabel", FloorLabel);
             writer.WriteIntValue("floorNumber", FloorNumber);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceMode>("mode", Mode);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceMode>("mode", Mode);
             writer.WriteStringValue("nickname", Nickname);
         }
     }

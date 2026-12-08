@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Invitation : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class Invitation : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The user created as part of the invitation creation. Read-Only. The id property is required in the request body to reset a redemption status.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.User? InvitedUser { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.User? InvitedUser { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.User InvitedUser { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.User InvitedUser { get; set; }
 #endif
         /// <summary>The display name of the user being invited.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,18 +39,18 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Contins configuration information for the message being sent to the invited user, including customizing message text, language, and cc recipient list.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InvitedUserMessageInfo? InvitedUserMessageInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InvitedUserMessageInfo? InvitedUserMessageInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InvitedUserMessageInfo InvitedUserMessageInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InvitedUserMessageInfo InvitedUserMessageInfo { get; set; }
 #endif
         /// <summary>The users or groups who are sponsors of the invited user. Sponsors are users and groups that are responsible for guest users&apos; privileges in the tenant and for keeping the guest users&apos; information and access up to date.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DirectoryObject>? InvitedUserSponsors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DirectoryObject>? InvitedUserSponsors { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DirectoryObject> InvitedUserSponsors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DirectoryObject> InvitedUserSponsors { get; set; }
 #endif
         /// <summary>The userType of the user being invited. By default, this is Guest. You can invite as Member if you&apos;re a company administrator. The default is false.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -91,12 +91,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Invitation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Invitation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Invitation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Invitation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Invitation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Invitation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -108,11 +108,11 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             {
                 { "inviteRedeemUrl", n => { InviteRedeemUrl = n.GetStringValue(); } },
                 { "inviteRedirectUrl", n => { InviteRedirectUrl = n.GetStringValue(); } },
-                { "invitedUser", n => { InvitedUser = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.User>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.User.CreateFromDiscriminatorValue); } },
+                { "invitedUser", n => { InvitedUser = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.User>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.User.CreateFromDiscriminatorValue); } },
                 { "invitedUserDisplayName", n => { InvitedUserDisplayName = n.GetStringValue(); } },
                 { "invitedUserEmailAddress", n => { InvitedUserEmailAddress = n.GetStringValue(); } },
-                { "invitedUserMessageInfo", n => { InvitedUserMessageInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InvitedUserMessageInfo>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InvitedUserMessageInfo.CreateFromDiscriminatorValue); } },
-                { "invitedUserSponsors", n => { InvitedUserSponsors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "invitedUserMessageInfo", n => { InvitedUserMessageInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InvitedUserMessageInfo>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InvitedUserMessageInfo.CreateFromDiscriminatorValue); } },
+                { "invitedUserSponsors", n => { InvitedUserSponsors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "invitedUserType", n => { InvitedUserType = n.GetStringValue(); } },
                 { "resetRedemption", n => { ResetRedemption = n.GetBoolValue(); } },
                 { "sendInvitationMessage", n => { SendInvitationMessage = n.GetBoolValue(); } },
@@ -127,11 +127,11 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.User>("invitedUser", InvitedUser);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.User>("invitedUser", InvitedUser);
             writer.WriteStringValue("invitedUserDisplayName", InvitedUserDisplayName);
             writer.WriteStringValue("invitedUserEmailAddress", InvitedUserEmailAddress);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InvitedUserMessageInfo>("invitedUserMessageInfo", InvitedUserMessageInfo);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DirectoryObject>("invitedUserSponsors", InvitedUserSponsors);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InvitedUserMessageInfo>("invitedUserMessageInfo", InvitedUserMessageInfo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DirectoryObject>("invitedUserSponsors", InvitedUserSponsors);
             writer.WriteStringValue("invitedUserType", InvitedUserType);
             writer.WriteStringValue("inviteRedeemUrl", InviteRedeemUrl);
             writer.WriteStringValue("inviteRedirectUrl", InviteRedirectUrl);

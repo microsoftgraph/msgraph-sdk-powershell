@@ -5,23 +5,23 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.DeviceManagement.GetEffectivePermissions
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.DeviceManagement.GetEffectivePermissions
 {
     [Obsolete("This class is obsolete. Use GetEffectivePermissionsGetResponse instead.")]
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class GetEffectivePermissionsResponse : global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.DeviceManagement.GetEffectivePermissions.GetEffectivePermissionsGetResponse, IParsable
+    public partial class GetEffectivePermissionsResponse : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.DeviceManagement.GetEffectivePermissions.GetEffectivePermissionsGetResponse, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.DeviceManagement.GetEffectivePermissions.GetEffectivePermissionsResponse"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.DeviceManagement.GetEffectivePermissions.GetEffectivePermissionsResponse"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.DeviceManagement.GetEffectivePermissions.GetEffectivePermissionsResponse CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.DeviceManagement.GetEffectivePermissions.GetEffectivePermissionsResponse CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.DeviceManagement.GetEffectivePermissions.GetEffectivePermissionsResponse();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.DeviceManagement.GetEffectivePermissions.GetEffectivePermissionsResponse();
         }
     }
 }

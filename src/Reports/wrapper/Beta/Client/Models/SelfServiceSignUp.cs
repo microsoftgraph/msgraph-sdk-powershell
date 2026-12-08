@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SelfServiceSignUp : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class SelfServiceSignUp : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>App name displayed in the Microsoft Entra admin center.  Supports $filter (eq, startsWith).</summary>
@@ -31,10 +31,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Detailed information about the listeners, such as Azure Logic Apps and Azure Functions, which the corresponding events in the sign-up event triggered.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedAuthenticationEventListener>? AppliedEventListeners { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedAuthenticationEventListener>? AppliedEventListeners { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedAuthenticationEventListener> AppliedEventListeners { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedAuthenticationEventListener> AppliedEventListeners { get; set; }
 #endif
         /// <summary>The request ID sent from the client when the sign-up is initiated. Used to troubleshoot sign-up activity.  Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,18 +49,18 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The fraudProtectionDetails property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.FraudProtectionDetails? FraudProtectionDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FraudProtectionDetails? FraudProtectionDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.FraudProtectionDetails FraudProtectionDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FraudProtectionDetails FraudProtectionDetails { get; set; }
 #endif
         /// <summary>Unique identifier for self-service sign-up user. Supports $filter (eq) on the signUpIdentifierType.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignUpIdentity? SignUpIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignUpIdentity? SignUpIdentity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignUpIdentity SignUpIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignUpIdentity SignUpIdentity { get; set; }
 #endif
         /// <summary>Describes the type of account for which the user registered. Values include Email OTP, Email Password, Google.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -71,14 +71,14 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string SignUpIdentityProvider { get; set; }
 #endif
         /// <summary>The signUpStage property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignUpStage? SignUpStage { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignUpStage? SignUpStage { get; set; }
         /// <summary>Sign-up status. Includes the error code and description of the error (if a sign-up failure or interrupt occurs).  Supports $filter (eq) on errorCode property.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignUpStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignUpStatus? Status { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignUpStatus Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignUpStatus Status { get; set; }
 #endif
         /// <summary>The identifier of the user object created during the sign-up.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -91,12 +91,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.SelfServiceSignUp"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SelfServiceSignUp"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.SelfServiceSignUp CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SelfServiceSignUp CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.SelfServiceSignUp();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SelfServiceSignUp();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -108,14 +108,14 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             {
                 { "appDisplayName", n => { AppDisplayName = n.GetStringValue(); } },
                 { "appId", n => { AppId = n.GetStringValue(); } },
-                { "appliedEventListeners", n => { AppliedEventListeners = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedAuthenticationEventListener>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedAuthenticationEventListener.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "appliedEventListeners", n => { AppliedEventListeners = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedAuthenticationEventListener>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedAuthenticationEventListener.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "correlationId", n => { CorrelationId = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "fraudProtectionDetails", n => { FraudProtectionDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.FraudProtectionDetails>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.FraudProtectionDetails.CreateFromDiscriminatorValue); } },
-                { "signUpIdentity", n => { SignUpIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignUpIdentity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignUpIdentity.CreateFromDiscriminatorValue); } },
+                { "fraudProtectionDetails", n => { FraudProtectionDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FraudProtectionDetails>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FraudProtectionDetails.CreateFromDiscriminatorValue); } },
+                { "signUpIdentity", n => { SignUpIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignUpIdentity>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignUpIdentity.CreateFromDiscriminatorValue); } },
                 { "signUpIdentityProvider", n => { SignUpIdentityProvider = n.GetStringValue(); } },
-                { "signUpStage", n => { SignUpStage = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignUpStage>(); } },
-                { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignUpStatus>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignUpStatus.CreateFromDiscriminatorValue); } },
+                { "signUpStage", n => { SignUpStage = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignUpStage>(); } },
+                { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignUpStatus>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignUpStatus.CreateFromDiscriminatorValue); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
             };
         }
@@ -129,14 +129,14 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("appDisplayName", AppDisplayName);
             writer.WriteStringValue("appId", AppId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedAuthenticationEventListener>("appliedEventListeners", AppliedEventListeners);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedAuthenticationEventListener>("appliedEventListeners", AppliedEventListeners);
             writer.WriteStringValue("correlationId", CorrelationId);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.FraudProtectionDetails>("fraudProtectionDetails", FraudProtectionDetails);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignUpIdentity>("signUpIdentity", SignUpIdentity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FraudProtectionDetails>("fraudProtectionDetails", FraudProtectionDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignUpIdentity>("signUpIdentity", SignUpIdentity);
             writer.WriteStringValue("signUpIdentityProvider", SignUpIdentityProvider);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignUpStage>("signUpStage", SignUpStage);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignUpStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignUpStage>("signUpStage", SignUpStage);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignUpStatus>("status", Status);
             writer.WriteStringValue("userId", UserId);
         }
     }
