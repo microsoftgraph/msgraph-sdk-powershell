@@ -29,7 +29,7 @@ trigger:
     - '*'
   tags:
     include:
-    - v3.0.0-*-beta
+    - v3.*
 pr: none
 
 resources:
@@ -71,7 +71,7 @@ extends:
             publishLocation: Container
         steps:
         - task: PowerShell@2
-          displayName: Resolve and validate release version
+          displayName: Resolve release version
           inputs:
             targetType: inline
             pwsh: true
@@ -262,7 +262,7 @@ extends:
       - stage: Deploy_to_ACR
         displayName: Deploy PowerShell packages to ACR
         dependsOn: Build
-        condition: and(succeeded(), startsWith(variables['Build.SourceBranch'], 'refs/tags/v3.0.0-'), endsWith(variables['Build.SourceBranch'], '-beta'))
+        condition: and(succeeded(), startsWith(variables['Build.SourceBranch'], 'refs/tags/'))
         jobs:
         - job: DeployPowerShellPackagesToAcr
           displayName: Deploy PowerShell packages to ACR

@@ -108,7 +108,7 @@ param(
     # two packages that share an id and version but not their contents are indistinguishable to
     # a feed and to anyone who already installed one. The build id supplies that distinctness in
     # CI; a UTC timestamp does locally, where no build id exists.
-    # Release tags use <id>-beta; reject empty identifiers and leading/trailing hyphens.
+    # Release tags use beta-<id>; reject empty identifiers and leading/trailing hyphens.
     [ValidatePattern('^[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*$')]
     [string]$Prerelease = "alpha$(if ($env:BUILD_BUILDID) { $env:BUILD_BUILDID } else { (Get-Date).ToUniversalTime().ToString('yyyyMMddHHmm') })",
     [switch]$SkipKiota,

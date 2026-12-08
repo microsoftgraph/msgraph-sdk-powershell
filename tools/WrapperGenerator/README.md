@@ -230,10 +230,11 @@ instead of seeing a new module each time.
 
 ### Tag releases to MCR
 
-The v3 pipeline `.azure-pipelines/wrapper-release.yml` runs on a new tag matching
-`v3.0.0-<alphanumeric id>-beta`, for example `v3.0.0-a1b2c3-beta`. It validates the complete
-tag before building and uses `3.0.0-a1b2c3-beta` as the NuGet version: manifest `ModuleVersion`
-is `3.0.0` and `PrivateData.PSData.Prerelease` is `a1b2c3-beta`. Tag versions override the
+The v3 pipeline `.azure-pipelines/wrapper-release.yml` runs on new tags matching `v3.*`.
+Release tags use `v3.0.0-beta-<alphanumeric id>`, for example `v3.0.0-beta-a1b2c3`.
+The version script removes the ref prefix and leading `v`, then splits at the first hyphen
+without repeating tag-format validation. The NuGet version is `3.0.0-beta-a1b2c3`: manifest
+`ModuleVersion` is `3.0.0` and `PrivateData.PSData.Prerelease` is `beta-a1b2c3`. Tag versions override the
 manual `PackageVersion` parameter. Branch pushes and pull requests do not trigger releases.
 Manual branch builds retain the `alpha{build id}` label and produce artifacts without publishing.
 
@@ -265,7 +266,7 @@ To install a released workload (not the v2 gallery package):
 
 ```powershell
 Register-PSResourceRepository -Name MCR -Uri https://mcr.microsoft.com -Trusted
-Install-PSResource -Name Microsoft.Graph.Mail -Version '3.0.0-a1b2c3-beta' `
+Install-PSResource -Name Microsoft.Graph.Mail -Version '3.0.0-beta-a1b2c3' `
     -Repository MCR -Prerelease -Scope CurrentUser
 ```
 

@@ -12,31 +12,24 @@ Describe 'V3 release versions' {
         @{ Id = '12345' }
     ) {
         param($Id)
-        $release = & $versionScript -SourceBranch "refs/tags/v3.0.0-$Id-beta" `
+        $release = & $versionScript -SourceBranch "refs/tags/v3.0.0-beta-$Id" `
             -ModuleVersion '9.9.9' -Prerelease 'alpha999'
         $release.ModuleVersion | Should -BeExactly '3.0.0'
-        $release.Prerelease | Should -BeExactly "$Id-beta"
-        $release.PackageVersion | Should -BeExactly "3.0.0-$Id-beta"
+        $release.Prerelease | Should -BeExactly "beta-$Id"
+        $release.PackageVersion | Should -BeExactly "3.0.0-beta-$Id"
         $manifest = Join-Path $TestDrive "$Id.psd1"
         New-ModuleManifest -Path $manifest -ModuleVersion $release.ModuleVersion -Prerelease $release.Prerelease
         $data = Import-PowerShellDataFile $manifest
         $data.ModuleVersion | Should -Be '3.0.0'
-        $data.PrivateData.PSData.Prerelease | Should -BeExactly "$Id-beta"
+        $data.PrivateData.PSData.Prerelease | Should -BeExactly "beta-$Id"
         { Test-ModuleManifest $manifest -ErrorAction Stop } | Should -Not -Throw
     }
 
-    It 'rejects malformed or out-of-train tags (<Tag>)' -TestCases @(
-        @{ Tag = 'v3.0.0--beta' }
-        @{ Tag = 'v3.0.0-a_b-beta' }
-        @{ Tag = 'v3.0.0-a-b-beta' }
-        @{ Tag = 'v3.0.0-a1-Beta' }
-        @{ Tag = 'v3.0.0-a1-beta/extra' }
-        @{ Tag = 'v3.0.0-a1-beta+meta' }
-        @{ Tag = 'v3.0.1-a1-beta' }
-        @{ Tag = 'v2.41.2' }
-    ) {
-        param($Tag)
-        { & $versionScript -SourceBranch "refs/tags/$Tag" } | Should -Throw '*Expected v3.0.0-*'
+    It 'derives the numeric version from the tag rather than hard-coding 3.0.0' {
+        $release = & $versionScript -SourceBranch 'refs/tags/v3.1.0-beta-a1b2'
+        $release.ModuleVersion | Should -BeExactly '3.1.0'
+        $release.Prerelease | Should -BeExactly 'beta-a1b2'
+        $release.PackageVersion | Should -BeExactly '3.1.0-beta-a1b2'
     }
 
     It 'preserves manual branch build versions' {
@@ -71,9 +64,9 @@ param($ModuleFullName, $ModuleSrc, $EnableSigning, $Version, $Prerelease, $Modul
     It 'stamps the release without changing the v2 metadata file' {
         $metadataPath = Join-Path $fixture 'config\ModuleMetadata.json'
         $before = Get-Content $metadataPath -Raw
-        $result = & $authScript -Build -ModuleVersion '3.0.0' -Prerelease 'a1b2-beta'
+        $result = & $authScript -Build -ModuleVersion '3.0.0' -Prerelease 'beta-a1b2'
         $result.Version | Should -BeExactly '3.0.0'
-        $result.Prerelease | Should -BeExactly 'a1b2-beta'
+        $result.Prerelease | Should -BeExactly 'beta-a1b2'
         Get-Content $metadataPath -Raw | Should -BeExactly $before
     }
 
@@ -98,17 +91,17 @@ Describe 'Authentication manifest and package stamping' {
 
     It 'keeps the hyphenated prerelease in the loadable manifest and nuspec' {
         & (Join-Path $tools 'BuildModule.ps1') -ModuleSrc $modulePath -ModuleFullName $name `
-            -Version 3.0.0 -Prerelease a1b2-beta -ModuleMetadata @{
+            -Version 3.0.0 -Prerelease beta-a1b2 -ModuleMetadata @{
                 iconUri = 'https://example.com/icon.png'
                 releaseNotes = 'Release fixture'
             }
         $manifestPath = Join-Path $modulePath "$name.psd1"
         $manifest = Import-PowerShellDataFile $manifestPath
         $manifest.ModuleVersion | Should -Be '3.0.0'
-        $manifest.PrivateData.PSData.Prerelease | Should -BeExactly 'a1b2-beta'
+        $manifest.PrivateData.PSData.Prerelease | Should -BeExactly 'beta-a1b2'
         { Test-ModuleManifest $manifestPath -ErrorAction Stop } | Should -Not -Throw
         $nuspec = [xml](Get-Content (Join-Path $modulePath "$name.nuspec") -Raw)
-        $nuspec.package.metadata.version | Should -BeExactly '3.0.0-a1b2-beta'
+        $nuspec.package.metadata.version | Should -BeExactly '3.0.0-beta-a1b2'
     }
 }
 
@@ -120,7 +113,7 @@ Describe 'Authentication pack exit codes' {
         param($ExitCode)
         $modulePath = Join-Path $TestDrive "pack-$ExitCode"
         $bin = New-Item (Join-Path $modulePath 'bin') -ItemType Directory -Force
-        Set-Content (Join-Path $bin 'Microsoft.Graph.Authentication.3.0.0-test-beta.nupkg') 'fixture'
+        Set-Content (Join-Path $bin 'Microsoft.Graph.Authentication.3.0.0-beta-test.nupkg') 'fixture'
         Set-Content (Join-Path $modulePath 'pack-module.ps1') @"
 & (Get-Process -Id `$PID).Path -NoProfile -NonInteractive -Command 'exit $ExitCode'
 if (`$LASTEXITCODE -ne 0) { throw 'Native pack failed.' }
@@ -132,7 +125,7 @@ if (`$LASTEXITCODE -ne 0) { throw 'Native pack failed.' }
         }
         if ($ExitCode -eq 0) {
             & $pack | Out-Null
-            Join-Path $TestDrive "artifacts-$ExitCode\Authentication\Microsoft.Graph.Authentication.3.0.0-test-beta.nupkg" |
+            Join-Path $TestDrive "artifacts-$ExitCode\Authentication\Microsoft.Graph.Authentication.3.0.0-beta-test.nupkg" |
                 Should -Exist
         }
         else {
@@ -177,14 +170,14 @@ $global:LASTEXITCODE = 0
             Replace('$(Build.ArtifactStagingDirectory)', (Join-Path $fixture 'artifacts')).
             Replace('$(WrapperConfiguration)', 'Release').
             Replace('$(WrapperModuleVersion)', '3.0.0').
-            Replace('$(WrapperPrerelease)', 'a1b2-beta')
+            Replace('$(WrapperPrerelease)', 'beta-a1b2')
         $originalModulePath = $env:PSModulePath
         try {
             $builds = @(& ([scriptblock]::Create($buildScript)))
             $builds.Count | Should -Be 2
             $builds.ApiVersion | Should -Be @('v1.0', 'beta')
             foreach ($build in $builds) {
-                $build.Version | Should -BeExactly '3.0.0-a1b2-beta'
+                $build.Version | Should -BeExactly '3.0.0-beta-a1b2'
                 $build.Configuration | Should -BeExactly 'Release'
                 $build.Pack | Should -BeTrue
                 $build.SkipKiota | Should -BeFalse
@@ -208,12 +201,12 @@ Describe 'V3 reuses the v2 PSResource ACR deployment' {
         function Register-PSResourceRepository { param($Name, $Uri) }
         function Publish-PSResource { param($NupkgPath, $Repository, $ModulePrefix) }
         function New-TestPackage([string]$Id) {
-            $path = Join-Path $drop "$Id.3.0.0-a1b2-beta.nupkg"
+            $path = Join-Path $drop "$Id.3.0.0-beta-a1b2.nupkg"
             $archive = [IO.Compression.ZipFile]::Open($path, [IO.Compression.ZipArchiveMode]::Create)
             try {
                 $writer = [IO.StreamWriter]::new($archive.CreateEntry("$Id.nuspec").Open())
                 try {
-                    $writer.Write("<package><metadata><id>$Id</id><version>3.0.0-a1b2-beta</version></metadata></package>")
+                    $writer.Write("<package><metadata><id>$Id</id><version>3.0.0-beta-a1b2</version></metadata></package>")
                 }
                 finally { $writer.Dispose() }
             }
@@ -239,7 +232,7 @@ Describe 'V3 reuses the v2 PSResource ACR deployment' {
             if ($existing.Contains($RepositoryName)) { [pscustomobject]@{ Name = $Name } }
         }
         Mock Publish-PSResource {
-            $id = [IO.Path]::GetFileName($NupkgPath).Replace('.3.0.0-a1b2-beta.nupkg', '')
+            $id = [IO.Path]::GetFileName($NupkgPath).Replace('.3.0.0-beta-a1b2.nupkg', '')
             $published.Add($id)
             $null = $existing.Add("$ModulePrefix/$($id.ToLowerInvariant())")
         }

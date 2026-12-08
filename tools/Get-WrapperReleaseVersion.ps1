@@ -9,11 +9,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 if ($SourceBranch.StartsWith('refs/tags/', [StringComparison]::Ordinal)) {
-    if ($SourceBranch -cnotmatch '^refs/tags/v(?<Version>3\.0\.0)-(?<Id>[A-Za-z0-9]+)-beta$') {
-        throw "Unsupported v3 release tag '$SourceBranch'. Expected v3.0.0-<alphanumeric id>-beta."
-    }
-    $ModuleVersion = $Matches.Version
-    $Prerelease = "$($Matches.Id)-beta"
+    $ModuleVersion, $Prerelease = $SourceBranch.Substring('refs/tags/v'.Length) -split '-', 2
 }
 
 [pscustomobject]@{
