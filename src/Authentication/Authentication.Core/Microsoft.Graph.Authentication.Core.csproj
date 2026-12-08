@@ -26,6 +26,8 @@
     <PackageReference Include="Microsoft.Identity.Client.Extensions.Msal" Version="4.90.0" />
     <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.3" />
     <PackageReference Include="Microsoft.Graph.Core" Version="4.0.1" />
+    <!-- Explicitly reference Kiota's HTTP library for RetryHandlerOption.RetryUnprocessedMutationsOnly (2.2.0+); Microsoft.Graph.Core 4.0.1 only requires 2.0.0 -->
+    <PackageReference Include="Microsoft.Kiota.Http.HttpClientLibrary" Version="2.2.0" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
     <PackageReference Include="System.Text.Json" Version="10.0.3" />
   </ItemGroup>
