@@ -5,92 +5,92 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Plan : global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerDelta, IParsable
+    public partial class Plan : global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerDelta, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Service-populated information about whether the entity is archived, and when it was archived. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerArchivalInfo? ArchivalInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerArchivalInfo? ArchivalInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerArchivalInfo ArchivalInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerArchivalInfo ArchivalInfo { get; set; }
 #endif
         /// <summary>The collection of buckets in the plan. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Bucket>? Buckets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Bucket>? Buckets { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Bucket> Buckets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Bucket> Buckets { get; set; }
 #endif
         /// <summary>Working-time calendar settings for the plan.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanCalendar? Calendar { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanCalendar? Calendar { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanCalendar Calendar { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanCalendar Calendar { get; set; }
 #endif
         /// <summary>Server-computed, read-only capability flags indicating which optional features are enabled for the entity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanCapability? Capabilities { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanCapability? Capabilities { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanCapability Capabilities { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanCapability Capabilities { get; private set; }
 #endif
         /// <summary>Identifies the group, Teams channel, or user that owns the plan. Required, and immutable after creation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanContainer? Container { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanContainer? Container { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanContainer Container { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanContainer Container { get; set; }
 #endif
         /// <summary>The sensitivity label assigned to content associated with the plan.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentSensitivityLabelAssignment? ContentSensitivityLabelAssignment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentSensitivityLabelAssignment? ContentSensitivityLabelAssignment { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentSensitivityLabelAssignment ContentSensitivityLabelAssignment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentSensitivityLabelAssignment ContentSensitivityLabelAssignment { get; set; }
 #endif
         /// <summary>Context links describing where the plan is surfaced. Can be supplied when creating a plan by using a deep insert. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanContextLink>? Contexts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanContextLink>? Contexts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanContextLink> Contexts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanContextLink> Contexts { get; set; }
 #endif
         /// <summary>Read-only creation metadata for the entity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.CreationInfo? CreationInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.CreationInfo? CreationInfo { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.CreationInfo CreationInfo { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.CreationInfo CreationInfo { get; private set; }
 #endif
         /// <summary>The collection of custom field definitions in the plan. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.CustomFieldDefinition>? CustomFieldDefinitions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.CustomFieldDefinition>? CustomFieldDefinitions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.CustomFieldDefinition> CustomFieldDefinitions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.CustomFieldDefinition> CustomFieldDefinitions { get; set; }
 #endif
         /// <summary>The collection of dependencies between items in the plan. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Dependency>? Dependencies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Dependency>? Dependencies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Dependency> Dependencies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Dependency> Dependencies { get; set; }
 #endif
         /// <summary>Title of the plan.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -105,80 +105,80 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>Custom extension field values set on the entity. Supports $select.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ExtensionFieldCollection? Extensions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ExtensionFieldCollection? Extensions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ExtensionFieldCollection Extensions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ExtensionFieldCollection Extensions { get; set; }
 #endif
         /// <summary>The collection of goals in the plan. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Goal>? Goals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Goal>? Goals { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Goal> Goals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Goal> Goals { get; set; }
 #endif
         /// <summary>Indicates whether the plan has an associated chat. Read-only.</summary>
         public bool? HasChat { get; set; }
         /// <summary>The collection of history (audit) items for the plan. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.HistoryItem>? HistoryItems { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HistoryItem>? HistoryItems { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.HistoryItem> HistoryItems { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HistoryItem> HistoryItems { get; set; }
 #endif
         /// <summary>Identity of the user (or application) who last modified the entity. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>Date and time the entity was last modified. The value is represented in ISO 8601 format and is always in UTC time. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Content links attached to the plan. Can be supplied when creating a plan by using a deep insert. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentLink>? Links { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentLink>? Links { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentLink> Links { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentLink> Links { get; set; }
 #endif
         /// <summary>Plan-scoped view settings, including category definitions.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanView? PlanView { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanView? PlanView { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanView PlanView { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanView PlanView { get; set; }
 #endif
         /// <summary>The list of containers (for example, additional groups or channels) that the plan is shared with.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerSharedWithContainer>? SharedWithContainers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerSharedWithContainer>? SharedWithContainers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerSharedWithContainer> SharedWithContainers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerSharedWithContainer> SharedWithContainers { get; set; }
 #endif
         /// <summary>The collection of tasks in the plan. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.TaskObject>? Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.TaskObject>? Tasks { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.TaskObject> Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.TaskObject> Tasks { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.Plan"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Plan"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Client.Models.Plan CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Plan CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.Plan();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Plan();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -188,28 +188,28 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "archivalInfo", n => { ArchivalInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerArchivalInfo>(global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerArchivalInfo.CreateFromDiscriminatorValue); } },
-                { "buckets", n => { Buckets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Bucket>(global::Microsoft.Graph.PowerShell.Users.Client.Models.Bucket.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "calendar", n => { Calendar = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanCalendar>(global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanCalendar.CreateFromDiscriminatorValue); } },
-                { "capabilities", n => { Capabilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanCapability>(global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanCapability.CreateFromDiscriminatorValue); } },
-                { "container", n => { Container = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanContainer>(global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanContainer.CreateFromDiscriminatorValue); } },
-                { "contentSensitivityLabelAssignment", n => { ContentSensitivityLabelAssignment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentSensitivityLabelAssignment>(global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentSensitivityLabelAssignment.CreateFromDiscriminatorValue); } },
-                { "contexts", n => { Contexts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanContextLink>(global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanContextLink.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "creationInfo", n => { CreationInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.CreationInfo>(global::Microsoft.Graph.PowerShell.Users.Client.Models.CreationInfo.CreateFromDiscriminatorValue); } },
-                { "customFieldDefinitions", n => { CustomFieldDefinitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.CustomFieldDefinition>(global::Microsoft.Graph.PowerShell.Users.Client.Models.CustomFieldDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "dependencies", n => { Dependencies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Dependency>(global::Microsoft.Graph.PowerShell.Users.Client.Models.Dependency.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "archivalInfo", n => { ArchivalInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerArchivalInfo>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerArchivalInfo.CreateFromDiscriminatorValue); } },
+                { "buckets", n => { Buckets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Bucket>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Bucket.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "calendar", n => { Calendar = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanCalendar>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanCalendar.CreateFromDiscriminatorValue); } },
+                { "capabilities", n => { Capabilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanCapability>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanCapability.CreateFromDiscriminatorValue); } },
+                { "container", n => { Container = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanContainer>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanContainer.CreateFromDiscriminatorValue); } },
+                { "contentSensitivityLabelAssignment", n => { ContentSensitivityLabelAssignment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentSensitivityLabelAssignment>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentSensitivityLabelAssignment.CreateFromDiscriminatorValue); } },
+                { "contexts", n => { Contexts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanContextLink>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanContextLink.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "creationInfo", n => { CreationInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.CreationInfo>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.CreationInfo.CreateFromDiscriminatorValue); } },
+                { "customFieldDefinitions", n => { CustomFieldDefinitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.CustomFieldDefinition>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.CustomFieldDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "dependencies", n => { Dependencies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Dependency>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Dependency.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "duration", n => { Duration = n.GetIntValue(); } },
-                { "extensions", n => { Extensions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ExtensionFieldCollection>(global::Microsoft.Graph.PowerShell.Users.Client.Models.ExtensionFieldCollection.CreateFromDiscriminatorValue); } },
-                { "goals", n => { Goals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Goal>(global::Microsoft.Graph.PowerShell.Users.Client.Models.Goal.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "extensions", n => { Extensions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ExtensionFieldCollection>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ExtensionFieldCollection.CreateFromDiscriminatorValue); } },
+                { "goals", n => { Goals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Goal>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Goal.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "hasChat", n => { HasChat = n.GetBoolValue(); } },
-                { "historyItems", n => { HistoryItems = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.HistoryItem>(global::Microsoft.Graph.PowerShell.Users.Client.Models.HistoryItem.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "historyItems", n => { HistoryItems = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HistoryItem>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HistoryItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "links", n => { Links = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentLink>(global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentLink.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "planView", n => { PlanView = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanView>(global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanView.CreateFromDiscriminatorValue); } },
-                { "sharedWithContainers", n => { SharedWithContainers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerSharedWithContainer>(global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerSharedWithContainer.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.TaskObject>(global::Microsoft.Graph.PowerShell.Users.Client.Models.TaskObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "links", n => { Links = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentLink>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentLink.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "planView", n => { PlanView = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanView>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanView.CreateFromDiscriminatorValue); } },
+                { "sharedWithContainers", n => { SharedWithContainers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerSharedWithContainer>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerSharedWithContainer.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.TaskObject>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.TaskObject.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -220,26 +220,26 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerArchivalInfo>("archivalInfo", ArchivalInfo);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Bucket>("buckets", Buckets);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanCalendar>("calendar", Calendar);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanContainer>("container", Container);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentSensitivityLabelAssignment>("contentSensitivityLabelAssignment", ContentSensitivityLabelAssignment);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanContextLink>("contexts", Contexts);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.CustomFieldDefinition>("customFieldDefinitions", CustomFieldDefinitions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Dependency>("dependencies", Dependencies);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerArchivalInfo>("archivalInfo", ArchivalInfo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Bucket>("buckets", Buckets);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanCalendar>("calendar", Calendar);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanContainer>("container", Container);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentSensitivityLabelAssignment>("contentSensitivityLabelAssignment", ContentSensitivityLabelAssignment);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanContextLink>("contexts", Contexts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.CustomFieldDefinition>("customFieldDefinitions", CustomFieldDefinitions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Dependency>("dependencies", Dependencies);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteIntValue("duration", Duration);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ExtensionFieldCollection>("extensions", Extensions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Goal>("goals", Goals);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ExtensionFieldCollection>("extensions", Extensions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Goal>("goals", Goals);
             writer.WriteBoolValue("hasChat", HasChat);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.HistoryItem>("historyItems", HistoryItems);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HistoryItem>("historyItems", HistoryItems);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentLink>("links", Links);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlanView>("planView", PlanView);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerSharedWithContainer>("sharedWithContainers", SharedWithContainers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.TaskObject>("tasks", Tasks);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentLink>("links", Links);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlanView>("planView", PlanView);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerSharedWithContainer>("sharedWithContainers", SharedWithContainers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.TaskObject>("tasks", Tasks);
         }
     }
 }

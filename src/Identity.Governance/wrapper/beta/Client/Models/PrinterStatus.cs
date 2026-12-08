@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The list of details describing why the printer is in the current state. Valid values are described in the following table. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingStateDetail?>? Details { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingStateDetail?>? Details { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingStateDetail?> Details { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingStateDetail?> Details { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The processingState property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingState? ProcessingState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingState? ProcessingState { get; set; }
         /// <summary>The processingStateDescription property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -51,15 +51,15 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The processingStateReasons property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingStateReason?>? ProcessingStateReasons { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingStateReason?>? ProcessingStateReasons { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingStateReason?> ProcessingStateReasons { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingStateReason?> ProcessingStateReasons { get; set; }
 #endif
         /// <summary>The state property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingState? State { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterStatus"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterStatus"/> and sets the default values.
         /// </summary>
         public PrinterStatus()
         {
@@ -68,12 +68,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterStatus"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterStatus"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterStatus CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterStatus CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterStatus();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterStatus();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -84,12 +84,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "details", n => { Details = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingStateDetail>()?.AsList(); } },
+                { "details", n => { Details = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingStateDetail>()?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "processingState", n => { ProcessingState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingState>(); } },
+                { "processingState", n => { ProcessingState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingState>(); } },
                 { "processingStateDescription", n => { ProcessingStateDescription = n.GetStringValue(); } },
-                { "processingStateReasons", n => { ProcessingStateReasons = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingStateReason>()?.AsList(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingState>(); } },
+                { "processingStateReasons", n => { ProcessingStateReasons = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingStateReason>()?.AsList(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingState>(); } },
             };
         }
         /// <summary>
@@ -100,12 +100,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("description", Description);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingStateDetail>("details", Details);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingStateDetail>("details", Details);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingState>("processingState", ProcessingState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingState>("processingState", ProcessingState);
             writer.WriteStringValue("processingStateDescription", ProcessingStateDescription);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingStateReason>("processingStateReasons", ProcessingStateReasons);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrinterProcessingState>("state", State);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingStateReason>("processingStateReasons", ProcessingStateReasons);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrinterProcessingState>("state", State);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

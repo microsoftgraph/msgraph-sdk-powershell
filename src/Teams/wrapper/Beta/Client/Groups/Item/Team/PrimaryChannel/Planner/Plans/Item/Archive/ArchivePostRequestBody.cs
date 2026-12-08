@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Planner.Plans.Item.Archive
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Groups.Item.Team.PrimaryChannel.Planner.Plans.Item.Archive
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,7 +23,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChanne
         public string Justification { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Planner.Plans.Item.Archive.ArchivePostRequestBody"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Groups.Item.Team.PrimaryChannel.Planner.Plans.Item.Archive.ArchivePostRequestBody"/> and sets the default values.
         /// </summary>
         public ArchivePostRequestBody()
         {
@@ -32,12 +32,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChanne
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Planner.Plans.Item.Archive.ArchivePostRequestBody"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Groups.Item.Team.PrimaryChannel.Planner.Plans.Item.Archive.ArchivePostRequestBody"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Planner.Plans.Item.Archive.ArchivePostRequestBody CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Groups.Item.Team.PrimaryChannel.Planner.Plans.Item.Archive.ArchivePostRequestBody CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Groups.Item.Team.PrimaryChannel.Planner.Plans.Item.Archive.ArchivePostRequestBody();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Groups.Item.Team.PrimaryChannel.Planner.Plans.Item.Archive.ArchivePostRequestBody();
         }
         /// <summary>
         /// The deserialization information for the current model

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WorkbookNamedItem : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Entity, IParsable
+    public partial class WorkbookNamedItem : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The comment associated with this name.</summary>
@@ -57,20 +57,20 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Return the worksheet to which the named item is scoped. Available only if the item is scoped to the worksheet. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WorkbookWorksheet? Worksheet { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WorkbookWorksheet? Worksheet { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WorkbookWorksheet Worksheet { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WorkbookWorksheet Worksheet { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WorkbookNamedItem"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WorkbookNamedItem"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WorkbookNamedItem CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WorkbookNamedItem CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WorkbookNamedItem();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WorkbookNamedItem();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -86,7 +86,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
                 { "type", n => { Type = n.GetStringValue(); } },
                 { "value", n => { Value = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
                 { "visible", n => { Visible = n.GetBoolValue(); } },
-                { "worksheet", n => { Worksheet = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WorkbookWorksheet>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WorkbookWorksheet.CreateFromDiscriminatorValue); } },
+                { "worksheet", n => { Worksheet = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WorkbookWorksheet>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WorkbookWorksheet.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -103,7 +103,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
             writer.WriteStringValue("type", Type);
             writer.WriteObjectValue<UntypedNode>("value", Value);
             writer.WriteBoolValue("visible", Visible);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.WorkbookWorksheet>("worksheet", Worksheet);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.WorkbookWorksheet>("worksheet", Worksheet);
         }
     }
 }

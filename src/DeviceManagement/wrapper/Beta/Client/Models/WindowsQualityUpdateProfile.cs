@@ -5,21 +5,21 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Windows Quality Update Profile
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class WindowsQualityUpdateProfile : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class WindowsQualityUpdateProfile : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The list of group assignments of the profile.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateProfileAssignment>? Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateProfileAssignment>? Assignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateProfileAssignment> Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateProfileAssignment> Assignments { get; set; }
 #endif
         /// <summary>The date time that the profile was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -50,10 +50,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Expedited update settings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ExpeditedWindowsQualityUpdateSettings? ExpeditedUpdateSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ExpeditedWindowsQualityUpdateSettings? ExpeditedUpdateSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ExpeditedWindowsQualityUpdateSettings ExpeditedUpdateSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ExpeditedWindowsQualityUpdateSettings ExpeditedUpdateSettings { get; set; }
 #endif
         /// <summary>The date time that the profile was last modified.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -76,12 +76,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateProfile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateProfile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateProfile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateProfile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateProfile();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateProfile();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -91,12 +91,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateProfileAssignment>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateProfileAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateProfileAssignment>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateProfileAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "deployableContentDisplayName", n => { DeployableContentDisplayName = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "expeditedUpdateSettings", n => { ExpeditedUpdateSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ExpeditedWindowsQualityUpdateSettings>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ExpeditedWindowsQualityUpdateSettings.CreateFromDiscriminatorValue); } },
+                { "expeditedUpdateSettings", n => { ExpeditedUpdateSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ExpeditedWindowsQualityUpdateSettings>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ExpeditedWindowsQualityUpdateSettings.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "releaseDateDisplayName", n => { ReleaseDateDisplayName = n.GetStringValue(); } },
                 { "roleScopeTagIds", n => { RoleScopeTagIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -110,12 +110,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsQualityUpdateProfileAssignment>("assignments", Assignments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsQualityUpdateProfileAssignment>("assignments", Assignments);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("deployableContentDisplayName", DeployableContentDisplayName);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ExpeditedWindowsQualityUpdateSettings>("expeditedUpdateSettings", ExpeditedUpdateSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ExpeditedWindowsQualityUpdateSettings>("expeditedUpdateSettings", ExpeditedUpdateSettings);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("releaseDateDisplayName", ReleaseDateDisplayName);
             writer.WriteCollectionOfPrimitiveValues<string>("roleScopeTagIds", RoleScopeTagIds);

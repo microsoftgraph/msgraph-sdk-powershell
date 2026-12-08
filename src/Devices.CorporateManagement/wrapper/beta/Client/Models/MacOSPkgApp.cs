@@ -5,47 +5,47 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     /// <summary>
     /// Contains properties and inherited properties for the MacOSPkgApp.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class MacOSPkgApp : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MobileLobApp, IParsable
+    public partial class MacOSPkgApp : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MobileLobApp, IParsable
     {
         /// <summary>When TRUE, indicates that the app&apos;s version will NOT be used to detect if the app is installed on a device. When FALSE, indicates that the app&apos;s version will be used to detect if the app is installed on a device. Set this to true for apps that use a self update feature. The default value is FALSE.</summary>
         public bool? IgnoreVersionDetection { get; set; }
         /// <summary>The list of apps expected to be installed by the PKG. This collection can contain a maximum of 500 elements.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSIncludedApp>? IncludedApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSIncludedApp>? IncludedApps { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSIncludedApp> IncludedApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSIncludedApp> IncludedApps { get; set; }
 #endif
         /// <summary>ComplexType macOSMinimumOperatingSystem that indicates the minimum operating system applicable for the application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem? MinimumSupportedOperatingSystem { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem? MinimumSupportedOperatingSystem { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem MinimumSupportedOperatingSystem { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem MinimumSupportedOperatingSystem { get; set; }
 #endif
         /// <summary>ComplexType macOSAppScript the contains the post-install script for the app. This will execute on the macOS device after the app is installed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSAppScript? PostInstallScript { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSAppScript? PostInstallScript { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSAppScript PostInstallScript { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSAppScript PostInstallScript { get; set; }
 #endif
         /// <summary>ComplexType macOSAppScript the contains the post-install script for the app. This will execute on the macOS device after the app is installed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSAppScript? PreInstallScript { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSAppScript? PreInstallScript { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSAppScript PreInstallScript { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSAppScript PreInstallScript { get; set; }
 #endif
         /// <summary>The bundleId of the primary app in the PKG. This maps to the CFBundleIdentifier in the app&apos;s bundle configuration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -64,7 +64,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public string PrimaryBundleVersion { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSPkgApp"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSPkgApp"/> and sets the default values.
         /// </summary>
         public MacOSPkgApp() : base()
         {
@@ -73,12 +73,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSPkgApp"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSPkgApp"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSPkgApp CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSPkgApp CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSPkgApp();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSPkgApp();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -89,10 +89,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "ignoreVersionDetection", n => { IgnoreVersionDetection = n.GetBoolValue(); } },
-                { "includedApps", n => { IncludedApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSIncludedApp>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSIncludedApp.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "minimumSupportedOperatingSystem", n => { MinimumSupportedOperatingSystem = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem.CreateFromDiscriminatorValue); } },
-                { "postInstallScript", n => { PostInstallScript = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSAppScript>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSAppScript.CreateFromDiscriminatorValue); } },
-                { "preInstallScript", n => { PreInstallScript = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSAppScript>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSAppScript.CreateFromDiscriminatorValue); } },
+                { "includedApps", n => { IncludedApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSIncludedApp>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSIncludedApp.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "minimumSupportedOperatingSystem", n => { MinimumSupportedOperatingSystem = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem.CreateFromDiscriminatorValue); } },
+                { "postInstallScript", n => { PostInstallScript = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSAppScript>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSAppScript.CreateFromDiscriminatorValue); } },
+                { "preInstallScript", n => { PreInstallScript = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSAppScript>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSAppScript.CreateFromDiscriminatorValue); } },
                 { "primaryBundleId", n => { PrimaryBundleId = n.GetStringValue(); } },
                 { "primaryBundleVersion", n => { PrimaryBundleVersion = n.GetStringValue(); } },
             };
@@ -106,10 +106,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteBoolValue("ignoreVersionDetection", IgnoreVersionDetection);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSIncludedApp>("includedApps", IncludedApps);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem>("minimumSupportedOperatingSystem", MinimumSupportedOperatingSystem);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSAppScript>("postInstallScript", PostInstallScript);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.MacOSAppScript>("preInstallScript", PreInstallScript);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSIncludedApp>("includedApps", IncludedApps);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSMinimumOperatingSystem>("minimumSupportedOperatingSystem", MinimumSupportedOperatingSystem);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSAppScript>("postInstallScript", PostInstallScript);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.MacOSAppScript>("preInstallScript", PreInstallScript);
             writer.WriteStringValue("primaryBundleId", PrimaryBundleId);
             writer.WriteStringValue("primaryBundleVersion", PrimaryBundleVersion);
         }

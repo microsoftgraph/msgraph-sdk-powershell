@@ -5,21 +5,21 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     /// <summary>
     /// Represents a customer of the business.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class BookingCustomer : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingPerson, IParsable
+    public partial class BookingCustomer : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingPerson, IParsable
     {
         /// <summary>Addresses associated with the customer, including home, business and other addresses.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PhysicalAddress>? Addresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PhysicalAddress>? Addresses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PhysicalAddress> Addresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PhysicalAddress> Addresses { get; set; }
 #endif
         /// <summary>The date, time, and timezone when the customer was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -28,20 +28,20 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>Phone numbers associated with the customer, including home, business and mobile numbers.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Phone>? Phones { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Phone>? Phones { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Phone> Phones { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Phone> Phones { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCustomer"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCustomer"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCustomer CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCustomer CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingCustomer();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingCustomer();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -51,10 +51,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "addresses", n => { Addresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PhysicalAddress>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PhysicalAddress.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "addresses", n => { Addresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PhysicalAddress>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PhysicalAddress.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastUpdatedDateTime", n => { LastUpdatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "phones", n => { Phones = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Phone>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Phone.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "phones", n => { Phones = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Phone>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Phone.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -65,10 +65,10 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PhysicalAddress>("addresses", Addresses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PhysicalAddress>("addresses", Addresses);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDateTimeOffsetValue("lastUpdatedDateTime", LastUpdatedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Phone>("phones", Phones);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Phone>("phones", Phones);
         }
     }
 }

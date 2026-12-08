@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WorkbookRangeView : global::Microsoft.Graph.PowerShell.Files.Client.Models.Entity, IParsable
+    public partial class WorkbookRangeView : global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Represents the cell addresses</summary>
@@ -61,10 +61,10 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>The collection of range views associated with the range. Read-only. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeView>? Rows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeView>? Rows { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeView> Rows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeView> Rows { get; set; }
 #endif
         /// <summary>The text values of the specified range. The Text value won&apos;t depend on the cell width. The # sign substitution that happens in Excel UI won&apos;t affect the text value returned by the API. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -93,12 +93,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeView"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeView"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeView CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeView CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeView();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeView();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -116,7 +116,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
                 { "index", n => { Index = n.GetIntValue(); } },
                 { "numberFormat", n => { NumberFormat = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
                 { "rowCount", n => { RowCount = n.GetIntValue(); } },
-                { "rows", n => { Rows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeView>(global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeView.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "rows", n => { Rows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeView>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeView.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "text", n => { Text = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
                 { "valueTypes", n => { ValueTypes = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
                 { "values", n => { Values = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
@@ -138,7 +138,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             writer.WriteIntValue("index", Index);
             writer.WriteObjectValue<UntypedNode>("numberFormat", NumberFormat);
             writer.WriteIntValue("rowCount", RowCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Files.Client.Models.WorkbookRangeView>("rows", Rows);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.WorkbookRangeView>("rows", Rows);
             writer.WriteObjectValue<UntypedNode>("text", Text);
             writer.WriteObjectValue<UntypedNode>("values", Values);
             writer.WriteObjectValue<UntypedNode>("valueTypes", ValueTypes);

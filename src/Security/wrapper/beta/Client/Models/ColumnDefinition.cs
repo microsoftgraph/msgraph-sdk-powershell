@@ -5,36 +5,36 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ColumnDefinition : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class ColumnDefinition : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>This column stores Boolean values.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.BooleanColumn? Boolean { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.BooleanColumn? Boolean { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.BooleanColumn Boolean { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.BooleanColumn Boolean { get; set; }
 #endif
         /// <summary>This column&apos;s data is calculated based on other columns.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.CalculatedColumn? Calculated { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CalculatedColumn? Calculated { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.CalculatedColumn Calculated { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CalculatedColumn Calculated { get; set; }
 #endif
         /// <summary>This column stores data from a list of choices.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ChoiceColumn? Choice { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ChoiceColumn? Choice { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ChoiceColumn Choice { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ChoiceColumn Choice { get; set; }
 #endif
         /// <summary>For site columns, the name of the group this column belongs to. Helps organize related columns.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,34 +47,34 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>This column stores content approval status.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentApprovalStatusColumn? ContentApprovalStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentApprovalStatusColumn? ContentApprovalStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentApprovalStatusColumn ContentApprovalStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentApprovalStatusColumn ContentApprovalStatus { get; set; }
 #endif
         /// <summary>This column stores currency values.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.CurrencyColumn? Currency { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CurrencyColumn? Currency { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.CurrencyColumn Currency { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CurrencyColumn Currency { get; set; }
 #endif
         /// <summary>This column stores DateTime values.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.DateTimeColumn? DateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DateTimeColumn? DateTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.DateTimeColumn DateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DateTimeColumn DateTime { get; set; }
 #endif
         /// <summary>The default value for this column.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.DefaultColumnValue? DefaultValue { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DefaultColumnValue? DefaultValue { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.DefaultColumnValue DefaultValue { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DefaultColumnValue DefaultValue { get; set; }
 #endif
         /// <summary>The user-facing description of the column.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -97,20 +97,20 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>This column stores a geolocation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.GeolocationColumn? Geolocation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.GeolocationColumn? Geolocation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.GeolocationColumn Geolocation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.GeolocationColumn Geolocation { get; set; }
 #endif
         /// <summary>Specifies whether the column is displayed in the user interface.</summary>
         public bool? Hidden { get; set; }
         /// <summary>This column stores hyperlink or picture values.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.HyperlinkOrPictureColumn? HyperlinkOrPicture { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.HyperlinkOrPictureColumn? HyperlinkOrPicture { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.HyperlinkOrPictureColumn HyperlinkOrPicture { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.HyperlinkOrPictureColumn HyperlinkOrPicture { get; set; }
 #endif
         /// <summary>Specifies whether the column values can be used for sorting and searching.</summary>
         public bool? Indexed { get; set; }
@@ -125,10 +125,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>This column&apos;s data is looked up from another source in the site.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.LookupColumn? Lookup { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LookupColumn? Lookup { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.LookupColumn Lookup { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LookupColumn Lookup { get; set; }
 #endif
         /// <summary>The API-facing name of the column as it appears in the fields on a listItem. For the user-facing name, see displayName.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -141,18 +141,18 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>This column stores number values.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.NumberColumn? Number { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NumberColumn? Number { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.NumberColumn Number { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NumberColumn Number { get; set; }
 #endif
         /// <summary>This column stores Person or Group values.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.PersonOrGroupColumn? PersonOrGroup { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PersonOrGroupColumn? PersonOrGroup { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.PersonOrGroupColumn PersonOrGroup { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PersonOrGroupColumn PersonOrGroup { get; set; }
 #endif
         /// <summary>If true, changes to this column will be propagated to lists that implement the column.</summary>
         public bool? PropagateChanges { get; set; }
@@ -163,62 +163,62 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The source column for content type column.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnDefinition? SourceColumn { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnDefinition? SourceColumn { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnDefinition SourceColumn { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnDefinition SourceColumn { get; set; }
 #endif
         /// <summary>ContentType from which this column is inherited from. Used only to fetch contentTypes columns.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentTypeInfo? SourceContentType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentTypeInfo? SourceContentType { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentTypeInfo SourceContentType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentTypeInfo SourceContentType { get; set; }
 #endif
         /// <summary>This column stores taxonomy terms.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TermColumn? Term { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TermColumn? Term { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TermColumn Term { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TermColumn Term { get; set; }
 #endif
         /// <summary>This column stores text values.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TextColumn? Text { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TextColumn? Text { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TextColumn Text { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TextColumn Text { get; set; }
 #endif
         /// <summary>This column stores thumbnail values.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ThumbnailColumn? Thumbnail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ThumbnailColumn? Thumbnail { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ThumbnailColumn Thumbnail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ThumbnailColumn Thumbnail { get; set; }
 #endif
         /// <summary>For site columns, the type of column. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnTypes? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnTypes? Type { get; set; }
         /// <summary>This column stores validation formula and message for the column.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnValidation? Validation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnValidation? Validation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnValidation Validation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnValidation Validation { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnDefinition"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnDefinition"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnDefinition CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnDefinition CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnDefinition();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnDefinition();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -228,39 +228,39 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "boolean", n => { Boolean = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.BooleanColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.BooleanColumn.CreateFromDiscriminatorValue); } },
-                { "calculated", n => { Calculated = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.CalculatedColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.CalculatedColumn.CreateFromDiscriminatorValue); } },
-                { "choice", n => { Choice = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ChoiceColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ChoiceColumn.CreateFromDiscriminatorValue); } },
+                { "boolean", n => { Boolean = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.BooleanColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.BooleanColumn.CreateFromDiscriminatorValue); } },
+                { "calculated", n => { Calculated = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CalculatedColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CalculatedColumn.CreateFromDiscriminatorValue); } },
+                { "choice", n => { Choice = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ChoiceColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ChoiceColumn.CreateFromDiscriminatorValue); } },
                 { "columnGroup", n => { ColumnGroup = n.GetStringValue(); } },
-                { "contentApprovalStatus", n => { ContentApprovalStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentApprovalStatusColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentApprovalStatusColumn.CreateFromDiscriminatorValue); } },
-                { "currency", n => { Currency = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.CurrencyColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.CurrencyColumn.CreateFromDiscriminatorValue); } },
-                { "dateTime", n => { DateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.DateTimeColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.DateTimeColumn.CreateFromDiscriminatorValue); } },
-                { "defaultValue", n => { DefaultValue = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.DefaultColumnValue>(global::Microsoft.Graph.PowerShell.Security.Client.Models.DefaultColumnValue.CreateFromDiscriminatorValue); } },
+                { "contentApprovalStatus", n => { ContentApprovalStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentApprovalStatusColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentApprovalStatusColumn.CreateFromDiscriminatorValue); } },
+                { "currency", n => { Currency = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CurrencyColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CurrencyColumn.CreateFromDiscriminatorValue); } },
+                { "dateTime", n => { DateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DateTimeColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DateTimeColumn.CreateFromDiscriminatorValue); } },
+                { "defaultValue", n => { DefaultValue = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DefaultColumnValue>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DefaultColumnValue.CreateFromDiscriminatorValue); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "enforceUniqueValues", n => { EnforceUniqueValues = n.GetBoolValue(); } },
-                { "geolocation", n => { Geolocation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.GeolocationColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.GeolocationColumn.CreateFromDiscriminatorValue); } },
+                { "geolocation", n => { Geolocation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.GeolocationColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.GeolocationColumn.CreateFromDiscriminatorValue); } },
                 { "hidden", n => { Hidden = n.GetBoolValue(); } },
-                { "hyperlinkOrPicture", n => { HyperlinkOrPicture = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.HyperlinkOrPictureColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.HyperlinkOrPictureColumn.CreateFromDiscriminatorValue); } },
+                { "hyperlinkOrPicture", n => { HyperlinkOrPicture = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.HyperlinkOrPictureColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.HyperlinkOrPictureColumn.CreateFromDiscriminatorValue); } },
                 { "indexed", n => { Indexed = n.GetBoolValue(); } },
                 { "isDeletable", n => { IsDeletable = n.GetBoolValue(); } },
                 { "isReorderable", n => { IsReorderable = n.GetBoolValue(); } },
                 { "isSealed", n => { IsSealed = n.GetBoolValue(); } },
                 { "isSearchable", n => { IsSearchable = n.GetBoolValue(); } },
-                { "lookup", n => { Lookup = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.LookupColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.LookupColumn.CreateFromDiscriminatorValue); } },
+                { "lookup", n => { Lookup = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LookupColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LookupColumn.CreateFromDiscriminatorValue); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "number", n => { Number = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.NumberColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.NumberColumn.CreateFromDiscriminatorValue); } },
-                { "personOrGroup", n => { PersonOrGroup = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.PersonOrGroupColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.PersonOrGroupColumn.CreateFromDiscriminatorValue); } },
+                { "number", n => { Number = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NumberColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NumberColumn.CreateFromDiscriminatorValue); } },
+                { "personOrGroup", n => { PersonOrGroup = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PersonOrGroupColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PersonOrGroupColumn.CreateFromDiscriminatorValue); } },
                 { "propagateChanges", n => { PropagateChanges = n.GetBoolValue(); } },
                 { "readOnly", n => { ReadOnly = n.GetBoolValue(); } },
                 { "required", n => { Required = n.GetBoolValue(); } },
-                { "sourceColumn", n => { SourceColumn = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnDefinition>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnDefinition.CreateFromDiscriminatorValue); } },
-                { "sourceContentType", n => { SourceContentType = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentTypeInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentTypeInfo.CreateFromDiscriminatorValue); } },
-                { "term", n => { Term = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TermColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.TermColumn.CreateFromDiscriminatorValue); } },
-                { "text", n => { Text = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TextColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.TextColumn.CreateFromDiscriminatorValue); } },
-                { "thumbnail", n => { Thumbnail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ThumbnailColumn>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ThumbnailColumn.CreateFromDiscriminatorValue); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnTypes>(); } },
-                { "validation", n => { Validation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnValidation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnValidation.CreateFromDiscriminatorValue); } },
+                { "sourceColumn", n => { SourceColumn = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnDefinition>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnDefinition.CreateFromDiscriminatorValue); } },
+                { "sourceContentType", n => { SourceContentType = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentTypeInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentTypeInfo.CreateFromDiscriminatorValue); } },
+                { "term", n => { Term = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TermColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TermColumn.CreateFromDiscriminatorValue); } },
+                { "text", n => { Text = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TextColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TextColumn.CreateFromDiscriminatorValue); } },
+                { "thumbnail", n => { Thumbnail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ThumbnailColumn>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ThumbnailColumn.CreateFromDiscriminatorValue); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnTypes>(); } },
+                { "validation", n => { Validation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnValidation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnValidation.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -271,39 +271,39 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.BooleanColumn>("boolean", Boolean);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.CalculatedColumn>("calculated", Calculated);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ChoiceColumn>("choice", Choice);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.BooleanColumn>("boolean", Boolean);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CalculatedColumn>("calculated", Calculated);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ChoiceColumn>("choice", Choice);
             writer.WriteStringValue("columnGroup", ColumnGroup);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentApprovalStatusColumn>("contentApprovalStatus", ContentApprovalStatus);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.CurrencyColumn>("currency", Currency);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.DateTimeColumn>("dateTime", DateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.DefaultColumnValue>("defaultValue", DefaultValue);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentApprovalStatusColumn>("contentApprovalStatus", ContentApprovalStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CurrencyColumn>("currency", Currency);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DateTimeColumn>("dateTime", DateTime);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DefaultColumnValue>("defaultValue", DefaultValue);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteBoolValue("enforceUniqueValues", EnforceUniqueValues);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.GeolocationColumn>("geolocation", Geolocation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.GeolocationColumn>("geolocation", Geolocation);
             writer.WriteBoolValue("hidden", Hidden);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.HyperlinkOrPictureColumn>("hyperlinkOrPicture", HyperlinkOrPicture);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.HyperlinkOrPictureColumn>("hyperlinkOrPicture", HyperlinkOrPicture);
             writer.WriteBoolValue("indexed", Indexed);
             writer.WriteBoolValue("isDeletable", IsDeletable);
             writer.WriteBoolValue("isReorderable", IsReorderable);
             writer.WriteBoolValue("isSealed", IsSealed);
             writer.WriteBoolValue("isSearchable", IsSearchable);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.LookupColumn>("lookup", Lookup);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.LookupColumn>("lookup", Lookup);
             writer.WriteStringValue("name", Name);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.NumberColumn>("number", Number);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.PersonOrGroupColumn>("personOrGroup", PersonOrGroup);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NumberColumn>("number", Number);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PersonOrGroupColumn>("personOrGroup", PersonOrGroup);
             writer.WriteBoolValue("propagateChanges", PropagateChanges);
             writer.WriteBoolValue("readOnly", ReadOnly);
             writer.WriteBoolValue("required", Required);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnDefinition>("sourceColumn", SourceColumn);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentTypeInfo>("sourceContentType", SourceContentType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TermColumn>("term", Term);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TextColumn>("text", Text);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ThumbnailColumn>("thumbnail", Thumbnail);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnTypes>("type", Type);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ColumnValidation>("validation", Validation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnDefinition>("sourceColumn", SourceColumn);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentTypeInfo>("sourceContentType", SourceContentType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TermColumn>("term", Term);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TextColumn>("text", Text);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ThumbnailColumn>("thumbnail", Thumbnail);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnTypes>("type", Type);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ColumnValidation>("validation", Validation);
         }
     }
 }

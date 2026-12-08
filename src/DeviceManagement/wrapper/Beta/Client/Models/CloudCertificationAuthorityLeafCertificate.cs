@@ -5,16 +5,16 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Entity that represents a leaf certificate issued by a cloud certification authority.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class CloudCertificationAuthorityLeafCertificate : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class CloudCertificationAuthorityLeafCertificate : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Enum type of possible leaf certificate statuses. These statuses indicate whether certificates are active and usable or unusable if they have been revoked or expired.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudCertificationAuthorityLeafCertificateStatus? CertificateStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudCertificationAuthorityLeafCertificateStatus? CertificateStatus { get; set; }
         /// <summary>The URI of the certification authority that issued the certificate. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -28,10 +28,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The certification authority version that issued this leaf certificate. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudCertificationAuthorityVersion? CloudCertificationAuthorityVersion { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudCertificationAuthorityVersion? CloudCertificationAuthorityVersion { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudCertificationAuthorityVersion CloudCertificationAuthorityVersion { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudCertificationAuthorityVersion CloudCertificationAuthorityVersion { get; set; }
 #endif
         /// <summary>URL to find the relevant Certificate Revocation List for this certificate. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -154,12 +154,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudCertificationAuthorityLeafCertificate"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudCertificationAuthorityLeafCertificate"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudCertificationAuthorityLeafCertificate CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudCertificationAuthorityLeafCertificate CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudCertificationAuthorityLeafCertificate();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudCertificationAuthorityLeafCertificate();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -169,10 +169,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "certificateStatus", n => { CertificateStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudCertificationAuthorityLeafCertificateStatus>(); } },
+                { "certificateStatus", n => { CertificateStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudCertificationAuthorityLeafCertificateStatus>(); } },
                 { "certificationAuthorityIssuerUri", n => { CertificationAuthorityIssuerUri = n.GetStringValue(); } },
                 { "certificationAuthorityVersionNumber", n => { CertificationAuthorityVersionNumber = n.GetIntValue(); } },
-                { "cloudCertificationAuthorityVersion", n => { CloudCertificationAuthorityVersion = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudCertificationAuthorityVersion>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudCertificationAuthorityVersion.CreateFromDiscriminatorValue); } },
+                { "cloudCertificationAuthorityVersion", n => { CloudCertificationAuthorityVersion = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudCertificationAuthorityVersion>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudCertificationAuthorityVersion.CreateFromDiscriminatorValue); } },
                 { "crlDistributionPointUrl", n => { CrlDistributionPointUrl = n.GetStringValue(); } },
                 { "deviceId", n => { DeviceId = n.GetStringValue(); } },
                 { "deviceName", n => { DeviceName = n.GetStringValue(); } },
@@ -200,10 +200,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudCertificationAuthorityLeafCertificateStatus>("certificateStatus", CertificateStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudCertificationAuthorityLeafCertificateStatus>("certificateStatus", CertificateStatus);
             writer.WriteStringValue("certificationAuthorityIssuerUri", CertificationAuthorityIssuerUri);
             writer.WriteIntValue("certificationAuthorityVersionNumber", CertificationAuthorityVersionNumber);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudCertificationAuthorityVersion>("cloudCertificationAuthorityVersion", CloudCertificationAuthorityVersion);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudCertificationAuthorityVersion>("cloudCertificationAuthorityVersion", CloudCertificationAuthorityVersion);
             writer.WriteStringValue("crlDistributionPointUrl", CrlDistributionPointUrl);
             writer.WriteStringValue("deviceId", DeviceId);
             writer.WriteStringValue("deviceName", DeviceName);

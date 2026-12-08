@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SubscribedSku : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Entity, IParsable
+    public partial class SubscribedSku : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The unique ID of the account this SKU belongs to.</summary>
@@ -49,18 +49,18 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Information about the number and status of prepaid licenses.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LicenseUnitsDetail? PrepaidUnits { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LicenseUnitsDetail? PrepaidUnits { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LicenseUnitsDetail PrepaidUnits { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LicenseUnitsDetail PrepaidUnits { get; set; }
 #endif
         /// <summary>Information about the service plans that are available with the SKU. Not nullable</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePlanInfo>? ServicePlans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePlanInfo>? ServicePlans { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePlanInfo> ServicePlans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePlanInfo> ServicePlans { get; set; }
 #endif
         /// <summary>The unique identifier (GUID) for the service SKU.</summary>
         public Guid? SkuId { get; set; }
@@ -83,12 +83,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SubscribedSku"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SubscribedSku"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SubscribedSku CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SubscribedSku CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.SubscribedSku();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.SubscribedSku();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -103,8 +103,8 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
                 { "appliesTo", n => { AppliesTo = n.GetStringValue(); } },
                 { "capabilityStatus", n => { CapabilityStatus = n.GetStringValue(); } },
                 { "consumedUnits", n => { ConsumedUnits = n.GetIntValue(); } },
-                { "prepaidUnits", n => { PrepaidUnits = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LicenseUnitsDetail>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LicenseUnitsDetail.CreateFromDiscriminatorValue); } },
-                { "servicePlans", n => { ServicePlans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePlanInfo>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePlanInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "prepaidUnits", n => { PrepaidUnits = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LicenseUnitsDetail>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LicenseUnitsDetail.CreateFromDiscriminatorValue); } },
+                { "servicePlans", n => { ServicePlans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePlanInfo>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePlanInfo.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "skuId", n => { SkuId = n.GetGuidValue(); } },
                 { "skuPartNumber", n => { SkuPartNumber = n.GetStringValue(); } },
                 { "subscriptionIds", n => { SubscriptionIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -123,8 +123,8 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
             writer.WriteStringValue("appliesTo", AppliesTo);
             writer.WriteStringValue("capabilityStatus", CapabilityStatus);
             writer.WriteIntValue("consumedUnits", ConsumedUnits);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.LicenseUnitsDetail>("prepaidUnits", PrepaidUnits);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePlanInfo>("servicePlans", ServicePlans);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.LicenseUnitsDetail>("prepaidUnits", PrepaidUnits);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePlanInfo>("servicePlans", ServicePlans);
             writer.WriteGuidValue("skuId", SkuId);
             writer.WriteStringValue("skuPartNumber", SkuPartNumber);
             writer.WriteCollectionOfPrimitiveValues<string>("subscriptionIds", SubscriptionIds);

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AppCredentialSignInActivity : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class AppCredentialSignInActivity : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The globally unique appId (also called client ID on the Microsoft Entra admin center) of the credentialed application.</summary>
@@ -31,7 +31,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The date and time when the credential was created. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>The credentialOrigin property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApplicationKeyOrigin? CredentialOrigin { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApplicationKeyOrigin? CredentialOrigin { get; set; }
         /// <summary>The date and time when the credential is set to expire. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? ExpirationDateTime { get; set; }
         /// <summary>The key ID of the credential.</summary>
@@ -43,9 +43,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string KeyId { get; set; }
 #endif
         /// <summary>Specifies the key type. The possible values are: clientSecret, certificate, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApplicationKeyType? KeyType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApplicationKeyType? KeyType { get; set; }
         /// <summary>Specifies what the key was used for. The possible values are: sign, verify, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApplicationKeyUsage? KeyUsage { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApplicationKeyUsage? KeyUsage { get; set; }
         /// <summary>The ID of the accessed resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -65,20 +65,20 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The signInActivity property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity? SignInActivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity? SignInActivity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity SignInActivity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity SignInActivity { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppCredentialSignInActivity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppCredentialSignInActivity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppCredentialSignInActivity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppCredentialSignInActivity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppCredentialSignInActivity();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppCredentialSignInActivity();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -91,14 +91,14 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 { "appId", n => { AppId = n.GetStringValue(); } },
                 { "appObjectId", n => { AppObjectId = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "credentialOrigin", n => { CredentialOrigin = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApplicationKeyOrigin>(); } },
+                { "credentialOrigin", n => { CredentialOrigin = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApplicationKeyOrigin>(); } },
                 { "expirationDateTime", n => { ExpirationDateTime = n.GetDateTimeOffsetValue(); } },
                 { "keyId", n => { KeyId = n.GetStringValue(); } },
-                { "keyType", n => { KeyType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApplicationKeyType>(); } },
-                { "keyUsage", n => { KeyUsage = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApplicationKeyUsage>(); } },
+                { "keyType", n => { KeyType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApplicationKeyType>(); } },
+                { "keyUsage", n => { KeyUsage = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApplicationKeyUsage>(); } },
                 { "resourceId", n => { ResourceId = n.GetStringValue(); } },
                 { "servicePrincipalObjectId", n => { ServicePrincipalObjectId = n.GetStringValue(); } },
-                { "signInActivity", n => { SignInActivity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity.CreateFromDiscriminatorValue); } },
+                { "signInActivity", n => { SignInActivity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -112,14 +112,14 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             writer.WriteStringValue("appId", AppId);
             writer.WriteStringValue("appObjectId", AppObjectId);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApplicationKeyOrigin>("credentialOrigin", CredentialOrigin);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApplicationKeyOrigin>("credentialOrigin", CredentialOrigin);
             writer.WriteDateTimeOffsetValue("expirationDateTime", ExpirationDateTime);
             writer.WriteStringValue("keyId", KeyId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApplicationKeyType>("keyType", KeyType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApplicationKeyUsage>("keyUsage", KeyUsage);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApplicationKeyType>("keyType", KeyType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApplicationKeyUsage>("keyUsage", KeyUsage);
             writer.WriteStringValue("resourceId", ResourceId);
             writer.WriteStringValue("servicePrincipalObjectId", ServicePrincipalObjectId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInActivity>("signInActivity", SignInActivity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInActivity>("signInActivity", SignInActivity);
         }
     }
 }

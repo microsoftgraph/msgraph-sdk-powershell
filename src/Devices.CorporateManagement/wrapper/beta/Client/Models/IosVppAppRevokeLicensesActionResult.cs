@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     /// <summary>
     /// Defines results for actions on iOS Vpp Apps, contains inherited properties for ActionResult.
@@ -14,7 +14,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
     public partial class IosVppAppRevokeLicensesActionResult : IAdditionalDataHolder, IParsable
     {
         /// <summary>Possible types of reasons for an Apple Volume Purchase Program token action failure.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.VppTokenActionFailureReason? ActionFailureReason { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.VppTokenActionFailureReason? ActionFailureReason { get; set; }
         /// <summary>Action name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -24,7 +24,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public string ActionName { get; set; }
 #endif
         /// <summary>The actionState property</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ActionState? ActionState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ActionState? ActionState { get; set; }
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>A count of the number of licenses for which revoke failed.</summary>
@@ -60,7 +60,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public string UserId { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosVppAppRevokeLicensesActionResult"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosVppAppRevokeLicensesActionResult"/> and sets the default values.
         /// </summary>
         public IosVppAppRevokeLicensesActionResult()
         {
@@ -69,12 +69,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosVppAppRevokeLicensesActionResult"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosVppAppRevokeLicensesActionResult"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosVppAppRevokeLicensesActionResult CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosVppAppRevokeLicensesActionResult CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.IosVppAppRevokeLicensesActionResult();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.IosVppAppRevokeLicensesActionResult();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -84,9 +84,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "actionFailureReason", n => { ActionFailureReason = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.VppTokenActionFailureReason>(); } },
+                { "actionFailureReason", n => { ActionFailureReason = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.VppTokenActionFailureReason>(); } },
                 { "actionName", n => { ActionName = n.GetStringValue(); } },
-                { "actionState", n => { ActionState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ActionState>(); } },
+                { "actionState", n => { ActionState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ActionState>(); } },
                 { "failedLicensesCount", n => { FailedLicensesCount = n.GetIntValue(); } },
                 { "lastUpdatedDateTime", n => { LastUpdatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "managedDeviceId", n => { ManagedDeviceId = n.GetStringValue(); } },
@@ -103,9 +103,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.VppTokenActionFailureReason>("actionFailureReason", ActionFailureReason);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.VppTokenActionFailureReason>("actionFailureReason", ActionFailureReason);
             writer.WriteStringValue("actionName", ActionName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ActionState>("actionState", ActionState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ActionState>("actionState", ActionState);
             writer.WriteIntValue("failedLicensesCount", FailedLicensesCount);
             writer.WriteDateTimeOffsetValue("lastUpdatedDateTime", LastUpdatedDateTime);
             writer.WriteStringValue("managedDeviceId", ManagedDeviceId);

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CrossTenantIdentitySyncPolicyPartner : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PolicyDeletableItem, IParsable
+    public partial class CrossTenantIdentitySyncPolicyPartner : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PolicyDeletableItem, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Display name for the cross-tenant user and group synchronization policy. Use the name of the partner Microsoft Entra tenant to easily identify the policy. Optional.</summary>
@@ -31,18 +31,18 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Defines whether groups can be synchronized from a partner tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantGroupSyncInbound? GroupSyncInbound { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantGroupSyncInbound? GroupSyncInbound { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantGroupSyncInbound GroupSyncInbound { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantGroupSyncInbound GroupSyncInbound { get; set; }
 #endif
         /// <summary>The roleEnabledGroupSyncInbound property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantRoleEnabledGroupSyncInbound? RoleEnabledGroupSyncInbound { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantRoleEnabledGroupSyncInbound? RoleEnabledGroupSyncInbound { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantRoleEnabledGroupSyncInbound RoleEnabledGroupSyncInbound { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantRoleEnabledGroupSyncInbound RoleEnabledGroupSyncInbound { get; set; }
 #endif
         /// <summary>Tenant identifier for the partner Microsoft Entra organization. Key. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -55,13 +55,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Defines whether users can be synchronized from the partner tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantUserSyncInbound? UserSyncInbound { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantUserSyncInbound? UserSyncInbound { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantUserSyncInbound UserSyncInbound { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantUserSyncInbound UserSyncInbound { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantIdentitySyncPolicyPartner"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantIdentitySyncPolicyPartner"/> and sets the default values.
         /// </summary>
         public CrossTenantIdentitySyncPolicyPartner() : base()
         {
@@ -70,12 +70,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantIdentitySyncPolicyPartner"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantIdentitySyncPolicyPartner"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantIdentitySyncPolicyPartner CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantIdentitySyncPolicyPartner CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantIdentitySyncPolicyPartner();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantIdentitySyncPolicyPartner();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -87,10 +87,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "externalCloudAuthorizedApplicationId", n => { ExternalCloudAuthorizedApplicationId = n.GetStringValue(); } },
-                { "groupSyncInbound", n => { GroupSyncInbound = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantGroupSyncInbound>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantGroupSyncInbound.CreateFromDiscriminatorValue); } },
-                { "roleEnabledGroupSyncInbound", n => { RoleEnabledGroupSyncInbound = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantRoleEnabledGroupSyncInbound>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantRoleEnabledGroupSyncInbound.CreateFromDiscriminatorValue); } },
+                { "groupSyncInbound", n => { GroupSyncInbound = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantGroupSyncInbound>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantGroupSyncInbound.CreateFromDiscriminatorValue); } },
+                { "roleEnabledGroupSyncInbound", n => { RoleEnabledGroupSyncInbound = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantRoleEnabledGroupSyncInbound>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantRoleEnabledGroupSyncInbound.CreateFromDiscriminatorValue); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
-                { "userSyncInbound", n => { UserSyncInbound = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantUserSyncInbound>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantUserSyncInbound.CreateFromDiscriminatorValue); } },
+                { "userSyncInbound", n => { UserSyncInbound = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantUserSyncInbound>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantUserSyncInbound.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -103,10 +103,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("externalCloudAuthorizedApplicationId", ExternalCloudAuthorizedApplicationId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantGroupSyncInbound>("groupSyncInbound", GroupSyncInbound);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantRoleEnabledGroupSyncInbound>("roleEnabledGroupSyncInbound", RoleEnabledGroupSyncInbound);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantGroupSyncInbound>("groupSyncInbound", GroupSyncInbound);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantRoleEnabledGroupSyncInbound>("roleEnabledGroupSyncInbound", RoleEnabledGroupSyncInbound);
             writer.WriteStringValue("tenantId", TenantId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantUserSyncInbound>("userSyncInbound", UserSyncInbound);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantUserSyncInbound>("userSyncInbound", UserSyncInbound);
         }
     }
 }

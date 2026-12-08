@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class MeetingAttendanceReport : global::Microsoft.Graph.PowerShell.Sites.Client.Models.Entity, IParsable
+    public partial class MeetingAttendanceReport : global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>List of attendance records of an attendance report. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttendanceRecord>? AttendanceRecords { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttendanceRecord>? AttendanceRecords { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttendanceRecord> AttendanceRecords { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttendanceRecord> AttendanceRecords { get; set; }
 #endif
         /// <summary>The external information of a virtual event. Returned only for event organizers or coorganizers. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.VirtualEventExternalInformation>? ExternalEventInformation { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.VirtualEventExternalInformation>? ExternalEventInformation { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Sites.Client.Models.VirtualEventExternalInformation> ExternalEventInformation { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.VirtualEventExternalInformation> ExternalEventInformation { get; set; }
 #endif
         /// <summary>UTC time when the meeting ended. Read-only.</summary>
         public DateTimeOffset? MeetingEndDateTime { get; set; }
@@ -37,12 +37,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.MeetingAttendanceReport"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MeetingAttendanceReport"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Sites.Client.Models.MeetingAttendanceReport CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MeetingAttendanceReport CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.MeetingAttendanceReport();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MeetingAttendanceReport();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -52,8 +52,8 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "attendanceRecords", n => { AttendanceRecords = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttendanceRecord>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttendanceRecord.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "externalEventInformation", n => { ExternalEventInformation = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.VirtualEventExternalInformation>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.VirtualEventExternalInformation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "attendanceRecords", n => { AttendanceRecords = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttendanceRecord>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttendanceRecord.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "externalEventInformation", n => { ExternalEventInformation = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.VirtualEventExternalInformation>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.VirtualEventExternalInformation.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "meetingEndDateTime", n => { MeetingEndDateTime = n.GetDateTimeOffsetValue(); } },
                 { "meetingStartDateTime", n => { MeetingStartDateTime = n.GetDateTimeOffsetValue(); } },
                 { "totalParticipantCount", n => { TotalParticipantCount = n.GetIntValue(); } },
@@ -67,8 +67,8 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AttendanceRecord>("attendanceRecords", AttendanceRecords);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Sites.Client.Models.VirtualEventExternalInformation>("externalEventInformation", ExternalEventInformation);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AttendanceRecord>("attendanceRecords", AttendanceRecords);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.VirtualEventExternalInformation>("externalEventInformation", ExternalEventInformation);
             writer.WriteDateTimeOffsetValue("meetingEndDateTime", MeetingEndDateTime);
             writer.WriteDateTimeOffsetValue("meetingStartDateTime", MeetingStartDateTime);
             writer.WriteIntValue("totalParticipantCount", TotalParticipantCount);

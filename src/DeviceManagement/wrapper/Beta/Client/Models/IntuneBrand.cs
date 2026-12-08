@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// intuneBrand contains data which is used in customizing the appearance of the Company Portal applications as well as the end user web portal.
@@ -18,10 +18,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Collection of blocked actions on the company portal as per platform and device ownership types.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CompanyPortalBlockedAction>? CompanyPortalBlockedActions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CompanyPortalBlockedAction>? CompanyPortalBlockedActions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CompanyPortalBlockedAction> CompanyPortalBlockedActions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CompanyPortalBlockedAction> CompanyPortalBlockedActions { get; set; }
 #endif
         /// <summary>Email address of the person/organization responsible for IT support.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -82,10 +82,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Logo image displayed in Company Portal apps which have a dark background behind the logo.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent? DarkBackgroundLogo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent? DarkBackgroundLogo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent DarkBackgroundLogo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent DarkBackgroundLogo { get; set; }
 #endif
         /// <summary>Applies to telemetry sent from all clients to the Intune service. When disabled, all proactive troubleshooting and issue warnings within the client are turned off, and telemetry settings appear inactive or hidden to the device user.</summary>
         public bool? DisableClientTelemetry { get; set; }
@@ -100,7 +100,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>Options available for enrollment flow customization</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EnrollmentAvailabilityOptions? EnrollmentAvailability { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EnrollmentAvailabilityOptions? EnrollmentAvailability { get; set; }
         /// <summary>Boolean that represents whether the adminsistrator has disabled the &apos;Factory Reset&apos; action on corporate owned devices.</summary>
         public bool? IsFactoryResetDisabled { get; set; }
         /// <summary>Boolean that represents whether the adminsistrator has disabled the &apos;Remove Device&apos; action on corporate owned devices.</summary>
@@ -108,18 +108,18 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Customized image displayed in Company Portal app landing page</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent? LandingPageCustomizedImage { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent? LandingPageCustomizedImage { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent LandingPageCustomizedImage { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent LandingPageCustomizedImage { get; set; }
 #endif
         /// <summary>Logo image displayed in Company Portal apps which have a light background behind the logo.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent? LightBackgroundLogo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent? LightBackgroundLogo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent LightBackgroundLogo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent LightBackgroundLogo { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -176,13 +176,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Primary theme color used in the Company Portal applications and web portal.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RgbColor? ThemeColor { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RgbColor? ThemeColor { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RgbColor ThemeColor { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RgbColor ThemeColor { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntuneBrand"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntuneBrand"/> and sets the default values.
         /// </summary>
         public IntuneBrand()
         {
@@ -191,12 +191,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntuneBrand"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntuneBrand"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntuneBrand CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntuneBrand CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntuneBrand();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntuneBrand();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -206,7 +206,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "companyPortalBlockedActions", n => { CompanyPortalBlockedActions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CompanyPortalBlockedAction>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CompanyPortalBlockedAction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "companyPortalBlockedActions", n => { CompanyPortalBlockedActions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CompanyPortalBlockedAction>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CompanyPortalBlockedAction.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "contactITEmailAddress", n => { ContactITEmailAddress = n.GetStringValue(); } },
                 { "contactITName", n => { ContactITName = n.GetStringValue(); } },
                 { "contactITNotes", n => { ContactITNotes = n.GetStringValue(); } },
@@ -214,15 +214,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "customCanSeePrivacyMessage", n => { CustomCanSeePrivacyMessage = n.GetStringValue(); } },
                 { "customCantSeePrivacyMessage", n => { CustomCantSeePrivacyMessage = n.GetStringValue(); } },
                 { "customPrivacyMessage", n => { CustomPrivacyMessage = n.GetStringValue(); } },
-                { "darkBackgroundLogo", n => { DarkBackgroundLogo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent.CreateFromDiscriminatorValue); } },
+                { "darkBackgroundLogo", n => { DarkBackgroundLogo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent.CreateFromDiscriminatorValue); } },
                 { "disableClientTelemetry", n => { DisableClientTelemetry = n.GetBoolValue(); } },
                 { "disableDeviceCategorySelection", n => { DisableDeviceCategorySelection = n.GetBoolValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "enrollmentAvailability", n => { EnrollmentAvailability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EnrollmentAvailabilityOptions>(); } },
+                { "enrollmentAvailability", n => { EnrollmentAvailability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EnrollmentAvailabilityOptions>(); } },
                 { "isFactoryResetDisabled", n => { IsFactoryResetDisabled = n.GetBoolValue(); } },
                 { "isRemoveDeviceDisabled", n => { IsRemoveDeviceDisabled = n.GetBoolValue(); } },
-                { "landingPageCustomizedImage", n => { LandingPageCustomizedImage = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent.CreateFromDiscriminatorValue); } },
-                { "lightBackgroundLogo", n => { LightBackgroundLogo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent.CreateFromDiscriminatorValue); } },
+                { "landingPageCustomizedImage", n => { LandingPageCustomizedImage = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent.CreateFromDiscriminatorValue); } },
+                { "lightBackgroundLogo", n => { LightBackgroundLogo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "onlineSupportSiteName", n => { OnlineSupportSiteName = n.GetStringValue(); } },
                 { "onlineSupportSiteUrl", n => { OnlineSupportSiteUrl = n.GetStringValue(); } },
@@ -234,7 +234,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "showLogo", n => { ShowLogo = n.GetBoolValue(); } },
                 { "showNameNextToLogo", n => { ShowNameNextToLogo = n.GetBoolValue(); } },
                 { "showOfficeWebApps", n => { ShowOfficeWebApps = n.GetBoolValue(); } },
-                { "themeColor", n => { ThemeColor = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RgbColor>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RgbColor.CreateFromDiscriminatorValue); } },
+                { "themeColor", n => { ThemeColor = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RgbColor>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RgbColor.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -244,7 +244,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CompanyPortalBlockedAction>("companyPortalBlockedActions", CompanyPortalBlockedActions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CompanyPortalBlockedAction>("companyPortalBlockedActions", CompanyPortalBlockedActions);
             writer.WriteStringValue("contactITEmailAddress", ContactITEmailAddress);
             writer.WriteStringValue("contactITName", ContactITName);
             writer.WriteStringValue("contactITNotes", ContactITNotes);
@@ -252,15 +252,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("customCanSeePrivacyMessage", CustomCanSeePrivacyMessage);
             writer.WriteStringValue("customCantSeePrivacyMessage", CustomCantSeePrivacyMessage);
             writer.WriteStringValue("customPrivacyMessage", CustomPrivacyMessage);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent>("darkBackgroundLogo", DarkBackgroundLogo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent>("darkBackgroundLogo", DarkBackgroundLogo);
             writer.WriteBoolValue("disableClientTelemetry", DisableClientTelemetry);
             writer.WriteBoolValue("disableDeviceCategorySelection", DisableDeviceCategorySelection);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EnrollmentAvailabilityOptions>("enrollmentAvailability", EnrollmentAvailability);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EnrollmentAvailabilityOptions>("enrollmentAvailability", EnrollmentAvailability);
             writer.WriteBoolValue("isFactoryResetDisabled", IsFactoryResetDisabled);
             writer.WriteBoolValue("isRemoveDeviceDisabled", IsRemoveDeviceDisabled);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent>("landingPageCustomizedImage", LandingPageCustomizedImage);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MimeContent>("lightBackgroundLogo", LightBackgroundLogo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent>("landingPageCustomizedImage", LandingPageCustomizedImage);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MimeContent>("lightBackgroundLogo", LightBackgroundLogo);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("onlineSupportSiteName", OnlineSupportSiteName);
             writer.WriteStringValue("onlineSupportSiteUrl", OnlineSupportSiteUrl);
@@ -272,7 +272,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteBoolValue("showLogo", ShowLogo);
             writer.WriteBoolValue("showNameNextToLogo", ShowNameNextToLogo);
             writer.WriteBoolValue("showOfficeWebApps", ShowOfficeWebApps);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RgbColor>("themeColor", ThemeColor);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RgbColor>("themeColor", ThemeColor);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

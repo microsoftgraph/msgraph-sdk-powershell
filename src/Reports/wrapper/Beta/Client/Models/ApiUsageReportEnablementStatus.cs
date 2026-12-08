@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -31,9 +31,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The onboardingStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApiUsageReportOnboardingStatus? OnboardingStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApiUsageReportOnboardingStatus? OnboardingStatus { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApiUsageReportEnablementStatus"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApiUsageReportEnablementStatus"/> and sets the default values.
         /// </summary>
         public ApiUsageReportEnablementStatus()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApiUsageReportEnablementStatus"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApiUsageReportEnablementStatus"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApiUsageReportEnablementStatus CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApiUsageReportEnablementStatus CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApiUsageReportEnablementStatus();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApiUsageReportEnablementStatus();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             {
                 { "metric", n => { Metric = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "onboardingStatus", n => { OnboardingStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApiUsageReportOnboardingStatus>(); } },
+                { "onboardingStatus", n => { OnboardingStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApiUsageReportOnboardingStatus>(); } },
             };
         }
         /// <summary>
@@ -71,7 +71,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("metric", Metric);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ApiUsageReportOnboardingStatus>("onboardingStatus", OnboardingStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ApiUsageReportOnboardingStatus>("onboardingStatus", OnboardingStatus);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

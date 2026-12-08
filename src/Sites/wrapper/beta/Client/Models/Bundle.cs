@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>If the bundle is an album, then the album property is included</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.Album? Album { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Album? Album { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.Album Album { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Album Album { get; set; }
 #endif
         /// <summary>Number of children contained immediately within this container.</summary>
         public int? ChildCount { get; set; }
@@ -33,7 +33,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.Bundle"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Bundle"/> and sets the default values.
         /// </summary>
         public Bundle()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.Bundle"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Bundle"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Sites.Client.Models.Bundle CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Bundle CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.Bundle();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Bundle();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -57,7 +57,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "album", n => { Album = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.Album>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.Album.CreateFromDiscriminatorValue); } },
+                { "album", n => { Album = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Album>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Album.CreateFromDiscriminatorValue); } },
                 { "childCount", n => { ChildCount = n.GetIntValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.Album>("album", Album);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Album>("album", Album);
             writer.WriteIntValue("childCount", ChildCount);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);

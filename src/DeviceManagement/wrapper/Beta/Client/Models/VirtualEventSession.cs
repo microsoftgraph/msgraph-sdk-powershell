@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class VirtualEventSession : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OnlineMeetingBase, IParsable
+    public partial class VirtualEventSession : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OnlineMeetingBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Represents the expected number of attendees for town hall session.</summary>
@@ -17,34 +17,34 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The virtual event session end time.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DateTimeTimeZone? EndDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DateTimeTimeZone? EndDateTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DateTimeTimeZone EndDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DateTimeTimeZone EndDateTime { get; set; }
 #endif
         /// <summary>The presenters property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventPresenter>? Presenters { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventPresenter>? Presenters { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventPresenter> Presenters { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventPresenter> Presenters { get; set; }
 #endif
         /// <summary>The registrations property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventRegistration>? Registrations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventRegistration>? Registrations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventRegistration> Registrations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventRegistration> Registrations { get; set; }
 #endif
         /// <summary>The virtual event session start time.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DateTimeTimeZone? StartDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DateTimeTimeZone? StartDateTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DateTimeTimeZone StartDateTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DateTimeTimeZone StartDateTime { get; set; }
 #endif
         /// <summary>The URL of the video on demand (VOD) for Microsoft Teams events that allows webinar and town hall organizers to quickly publish and share event recordings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -55,7 +55,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string VideoOnDemandWebUrl { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventSession"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventSession"/> and sets the default values.
         /// </summary>
         public VirtualEventSession() : base()
         {
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventSession"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventSession"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventSession CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventSession CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventSession();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventSession();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -80,10 +80,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "capacity", n => { Capacity = n.GetIntValue(); } },
-                { "endDateTime", n => { EndDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
-                { "presenters", n => { Presenters = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventPresenter>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventPresenter.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "registrations", n => { Registrations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventRegistration>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventRegistration.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "startDateTime", n => { StartDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "endDateTime", n => { EndDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "presenters", n => { Presenters = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventPresenter>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventPresenter.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "registrations", n => { Registrations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventRegistration>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventRegistration.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "startDateTime", n => { StartDateTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
                 { "videoOnDemandWebUrl", n => { VideoOnDemandWebUrl = n.GetStringValue(); } },
             };
         }
@@ -96,10 +96,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteIntValue("capacity", Capacity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DateTimeTimeZone>("endDateTime", EndDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventPresenter>("presenters", Presenters);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.VirtualEventRegistration>("registrations", Registrations);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DateTimeTimeZone>("startDateTime", StartDateTime);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DateTimeTimeZone>("endDateTime", EndDateTime);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventPresenter>("presenters", Presenters);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.VirtualEventRegistration>("registrations", Registrations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DateTimeTimeZone>("startDateTime", StartDateTime);
             writer.WriteStringValue("videoOnDemandWebUrl", VideoOnDemandWebUrl);
         }
     }

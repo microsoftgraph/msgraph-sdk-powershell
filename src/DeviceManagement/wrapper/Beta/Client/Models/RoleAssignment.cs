@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The Role Assignment resource. Role assignments tie together a role definition with members and scopes. There can be one or more role assignments per role. This applies to custom and built-in roles.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class RoleAssignment : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class RoleAssignment : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Indicates the description of the role assignment. For example: &apos;All administrators, employees and scope tags associated with the Houston office.&apos; Max length is 1024 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -40,10 +40,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Indicates the role definition for this role assignment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RoleDefinition? RoleDefinition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RoleDefinition? RoleDefinition { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RoleDefinition RoleDefinition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RoleDefinition RoleDefinition { get; set; }
 #endif
         /// <summary>Indicates the list of role scope member security groups Entra IDs. For example, {dec942f4-6777-4998-96b4-522e383b08e2}.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -54,20 +54,20 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public List<string> ScopeMembers { get; set; }
 #endif
         /// <summary>Specifies the type of scope for a Role Assignment.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RoleAssignmentScopeType? ScopeType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RoleAssignmentScopeType? ScopeType { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RoleAssignment"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RoleAssignment"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RoleAssignment CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RoleAssignment CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.deviceAndAppManagementRoleAssignment" => new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceAndAppManagementRoleAssignment(),
-                _ => new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RoleAssignment(),
+                "#microsoft.graph.deviceAndAppManagementRoleAssignment" => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceAndAppManagementRoleAssignment(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RoleAssignment(),
             };
         }
         /// <summary>
@@ -81,9 +81,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "resourceScopes", n => { ResourceScopes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "roleDefinition", n => { RoleDefinition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RoleDefinition>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RoleDefinition.CreateFromDiscriminatorValue); } },
+                { "roleDefinition", n => { RoleDefinition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RoleDefinition>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RoleDefinition.CreateFromDiscriminatorValue); } },
                 { "scopeMembers", n => { ScopeMembers = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "scopeType", n => { ScopeType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RoleAssignmentScopeType>(); } },
+                { "scopeType", n => { ScopeType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RoleAssignmentScopeType>(); } },
             };
         }
         /// <summary>
@@ -97,9 +97,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteCollectionOfPrimitiveValues<string>("resourceScopes", ResourceScopes);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RoleDefinition>("roleDefinition", RoleDefinition);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RoleDefinition>("roleDefinition", RoleDefinition);
             writer.WriteCollectionOfPrimitiveValues<string>("scopeMembers", ScopeMembers);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RoleAssignmentScopeType>("scopeType", ScopeType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RoleAssignmentScopeType>("scopeType", ScopeType);
         }
     }
 }

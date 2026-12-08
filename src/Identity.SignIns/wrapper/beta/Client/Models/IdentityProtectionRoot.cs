@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The agentRiskDetections property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AgentRiskDetection>? AgentRiskDetections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AgentRiskDetection>? AgentRiskDetections { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AgentRiskDetection> AgentRiskDetections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AgentRiskDetection> AgentRiskDetections { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -33,45 +33,45 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Risk detection in Microsoft Entra ID Protection and the associated information about the detection.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskDetection>? RiskDetections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskDetection>? RiskDetections { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskDetection> RiskDetections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskDetection> RiskDetections { get; set; }
 #endif
         /// <summary>The riskyAgents property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyAgent>? RiskyAgents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyAgent>? RiskyAgents { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyAgent> RiskyAgents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyAgent> RiskyAgents { get; set; }
 #endif
         /// <summary>Microsoft Entra service principals that are at risk.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyServicePrincipal>? RiskyServicePrincipals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyServicePrincipal>? RiskyServicePrincipals { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyServicePrincipal> RiskyServicePrincipals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyServicePrincipal> RiskyServicePrincipals { get; set; }
 #endif
         /// <summary>Users that are flagged as at-risk by Microsoft Entra ID Protection.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyUser>? RiskyUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyUser>? RiskyUsers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyUser> RiskyUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyUser> RiskyUsers { get; set; }
 #endif
         /// <summary>Represents information about detected at-risk service principals in a Microsoft Entra tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ServicePrincipalRiskDetection>? ServicePrincipalRiskDetections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ServicePrincipalRiskDetection>? ServicePrincipalRiskDetections { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ServicePrincipalRiskDetection> ServicePrincipalRiskDetections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ServicePrincipalRiskDetection> ServicePrincipalRiskDetections { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProtectionRoot"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProtectionRoot"/> and sets the default values.
         /// </summary>
         public IdentityProtectionRoot()
         {
@@ -80,12 +80,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProtectionRoot"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProtectionRoot"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProtectionRoot CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProtectionRoot CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentityProtectionRoot();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentityProtectionRoot();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -95,13 +95,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "agentRiskDetections", n => { AgentRiskDetections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AgentRiskDetection>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AgentRiskDetection.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "agentRiskDetections", n => { AgentRiskDetections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AgentRiskDetection>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AgentRiskDetection.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "riskDetections", n => { RiskDetections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskDetection>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskDetection.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "riskyAgents", n => { RiskyAgents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyAgent>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyAgent.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "riskyServicePrincipals", n => { RiskyServicePrincipals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyServicePrincipal>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyServicePrincipal.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "riskyUsers", n => { RiskyUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyUser>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyUser.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "servicePrincipalRiskDetections", n => { ServicePrincipalRiskDetections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ServicePrincipalRiskDetection>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ServicePrincipalRiskDetection.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "riskDetections", n => { RiskDetections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskDetection>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskDetection.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "riskyAgents", n => { RiskyAgents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyAgent>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyAgent.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "riskyServicePrincipals", n => { RiskyServicePrincipals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyServicePrincipal>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyServicePrincipal.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "riskyUsers", n => { RiskyUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyUser>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyUser.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "servicePrincipalRiskDetections", n => { ServicePrincipalRiskDetections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ServicePrincipalRiskDetection>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ServicePrincipalRiskDetection.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -111,13 +111,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AgentRiskDetection>("agentRiskDetections", AgentRiskDetections);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AgentRiskDetection>("agentRiskDetections", AgentRiskDetections);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskDetection>("riskDetections", RiskDetections);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyAgent>("riskyAgents", RiskyAgents);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyServicePrincipal>("riskyServicePrincipals", RiskyServicePrincipals);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskyUser>("riskyUsers", RiskyUsers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ServicePrincipalRiskDetection>("servicePrincipalRiskDetections", ServicePrincipalRiskDetections);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskDetection>("riskDetections", RiskDetections);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyAgent>("riskyAgents", RiskyAgents);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyServicePrincipal>("riskyServicePrincipals", RiskyServicePrincipals);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskyUser>("riskyUsers", RiskyUsers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ServicePrincipalRiskDetection>("servicePrincipalRiskDetections", ServicePrincipalRiskDetections);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

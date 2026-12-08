@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -73,10 +73,10 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>Returns identifiers useful for SharePoint REST compatibility. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharepointIds? SharepointIds { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharepointIds? SharepointIds { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharepointIds SharepointIds { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharepointIds SharepointIds { get; set; }
 #endif
         /// <summary>For OneDrive for Business and SharePoint, this property represents the ID of the site that contains the parent document library of the driveItem resource or the parent list of the listItem resource. The value is the same as the id property of that site resource. It&apos;s an opaque string that consists of three identifiers of the site. For OneDrive, this property isn&apos;t populated.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -87,7 +87,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string SiteId { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.ItemReference"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ItemReference"/> and sets the default values.
         /// </summary>
         public ItemReference()
         {
@@ -96,12 +96,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.ItemReference"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ItemReference"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Sites.Client.Models.ItemReference CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ItemReference CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.ItemReference();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ItemReference();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -118,7 +118,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "path", n => { Path = n.GetStringValue(); } },
                 { "shareId", n => { ShareId = n.GetStringValue(); } },
-                { "sharepointIds", n => { SharepointIds = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharepointIds>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharepointIds.CreateFromDiscriminatorValue); } },
+                { "sharepointIds", n => { SharepointIds = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharepointIds>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharepointIds.CreateFromDiscriminatorValue); } },
                 { "siteId", n => { SiteId = n.GetStringValue(); } },
             };
         }
@@ -136,7 +136,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("path", Path);
             writer.WriteStringValue("shareId", ShareId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharepointIds>("sharepointIds", SharepointIds);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharepointIds>("sharepointIds", SharepointIds);
             writer.WriteStringValue("siteId", SiteId);
             writer.WriteAdditionalData(AdditionalData);
         }

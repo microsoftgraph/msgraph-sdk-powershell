@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SensorMigration : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class SensorMigration : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The date and time the sensor was created.</summary>
@@ -31,13 +31,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string DomainName { get; set; }
 #endif
         /// <summary>The healthStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SensorHealthStatus? HealthStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SensorHealthStatus? HealthStatus { get; set; }
         /// <summary>The migrationState property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.MigrationState? MigrationState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.MigrationState? MigrationState { get; set; }
         /// <summary>The sensorType property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SensorType? SensorType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SensorType? SensorType { get; set; }
         /// <summary>The serviceStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ServiceStatus? ServiceStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ServiceStatus? ServiceStatus { get; set; }
         /// <summary>The version number of the sensor software.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -49,12 +49,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SensorMigration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SensorMigration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SensorMigration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SensorMigration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SensorMigration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SensorMigration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,10 +67,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "domainName", n => { DomainName = n.GetStringValue(); } },
-                { "healthStatus", n => { HealthStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SensorHealthStatus>(); } },
-                { "migrationState", n => { MigrationState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.MigrationState>(); } },
-                { "sensorType", n => { SensorType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SensorType>(); } },
-                { "serviceStatus", n => { ServiceStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ServiceStatus>(); } },
+                { "healthStatus", n => { HealthStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SensorHealthStatus>(); } },
+                { "migrationState", n => { MigrationState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.MigrationState>(); } },
+                { "sensorType", n => { SensorType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SensorType>(); } },
+                { "serviceStatus", n => { ServiceStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ServiceStatus>(); } },
                 { "version", n => { Version = n.GetStringValue(); } },
             };
         }
@@ -85,10 +85,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("domainName", DomainName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SensorHealthStatus>("healthStatus", HealthStatus);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.MigrationState>("migrationState", MigrationState);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SensorType>("sensorType", SensorType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ServiceStatus>("serviceStatus", ServiceStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SensorHealthStatus>("healthStatus", HealthStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.MigrationState>("migrationState", MigrationState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SensorType>("sensorType", SensorType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ServiceStatus>("serviceStatus", ServiceStatus);
             writer.WriteStringValue("version", Version);
         }
     }

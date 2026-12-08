@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,15 +25,15 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>The account used to sync the calendar.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkOnPremisesCalendarSyncConfiguration? OnPremisesCalendarSyncConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkOnPremisesCalendarSyncConfiguration? OnPremisesCalendarSyncConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkOnPremisesCalendarSyncConfiguration OnPremisesCalendarSyncConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkOnPremisesCalendarSyncConfiguration OnPremisesCalendarSyncConfiguration { get; set; }
 #endif
         /// <summary>The supported client for Teams Rooms devices. The possible values are: unknown, skypeDefaultAndTeams, teamsDefaultAndSkype, skypeOnly, teamsOnly, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSupportedClient? SupportedClient { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSupportedClient? SupportedClient { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkAccountConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkAccountConfiguration"/> and sets the default values.
         /// </summary>
         public TeamworkAccountConfiguration()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkAccountConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkAccountConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkAccountConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkAccountConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkAccountConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkAccountConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -58,8 +58,8 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "onPremisesCalendarSyncConfiguration", n => { OnPremisesCalendarSyncConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkOnPremisesCalendarSyncConfiguration>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkOnPremisesCalendarSyncConfiguration.CreateFromDiscriminatorValue); } },
-                { "supportedClient", n => { SupportedClient = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSupportedClient>(); } },
+                { "onPremisesCalendarSyncConfiguration", n => { OnPremisesCalendarSyncConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkOnPremisesCalendarSyncConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkOnPremisesCalendarSyncConfiguration.CreateFromDiscriminatorValue); } },
+                { "supportedClient", n => { SupportedClient = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSupportedClient>(); } },
             };
         }
         /// <summary>
@@ -70,8 +70,8 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkOnPremisesCalendarSyncConfiguration>("onPremisesCalendarSyncConfiguration", OnPremisesCalendarSyncConfiguration);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSupportedClient>("supportedClient", SupportedClient);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkOnPremisesCalendarSyncConfiguration>("onPremisesCalendarSyncConfiguration", OnPremisesCalendarSyncConfiguration);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSupportedClient>("supportedClient", SupportedClient);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

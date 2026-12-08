@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,14 +17,14 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The number of days that a request can be pending a response before it is automatically denied.</summary>
         public int? ApprovalStageTimeOutInDays { get; set; }
         /// <summary>The approverInformationVisibility property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApproverInformationVisibility? ApproverInformationVisibility { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApproverInformationVisibility? ApproverInformationVisibility { get; set; }
         /// <summary>The users who are asked to approve requests if escalation is enabled and the primary approvers don&apos;t respond before the escalation time. This property can be a collection of singleUser, groupMembers, requestorManager, internalSponsors, and externalSponsors. When you create or update a policy, if there are no escalation approvers, or escalation approvers aren&apos;t required for the stage, assign an empty collection to this property.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserSet>? EscalationApprovers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserSet>? EscalationApprovers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserSet> EscalationApprovers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserSet> EscalationApprovers { get; set; }
 #endif
         /// <summary>If escalation is required, the time a request can be pending a response from a primary approver.</summary>
         public int? EscalationTimeInMinutes { get; set; }
@@ -43,13 +43,13 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The users who are asked to approve requests. A collection of singleUser, groupMembers, requestorManager, internalSponsors, externalSponsors, and targetUserSponsors. When creating or updating a policy, include at least one userSet in this collection.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserSet>? PrimaryApprovers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserSet>? PrimaryApprovers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserSet> PrimaryApprovers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserSet> PrimaryApprovers { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApprovalStage"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApprovalStage"/> and sets the default values.
         /// </summary>
         public ApprovalStage()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApprovalStage"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApprovalStage"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApprovalStage CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApprovalStage CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApprovalStage();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApprovalStage();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,13 +74,13 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "approvalStageTimeOutInDays", n => { ApprovalStageTimeOutInDays = n.GetIntValue(); } },
-                { "approverInformationVisibility", n => { ApproverInformationVisibility = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApproverInformationVisibility>(); } },
-                { "escalationApprovers", n => { EscalationApprovers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserSet>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserSet.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "approverInformationVisibility", n => { ApproverInformationVisibility = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApproverInformationVisibility>(); } },
+                { "escalationApprovers", n => { EscalationApprovers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserSet>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserSet.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "escalationTimeInMinutes", n => { EscalationTimeInMinutes = n.GetIntValue(); } },
                 { "isApproverJustificationRequired", n => { IsApproverJustificationRequired = n.GetBoolValue(); } },
                 { "isEscalationEnabled", n => { IsEscalationEnabled = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "primaryApprovers", n => { PrimaryApprovers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserSet>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserSet.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "primaryApprovers", n => { PrimaryApprovers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserSet>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserSet.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -91,13 +91,13 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteIntValue("approvalStageTimeOutInDays", ApprovalStageTimeOutInDays);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApproverInformationVisibility>("approverInformationVisibility", ApproverInformationVisibility);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserSet>("escalationApprovers", EscalationApprovers);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApproverInformationVisibility>("approverInformationVisibility", ApproverInformationVisibility);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserSet>("escalationApprovers", EscalationApprovers);
             writer.WriteIntValue("escalationTimeInMinutes", EscalationTimeInMinutes);
             writer.WriteBoolValue("isApproverJustificationRequired", IsApproverJustificationRequired);
             writer.WriteBoolValue("isEscalationEnabled", IsEscalationEnabled);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserSet>("primaryApprovers", PrimaryApprovers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserSet>("primaryApprovers", PrimaryApprovers);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,9 +15,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The admin configuration of the policy on the user&apos;s authentication app. For a policy that does not impact the success/failure of the authentication, the evaluation defaults to notApplicable. The possible values are: notApplicable, enabled, disabled, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationAppAdminConfiguration? AdminConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationAppAdminConfiguration? AdminConfiguration { get; set; }
         /// <summary>Evaluates the success/failure of the authentication based on the admin configuration of the policy on the user&apos;s client authentication app. The possible values are: success, failure, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationAppEvaluation? AuthenticationEvaluation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationAppEvaluation? AuthenticationEvaluation { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -35,9 +35,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string PolicyName { get; set; }
 #endif
         /// <summary>Refers to whether the policy executed as expected on the user&apos;s client authentication app. The possible values are: unknown, appLockOutOfDate, appLockEnabled, appLockDisabled, appContextOutOfDate, appContextShown, appContextNotShown, locationContextOutOfDate, locationContextShown, locationContextNotShown, numberMatchOutOfDate, numberMatchCorrectNumberEntered, numberMatchIncorrectNumberEntered, numberMatchDeny, tamperResistantHardwareOutOfDate, tamperResistantHardwareUsed, tamperResistantHardwareNotUsed, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationAppPolicyStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationAppPolicyStatus? Status { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationAppPolicyDetails"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationAppPolicyDetails"/> and sets the default values.
         /// </summary>
         public AuthenticationAppPolicyDetails()
         {
@@ -46,12 +46,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationAppPolicyDetails"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationAppPolicyDetails"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationAppPolicyDetails CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationAppPolicyDetails CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationAppPolicyDetails();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationAppPolicyDetails();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -61,11 +61,11 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "adminConfiguration", n => { AdminConfiguration = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationAppAdminConfiguration>(); } },
-                { "authenticationEvaluation", n => { AuthenticationEvaluation = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationAppEvaluation>(); } },
+                { "adminConfiguration", n => { AdminConfiguration = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationAppAdminConfiguration>(); } },
+                { "authenticationEvaluation", n => { AuthenticationEvaluation = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationAppEvaluation>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "policyName", n => { PolicyName = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationAppPolicyStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationAppPolicyStatus>(); } },
             };
         }
         /// <summary>
@@ -75,11 +75,11 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationAppAdminConfiguration>("adminConfiguration", AdminConfiguration);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationAppEvaluation>("authenticationEvaluation", AuthenticationEvaluation);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationAppAdminConfiguration>("adminConfiguration", AdminConfiguration);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationAppEvaluation>("authenticationEvaluation", AuthenticationEvaluation);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("policyName", PolicyName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationAppPolicyStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationAppPolicyStatus>("status", Status);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

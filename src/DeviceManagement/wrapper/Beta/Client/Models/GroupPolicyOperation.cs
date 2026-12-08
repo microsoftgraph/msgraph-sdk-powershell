@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The entity represents an group policy operation.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class GroupPolicyOperation : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class GroupPolicyOperation : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The date and time the entity was last modified.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Type of Group Policy operation status.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperationStatus? OperationStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperationStatus? OperationStatus { get; set; }
         /// <summary>Type of Group Policy operation.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperationType? OperationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperationType? OperationType { get; set; }
         /// <summary>The group policy operation status detail.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -30,12 +30,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperation();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -46,8 +46,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "operationStatus", n => { OperationStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperationStatus>(); } },
-                { "operationType", n => { OperationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperationType>(); } },
+                { "operationStatus", n => { OperationStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperationStatus>(); } },
+                { "operationType", n => { OperationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperationType>(); } },
                 { "statusDetails", n => { StatusDetails = n.GetStringValue(); } },
             };
         }
@@ -60,8 +60,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperationStatus>("operationStatus", OperationStatus);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperationType>("operationType", OperationType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperationStatus>("operationStatus", OperationStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperationType>("operationType", OperationType);
             writer.WriteStringValue("statusDetails", StatusDetails);
         }
     }

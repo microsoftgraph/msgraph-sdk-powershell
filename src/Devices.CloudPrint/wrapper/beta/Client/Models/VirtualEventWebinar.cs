@@ -5,41 +5,41 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class VirtualEventWebinar : global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEvent, IParsable
+    public partial class VirtualEventWebinar : global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEvent, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>To whom the webinar is visible.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.MeetingAudience? Audience { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.MeetingAudience? Audience { get; set; }
         /// <summary>Identity information of coorganizers of the webinar.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CommunicationsUserIdentity>? CoOrganizers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CommunicationsUserIdentity>? CoOrganizers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CommunicationsUserIdentity> CoOrganizers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CommunicationsUserIdentity> CoOrganizers { get; set; }
 #endif
         /// <summary>Registration configuration of the webinar.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventWebinarRegistrationConfiguration? RegistrationConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventWebinarRegistrationConfiguration? RegistrationConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventWebinarRegistrationConfiguration RegistrationConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventWebinarRegistrationConfiguration RegistrationConfiguration { get; set; }
 #endif
         /// <summary>Registration records of the webinar.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventRegistration>? Registrations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventRegistration>? Registrations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventRegistration> Registrations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventRegistration> Registrations { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventWebinar"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventWebinar"/> and sets the default values.
         /// </summary>
         public VirtualEventWebinar() : base()
         {
@@ -48,12 +48,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventWebinar"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventWebinar"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventWebinar CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventWebinar CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventWebinar();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventWebinar();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,10 +63,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "audience", n => { Audience = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.MeetingAudience>(); } },
-                { "coOrganizers", n => { CoOrganizers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CommunicationsUserIdentity>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CommunicationsUserIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "registrationConfiguration", n => { RegistrationConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventWebinarRegistrationConfiguration>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventWebinarRegistrationConfiguration.CreateFromDiscriminatorValue); } },
-                { "registrations", n => { Registrations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventRegistration>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventRegistration.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "audience", n => { Audience = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.MeetingAudience>(); } },
+                { "coOrganizers", n => { CoOrganizers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CommunicationsUserIdentity>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CommunicationsUserIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "registrationConfiguration", n => { RegistrationConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventWebinarRegistrationConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventWebinarRegistrationConfiguration.CreateFromDiscriminatorValue); } },
+                { "registrations", n => { Registrations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventRegistration>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventRegistration.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -77,10 +77,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.MeetingAudience>("audience", Audience);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CommunicationsUserIdentity>("coOrganizers", CoOrganizers);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventWebinarRegistrationConfiguration>("registrationConfiguration", RegistrationConfiguration);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.VirtualEventRegistration>("registrations", Registrations);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.MeetingAudience>("audience", Audience);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CommunicationsUserIdentity>("coOrganizers", CoOrganizers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventWebinarRegistrationConfiguration>("registrationConfiguration", RegistrationConfiguration);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.VirtualEventRegistration>("registrations", Registrations);
         }
     }
 }

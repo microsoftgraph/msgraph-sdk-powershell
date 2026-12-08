@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,20 +25,20 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Claim bindings from Verified ID to source attributes. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimBinding>? ClaimBindings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimBinding>? ClaimBindings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimBinding> ClaimBindings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimBinding> ClaimBindings { get; set; }
 #endif
         /// <summary>The claimBindingSource property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimBindingSource? ClaimBindingSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimBindingSource? ClaimBindingSource { get; set; }
         /// <summary>The claimValidation property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimValidation? ClaimValidation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimValidation? ClaimValidation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimValidation ClaimValidation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimValidation ClaimValidation { get; set; }
 #endif
         /// <summary>The URL where the credential issuer&apos;s manifest can be found. The manifest defines the credential schema and issuer details. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,7 +49,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public string ManifestUrl { get; set; }
 #endif
         /// <summary>The methodType property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.VerifiedIdMethodType? MethodType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.VerifiedIdMethodType? MethodType { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -67,7 +67,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public string Type { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.VerifiedIdProfileConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.VerifiedIdProfileConfiguration"/> and sets the default values.
         /// </summary>
         public VerifiedIdProfileConfiguration()
         {
@@ -76,12 +76,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.VerifiedIdProfileConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.VerifiedIdProfileConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.VerifiedIdProfileConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.VerifiedIdProfileConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.VerifiedIdProfileConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.VerifiedIdProfileConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -92,11 +92,11 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "acceptedIssuer", n => { AcceptedIssuer = n.GetStringValue(); } },
-                { "claimBindingSource", n => { ClaimBindingSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimBindingSource>(); } },
-                { "claimBindings", n => { ClaimBindings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimBinding>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimBinding.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "claimValidation", n => { ClaimValidation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimValidation>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimValidation.CreateFromDiscriminatorValue); } },
+                { "claimBindingSource", n => { ClaimBindingSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimBindingSource>(); } },
+                { "claimBindings", n => { ClaimBindings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimBinding>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimBinding.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "claimValidation", n => { ClaimValidation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimValidation>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimValidation.CreateFromDiscriminatorValue); } },
                 { "manifestUrl", n => { ManifestUrl = n.GetStringValue(); } },
-                { "methodType", n => { MethodType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.VerifiedIdMethodType>(); } },
+                { "methodType", n => { MethodType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.VerifiedIdMethodType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "type", n => { Type = n.GetStringValue(); } },
             };
@@ -109,11 +109,11 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("acceptedIssuer", AcceptedIssuer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimBinding>("claimBindings", ClaimBindings);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimBindingSource>("claimBindingSource", ClaimBindingSource);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ClaimValidation>("claimValidation", ClaimValidation);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimBinding>("claimBindings", ClaimBindings);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimBindingSource>("claimBindingSource", ClaimBindingSource);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ClaimValidation>("claimValidation", ClaimValidation);
             writer.WriteStringValue("manifestUrl", ManifestUrl);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.VerifiedIdMethodType>("methodType", MethodType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.VerifiedIdMethodType>("methodType", MethodType);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("type", Type);
             writer.WriteAdditionalData(AdditionalData);

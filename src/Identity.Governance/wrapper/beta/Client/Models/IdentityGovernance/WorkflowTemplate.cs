@@ -5,15 +5,15 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WorkflowTemplate : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class WorkflowTemplate : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The category property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowCategory? Category { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowCategory? Category { get; set; }
         /// <summary>The description of the workflowTemplate.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -33,28 +33,28 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityG
         /// <summary>Conditions describing when to execute the workflow and the criteria to identify in-scope subject set.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.WorkflowExecutionConditions? ExecutionConditions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.WorkflowExecutionConditions? ExecutionConditions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.WorkflowExecutionConditions ExecutionConditions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.WorkflowExecutionConditions ExecutionConditions { get; set; }
 #endif
         /// <summary>Represents the configured tasks to execute and their execution sequence within a workflow. This relationship is expanded by default.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.TaskObject>? Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.TaskObject>? Tasks { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.TaskObject> Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.TaskObject> Tasks { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.WorkflowTemplate"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.WorkflowTemplate"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.WorkflowTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.WorkflowTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.WorkflowTemplate();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.WorkflowTemplate();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -64,11 +64,11 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityG
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "category", n => { Category = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowCategory>(); } },
+                { "category", n => { Category = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowCategory>(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "executionConditions", n => { ExecutionConditions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.WorkflowExecutionConditions>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.WorkflowExecutionConditions.CreateFromDiscriminatorValue); } },
-                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.TaskObject>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.TaskObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "executionConditions", n => { ExecutionConditions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.WorkflowExecutionConditions>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.WorkflowExecutionConditions.CreateFromDiscriminatorValue); } },
+                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.TaskObject>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.TaskObject.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -79,11 +79,11 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityG
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowCategory>("category", Category);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowCategory>("category", Category);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.WorkflowExecutionConditions>("executionConditions", ExecutionConditions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.TaskObject>("tasks", Tasks);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.WorkflowExecutionConditions>("executionConditions", ExecutionConditions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.TaskObject>("tasks", Tasks);
         }
     }
 }

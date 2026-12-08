@@ -53,9 +53,9 @@ public sealed class IdentitySignInsDirectiveMigrationTests
                     // whether the shared subject prefix has been removed.
                     var naming = Naming.Resolve(new OperationInfo(method, path), config, apiVersion: profile);
                     if (index == 2)
-                        Assert.Equal("MgOauth2PermissionGrant", naming.Noun);
+                        Assert.Equal(ProfileNames.For("MgOauth2PermissionGrant", profile), naming.Noun);
                     else if (index == 3)
-                        Assert.Equal("MgDataPolicyOperation", naming.Noun);
+                        Assert.Equal(ProfileNames.For("MgDataPolicyOperation", profile), naming.Noun);
                     else
                         Assert.DoesNotContain("IdentityProtection", naming.Noun, StringComparison.Ordinal);
                 }
@@ -205,7 +205,7 @@ public sealed class IdentitySignInsDirectiveMigrationTests
         var config = new GeneratorConfig("Test.Client", "unused", useCollisionData);
         var naming = Naming.Resolve(new OperationInfo(HttpMethod.Post, path, Kind: OperationKind.Action), config, apiVersion: profile);
         Assert.Equal(profile == "v1.0" && useCollisionData ? "Confirm" : "Invoke", naming.VerbName);
-        Assert.Equal(profile == "v1.0" && useCollisionData ? "MgRiskyUserCompromised" : "MgRiskyUserConfirmCompromised", naming.Noun);
+        Assert.Equal(profile == "v1.0" && useCollisionData ? ProfileNames.For("MgRiskyUserCompromised", profile) : ProfileNames.For("MgRiskyUserConfirmCompromised", profile), naming.Noun);
     }
 
     [Theory]
@@ -263,19 +263,19 @@ public sealed class IdentitySignInsDirectiveMigrationTests
         (string Collection, string Item, string ItemNoun)[] references =
         [
             (attributes + "/$ref", attributes + "/{identityUserFlowAttribute-id}/$ref",
-                "MgIdentityAuthenticationEventFlowAsExternalUserSelfServiceSignUpEventFlowOnAttributeCollectionAsOnAttributeCollectionExternalUserSelfServiceSignUpAttributeIdentityUserFlowAttributeByRef"),
+                ProfileNames.For("MgIdentityAuthenticationEventFlowAsExternalUserSelfServiceSignUpEventFlowOnAttributeCollectionAsOnAttributeCollectionExternalUserSelfServiceSignUpAttributeIdentityUserFlowAttributeByRef", profile)),
             (providers + "/$ref", providers + "/{identityProviderBase-id}/$ref",
-                "MgIdentityAuthenticationEventFlowAsExternalUserSelfServiceSignUpEventFlowOnAuthenticationMethodLoadStartAsOnAuthenticationMethodLoadStartExternalUserSelfServiceSignUpIdentityProviderBaseByRef"),
+                ProfileNames.For("MgIdentityAuthenticationEventFlowAsExternalUserSelfServiceSignUpEventFlowOnAuthenticationMethodLoadStartAsOnAuthenticationMethodLoadStartExternalUserSelfServiceSignUpIdentityProviderBaseByRef", profile)),
         ];
         if (profile == "beta")
         {
             references = [.. references,
                 ("/policies/mobileAppManagementPolicies/{mobileAppManagementPolicy-id}/includedGroups/$ref",
                     "/policies/mobileAppManagementPolicies/{mobileAppManagementPolicy-id}/includedGroups/{group-id}/$ref",
-                    "MgPolicyMobileAppManagementPolicyIncludedGroupGroupByRef"),
+                    ProfileNames.For("MgPolicyMobileAppManagementPolicyIncludedGroupGroupByRef", profile)),
                 ("/policies/mobileDeviceManagementPolicies/{mobileDeviceManagementPolicy-id}/includedGroups/$ref",
                     "/policies/mobileDeviceManagementPolicies/{mobileDeviceManagementPolicy-id}/includedGroups/{group-id}/$ref",
-                    "MgPolicyMobileDeviceManagementPolicyIncludedGroupGroupByRef")];
+                    ProfileNames.For("MgPolicyMobileDeviceManagementPolicyIncludedGroupGroupByRef", profile))];
         }
         foreach (var (collection, item, expectedNoun) in references)
         {
@@ -301,8 +301,8 @@ public sealed class IdentitySignInsDirectiveMigrationTests
         Assert.Null(itemPost.RequestBody);
         foreach (var (path, expectedNoun) in new[]
         {
-            (collectionAction, "MgIdentityCustomAuthenticationExtensionEndpointAuthenticationConfiguration"),
-            (itemAction, "MgIdentityCustomAuthenticationExtensionAuthenticationConfiguration"),
+            (collectionAction, ProfileNames.For("MgIdentityCustomAuthenticationExtensionEndpointAuthenticationConfiguration", profile)),
+            (itemAction, ProfileNames.For("MgIdentityCustomAuthenticationExtensionAuthenticationConfiguration", profile)),
         })
         {
             var naming = Naming.Resolve(new OperationInfo(HttpMethod.Post, path, Kind: OperationKind.Action), config, apiVersion: profile);
@@ -398,7 +398,7 @@ public sealed class IdentitySignInsDirectiveMigrationTests
             await new PowerShellWrapperGenerationService(document,
                 new GeneratorConfig("Test.Client", output, useCollisionData), NullLogger.Instance, apiVersion: profile)
                 .GenerateAsync(CancellationToken.None);
-            var source = File.ReadAllText(Path.Combine(output, "UpdateMgIdentityProvider.g.cs"));
+            var source = File.ReadAllText(Path.Combine(output, ProfileNames.For("UpdateMgIdentityProvider.g.cs", profile)));
             Assert.Contains($"[GraphRoute(\"PATCH\", \"{path}\")]", source);
             Assert.Contains("[OutputType(typeof(Test.Client.Models.IdentityProviderBase))]", source);
             Assert.Contains("public string IdentityProviderBaseId ", source);

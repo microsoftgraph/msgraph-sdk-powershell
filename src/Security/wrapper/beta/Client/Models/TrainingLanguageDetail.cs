@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TrainingLanguageDetail : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class TrainingLanguageDetail : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Language specific content for the training.</summary>
@@ -23,10 +23,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Identity of the user who created the language details.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity CreatedBy { get; set; }
 #endif
         /// <summary>Date and time when the language details were created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -51,10 +51,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Identity of the user who last modified the details.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity LastModifiedBy { get; set; }
 #endif
         /// <summary>Date and time when the trainingLanguageDetail was last modified. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -69,12 +69,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingLanguageDetail"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingLanguageDetail"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingLanguageDetail CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingLanguageDetail CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingLanguageDetail();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingLanguageDetail();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -85,12 +85,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "content", n => { Content = n.GetStringValue(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "isDefaultLangauge", n => { IsDefaultLangauge = n.GetBoolValue(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "locale", n => { Locale = n.GetStringValue(); } },
             };
@@ -104,12 +104,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("content", Content);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteBoolValue("isDefaultLangauge", IsDefaultLangauge);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("locale", Locale);
         }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DirectorySetting : global::Microsoft.Graph.PowerShell.Teams.Client.Models.Entity, IParsable
+    public partial class DirectorySetting : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Display name of this group of settings, which comes from the associated template. Read-only.</summary>
@@ -31,20 +31,20 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>Collection of name-value pairs corresponding to the name and defaultValue properties in the referenced directorySettingTemplates object.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SettingValue>? Values { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SettingValue>? Values { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SettingValue> Values { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SettingValue> Values { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.DirectorySetting"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DirectorySetting"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.DirectorySetting CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DirectorySetting CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.DirectorySetting();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.DirectorySetting();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,7 +56,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "templateId", n => { TemplateId = n.GetStringValue(); } },
-                { "values", n => { Values = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SettingValue>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.SettingValue.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "values", n => { Values = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SettingValue>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SettingValue.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("templateId", TemplateId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SettingValue>("values", Values);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SettingValue>("values", Values);
         }
     }
 }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     /// <summary>
     /// Maps an enabled Entra client application to its identifier at the Resource Authorization Server.
@@ -34,7 +34,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         public string ResourceAuthorizationServerClientId { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdJagEnabledClient"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdJagEnabledClient"/> and sets the default values.
         /// </summary>
         public IdJagEnabledClient()
         {
@@ -43,12 +43,12 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdJagEnabledClient"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdJagEnabledClient"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdJagEnabledClient CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdJagEnabledClient CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdJagEnabledClient();
+            return new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdJagEnabledClient();
         }
         /// <summary>
         /// The deserialization information for the current model

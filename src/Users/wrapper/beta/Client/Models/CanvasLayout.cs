@@ -5,38 +5,38 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CanvasLayout : global::Microsoft.Graph.PowerShell.Users.Client.Models.Entity, IParsable
+    public partial class CanvasLayout : global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Collection of horizontal sections on the SharePoint page.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.HorizontalSection>? HorizontalSections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HorizontalSection>? HorizontalSections { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.HorizontalSection> HorizontalSections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HorizontalSection> HorizontalSections { get; set; }
 #endif
         /// <summary>Vertical section on the SharePoint page.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.VerticalSection? VerticalSection { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerticalSection? VerticalSection { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.VerticalSection VerticalSection { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerticalSection VerticalSection { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.CanvasLayout"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.CanvasLayout"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Client.Models.CanvasLayout CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.CanvasLayout CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.CanvasLayout();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.CanvasLayout();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -46,8 +46,8 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "horizontalSections", n => { HorizontalSections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.HorizontalSection>(global::Microsoft.Graph.PowerShell.Users.Client.Models.HorizontalSection.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "verticalSection", n => { VerticalSection = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.VerticalSection>(global::Microsoft.Graph.PowerShell.Users.Client.Models.VerticalSection.CreateFromDiscriminatorValue); } },
+                { "horizontalSections", n => { HorizontalSections = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HorizontalSection>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HorizontalSection.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "verticalSection", n => { VerticalSection = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerticalSection>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerticalSection.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -58,8 +58,8 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.HorizontalSection>("horizontalSections", HorizontalSections);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.VerticalSection>("verticalSection", VerticalSection);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HorizontalSection>("horizontalSections", HorizontalSections);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerticalSection>("verticalSection", VerticalSection);
         }
     }
 }

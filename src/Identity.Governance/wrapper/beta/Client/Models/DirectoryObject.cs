@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DirectoryObject : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class DirectoryObject : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Date and time when this object was deleted. Always null when the object hasn&apos;t been deleted.</summary>
@@ -17,32 +17,32 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DirectoryObject"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.DirectoryObject"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DirectoryObject CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.DirectoryObject CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.appManagementPolicy" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AppManagementPolicy(),
-                "#microsoft.graph.appRoleAssignment" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AppRoleAssignment(),
-                "#microsoft.graph.claimsMappingPolicy" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ClaimsMappingPolicy(),
-                "#microsoft.graph.device" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Device(),
-                "#microsoft.graph.deviceTemplate" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DeviceTemplate(),
-                "#microsoft.graph.endpoint" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Endpoint(),
-                "#microsoft.graph.group" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Group(),
-                "#microsoft.graph.groupResource" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GroupResource(),
-                "#microsoft.graph.homeRealmDiscoveryPolicy" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.HomeRealmDiscoveryPolicy(),
-                "#microsoft.graph.permissionGrantPreApprovalPolicy" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionGrantPreApprovalPolicy(),
-                "#microsoft.graph.policyBase" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PolicyBase(),
-                "#microsoft.graph.resourceSpecificPermissionGrant" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ResourceSpecificPermissionGrant(),
-                "#microsoft.graph.servicePrincipal" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ServicePrincipal(),
-                "#microsoft.graph.stsPolicy" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.StsPolicy(),
-                "#microsoft.graph.tokenIssuancePolicy" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.TokenIssuancePolicy(),
-                "#microsoft.graph.tokenLifetimePolicy" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.TokenLifetimePolicy(),
-                "#microsoft.graph.user" => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.User(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.DirectoryObject(),
+                "#microsoft.graph.appManagementPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AppManagementPolicy(),
+                "#microsoft.graph.appRoleAssignment" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AppRoleAssignment(),
+                "#microsoft.graph.claimsMappingPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ClaimsMappingPolicy(),
+                "#microsoft.graph.device" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Device(),
+                "#microsoft.graph.deviceTemplate" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.DeviceTemplate(),
+                "#microsoft.graph.endpoint" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Endpoint(),
+                "#microsoft.graph.group" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Group(),
+                "#microsoft.graph.groupResource" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GroupResource(),
+                "#microsoft.graph.homeRealmDiscoveryPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.HomeRealmDiscoveryPolicy(),
+                "#microsoft.graph.permissionGrantPreApprovalPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionGrantPreApprovalPolicy(),
+                "#microsoft.graph.policyBase" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PolicyBase(),
+                "#microsoft.graph.resourceSpecificPermissionGrant" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ResourceSpecificPermissionGrant(),
+                "#microsoft.graph.servicePrincipal" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ServicePrincipal(),
+                "#microsoft.graph.stsPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.StsPolicy(),
+                "#microsoft.graph.tokenIssuancePolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.TokenIssuancePolicy(),
+                "#microsoft.graph.tokenLifetimePolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.TokenLifetimePolicy(),
+                "#microsoft.graph.user" => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.User(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.DirectoryObject(),
             };
         }
         /// <summary>

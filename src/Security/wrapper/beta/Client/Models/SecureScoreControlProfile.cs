@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SecureScoreControlProfile : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class SecureScoreControlProfile : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Control action type (Config, Review, Behavior).</summary>
@@ -39,10 +39,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The collection of compliance information associated with secure score control. Not implemented. Currently returns null.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.ComplianceInformation>? ComplianceInformation { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ComplianceInformation>? ComplianceInformation { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.ComplianceInformation> ComplianceInformation { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ComplianceInformation> ComplianceInformation { get; set; }
 #endif
         /// <summary>Control action category (Account, Data, Device, Apps, Infrastructure).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -55,10 +55,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Flag to indicate where the tenant has marked a control (ignored, thirdParty, reviewed) (supports update).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScoreControlStateUpdate>? ControlStateUpdates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecureScoreControlStateUpdate>? ControlStateUpdates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScoreControlStateUpdate> ControlStateUpdates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecureScoreControlStateUpdate> ControlStateUpdates { get; set; }
 #endif
         /// <summary>Flag to indicate if a control is depreciated.</summary>
         public bool? Deprecated { get; set; }
@@ -135,20 +135,20 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Complex type containing details about the security product/service vendor, provider, and subprovider (for example, vendor=Microsoft; provider=SecureScore). Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScoreControlProfile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecureScoreControlProfile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScoreControlProfile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecureScoreControlProfile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScoreControlProfile();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecureScoreControlProfile();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -161,9 +161,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "actionType", n => { ActionType = n.GetStringValue(); } },
                 { "actionUrl", n => { ActionUrl = n.GetStringValue(); } },
                 { "azureTenantId", n => { AzureTenantId = n.GetStringValue(); } },
-                { "complianceInformation", n => { ComplianceInformation = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.ComplianceInformation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ComplianceInformation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "complianceInformation", n => { ComplianceInformation = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ComplianceInformation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ComplianceInformation.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "controlCategory", n => { ControlCategory = n.GetStringValue(); } },
-                { "controlStateUpdates", n => { ControlStateUpdates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScoreControlStateUpdate>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScoreControlStateUpdate.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "controlStateUpdates", n => { ControlStateUpdates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecureScoreControlStateUpdate>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecureScoreControlStateUpdate.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "deprecated", n => { Deprecated = n.GetBoolValue(); } },
                 { "implementationCost", n => { ImplementationCost = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
@@ -176,7 +176,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "tier", n => { Tier = n.GetStringValue(); } },
                 { "title", n => { Title = n.GetStringValue(); } },
                 { "userImpact", n => { UserImpact = n.GetStringValue(); } },
-                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
+                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -190,9 +190,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteStringValue("actionType", ActionType);
             writer.WriteStringValue("actionUrl", ActionUrl);
             writer.WriteStringValue("azureTenantId", AzureTenantId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.ComplianceInformation>("complianceInformation", ComplianceInformation);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ComplianceInformation>("complianceInformation", ComplianceInformation);
             writer.WriteStringValue("controlCategory", ControlCategory);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecureScoreControlStateUpdate>("controlStateUpdates", ControlStateUpdates);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecureScoreControlStateUpdate>("controlStateUpdates", ControlStateUpdates);
             writer.WriteBoolValue("deprecated", Deprecated);
             writer.WriteStringValue("implementationCost", ImplementationCost);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
@@ -205,7 +205,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteStringValue("tier", Tier);
             writer.WriteStringValue("title", Title);
             writer.WriteStringValue("userImpact", UserImpact);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
         }
     }
 }

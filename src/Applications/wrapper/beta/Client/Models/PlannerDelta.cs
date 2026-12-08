@@ -5,51 +5,51 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PlannerDelta : global::Microsoft.Graph.PowerShell.Applications.Client.Models.Entity, IParsable
+    public partial class PlannerDelta : global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerDelta"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerDelta"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerDelta CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerDelta CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.bucket" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.Bucket(),
-                "#microsoft.graph.categoryDefinition" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.CategoryDefinition(),
-                "#microsoft.graph.checklistItemV4" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.ChecklistItemV4(),
-                "#microsoft.graph.contentLink" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.ContentLink(),
-                "#microsoft.graph.customChoiceOption" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.CustomChoiceOption(),
-                "#microsoft.graph.customFieldDefinition" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.CustomFieldDefinition(),
-                "#microsoft.graph.customFieldValue" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.CustomFieldValue(),
-                "#microsoft.graph.dependency" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.Dependency(),
-                "#microsoft.graph.goal" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.Goal(),
-                "#microsoft.graph.historyItem" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.HistoryItem(),
-                "#microsoft.graph.plan" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.Plan(),
-                "#microsoft.graph.planContextLink" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlanContextLink(),
-                "#microsoft.graph.plannerAssignedToTaskBoardTaskFormat" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerAssignedToTaskBoardTaskFormat(),
-                "#microsoft.graph.plannerBucket" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerBucket(),
-                "#microsoft.graph.plannerBucketTaskBoardTaskFormat" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerBucketTaskBoardTaskFormat(),
-                "#microsoft.graph.plannerChatMessage" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerChatMessage(),
-                "#microsoft.graph.plannerGoal" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerGoal(),
-                "#microsoft.graph.plannerHistoryItem" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerHistoryItem(),
-                "#microsoft.graph.plannerPlan" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerPlan(),
-                "#microsoft.graph.plannerPlanDetails" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerPlanDetails(),
-                "#microsoft.graph.plannerProgressTaskBoardTaskFormat" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerProgressTaskBoardTaskFormat(),
-                "#microsoft.graph.plannerTask" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerTask(),
-                "#microsoft.graph.plannerTaskDetails" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerTaskDetails(),
-                "#microsoft.graph.plannerUser" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerUser(),
-                "#microsoft.graph.task" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.TaskObject(),
-                "#microsoft.graph.userAssignment" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.UserAssignment(),
-                _ => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.PlannerDelta(),
+                "#microsoft.graph.bucket" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Bucket(),
+                "#microsoft.graph.categoryDefinition" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.CategoryDefinition(),
+                "#microsoft.graph.checklistItemV4" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ChecklistItemV4(),
+                "#microsoft.graph.contentLink" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ContentLink(),
+                "#microsoft.graph.customChoiceOption" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.CustomChoiceOption(),
+                "#microsoft.graph.customFieldDefinition" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.CustomFieldDefinition(),
+                "#microsoft.graph.customFieldValue" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.CustomFieldValue(),
+                "#microsoft.graph.dependency" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Dependency(),
+                "#microsoft.graph.goal" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Goal(),
+                "#microsoft.graph.historyItem" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.HistoryItem(),
+                "#microsoft.graph.plan" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Plan(),
+                "#microsoft.graph.planContextLink" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlanContextLink(),
+                "#microsoft.graph.plannerAssignedToTaskBoardTaskFormat" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerAssignedToTaskBoardTaskFormat(),
+                "#microsoft.graph.plannerBucket" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerBucket(),
+                "#microsoft.graph.plannerBucketTaskBoardTaskFormat" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerBucketTaskBoardTaskFormat(),
+                "#microsoft.graph.plannerChatMessage" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerChatMessage(),
+                "#microsoft.graph.plannerGoal" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerGoal(),
+                "#microsoft.graph.plannerHistoryItem" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerHistoryItem(),
+                "#microsoft.graph.plannerPlan" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerPlan(),
+                "#microsoft.graph.plannerPlanDetails" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerPlanDetails(),
+                "#microsoft.graph.plannerProgressTaskBoardTaskFormat" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerProgressTaskBoardTaskFormat(),
+                "#microsoft.graph.plannerTask" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerTask(),
+                "#microsoft.graph.plannerTaskDetails" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerTaskDetails(),
+                "#microsoft.graph.plannerUser" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerUser(),
+                "#microsoft.graph.task" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TaskObject(),
+                "#microsoft.graph.userAssignment" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.UserAssignment(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PlannerDelta(),
             };
         }
         /// <summary>

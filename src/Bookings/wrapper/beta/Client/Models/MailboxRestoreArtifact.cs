@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class MailboxRestoreArtifact : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RestoreArtifactBase, IParsable
+    public partial class MailboxRestoreArtifact : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.RestoreArtifactBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The newly restored folder identifier for the user.</summary>
@@ -33,16 +33,16 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifact"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxRestoreArtifact"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifact CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxRestoreArtifact CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.granularMailboxRestoreArtifact" => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.GranularMailboxRestoreArtifact(),
-                _ => new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifact(),
+                "#microsoft.graph.granularMailboxRestoreArtifact" => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.GranularMailboxRestoreArtifact(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxRestoreArtifact(),
             };
         }
         /// <summary>

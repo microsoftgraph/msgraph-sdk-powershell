@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CompanySubscription : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Entity, IParsable
+    public partial class CompanySubscription : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The ID of this subscription in the commerce system. Alternate key.</summary>
@@ -61,10 +61,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The provisioning status of each service that&apos;s included in this subscription.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePlanInfo>? ServiceStatus { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePlanInfo>? ServiceStatus { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePlanInfo> ServiceStatus { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePlanInfo> ServiceStatus { get; set; }
 #endif
         /// <summary>The object ID of the SKU associated with this subscription.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -95,12 +95,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CompanySubscription"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CompanySubscription"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CompanySubscription CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CompanySubscription CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CompanySubscription();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CompanySubscription();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -118,7 +118,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
                 { "ownerId", n => { OwnerId = n.GetStringValue(); } },
                 { "ownerTenantId", n => { OwnerTenantId = n.GetStringValue(); } },
                 { "ownerType", n => { OwnerType = n.GetStringValue(); } },
-                { "serviceStatus", n => { ServiceStatus = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePlanInfo>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePlanInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "serviceStatus", n => { ServiceStatus = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePlanInfo>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePlanInfo.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "skuId", n => { SkuId = n.GetStringValue(); } },
                 { "skuPartNumber", n => { SkuPartNumber = n.GetStringValue(); } },
                 { "status", n => { Status = n.GetStringValue(); } },
@@ -141,7 +141,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
             writer.WriteStringValue("ownerId", OwnerId);
             writer.WriteStringValue("ownerTenantId", OwnerTenantId);
             writer.WriteStringValue("ownerType", OwnerType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.ServicePlanInfo>("serviceStatus", ServiceStatus);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.ServicePlanInfo>("serviceStatus", ServiceStatus);
             writer.WriteStringValue("skuId", SkuId);
             writer.WriteStringValue("skuPartNumber", SkuPartNumber);
             writer.WriteStringValue("status", Status);

@@ -5,21 +5,21 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Intune will provide customer the ability to run their Powershell Compliance scripts (detection) on the enrolled windows 10 Azure Active Directory joined devices.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DeviceComplianceScript : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class DeviceComplianceScript : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The list of group assignments for the device compliance script</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceHealthScriptAssignment>? Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceHealthScriptAssignment>? Assignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceHealthScriptAssignment> Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceHealthScriptAssignment> Assignments { get; set; }
 #endif
         /// <summary>The timestamp of when the device compliance script was created. This property is read-only.</summary>
         public DateTimeOffset? CreatedDateTime { get; private set; }
@@ -42,10 +42,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>List of run states for the device compliance script across all devices</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScriptDeviceState>? DeviceRunStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScriptDeviceState>? DeviceRunStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScriptDeviceState> DeviceRunStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScriptDeviceState> DeviceRunStates { get; set; }
 #endif
         /// <summary>Name of the device compliance script</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -60,7 +60,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The timestamp of when the device compliance script was modified. This property is read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
         /// <summary>Indicates the device platform on which the device compliance script will be executed. Possible values are: windows10AndLater (default), linux. The default value is windows10AndLater.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScriptPlatformType? Platform { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScriptPlatformType? Platform { get; set; }
         /// <summary>Name of the device compliance script publisher</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -80,14 +80,14 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Indicate whether PowerShell script(s) should run as 32-bit</summary>
         public bool? RunAs32Bit { get; set; }
         /// <summary>Indicates the type of execution context the app runs in.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RunAsAccountType? RunAsAccount { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RunAsAccountType? RunAsAccount { get; set; }
         /// <summary>High level run summary for device compliance script.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScriptRunSummary? RunSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScriptRunSummary? RunSummary { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScriptRunSummary RunSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScriptRunSummary RunSummary { get; set; }
 #endif
         /// <summary>Version of the device compliance script</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -100,12 +100,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScript"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScript"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScript CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScript CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScript();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScript();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -115,20 +115,20 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceHealthScriptAssignment>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceHealthScriptAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceHealthScriptAssignment>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceHealthScriptAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "detectionScriptContent", n => { DetectionScriptContent = n.GetByteArrayValue(); } },
-                { "deviceRunStates", n => { DeviceRunStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScriptDeviceState>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScriptDeviceState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceRunStates", n => { DeviceRunStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScriptDeviceState>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScriptDeviceState.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "enforceSignatureCheck", n => { EnforceSignatureCheck = n.GetBoolValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "platform", n => { Platform = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScriptPlatformType>(); } },
+                { "platform", n => { Platform = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScriptPlatformType>(); } },
                 { "publisher", n => { Publisher = n.GetStringValue(); } },
                 { "roleScopeTagIds", n => { RoleScopeTagIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "runAs32Bit", n => { RunAs32Bit = n.GetBoolValue(); } },
-                { "runAsAccount", n => { RunAsAccount = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RunAsAccountType>(); } },
-                { "runSummary", n => { RunSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScriptRunSummary>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScriptRunSummary.CreateFromDiscriminatorValue); } },
+                { "runAsAccount", n => { RunAsAccount = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RunAsAccountType>(); } },
+                { "runSummary", n => { RunSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScriptRunSummary>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScriptRunSummary.CreateFromDiscriminatorValue); } },
                 { "version", n => { Version = n.GetStringValue(); } },
             };
         }
@@ -140,18 +140,18 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceHealthScriptAssignment>("assignments", Assignments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceHealthScriptAssignment>("assignments", Assignments);
             writer.WriteStringValue("description", Description);
             writer.WriteByteArrayValue("detectionScriptContent", DetectionScriptContent);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScriptDeviceState>("deviceRunStates", DeviceRunStates);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScriptDeviceState>("deviceRunStates", DeviceRunStates);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteBoolValue("enforceSignatureCheck", EnforceSignatureCheck);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScriptPlatformType>("platform", Platform);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScriptPlatformType>("platform", Platform);
             writer.WriteStringValue("publisher", Publisher);
             writer.WriteCollectionOfPrimitiveValues<string>("roleScopeTagIds", RoleScopeTagIds);
             writer.WriteBoolValue("runAs32Bit", RunAs32Bit);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RunAsAccountType>("runAsAccount", RunAsAccount);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceScriptRunSummary>("runSummary", RunSummary);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RunAsAccountType>("runAsAccount", RunAsAccount);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceScriptRunSummary>("runSummary", RunSummary);
             writer.WriteStringValue("version", Version);
         }
     }

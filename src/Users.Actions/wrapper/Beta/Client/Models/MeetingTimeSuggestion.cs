@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,28 +17,28 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>An array that shows the availability status of each attendee for this meeting suggestion.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.AttendeeAvailability>? AttendeeAvailability { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.AttendeeAvailability>? AttendeeAvailability { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.AttendeeAvailability> AttendeeAvailability { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.AttendeeAvailability> AttendeeAvailability { get; set; }
 #endif
         /// <summary>A percentage that represents the likelhood of all the attendees attending.</summary>
         public double? Confidence { get; set; }
         /// <summary>An array that specifies the name and geographic location of each meeting location for this meeting suggestion.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Location>? Locations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Location>? Locations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Location> Locations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Location> Locations { get; set; }
 #endif
         /// <summary>A time period suggested for the meeting.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TimeSlot? MeetingTimeSlot { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TimeSlot? MeetingTimeSlot { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TimeSlot MeetingTimeSlot { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TimeSlot MeetingTimeSlot { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -51,7 +51,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>Order of meeting time suggestions sorted by their computed confidence value from high to low, then by chronology if there are suggestions with the same confidence.</summary>
         public int? Order { get; set; }
         /// <summary>Availability of the meeting organizer for this meeting suggestion. The possible values are: free, tentative, busy, oof, workingElsewhere, unknown.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.FreeBusyStatus? OrganizerAvailability { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.FreeBusyStatus? OrganizerAvailability { get; set; }
         /// <summary>Reason for suggesting the meeting time.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         public string SuggestionReason { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MeetingTimeSuggestion"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MeetingTimeSuggestion"/> and sets the default values.
         /// </summary>
         public MeetingTimeSuggestion()
         {
@@ -70,12 +70,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MeetingTimeSuggestion"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MeetingTimeSuggestion"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MeetingTimeSuggestion CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MeetingTimeSuggestion CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.MeetingTimeSuggestion();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.MeetingTimeSuggestion();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -85,13 +85,13 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "attendeeAvailability", n => { AttendeeAvailability = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.AttendeeAvailability>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.AttendeeAvailability.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "attendeeAvailability", n => { AttendeeAvailability = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.AttendeeAvailability>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.AttendeeAvailability.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "confidence", n => { Confidence = n.GetDoubleValue(); } },
-                { "locations", n => { Locations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Location.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "meetingTimeSlot", n => { MeetingTimeSlot = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TimeSlot>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TimeSlot.CreateFromDiscriminatorValue); } },
+                { "locations", n => { Locations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Location.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "meetingTimeSlot", n => { MeetingTimeSlot = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TimeSlot>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TimeSlot.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "order", n => { Order = n.GetIntValue(); } },
-                { "organizerAvailability", n => { OrganizerAvailability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.FreeBusyStatus>(); } },
+                { "organizerAvailability", n => { OrganizerAvailability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.FreeBusyStatus>(); } },
                 { "suggestionReason", n => { SuggestionReason = n.GetStringValue(); } },
             };
         }
@@ -102,13 +102,13 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.AttendeeAvailability>("attendeeAvailability", AttendeeAvailability);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.AttendeeAvailability>("attendeeAvailability", AttendeeAvailability);
             writer.WriteDoubleValue("confidence", Confidence);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Location>("locations", Locations);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TimeSlot>("meetingTimeSlot", MeetingTimeSlot);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Location>("locations", Locations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TimeSlot>("meetingTimeSlot", MeetingTimeSlot);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteIntValue("order", Order);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.FreeBusyStatus>("organizerAvailability", OrganizerAvailability);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.FreeBusyStatus>("organizerAvailability", OrganizerAvailability);
             writer.WriteStringValue("suggestionReason", SuggestionReason);
             writer.WriteAdditionalData(AdditionalData);
         }

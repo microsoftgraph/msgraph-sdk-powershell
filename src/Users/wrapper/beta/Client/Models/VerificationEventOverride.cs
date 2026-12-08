@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     /// <summary>
     /// Details of an administrative or programmatic override applied to a verification event.
@@ -22,7 +22,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public string ActorId { get; private set; }
 #endif
         /// <summary>The actorType property</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.VerificationActorType? ActorType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerificationActorType? ActorType { get; set; }
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The OdataType property</summary>
@@ -44,7 +44,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public string Reason { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.VerificationEventOverride"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerificationEventOverride"/> and sets the default values.
         /// </summary>
         public VerificationEventOverride()
         {
@@ -53,12 +53,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.VerificationEventOverride"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerificationEventOverride"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Client.Models.VerificationEventOverride CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerificationEventOverride CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.VerificationEventOverride();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerificationEventOverride();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "actorId", n => { ActorId = n.GetStringValue(); } },
-                { "actorType", n => { ActorType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.VerificationActorType>(); } },
+                { "actorType", n => { ActorType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerificationActorType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "overriddenDateTime", n => { OverriddenDateTime = n.GetDateTimeOffsetValue(); } },
                 { "reason", n => { Reason = n.GetStringValue(); } },
@@ -82,7 +82,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.VerificationActorType>("actorType", ActorType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.VerificationActorType>("actorType", ActorType);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("reason", Reason);
             writer.WriteAdditionalData(AdditionalData);

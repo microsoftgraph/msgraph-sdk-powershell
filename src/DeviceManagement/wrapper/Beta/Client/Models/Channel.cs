@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Channel : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class Channel : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>A collection of membership records associated with the channel. It includes both direct and indirect members of shared channels.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember>? AllMembers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember>? AllMembers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember> AllMembers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember> AllMembers { get; set; }
 #endif
         /// <summary>Read-only. Timestamp at which the channel was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -51,18 +51,18 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>A collection of enabled apps in the channel.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsApp>? EnabledApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsApp>? EnabledApps { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsApp> EnabledApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsApp> EnabledApps { get; set; }
 #endif
         /// <summary>Metadata for the location where the channel&apos;s files are stored.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriveItem? FilesFolder { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriveItem? FilesFolder { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriveItem FilesFolder { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriveItem FilesFolder { get; set; }
 #endif
         /// <summary>Indicates whether the channel is archived. Read-only.</summary>
         public bool? IsArchived { get; set; }
@@ -71,82 +71,82 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The joinedUsers property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember>? JoinedUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember>? JoinedUsers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember> JoinedUsers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember> JoinedUsers { get; set; }
 #endif
         /// <summary>The layout type of the channel. It can be set during creation and updated later. The possible values are: post, chat, unknownFutureValue. The default value is post. Channels with the post layout use a traditional post‑reply conversation format, and channels with the chat layout provide a chat‑like threading experience similar to group chats.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelLayoutType? LayoutType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelLayoutType? LayoutType { get; set; }
         /// <summary>A collection of membership records associated with the channel.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember>? Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember>? Members { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember> Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember> Members { get; set; }
 #endif
         /// <summary>The type of the channel. Can be set during creation and can&apos;t be changed. The possible values are: standard, private, unknownFutureValue, shared. The default value is standard. Use the Prefer: include-unknown-enum-members request header to get the following members in this evolvable enum: shared.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelMembershipType? MembershipType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelMembershipType? MembershipType { get; set; }
         /// <summary>A collection of all the messages in the channel. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChatMessage>? Messages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChatMessage>? Messages { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChatMessage> Messages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChatMessage> Messages { get; set; }
 #endif
         /// <summary>Indicates whether a channel is in migration mode. This value is null for channels that never entered migration mode. The possible values are: inProgress, completed, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MigrationMode? MigrationMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MigrationMode? MigrationMode { get; set; }
         /// <summary>Settings to configure channel moderation to control who can start new posts and reply to posts in that channel.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelModerationSettings? ModerationSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelModerationSettings? ModerationSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelModerationSettings ModerationSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelModerationSettings ModerationSettings { get; set; }
 #endif
         /// <summary>Timestamp of the original creation time for the channel. The value is null if the channel never entered migration mode.</summary>
         public DateTimeOffset? OriginalCreatedDateTime { get; set; }
         /// <summary>Selective Planner services available to this channel. Currently, only shared channels are supported. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsChannelPlanner? Planner { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsChannelPlanner? Planner { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsChannelPlanner Planner { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsChannelPlanner Planner { get; set; }
 #endif
         /// <summary>A collection of teams with which a channel is shared.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharedWithChannelTeamInfo>? SharedWithTeams { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharedWithChannelTeamInfo>? SharedWithTeams { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharedWithChannelTeamInfo> SharedWithTeams { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharedWithChannelTeamInfo> SharedWithTeams { get; set; }
 #endif
         /// <summary>Contains summary information about the channel, including number of guests, members, owners, and an indicator for members from other tenants. The summary property is only returned if it appears in the $select clause of the Get channel method.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelSummary? Summary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelSummary? Summary { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelSummary Summary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelSummary Summary { get; set; }
 #endif
         /// <summary>A collection of all the tabs in the channel.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsTab>? Tabs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsTab>? Tabs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsTab> Tabs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsTab> Tabs { get; set; }
 #endif
         /// <summary>The tags owned by the channel.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamworkChannelTag>? Tags { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamworkChannelTag>? Tags { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamworkChannelTag> Tags { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamworkChannelTag> Tags { get; set; }
 #endif
         /// <summary>The ID of the Microsoft Entra tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -167,12 +167,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Channel"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Channel"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Channel CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Channel CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Channel();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Channel();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -182,29 +182,29 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "allMembers", n => { AllMembers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "allMembers", n => { AllMembers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "deletedDateTime", n => { DeletedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "email", n => { Email = n.GetStringValue(); } },
-                { "enabledApps", n => { EnabledApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsApp>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsApp.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "filesFolder", n => { FilesFolder = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriveItem>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriveItem.CreateFromDiscriminatorValue); } },
+                { "enabledApps", n => { EnabledApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsApp>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsApp.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "filesFolder", n => { FilesFolder = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriveItem>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriveItem.CreateFromDiscriminatorValue); } },
                 { "isArchived", n => { IsArchived = n.GetBoolValue(); } },
                 { "isFavoriteByDefault", n => { IsFavoriteByDefault = n.GetBoolValue(); } },
-                { "joinedUsers", n => { JoinedUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "layoutType", n => { LayoutType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelLayoutType>(); } },
-                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "membershipType", n => { MembershipType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelMembershipType>(); } },
-                { "messages", n => { Messages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChatMessage>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChatMessage.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "migrationMode", n => { MigrationMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MigrationMode>(); } },
-                { "moderationSettings", n => { ModerationSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelModerationSettings>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelModerationSettings.CreateFromDiscriminatorValue); } },
+                { "joinedUsers", n => { JoinedUsers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "layoutType", n => { LayoutType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelLayoutType>(); } },
+                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "membershipType", n => { MembershipType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelMembershipType>(); } },
+                { "messages", n => { Messages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChatMessage>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChatMessage.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "migrationMode", n => { MigrationMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MigrationMode>(); } },
+                { "moderationSettings", n => { ModerationSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelModerationSettings>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelModerationSettings.CreateFromDiscriminatorValue); } },
                 { "originalCreatedDateTime", n => { OriginalCreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "planner", n => { Planner = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsChannelPlanner>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsChannelPlanner.CreateFromDiscriminatorValue); } },
-                { "sharedWithTeams", n => { SharedWithTeams = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharedWithChannelTeamInfo>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharedWithChannelTeamInfo.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "summary", n => { Summary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelSummary>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelSummary.CreateFromDiscriminatorValue); } },
-                { "tabs", n => { Tabs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsTab>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsTab.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "tags", n => { Tags = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamworkChannelTag>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamworkChannelTag.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "planner", n => { Planner = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsChannelPlanner>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsChannelPlanner.CreateFromDiscriminatorValue); } },
+                { "sharedWithTeams", n => { SharedWithTeams = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharedWithChannelTeamInfo>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharedWithChannelTeamInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "summary", n => { Summary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelSummary>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelSummary.CreateFromDiscriminatorValue); } },
+                { "tabs", n => { Tabs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsTab>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsTab.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "tags", n => { Tags = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamworkChannelTag>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamworkChannelTag.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
                 { "webUrl", n => { WebUrl = n.GetStringValue(); } },
             };
@@ -217,29 +217,29 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember>("allMembers", AllMembers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember>("allMembers", AllMembers);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDateTimeOffsetValue("deletedDateTime", DeletedDateTime);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("email", Email);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsApp>("enabledApps", EnabledApps);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriveItem>("filesFolder", FilesFolder);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsApp>("enabledApps", EnabledApps);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriveItem>("filesFolder", FilesFolder);
             writer.WriteBoolValue("isArchived", IsArchived);
             writer.WriteBoolValue("isFavoriteByDefault", IsFavoriteByDefault);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember>("joinedUsers", JoinedUsers);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelLayoutType>("layoutType", LayoutType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConversationMember>("members", Members);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelMembershipType>("membershipType", MembershipType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChatMessage>("messages", Messages);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MigrationMode>("migrationMode", MigrationMode);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelModerationSettings>("moderationSettings", ModerationSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember>("joinedUsers", JoinedUsers);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelLayoutType>("layoutType", LayoutType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConversationMember>("members", Members);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelMembershipType>("membershipType", MembershipType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChatMessage>("messages", Messages);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MigrationMode>("migrationMode", MigrationMode);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelModerationSettings>("moderationSettings", ModerationSettings);
             writer.WriteDateTimeOffsetValue("originalCreatedDateTime", OriginalCreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsChannelPlanner>("planner", Planner);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.SharedWithChannelTeamInfo>("sharedWithTeams", SharedWithTeams);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ChannelSummary>("summary", Summary);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamsTab>("tabs", Tabs);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TeamworkChannelTag>("tags", Tags);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsChannelPlanner>("planner", Planner);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.SharedWithChannelTeamInfo>("sharedWithTeams", SharedWithTeams);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ChannelSummary>("summary", Summary);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamsTab>("tabs", Tabs);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TeamworkChannelTag>("tags", Tags);
             writer.WriteStringValue("tenantId", TenantId);
             writer.WriteStringValue("webUrl", WebUrl);
         }

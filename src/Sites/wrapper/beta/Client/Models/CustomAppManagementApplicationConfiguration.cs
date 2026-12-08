@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,18 +17,18 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>Property to restrict creation or update of apps based on their target signInAudience types.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.AudiencesConfiguration? Audiences { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AudiencesConfiguration? Audiences { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.AudiencesConfiguration Audiences { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AudiencesConfiguration Audiences { get; set; }
 #endif
         /// <summary>Configuration for identifierUris restrictions.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdentifierUriConfiguration? IdentifierUris { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdentifierUriConfiguration? IdentifierUris { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdentifierUriConfiguration IdentifierUris { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdentifierUriConfiguration IdentifierUris { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,13 +41,13 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>Configuration for redirect URI validation rules and restrictions.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriConfiguration? RedirectUris { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriConfiguration? RedirectUris { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriConfiguration RedirectUris { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriConfiguration RedirectUris { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.CustomAppManagementApplicationConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.CustomAppManagementApplicationConfiguration"/> and sets the default values.
         /// </summary>
         public CustomAppManagementApplicationConfiguration()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.CustomAppManagementApplicationConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.CustomAppManagementApplicationConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Sites.Client.Models.CustomAppManagementApplicationConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.CustomAppManagementApplicationConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.CustomAppManagementApplicationConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.CustomAppManagementApplicationConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -71,10 +71,10 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "audiences", n => { Audiences = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AudiencesConfiguration>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.AudiencesConfiguration.CreateFromDiscriminatorValue); } },
-                { "identifierUris", n => { IdentifierUris = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdentifierUriConfiguration>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdentifierUriConfiguration.CreateFromDiscriminatorValue); } },
+                { "audiences", n => { Audiences = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AudiencesConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AudiencesConfiguration.CreateFromDiscriminatorValue); } },
+                { "identifierUris", n => { IdentifierUris = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdentifierUriConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdentifierUriConfiguration.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "redirectUris", n => { RedirectUris = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriConfiguration>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriConfiguration.CreateFromDiscriminatorValue); } },
+                { "redirectUris", n => { RedirectUris = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriConfiguration.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -84,10 +84,10 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AudiencesConfiguration>("audiences", Audiences);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdentifierUriConfiguration>("identifierUris", IdentifierUris);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AudiencesConfiguration>("audiences", Audiences);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdentifierUriConfiguration>("identifierUris", IdentifierUris);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.RedirectUriConfiguration>("redirectUris", RedirectUris);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.RedirectUriConfiguration>("redirectUris", RedirectUris);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

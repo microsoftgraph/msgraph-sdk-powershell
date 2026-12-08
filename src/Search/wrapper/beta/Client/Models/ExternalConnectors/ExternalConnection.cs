@@ -5,36 +5,36 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ExternalConnection : global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity, IParsable
+    public partial class ExternalConnection : global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Collects configurable settings related to activities involving connector content.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ActivitySettings? ActivitySettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ActivitySettings? ActivitySettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ActivitySettings ActivitySettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ActivitySettings ActivitySettings { get; set; }
 #endif
         /// <summary>The complianceSettings property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ComplianceSettings? ComplianceSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ComplianceSettings? ComplianceSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ComplianceSettings ComplianceSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ComplianceSettings ComplianceSettings { get; set; }
 #endif
         /// <summary>Specifies additional application IDs that are allowed to manage the connection and to index content in the connection. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Configuration? Configuration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Configuration? Configuration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Configuration Configuration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Configuration Configuration { get; set; }
 #endif
         /// <summary>The Teams App ID. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -45,7 +45,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         public string ConnectorId { get; set; }
 #endif
         /// <summary>The contentCategory property</summary>
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ContentCategory? ContentCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ContentCategory? ContentCategory { get; set; }
         /// <summary>Description of the connection displayed in the Microsoft 365 admin center. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -55,24 +55,24 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         public string Description { get; set; }
 #endif
         /// <summary>The list of content experiences the connection will participate in. Possible values are search.</summary>
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ContentExperienceType? EnabledContentExperiences { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ContentExperienceType? EnabledContentExperiences { get; set; }
         /// <summary>The groups property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalGroup>? Groups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalGroup>? Groups { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalGroup> Groups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalGroup> Groups { get; set; }
 #endif
         /// <summary>The number of items ingested into a connection. This value is refreshed every 15 minutes. If the connection state is draft, then ingestedItemsCount will be null.</summary>
         public long? IngestedItemsCount { get; set; }
         /// <summary>The items property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalItem>? Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalItem>? Items { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalItem> Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalItem> Items { get; set; }
 #endif
         /// <summary>The display name of the connection to be displayed in the Microsoft 365 admin center. Maximum length of 128 characters. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -85,46 +85,46 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         /// <summary>The operations property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionOperation>? Operations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionOperation>? Operations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionOperation> Operations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionOperation> Operations { get; set; }
 #endif
         /// <summary>The quota property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionQuota? Quota { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionQuota? Quota { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionQuota Quota { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionQuota Quota { get; set; }
 #endif
         /// <summary>The schema property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Schema? Schema { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Schema? Schema { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Schema Schema { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Schema Schema { get; set; }
 #endif
         /// <summary>The settings configuring the search experience for content in this connection, such as the display templates for search results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.SearchSettings? SearchSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.SearchSettings? SearchSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.SearchSettings SearchSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.SearchSettings SearchSettings { get; set; }
 #endif
         /// <summary>Indicates the current state of the connection. Possible values are draft, ready, obsolete, and limitExceeded. Required.</summary>
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionState? State { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionState? State { get; private set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalConnection"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalConnection"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalConnection CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalConnection CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalConnection();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalConnection();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -134,22 +134,22 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "activitySettings", n => { ActivitySettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ActivitySettings>(global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ActivitySettings.CreateFromDiscriminatorValue); } },
-                { "complianceSettings", n => { ComplianceSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ComplianceSettings>(global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ComplianceSettings.CreateFromDiscriminatorValue); } },
-                { "configuration", n => { Configuration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Configuration>(global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Configuration.CreateFromDiscriminatorValue); } },
+                { "activitySettings", n => { ActivitySettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ActivitySettings>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ActivitySettings.CreateFromDiscriminatorValue); } },
+                { "complianceSettings", n => { ComplianceSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ComplianceSettings>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ComplianceSettings.CreateFromDiscriminatorValue); } },
+                { "configuration", n => { Configuration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Configuration>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Configuration.CreateFromDiscriminatorValue); } },
                 { "connectorId", n => { ConnectorId = n.GetStringValue(); } },
-                { "contentCategory", n => { ContentCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ContentCategory>(); } },
+                { "contentCategory", n => { ContentCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ContentCategory>(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "enabledContentExperiences", n => { EnabledContentExperiences = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ContentExperienceType>(); } },
-                { "groups", n => { Groups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalGroup>(global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalGroup.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "enabledContentExperiences", n => { EnabledContentExperiences = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ContentExperienceType>(); } },
+                { "groups", n => { Groups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalGroup>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalGroup.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "ingestedItemsCount", n => { IngestedItemsCount = n.GetLongValue(); } },
-                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalItem>(global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalItem>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "operations", n => { Operations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionOperation>(global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionOperation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "quota", n => { Quota = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionQuota>(global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionQuota.CreateFromDiscriminatorValue); } },
-                { "schema", n => { Schema = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Schema>(global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Schema.CreateFromDiscriminatorValue); } },
-                { "searchSettings", n => { SearchSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.SearchSettings>(global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.SearchSettings.CreateFromDiscriminatorValue); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionState>(); } },
+                { "operations", n => { Operations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionOperation>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionOperation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "quota", n => { Quota = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionQuota>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionQuota.CreateFromDiscriminatorValue); } },
+                { "schema", n => { Schema = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Schema>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Schema.CreateFromDiscriminatorValue); } },
+                { "searchSettings", n => { SearchSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.SearchSettings>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.SearchSettings.CreateFromDiscriminatorValue); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionState>(); } },
             };
         }
         /// <summary>
@@ -160,21 +160,21 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ActivitySettings>("activitySettings", ActivitySettings);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ComplianceSettings>("complianceSettings", ComplianceSettings);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Configuration>("configuration", Configuration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ActivitySettings>("activitySettings", ActivitySettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ComplianceSettings>("complianceSettings", ComplianceSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Configuration>("configuration", Configuration);
             writer.WriteStringValue("connectorId", ConnectorId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ContentCategory>("contentCategory", ContentCategory);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ContentCategory>("contentCategory", ContentCategory);
             writer.WriteStringValue("description", Description);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ContentExperienceType>("enabledContentExperiences", EnabledContentExperiences);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalGroup>("groups", Groups);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ContentExperienceType>("enabledContentExperiences", EnabledContentExperiences);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalGroup>("groups", Groups);
             writer.WriteLongValue("ingestedItemsCount", IngestedItemsCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalItem>("items", Items);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalItem>("items", Items);
             writer.WriteStringValue("name", Name);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionOperation>("operations", Operations);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionQuota>("quota", Quota);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Schema>("schema", Schema);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.SearchSettings>("searchSettings", SearchSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionOperation>("operations", Operations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionQuota>("quota", Quota);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Schema>("schema", Schema);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.SearchSettings>("searchSettings", SearchSettings);
         }
     }
 }

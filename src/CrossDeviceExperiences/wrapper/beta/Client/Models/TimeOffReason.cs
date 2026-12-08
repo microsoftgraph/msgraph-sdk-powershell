@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TimeOffReason : global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.ChangeTrackedEntity, IParsable
+    public partial class TimeOffReason : global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.ChangeTrackedEntity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The code of the timeOffReason to represent an external identifier. This field must be unique within the team in Microsoft Teams and uses an alphanumeric format, with a maximum of 100 characters.</summary>
@@ -29,11 +29,11 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>Supported icon types are: none, car, calendar, running, plane, firstAid, doctor, notWorking, clock, juryDuty, globe, cup, phone, weather, umbrella, piggyBank, dog, cake, trafficCone, pin, sunny. Required.</summary>
-        public global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.TimeOffReasonIconType? IconType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.TimeOffReasonIconType? IconType { get; set; }
         /// <summary>Indicates whether the timeOffReason can be used when creating new entities or updating existing ones. Required.</summary>
         public bool? IsActive { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.TimeOffReason"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.TimeOffReason"/> and sets the default values.
         /// </summary>
         public TimeOffReason() : base()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.TimeOffReason"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.TimeOffReason"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.TimeOffReason CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.TimeOffReason CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.TimeOffReason();
+            return new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.TimeOffReason();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
             {
                 { "code", n => { Code = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "iconType", n => { IconType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.TimeOffReasonIconType>(); } },
+                { "iconType", n => { IconType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.TimeOffReasonIconType>(); } },
                 { "isActive", n => { IsActive = n.GetBoolValue(); } },
             };
         }
@@ -73,7 +73,7 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("code", Code);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.TimeOffReasonIconType>("iconType", IconType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.TimeOffReasonIconType>("iconType", IconType);
             writer.WriteBoolValue("isActive", IsActive);
         }
     }

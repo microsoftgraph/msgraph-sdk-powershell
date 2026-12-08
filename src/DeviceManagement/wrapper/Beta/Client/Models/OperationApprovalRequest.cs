@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The OperationApprovalRequest entity encompasses the operation an admin wishes to perform and is requesting approval to complete. It contains the detail of the operation one wishes to perform, user metadata of the requestor, and a justification for the change. It allows for several operations for both the requestor and the potential approver to either approve, deny, or cancel the request and a response justification to provide information for the decision.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class OperationApprovalRequest : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class OperationApprovalRequest : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Indicates the justification for approving or rejecting the request. Maximum length of justification is 1024 characters. For example: &apos;Approved per Change 23423 - needed for Feb 2023 application baseline updates.&apos; Read-only. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -24,10 +24,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The identity of the approver as an Identity Set. Optionally contains the application ID, the device ID and the User ID. See information about this type here: https://learn.microsoft.com/graph/api/resources/identityset?view=graph-rest-1.0. Read-only. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet? Approver { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet? Approver { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet Approver { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet Approver { get; private set; }
 #endif
         /// <summary>Indicates the DateTime when any action on the approval request is no longer permitted. The value cannot be modified and is automatically populated when the request is created using expiration offset values defined in the service controllers. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 would look like this: &apos;2014-01-01T00:00:00Z&apos;. Returned by default. Read-only. This property is read-only.</summary>
         public DateTimeOffset? ExpirationDateTime { get; private set; }
@@ -46,30 +46,30 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The identity of the requestor as an Identity Set. Optionally contains the application ID, the device ID and the User ID. See information about this type here: https://learn.microsoft.com/graph/api/resources/identityset?view=graph-rest-1.0. Read-only. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet? Requestor { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet? Requestor { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet Requestor { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet Requestor { get; private set; }
 #endif
         /// <summary>Indicates the approval policy types required by the request in order for the request to be approved or rejected. Read-only. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OperationApprovalPolicyType?>? RequiredOperationApprovalPolicyTypes { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OperationApprovalPolicyType?>? RequiredOperationApprovalPolicyTypes { get; private set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OperationApprovalPolicyType?> RequiredOperationApprovalPolicyTypes { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OperationApprovalPolicyType?> RequiredOperationApprovalPolicyTypes { get; private set; }
 #endif
         /// <summary>Indicates the status of the Approval Request. The status of a request will change when an action is successfully performed on it, such as when it is `approved` or `rejected`, or when the request&apos;s expiration DateTime passes and the result is `expired`.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OperationApprovalRequestStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OperationApprovalRequestStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OperationApprovalRequest"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OperationApprovalRequest"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OperationApprovalRequest CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OperationApprovalRequest CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OperationApprovalRequest();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OperationApprovalRequest();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -80,14 +80,14 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "approvalJustification", n => { ApprovalJustification = n.GetStringValue(); } },
-                { "approver", n => { Approver = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "approver", n => { Approver = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "expirationDateTime", n => { ExpirationDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "requestDateTime", n => { RequestDateTime = n.GetDateTimeOffsetValue(); } },
                 { "requestJustification", n => { RequestJustification = n.GetStringValue(); } },
-                { "requestor", n => { Requestor = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
-                { "requiredOperationApprovalPolicyTypes", n => { RequiredOperationApprovalPolicyTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OperationApprovalPolicyType>()?.AsList(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OperationApprovalRequestStatus>(); } },
+                { "requestor", n => { Requestor = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "requiredOperationApprovalPolicyTypes", n => { RequiredOperationApprovalPolicyTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OperationApprovalPolicyType>()?.AsList(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OperationApprovalRequestStatus>(); } },
             };
         }
         /// <summary>
@@ -98,7 +98,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OperationApprovalRequestStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OperationApprovalRequestStatus>("status", Status);
         }
     }
 }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SkillProficiency : global::Microsoft.Graph.PowerShell.Teams.Client.Models.ItemFacet, IParsable
+    public partial class SkillProficiency : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ItemFacet, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Contains categories a user has associated with the skill (for example, personal, professional, hobby).</summary>
@@ -37,7 +37,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>Detail of the users proficiency with this skill. The possible values are: elementary, limitedWorking, generalProfessional, advancedProfessional, expert, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.SkillProficiencyLevel? Proficiency { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SkillProficiencyLevel? Proficiency { get; set; }
         /// <summary>The thumbnailUrl property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -55,7 +55,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public string WebUrl { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.SkillProficiency"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SkillProficiency"/> and sets the default values.
         /// </summary>
         public SkillProficiency() : base()
         {
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.SkillProficiency"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SkillProficiency"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.SkillProficiency CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SkillProficiency CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.SkillProficiency();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SkillProficiency();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -82,7 +82,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
                 { "categories", n => { Categories = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "collaborationTags", n => { CollaborationTags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "proficiency", n => { Proficiency = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SkillProficiencyLevel>(); } },
+                { "proficiency", n => { Proficiency = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SkillProficiencyLevel>(); } },
                 { "thumbnailUrl", n => { ThumbnailUrl = n.GetStringValue(); } },
                 { "webUrl", n => { WebUrl = n.GetStringValue(); } },
             };
@@ -98,7 +98,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             writer.WriteCollectionOfPrimitiveValues<string>("categories", Categories);
             writer.WriteCollectionOfPrimitiveValues<string>("collaborationTags", CollaborationTags);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SkillProficiencyLevel>("proficiency", Proficiency);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SkillProficiencyLevel>("proficiency", Proficiency);
             writer.WriteStringValue("thumbnailUrl", ThumbnailUrl);
             writer.WriteStringValue("webUrl", WebUrl);
         }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,7 +23,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The possible values are: sharedSecret, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationEncryptionProtocol? Protocol { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationEncryptionProtocol? Protocol { get; set; }
         /// <summary>Encryption shared secret.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -33,7 +33,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public string Secret { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationEncryption"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationEncryption"/> and sets the default values.
         /// </summary>
         public WorkforceIntegrationEncryption()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationEncryption"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationEncryption"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationEncryption CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationEncryption CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationEncryption();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationEncryption();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -58,7 +58,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "protocol", n => { Protocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationEncryptionProtocol>(); } },
+                { "protocol", n => { Protocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationEncryptionProtocol>(); } },
                 { "secret", n => { Secret = n.GetStringValue(); } },
             };
         }
@@ -70,7 +70,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationEncryptionProtocol>("protocol", Protocol);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationEncryptionProtocol>("protocol", Protocol);
             writer.WriteStringValue("secret", Secret);
             writer.WriteAdditionalData(AdditionalData);
         }

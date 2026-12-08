@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// A complex type to store the status of a driver and firmware profile inventory sync. The status includes the last successful sync date time and the state of the last sync.
@@ -16,7 +16,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Windows DnF update inventory sync state.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncState? DriverInventorySyncState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncState? DriverInventorySyncState { get; set; }
         /// <summary>The last successful sync date and time in UTC.</summary>
         public DateTimeOffset? LastSuccessfulSyncDateTime { get; set; }
         /// <summary>The OdataType property</summary>
@@ -28,7 +28,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus"/> and sets the default values.
         /// </summary>
         public WindowsDriverUpdateProfileInventorySyncStatus()
         {
@@ -37,12 +37,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -52,7 +52,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "driverInventorySyncState", n => { DriverInventorySyncState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncState>(); } },
+                { "driverInventorySyncState", n => { DriverInventorySyncState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncState>(); } },
                 { "lastSuccessfulSyncDateTime", n => { LastSuccessfulSyncDateTime = n.GetDateTimeOffsetValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
@@ -64,7 +64,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncState>("driverInventorySyncState", DriverInventorySyncState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncState>("driverInventorySyncState", DriverInventorySyncState);
             writer.WriteDateTimeOffsetValue("lastSuccessfulSyncDateTime", LastSuccessfulSyncDateTime);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);

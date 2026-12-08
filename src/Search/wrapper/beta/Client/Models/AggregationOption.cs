@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>The bucketDefinition property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.BucketAggregationDefinition? BucketDefinition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.BucketAggregationDefinition? BucketDefinition { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.BucketAggregationDefinition BucketDefinition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.BucketAggregationDefinition BucketDefinition { get; set; }
 #endif
         /// <summary>Computes aggregation on the field while the field exists in the current entity type. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,7 +41,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>The number of searchBucket resources to be returned. This isn&apos;t required when the range is provided manually in the search request. The minimum accepted size is 1, and the maximum is 65535. Optional.</summary>
         public int? Size { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.AggregationOption"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.AggregationOption"/> and sets the default values.
         /// </summary>
         public AggregationOption()
         {
@@ -50,12 +50,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.AggregationOption"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.AggregationOption"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Search.Client.Models.AggregationOption CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.AggregationOption CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.AggregationOption();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.AggregationOption();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -65,7 +65,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "bucketDefinition", n => { BucketDefinition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.BucketAggregationDefinition>(global::Microsoft.Graph.PowerShell.Search.Client.Models.BucketAggregationDefinition.CreateFromDiscriminatorValue); } },
+                { "bucketDefinition", n => { BucketDefinition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.BucketAggregationDefinition>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.BucketAggregationDefinition.CreateFromDiscriminatorValue); } },
                 { "field", n => { Field = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "size", n => { Size = n.GetIntValue(); } },
@@ -78,7 +78,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.BucketAggregationDefinition>("bucketDefinition", BucketDefinition);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.BucketAggregationDefinition>("bucketDefinition", BucketDefinition);
             writer.WriteStringValue("field", Field);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteIntValue("size", Size);

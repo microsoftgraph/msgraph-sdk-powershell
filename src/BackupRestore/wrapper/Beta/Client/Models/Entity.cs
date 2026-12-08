@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -31,7 +31,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.Entity"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.Entity"/> and sets the default values.
         /// </summary>
         public Entity()
         {
@@ -40,65 +40,65 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.Entity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.Entity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.Entity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.Entity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.activityLogBase" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ActivityLogBase(),
-                "#microsoft.graph.backupReport" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupReport(),
-                "#microsoft.graph.backupRestoreRoot" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BackupRestoreRoot(),
-                "#microsoft.graph.browseSessionBase" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.BrowseSessionBase(),
-                "#microsoft.graph.driveExclusionUnit" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DriveExclusionUnit(),
-                "#microsoft.graph.driveExclusionUnitsBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DriveExclusionUnitsBulkAdditionJob(),
-                "#microsoft.graph.driveProtectionRule" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DriveProtectionRule(),
-                "#microsoft.graph.driveProtectionUnit" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DriveProtectionUnit(),
-                "#microsoft.graph.driveProtectionUnitsBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DriveProtectionUnitsBulkAdditionJob(),
-                "#microsoft.graph.driveRestoreArtifact" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DriveRestoreArtifact(),
-                "#microsoft.graph.driveRestoreArtifactsBulkAdditionRequest" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.DriveRestoreArtifactsBulkAdditionRequest(),
-                "#microsoft.graph.emailNotificationsSetting" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.EmailNotificationsSetting(),
-                "#microsoft.graph.entraProtectionPolicy" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.EntraProtectionPolicy(),
-                "#microsoft.graph.exchangeProtectionPolicy" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ExchangeProtectionPolicy(),
-                "#microsoft.graph.exchangeRestoreSession" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ExchangeRestoreSession(),
-                "#microsoft.graph.exclusionUnitBase" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ExclusionUnitBase(),
-                "#microsoft.graph.exclusionUnitBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ExclusionUnitBulkAdditionJob(),
-                "#microsoft.graph.granularDriveRestoreArtifact" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.GranularDriveRestoreArtifact(),
-                "#microsoft.graph.granularMailboxRestoreArtifact" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.GranularMailboxRestoreArtifact(),
-                "#microsoft.graph.granularRestoreArtifactBase" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.GranularRestoreArtifactBase(),
-                "#microsoft.graph.granularSiteRestoreArtifact" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.GranularSiteRestoreArtifact(),
-                "#microsoft.graph.mailboxExclusionUnit" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxExclusionUnit(),
-                "#microsoft.graph.mailboxExclusionUnitsBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxExclusionUnitsBulkAdditionJob(),
-                "#microsoft.graph.mailboxProtectionRule" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionRule(),
-                "#microsoft.graph.mailboxProtectionUnit" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnit(),
-                "#microsoft.graph.mailboxProtectionUnitsBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnitsBulkAdditionJob(),
-                "#microsoft.graph.mailboxRestoreArtifact" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxRestoreArtifact(),
-                "#microsoft.graph.mailboxRestoreArtifactsBulkAdditionRequest" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxRestoreArtifactsBulkAdditionRequest(),
-                "#microsoft.graph.oneDriveForBusinessBrowseSession" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.OneDriveForBusinessBrowseSession(),
-                "#microsoft.graph.oneDriveForBusinessProtectionPolicy" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.OneDriveForBusinessProtectionPolicy(),
-                "#microsoft.graph.oneDriveForBusinessRestoreSession" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.OneDriveForBusinessRestoreSession(),
-                "#microsoft.graph.protectionPolicyBase" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionPolicyBase(),
-                "#microsoft.graph.protectionRuleBase" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionRuleBase(),
-                "#microsoft.graph.protectionUnitBase" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase(),
-                "#microsoft.graph.protectionUnitsBulkJobBase" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitsBulkJobBase(),
-                "#microsoft.graph.restoreArtifactBase" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestoreArtifactBase(),
-                "#microsoft.graph.restoreArtifactsBulkRequestBase" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestoreArtifactsBulkRequestBase(),
-                "#microsoft.graph.restorePoint" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePoint(),
-                "#microsoft.graph.restoreSessionBase" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestoreSessionBase(),
-                "#microsoft.graph.serviceApp" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ServiceApp(),
-                "#microsoft.graph.sharePointBrowseSession" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.SharePointBrowseSession(),
-                "#microsoft.graph.sharePointProtectionPolicy" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.SharePointProtectionPolicy(),
-                "#microsoft.graph.sharePointRestoreSession" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.SharePointRestoreSession(),
-                "#microsoft.graph.siteExclusionUnit" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.SiteExclusionUnit(),
-                "#microsoft.graph.siteExclusionUnitsBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.SiteExclusionUnitsBulkAdditionJob(),
-                "#microsoft.graph.siteProtectionRule" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.SiteProtectionRule(),
-                "#microsoft.graph.siteProtectionUnit" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.SiteProtectionUnit(),
-                "#microsoft.graph.siteProtectionUnitsBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.SiteProtectionUnitsBulkAdditionJob(),
-                "#microsoft.graph.siteRestoreArtifact" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.SiteRestoreArtifact(),
-                "#microsoft.graph.siteRestoreArtifactsBulkAdditionRequest" => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.SiteRestoreArtifactsBulkAdditionRequest(),
-                _ => new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.Entity(),
+                "#microsoft.graph.activityLogBase" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ActivityLogBase(),
+                "#microsoft.graph.backupReport" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupReport(),
+                "#microsoft.graph.backupRestoreRoot" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BackupRestoreRoot(),
+                "#microsoft.graph.browseSessionBase" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.BrowseSessionBase(),
+                "#microsoft.graph.driveExclusionUnit" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DriveExclusionUnit(),
+                "#microsoft.graph.driveExclusionUnitsBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DriveExclusionUnitsBulkAdditionJob(),
+                "#microsoft.graph.driveProtectionRule" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DriveProtectionRule(),
+                "#microsoft.graph.driveProtectionUnit" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DriveProtectionUnit(),
+                "#microsoft.graph.driveProtectionUnitsBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DriveProtectionUnitsBulkAdditionJob(),
+                "#microsoft.graph.driveRestoreArtifact" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DriveRestoreArtifact(),
+                "#microsoft.graph.driveRestoreArtifactsBulkAdditionRequest" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.DriveRestoreArtifactsBulkAdditionRequest(),
+                "#microsoft.graph.emailNotificationsSetting" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.EmailNotificationsSetting(),
+                "#microsoft.graph.entraProtectionPolicy" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.EntraProtectionPolicy(),
+                "#microsoft.graph.exchangeProtectionPolicy" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ExchangeProtectionPolicy(),
+                "#microsoft.graph.exchangeRestoreSession" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ExchangeRestoreSession(),
+                "#microsoft.graph.exclusionUnitBase" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ExclusionUnitBase(),
+                "#microsoft.graph.exclusionUnitBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ExclusionUnitBulkAdditionJob(),
+                "#microsoft.graph.granularDriveRestoreArtifact" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.GranularDriveRestoreArtifact(),
+                "#microsoft.graph.granularMailboxRestoreArtifact" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.GranularMailboxRestoreArtifact(),
+                "#microsoft.graph.granularRestoreArtifactBase" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.GranularRestoreArtifactBase(),
+                "#microsoft.graph.granularSiteRestoreArtifact" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.GranularSiteRestoreArtifact(),
+                "#microsoft.graph.mailboxExclusionUnit" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxExclusionUnit(),
+                "#microsoft.graph.mailboxExclusionUnitsBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxExclusionUnitsBulkAdditionJob(),
+                "#microsoft.graph.mailboxProtectionRule" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionRule(),
+                "#microsoft.graph.mailboxProtectionUnit" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnit(),
+                "#microsoft.graph.mailboxProtectionUnitsBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnitsBulkAdditionJob(),
+                "#microsoft.graph.mailboxRestoreArtifact" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxRestoreArtifact(),
+                "#microsoft.graph.mailboxRestoreArtifactsBulkAdditionRequest" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxRestoreArtifactsBulkAdditionRequest(),
+                "#microsoft.graph.oneDriveForBusinessBrowseSession" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.OneDriveForBusinessBrowseSession(),
+                "#microsoft.graph.oneDriveForBusinessProtectionPolicy" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.OneDriveForBusinessProtectionPolicy(),
+                "#microsoft.graph.oneDriveForBusinessRestoreSession" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.OneDriveForBusinessRestoreSession(),
+                "#microsoft.graph.protectionPolicyBase" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionPolicyBase(),
+                "#microsoft.graph.protectionRuleBase" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionRuleBase(),
+                "#microsoft.graph.protectionUnitBase" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitBase(),
+                "#microsoft.graph.protectionUnitsBulkJobBase" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitsBulkJobBase(),
+                "#microsoft.graph.restoreArtifactBase" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RestoreArtifactBase(),
+                "#microsoft.graph.restoreArtifactsBulkRequestBase" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RestoreArtifactsBulkRequestBase(),
+                "#microsoft.graph.restorePoint" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RestorePoint(),
+                "#microsoft.graph.restoreSessionBase" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RestoreSessionBase(),
+                "#microsoft.graph.serviceApp" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ServiceApp(),
+                "#microsoft.graph.sharePointBrowseSession" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.SharePointBrowseSession(),
+                "#microsoft.graph.sharePointProtectionPolicy" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.SharePointProtectionPolicy(),
+                "#microsoft.graph.sharePointRestoreSession" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.SharePointRestoreSession(),
+                "#microsoft.graph.siteExclusionUnit" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.SiteExclusionUnit(),
+                "#microsoft.graph.siteExclusionUnitsBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.SiteExclusionUnitsBulkAdditionJob(),
+                "#microsoft.graph.siteProtectionRule" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.SiteProtectionRule(),
+                "#microsoft.graph.siteProtectionUnit" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.SiteProtectionUnit(),
+                "#microsoft.graph.siteProtectionUnitsBulkAdditionJob" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.SiteProtectionUnitsBulkAdditionJob(),
+                "#microsoft.graph.siteRestoreArtifact" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.SiteRestoreArtifact(),
+                "#microsoft.graph.siteRestoreArtifactsBulkAdditionRequest" => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.SiteRestoreArtifactsBulkAdditionRequest(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.Entity(),
             };
         }
         /// <summary>

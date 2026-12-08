@@ -5,32 +5,32 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AuthenticationMethodConfiguration : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class AuthenticationMethodConfiguration : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Groups of users that are excluded from a policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ExcludeTarget>? ExcludeTargets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ExcludeTarget>? ExcludeTargets { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ExcludeTarget> ExcludeTargets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ExcludeTarget> ExcludeTargets { get; set; }
 #endif
         /// <summary>The state of the policy. The possible values are: enabled, disabled.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationMethodState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationMethodState? State { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationMethodConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationMethodConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationMethodConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationMethodConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationMethodConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationMethodConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -40,8 +40,8 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "excludeTargets", n => { ExcludeTargets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ExcludeTarget>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ExcludeTarget.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationMethodState>(); } },
+                { "excludeTargets", n => { ExcludeTargets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ExcludeTarget>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ExcludeTarget.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationMethodState>(); } },
             };
         }
         /// <summary>
@@ -52,8 +52,8 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ExcludeTarget>("excludeTargets", ExcludeTargets);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthenticationMethodState>("state", State);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ExcludeTarget>("excludeTargets", ExcludeTargets);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthenticationMethodState>("state", State);
         }
     }
 }

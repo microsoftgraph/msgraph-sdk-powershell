@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -41,15 +41,15 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>If this object represents a function, lists function parameters. Parameters consist of attributeMappingSource objects themselves, allowing for complex expressions. If type isn&apos;t Function, this property is null/empty array.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.StringKeyAttributeMappingSourceValuePair>? Parameters { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.StringKeyAttributeMappingSourceValuePair>? Parameters { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.StringKeyAttributeMappingSourceValuePair> Parameters { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.StringKeyAttributeMappingSourceValuePair> Parameters { get; set; }
 #endif
         /// <summary>The type property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AttributeMappingSourceType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AttributeMappingSourceType? Type { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AttributeMappingSource"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AttributeMappingSource"/> and sets the default values.
         /// </summary>
         public AttributeMappingSource()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AttributeMappingSource"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AttributeMappingSource"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AttributeMappingSource CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AttributeMappingSource CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AttributeMappingSource();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AttributeMappingSource();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,8 +76,8 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
                 { "expression", n => { Expression = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "parameters", n => { Parameters = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.StringKeyAttributeMappingSourceValuePair>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.StringKeyAttributeMappingSourceValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AttributeMappingSourceType>(); } },
+                { "parameters", n => { Parameters = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.StringKeyAttributeMappingSourceValuePair>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.StringKeyAttributeMappingSourceValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AttributeMappingSourceType>(); } },
             };
         }
         /// <summary>
@@ -90,8 +90,8 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             writer.WriteStringValue("expression", Expression);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.StringKeyAttributeMappingSourceValuePair>("parameters", Parameters);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AttributeMappingSourceType>("type", Type);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.StringKeyAttributeMappingSourceValuePair>("parameters", Parameters);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AttributeMappingSourceType>("type", Type);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

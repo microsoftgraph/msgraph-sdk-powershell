@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Define the rule when the admin wants the devices to be cleaned up.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class ManagedDeviceCleanupRule : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class ManagedDeviceCleanupRule : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Indicates the description for the device clean up rule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -22,7 +22,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string Description { get; set; }
 #endif
         /// <summary>Define the platform type for which the admin wants to create the device clean up rule</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceCleanupRulePlatformType? DeviceCleanupRulePlatformType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceCleanupRulePlatformType? DeviceCleanupRulePlatformType { get; set; }
         /// <summary>Indicates the number of days when the device has not contacted Intune. Valid values 0 to 2147483647</summary>
         public int? DeviceInactivityBeforeRetirementInDays { get; set; }
         /// <summary>Indicates the display name of the device cleanup rule.</summary>
@@ -38,12 +38,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceCleanupRule"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceCleanupRule"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceCleanupRule CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceCleanupRule CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceCleanupRule();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceCleanupRule();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -54,7 +54,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "deviceCleanupRulePlatformType", n => { DeviceCleanupRulePlatformType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceCleanupRulePlatformType>(); } },
+                { "deviceCleanupRulePlatformType", n => { DeviceCleanupRulePlatformType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceCleanupRulePlatformType>(); } },
                 { "deviceInactivityBeforeRetirementInDays", n => { DeviceInactivityBeforeRetirementInDays = n.GetIntValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("description", Description);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceCleanupRulePlatformType>("deviceCleanupRulePlatformType", DeviceCleanupRulePlatformType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceCleanupRulePlatformType>("deviceCleanupRulePlatformType", DeviceCleanupRulePlatformType);
             writer.WriteIntValue("deviceInactivityBeforeRetirementInDays", DeviceInactivityBeforeRetirementInDays);
             writer.WriteStringValue("displayName", DisplayName);
         }

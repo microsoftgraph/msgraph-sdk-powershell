@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class UnifiedRoleEligibilitySchedule : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UnifiedRoleScheduleBase, IParsable
+    public partial class UnifiedRoleEligibilitySchedule : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UnifiedRoleScheduleBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Membership type of the eligible assignment. It can either be Inherited, Direct, or Group. Supports $filter (eq).</summary>
@@ -23,20 +23,20 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The schedule object of the eligible role assignment request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule? ScheduleInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule? ScheduleInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule ScheduleInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule ScheduleInfo { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UnifiedRoleEligibilitySchedule"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UnifiedRoleEligibilitySchedule"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UnifiedRoleEligibilitySchedule CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UnifiedRoleEligibilitySchedule CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UnifiedRoleEligibilitySchedule();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UnifiedRoleEligibilitySchedule();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "memberType", n => { MemberType = n.GetStringValue(); } },
-                { "scheduleInfo", n => { ScheduleInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule.CreateFromDiscriminatorValue); } },
+                { "scheduleInfo", n => { ScheduleInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("memberType", MemberType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestSchedule>("scheduleInfo", ScheduleInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestSchedule>("scheduleInfo", ScheduleInfo);
         }
     }
 }

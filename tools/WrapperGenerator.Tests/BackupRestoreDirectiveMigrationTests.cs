@@ -79,22 +79,22 @@ public sealed class BackupRestoreDirectiveMigrationTests
         var cases = new[]
         {
             ("GET", "/solutions/backupRestore", "solution_GetBackupRestore",
-                "Get", "MgSolutionBackupRestore"),
+                "Get", ProfileNames.For("MgSolutionBackupRestore", profile)),
             ("PATCH", "/solutions/backupRestore", "solution_UpdateBackupRestore",
-                "Update", "MgSolutionBackupRestore"),
+                "Update", ProfileNames.For("MgSolutionBackupRestore", profile)),
             ("DELETE", "/solutions/backupRestore", "solution_DeleteBackupRestore",
-                "Remove", "MgSolutionBackupRestore"),
+                "Remove", ProfileNames.For("MgSolutionBackupRestore", profile)),
             ("GET", "/solutions/backupRestore/protectionPolicies",
-                "solution.backupRestore_ListProtectionPolicy", "Get", "MgSolutionBackupRestoreProtectionPolicy"),
+                "solution.backupRestore_ListProtectionPolicy", "Get", ProfileNames.For("MgSolutionBackupRestoreProtectionPolicy", profile)),
             ("GET", "/solutions/backupRestore/protectionPolicies/{protectionPolicyBase-id}",
-                "solution.backupRestore_GetProtectionPolicy", "Get", "MgSolutionBackupRestoreProtectionPolicy"),
+                "solution.backupRestore_GetProtectionPolicy", "Get", ProfileNames.For("MgSolutionBackupRestoreProtectionPolicy", profile)),
             ("GET", "/solutions/backupRestore/serviceApps",
-                "solution.backupRestore_ListServiceApp", "Get", "MgSolutionBackupRestoreServiceApp"),
+                "solution.backupRestore_ListServiceApp", "Get", ProfileNames.For("MgSolutionBackupRestoreServiceApp", profile)),
             ("POST", "/solutions/backupRestore/serviceApps",
-                "solution.backupRestore_CreateServiceApp", "New", "MgSolutionBackupRestoreServiceApp"),
+                "solution.backupRestore_CreateServiceApp", "New", ProfileNames.For("MgSolutionBackupRestoreServiceApp", profile)),
             ("GET", "/solutions/backupRestore/exchangeProtectionPolicies/{exchangeProtectionPolicy-id}/mailboxProtectionUnits",
                 "solution.backupRestore.exchangeProtectionPolicy_ListMailboxProtectionUnit",
-                "Get", "MgSolutionBackupRestoreExchangeProtectionPolicyMailboxProtectionUnit"),
+                "Get", ProfileNames.For("MgSolutionBackupRestoreExchangeProtectionPolicyMailboxProtectionUnit", profile)),
         };
 
         foreach (var (method, path, operationId, verb, noun) in cases)
@@ -123,7 +123,7 @@ public sealed class BackupRestoreDirectiveMigrationTests
         var naming = Naming.Resolve(new OperationInfo(HttpMethod.Post, enablePath,
             Kind: OperationKind.Action), config, apiVersion: profile);
         Assert.Equal(expectedVerb, naming.VerbName);
-        Assert.Equal(expectedNoun, naming.Noun);
+        Assert.Equal(ProfileNames.For(expectedNoun, profile), naming.Noun);
         Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Post, enablePath, config, apiVersion: profile));
 
         const string browsePath = "/solutions/backupRestore/browseSessions/{browseSessionBase-id}/browse";
@@ -139,7 +139,7 @@ public sealed class BackupRestoreDirectiveMigrationTests
         const string itemPath = "/solutions/backupRestore/browseSessions/{browseSessionBase-id}";
         AssertOperation(document, HttpMethod.Get, itemPath, "solution.backupRestore_GetBrowseSession");
         Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Get, itemPath, config, apiVersion: profile));
-        Assert.Equal("MgSolutionBackupRestoreBrowseSession",
+        Assert.Equal(ProfileNames.For("MgSolutionBackupRestoreBrowseSession", profile),
             Naming.Resolve(new OperationInfo(HttpMethod.Get, itemPath), config, apiVersion: profile).Noun);
     }
 

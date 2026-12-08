@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,13 +17,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Represents the actual content, either as text (textContent) or binary data (binaryContent). Optional if metadata alone is sufficient for policy evaluation. Do not use for contentActivities.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentBase? Content { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentBase? Content { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentBase Content { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentBase Content { get; set; }
 #endif
         /// <summary>The type of content. The possible values are: none, ai, unknownFutureValue.  The default value is ai, which refers to AI generated content.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentCategory? ContentCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentCategory? ContentCategory { get; set; }
         /// <summary>An identifier used to group multiple related content entries (for example, different parts of the same file upload, messages in a conversation).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -67,15 +67,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Caller-supplied sensitivity labels describing the content.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.CurrentLabel>? SensitivityLabels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CurrentLabel>? SensitivityLabels { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.CurrentLabel> SensitivityLabels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CurrentLabel> SensitivityLabels { get; set; }
 #endif
         /// <summary>A sequence number indicating the order in which content was generated or should be processed, required when correlationId is used.</summary>
         public long? SequenceNumber { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.ProcessContentMetadataBase"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProcessContentMetadataBase"/> and sets the default values.
         /// </summary>
         public ProcessContentMetadataBase()
         {
@@ -84,12 +84,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.ProcessContentMetadataBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProcessContentMetadataBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.ProcessContentMetadataBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProcessContentMetadataBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.ProcessContentMetadataBase();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProcessContentMetadataBase();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -99,8 +99,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "content", n => { Content = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentBase>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentBase.CreateFromDiscriminatorValue); } },
-                { "contentCategory", n => { ContentCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentCategory>(); } },
+                { "content", n => { Content = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentBase>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentBase.CreateFromDiscriminatorValue); } },
+                { "contentCategory", n => { ContentCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentCategory>(); } },
                 { "correlationId", n => { CorrelationId = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "identifier", n => { Identifier = n.GetStringValue(); } },
@@ -109,7 +109,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "modifiedDateTime", n => { ModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "sensitivityLabels", n => { SensitivityLabels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.CurrentLabel>(global::Microsoft.Graph.PowerShell.Security.Client.Models.CurrentLabel.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sensitivityLabels", n => { SensitivityLabels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CurrentLabel>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CurrentLabel.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "sequenceNumber", n => { SequenceNumber = n.GetLongValue(); } },
             };
         }
@@ -120,8 +120,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentBase>("content", Content);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ContentCategory>("contentCategory", ContentCategory);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentBase>("content", Content);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ContentCategory>("contentCategory", ContentCategory);
             writer.WriteStringValue("correlationId", CorrelationId);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("identifier", Identifier);
@@ -130,7 +130,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteDateTimeOffsetValue("modifiedDateTime", ModifiedDateTime);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.CurrentLabel>("sensitivityLabels", SensitivityLabels);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CurrentLabel>("sensitivityLabels", SensitivityLabels);
             writer.WriteLongValue("sequenceNumber", SequenceNumber);
             writer.WriteAdditionalData(AdditionalData);
         }

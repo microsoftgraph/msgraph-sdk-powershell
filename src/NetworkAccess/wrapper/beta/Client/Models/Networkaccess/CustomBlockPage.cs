@@ -5,32 +5,32 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CustomBlockPage : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Entity, IParsable
+    public partial class CustomBlockPage : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The current configuration of the customized message. The body can be input in limited markdown language, supporting links via the format: link.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BlockPageConfigurationBase? Configuration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BlockPageConfigurationBase? Configuration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BlockPageConfigurationBase Configuration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BlockPageConfigurationBase Configuration { get; set; }
 #endif
         /// <summary>The state property</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Status? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Status? State { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.CustomBlockPage"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.CustomBlockPage"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.CustomBlockPage CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.CustomBlockPage CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.CustomBlockPage();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.CustomBlockPage();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -40,8 +40,8 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "configuration", n => { Configuration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BlockPageConfigurationBase>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BlockPageConfigurationBase.CreateFromDiscriminatorValue); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Status>(); } },
+                { "configuration", n => { Configuration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BlockPageConfigurationBase>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BlockPageConfigurationBase.CreateFromDiscriminatorValue); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Status>(); } },
             };
         }
         /// <summary>
@@ -52,8 +52,8 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BlockPageConfigurationBase>("configuration", Configuration);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Status>("state", State);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BlockPageConfigurationBase>("configuration", Configuration);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Status>("state", State);
         }
     }
 }

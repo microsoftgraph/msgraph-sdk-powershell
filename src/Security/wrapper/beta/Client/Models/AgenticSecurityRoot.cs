@@ -5,39 +5,39 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     /// <summary>
     /// Container for agentic security playbook definitions and sessions.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class AgenticSecurityRoot : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class AgenticSecurityRoot : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     {
         /// <summary>The read-only playbook catalog. Supports list and keyed GET with $select. Doesn&apos;t support $filter, $orderby, $search, $expand, $count, $top, $skip, or delta tracking.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.PlaybookDefinition>? PlaybookDefinitions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlaybookDefinition>? PlaybookDefinitions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.PlaybookDefinition> PlaybookDefinitions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlaybookDefinition> PlaybookDefinitions { get; set; }
 #endif
         /// <summary>The agentic sessions visible to the caller. Supports list with $filter on status (eq, or, in), $top, and $select; session creation; and keyed reads. Doesn&apos;t support $count, $orderby, $search, $expand, $skip, or delta tracking.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationSession>? Sessions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationSession>? Sessions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationSession> Sessions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationSession> Sessions { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.AgenticSecurityRoot"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgenticSecurityRoot"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.AgenticSecurityRoot CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgenticSecurityRoot CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.AgenticSecurityRoot();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.AgenticSecurityRoot();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -47,8 +47,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "playbookDefinitions", n => { PlaybookDefinitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.PlaybookDefinition>(global::Microsoft.Graph.PowerShell.Security.Client.Models.PlaybookDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "sessions", n => { Sessions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationSession>(global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationSession.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "playbookDefinitions", n => { PlaybookDefinitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlaybookDefinition>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlaybookDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sessions", n => { Sessions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationSession>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationSession.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -59,8 +59,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.PlaybookDefinition>("playbookDefinitions", PlaybookDefinitions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.InvestigationSession>("sessions", Sessions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.PlaybookDefinition>("playbookDefinitions", PlaybookDefinitions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.InvestigationSession>("sessions", Sessions);
         }
     }
 }

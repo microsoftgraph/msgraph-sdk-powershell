@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class MessageRule : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class MessageRule : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Actions to be taken on a message when the corresponding conditions are fulfilled.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRuleActions? Actions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRuleActions? Actions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRuleActions Actions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRuleActions Actions { get; set; }
 #endif
         /// <summary>Conditions that when fulfilled trigger the corresponding actions for that rule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates? Conditions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates? Conditions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates Conditions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates Conditions { get; set; }
 #endif
         /// <summary>The display name of the rule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,10 +39,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Exception conditions for the rule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates? Exceptions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates? Exceptions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates Exceptions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates Exceptions { get; set; }
 #endif
         /// <summary>Indicates whether the rule is in an error condition. Read-only.</summary>
         public bool? HasError { get; set; }
@@ -55,12 +55,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRule"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRule"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRule CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRule CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRule();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRule();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -70,10 +70,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "actions", n => { Actions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRuleActions>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRuleActions.CreateFromDiscriminatorValue); } },
-                { "conditions", n => { Conditions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates.CreateFromDiscriminatorValue); } },
+                { "actions", n => { Actions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRuleActions>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRuleActions.CreateFromDiscriminatorValue); } },
+                { "conditions", n => { Conditions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "exceptions", n => { Exceptions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates.CreateFromDiscriminatorValue); } },
+                { "exceptions", n => { Exceptions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates.CreateFromDiscriminatorValue); } },
                 { "hasError", n => { HasError = n.GetBoolValue(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
                 { "isReadOnly", n => { IsReadOnly = n.GetBoolValue(); } },
@@ -88,10 +88,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRuleActions>("actions", Actions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates>("conditions", Conditions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRuleActions>("actions", Actions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates>("conditions", Conditions);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MessageRulePredicates>("exceptions", Exceptions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MessageRulePredicates>("exceptions", Exceptions);
             writer.WriteBoolValue("hasError", HasError);
             writer.WriteBoolValue("isEnabled", IsEnabled);
             writer.WriteBoolValue("isReadOnly", IsReadOnly);

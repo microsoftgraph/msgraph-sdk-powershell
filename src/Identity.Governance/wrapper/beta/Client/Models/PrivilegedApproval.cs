@@ -5,17 +5,17 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PrivilegedApproval : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class PrivilegedApproval : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The approvalDuration property</summary>
         public TimeSpan? ApprovalDuration { get; set; }
         /// <summary>The approvalState property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApprovalState? ApprovalState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApprovalState? ApprovalState { get; set; }
         /// <summary>The approvalType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -37,10 +37,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The request property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedRoleAssignmentRequest? Request { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedRoleAssignmentRequest? Request { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedRoleAssignmentRequest Request { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedRoleAssignmentRequest Request { get; set; }
 #endif
         /// <summary>The requestorReason property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -61,10 +61,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The roleInfo property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedRole? RoleInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedRole? RoleInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedRole RoleInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedRole RoleInfo { get; set; }
 #endif
         /// <summary>The startDateTime property</summary>
         public DateTimeOffset? StartDateTime { get; set; }
@@ -79,12 +79,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedApproval"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedApproval"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedApproval CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedApproval CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedApproval();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedApproval();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -95,14 +95,14 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "approvalDuration", n => { ApprovalDuration = n.GetTimeSpanValue(); } },
-                { "approvalState", n => { ApprovalState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApprovalState>(); } },
+                { "approvalState", n => { ApprovalState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApprovalState>(); } },
                 { "approvalType", n => { ApprovalType = n.GetStringValue(); } },
                 { "approverReason", n => { ApproverReason = n.GetStringValue(); } },
                 { "endDateTime", n => { EndDateTime = n.GetDateTimeOffsetValue(); } },
-                { "request", n => { Request = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedRoleAssignmentRequest>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedRoleAssignmentRequest.CreateFromDiscriminatorValue); } },
+                { "request", n => { Request = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedRoleAssignmentRequest>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedRoleAssignmentRequest.CreateFromDiscriminatorValue); } },
                 { "requestorReason", n => { RequestorReason = n.GetStringValue(); } },
                 { "roleId", n => { RoleId = n.GetStringValue(); } },
-                { "roleInfo", n => { RoleInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedRole>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedRole.CreateFromDiscriminatorValue); } },
+                { "roleInfo", n => { RoleInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedRole>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedRole.CreateFromDiscriminatorValue); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
             };
@@ -116,14 +116,14 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteTimeSpanValue("approvalDuration", ApprovalDuration);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApprovalState>("approvalState", ApprovalState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApprovalState>("approvalState", ApprovalState);
             writer.WriteStringValue("approvalType", ApprovalType);
             writer.WriteStringValue("approverReason", ApproverReason);
             writer.WriteDateTimeOffsetValue("endDateTime", EndDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedRoleAssignmentRequest>("request", Request);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedRoleAssignmentRequest>("request", Request);
             writer.WriteStringValue("requestorReason", RequestorReason);
             writer.WriteStringValue("roleId", RoleId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedRole>("roleInfo", RoleInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedRole>("roleInfo", RoleInfo);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
             writer.WriteStringValue("userId", UserId);
         }

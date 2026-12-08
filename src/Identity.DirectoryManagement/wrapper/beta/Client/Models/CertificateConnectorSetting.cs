@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     /// <summary>
     /// Certificate connector settings.
@@ -48,7 +48,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>Certificate connector status</summary>
         public int? Status { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CertificateConnectorSetting"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CertificateConnectorSetting"/> and sets the default values.
         /// </summary>
         public CertificateConnectorSetting()
         {
@@ -57,12 +57,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CertificateConnectorSetting"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CertificateConnectorSetting"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CertificateConnectorSetting CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CertificateConnectorSetting CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.CertificateConnectorSetting();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.CertificateConnectorSetting();
         }
         /// <summary>
         /// The deserialization information for the current model

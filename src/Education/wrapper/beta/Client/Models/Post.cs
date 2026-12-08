@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Post : global::Microsoft.Graph.PowerShell.Education.Client.Models.OutlookItem, IParsable
+    public partial class Post : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.OutlookItem, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The collection of fileAttachment, itemAttachment, and referenceAttachment attachments for the post. Read-only. Nullable. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.Attachment>? Attachments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Attachment>? Attachments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.Attachment> Attachments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Attachment> Attachments { get; set; }
 #endif
         /// <summary>The contents of the post. This is a default property. This property can be null.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.ItemBody? Body { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ItemBody? Body { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.ItemBody Body { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ItemBody Body { get; set; }
 #endif
         /// <summary>Unique ID of the conversation. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,75 +47,75 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>The collection of open extensions defined for the post. Read-only. Nullable. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.Extension>? Extensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Extension>? Extensions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.Extension> Extensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Extension> Extensions { get; set; }
 #endif
         /// <summary>The from property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient? From { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient? From { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient From { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient From { get; set; }
 #endif
         /// <summary>Indicates whether the post has at least one attachment. This is a default property.</summary>
         public bool? HasAttachments { get; set; }
         /// <summary>The importance of a group post: low, normal, high.</summary>
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.Importance? Importance { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Importance? Importance { get; set; }
         /// <summary>The earlier post that this post is replying to in the conversationThread. Read-only. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.Post? InReplyTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Post? InReplyTo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.Post InReplyTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Post InReplyTo { get; set; }
 #endif
         /// <summary>The mentions property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.Mention>? Mentions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Mention>? Mentions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.Mention> Mentions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Mention> Mentions { get; set; }
 #endif
         /// <summary>The collection of multi-value extended properties defined for the post. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.MultiValueLegacyExtendedProperty>? MultiValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.MultiValueLegacyExtendedProperty> MultiValueExtendedProperties { get; set; }
 #endif
         /// <summary>Conversation participants that were added to the thread as part of this post.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient>? NewParticipants { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient>? NewParticipants { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient> NewParticipants { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient> NewParticipants { get; set; }
 #endif
         /// <summary>Specifies when the post was received. The DateTimeOffset type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z</summary>
         public DateTimeOffset? ReceivedDateTime { get; set; }
         /// <summary>Contains the address of the sender. The value of Sender is assumed to be the address of the authenticated user in the case when Sender is not specified. This is a default property.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient? Sender { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient? Sender { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient Sender { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient Sender { get; set; }
 #endif
         /// <summary>The collection of single-value extended properties defined for the post. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.SingleValueLegacyExtendedProperty>? SingleValueExtendedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.SingleValueLegacyExtendedProperty> SingleValueExtendedProperties { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.Post"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Post"/> and sets the default values.
         /// </summary>
         public Post() : base()
         {
@@ -124,12 +124,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.Post"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Post"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.Post CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Post CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.Post();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Post();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -139,21 +139,21 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.Attachment>(global::Microsoft.Graph.PowerShell.Education.Client.Models.Attachment.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "body", n => { Body = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.Education.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
+                { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Attachment>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Attachment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "body", n => { Body = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
                 { "conversationId", n => { ConversationId = n.GetStringValue(); } },
                 { "conversationThreadId", n => { ConversationThreadId = n.GetStringValue(); } },
-                { "extensions", n => { Extensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.Extension>(global::Microsoft.Graph.PowerShell.Education.Client.Models.Extension.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "from", n => { From = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient.CreateFromDiscriminatorValue); } },
+                { "extensions", n => { Extensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Extension>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Extension.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "from", n => { From = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient.CreateFromDiscriminatorValue); } },
                 { "hasAttachments", n => { HasAttachments = n.GetBoolValue(); } },
-                { "importance", n => { Importance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.Importance>(); } },
-                { "inReplyTo", n => { InReplyTo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.Post>(global::Microsoft.Graph.PowerShell.Education.Client.Models.Post.CreateFromDiscriminatorValue); } },
-                { "mentions", n => { Mentions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.Mention>(global::Microsoft.Graph.PowerShell.Education.Client.Models.Mention.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Education.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "newParticipants", n => { NewParticipants = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "importance", n => { Importance = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Importance>(); } },
+                { "inReplyTo", n => { InReplyTo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Post>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Post.CreateFromDiscriminatorValue); } },
+                { "mentions", n => { Mentions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Mention>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Mention.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "multiValueExtendedProperties", n => { MultiValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.MultiValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.MultiValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "newParticipants", n => { NewParticipants = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "receivedDateTime", n => { ReceivedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "sender", n => { Sender = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient.CreateFromDiscriminatorValue); } },
-                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Education.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sender", n => { Sender = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient.CreateFromDiscriminatorValue); } },
+                { "singleValueExtendedProperties", n => { SingleValueExtendedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.SingleValueLegacyExtendedProperty>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.SingleValueLegacyExtendedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -164,21 +164,21 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.Attachment>("attachments", Attachments);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.ItemBody>("body", Body);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Attachment>("attachments", Attachments);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.ItemBody>("body", Body);
             writer.WriteStringValue("conversationId", ConversationId);
             writer.WriteStringValue("conversationThreadId", ConversationThreadId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.Extension>("extensions", Extensions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient>("from", From);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Extension>("extensions", Extensions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient>("from", From);
             writer.WriteBoolValue("hasAttachments", HasAttachments);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.Importance>("importance", Importance);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.Post>("inReplyTo", InReplyTo);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.Mention>("mentions", Mentions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient>("newParticipants", NewParticipants);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Importance>("importance", Importance);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Post>("inReplyTo", InReplyTo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Mention>("mentions", Mentions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.MultiValueLegacyExtendedProperty>("multiValueExtendedProperties", MultiValueExtendedProperties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient>("newParticipants", NewParticipants);
             writer.WriteDateTimeOffsetValue("receivedDateTime", ReceivedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.Recipient>("sender", Sender);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Recipient>("sender", Sender);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.SingleValueLegacyExtendedProperty>("singleValueExtendedProperties", SingleValueExtendedProperties);
         }
     }
 }

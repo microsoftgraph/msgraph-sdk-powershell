@@ -5,18 +5,18 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Represents an Autopilot flow event.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DeviceManagementAutopilotEvent : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class DeviceManagementAutopilotEvent : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Time spent in user ESP.</summary>
         public TimeSpan? AccountSetupDuration { get; set; }
         /// <summary>Deployment states for Autopilot devices</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState? AccountSetupStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState? AccountSetupStatus { get; set; }
         /// <summary>Autopilot deployment duration including enrollment.</summary>
         public TimeSpan? DeploymentDuration { get; set; }
         /// <summary>Deployment end time.</summary>
@@ -24,7 +24,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Deployment start time.</summary>
         public DateTimeOffset? DeploymentStartDateTime { get; set; }
         /// <summary>Deployment states for Autopilot devices</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState? DeploymentState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState? DeploymentState { get; set; }
         /// <summary>Total deployment duration from enrollment to Desktop screen.</summary>
         public TimeSpan? DeploymentTotalDuration { get; set; }
         /// <summary>Device id associated with the object</summary>
@@ -48,7 +48,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Time spent in device ESP.</summary>
         public TimeSpan? DeviceSetupDuration { get; set; }
         /// <summary>Deployment states for Autopilot devices</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState? DeviceSetupStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState? DeviceSetupStatus { get; set; }
         /// <summary>Enrollment failure details.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -60,9 +60,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Device enrollment start date.</summary>
         public DateTimeOffset? EnrollmentStartDateTime { get; set; }
         /// <summary>The enrollmentState property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EnrollmentState? EnrollmentState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EnrollmentState? EnrollmentState { get; set; }
         /// <summary>The enrollmentType property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsAutopilotEnrollmentType? EnrollmentType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsAutopilotEnrollmentType? EnrollmentType { get; set; }
         /// <summary>Time when the event occurred .</summary>
         public DateTimeOffset? EventDateTime { get; set; }
         /// <summary>Managed device name.</summary>
@@ -124,12 +124,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagementAutopilotEvent"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagementAutopilotEvent"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagementAutopilotEvent CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagementAutopilotEvent CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagementAutopilotEvent();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagementAutopilotEvent();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -140,21 +140,21 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "accountSetupDuration", n => { AccountSetupDuration = n.GetTimeSpanValue(); } },
-                { "accountSetupStatus", n => { AccountSetupStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState>(); } },
+                { "accountSetupStatus", n => { AccountSetupStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState>(); } },
                 { "deploymentDuration", n => { DeploymentDuration = n.GetTimeSpanValue(); } },
                 { "deploymentEndDateTime", n => { DeploymentEndDateTime = n.GetDateTimeOffsetValue(); } },
                 { "deploymentStartDateTime", n => { DeploymentStartDateTime = n.GetDateTimeOffsetValue(); } },
-                { "deploymentState", n => { DeploymentState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState>(); } },
+                { "deploymentState", n => { DeploymentState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState>(); } },
                 { "deploymentTotalDuration", n => { DeploymentTotalDuration = n.GetTimeSpanValue(); } },
                 { "deviceId", n => { DeviceId = n.GetStringValue(); } },
                 { "deviceRegisteredDateTime", n => { DeviceRegisteredDateTime = n.GetDateTimeOffsetValue(); } },
                 { "deviceSerialNumber", n => { DeviceSerialNumber = n.GetStringValue(); } },
                 { "deviceSetupDuration", n => { DeviceSetupDuration = n.GetTimeSpanValue(); } },
-                { "deviceSetupStatus", n => { DeviceSetupStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState>(); } },
+                { "deviceSetupStatus", n => { DeviceSetupStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState>(); } },
                 { "enrollmentFailureDetails", n => { EnrollmentFailureDetails = n.GetStringValue(); } },
                 { "enrollmentStartDateTime", n => { EnrollmentStartDateTime = n.GetDateTimeOffsetValue(); } },
-                { "enrollmentState", n => { EnrollmentState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EnrollmentState>(); } },
-                { "enrollmentType", n => { EnrollmentType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsAutopilotEnrollmentType>(); } },
+                { "enrollmentState", n => { EnrollmentState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EnrollmentState>(); } },
+                { "enrollmentType", n => { EnrollmentType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsAutopilotEnrollmentType>(); } },
                 { "eventDateTime", n => { EventDateTime = n.GetDateTimeOffsetValue(); } },
                 { "managedDeviceName", n => { ManagedDeviceName = n.GetStringValue(); } },
                 { "osVersion", n => { OsVersion = n.GetStringValue(); } },
@@ -174,21 +174,21 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteTimeSpanValue("accountSetupDuration", AccountSetupDuration);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState>("accountSetupStatus", AccountSetupStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState>("accountSetupStatus", AccountSetupStatus);
             writer.WriteTimeSpanValue("deploymentDuration", DeploymentDuration);
             writer.WriteDateTimeOffsetValue("deploymentEndDateTime", DeploymentEndDateTime);
             writer.WriteDateTimeOffsetValue("deploymentStartDateTime", DeploymentStartDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState>("deploymentState", DeploymentState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState>("deploymentState", DeploymentState);
             writer.WriteTimeSpanValue("deploymentTotalDuration", DeploymentTotalDuration);
             writer.WriteStringValue("deviceId", DeviceId);
             writer.WriteDateTimeOffsetValue("deviceRegisteredDateTime", DeviceRegisteredDateTime);
             writer.WriteStringValue("deviceSerialNumber", DeviceSerialNumber);
             writer.WriteTimeSpanValue("deviceSetupDuration", DeviceSetupDuration);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState>("deviceSetupStatus", DeviceSetupStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsAutopilotDeploymentState>("deviceSetupStatus", DeviceSetupStatus);
             writer.WriteStringValue("enrollmentFailureDetails", EnrollmentFailureDetails);
             writer.WriteDateTimeOffsetValue("enrollmentStartDateTime", EnrollmentStartDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EnrollmentState>("enrollmentState", EnrollmentState);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsAutopilotEnrollmentType>("enrollmentType", EnrollmentType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EnrollmentState>("enrollmentState", EnrollmentState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsAutopilotEnrollmentType>("enrollmentType", EnrollmentType);
             writer.WriteDateTimeOffsetValue("eventDateTime", EventDateTime);
             writer.WriteStringValue("managedDeviceName", ManagedDeviceName);
             writer.WriteStringValue("osVersion", OsVersion);

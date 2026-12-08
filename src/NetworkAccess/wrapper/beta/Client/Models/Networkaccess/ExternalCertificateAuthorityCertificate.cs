@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ExternalCertificateAuthorityCertificate : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Entity, IParsable
+    public partial class ExternalCertificateAuthorityCertificate : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The signed X.509 certificate in PEM format.</summary>
@@ -61,24 +61,24 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         public string OrganizationName { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TlsCertificateStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TlsCertificateStatus? Status { get; set; }
         /// <summary>The validity property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ValidityDate? Validity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ValidityDate? Validity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ValidityDate Validity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ValidityDate Validity { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ExternalCertificateAuthorityCertificate"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ExternalCertificateAuthorityCertificate"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ExternalCertificateAuthorityCertificate CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ExternalCertificateAuthorityCertificate CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ExternalCertificateAuthorityCertificate();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ExternalCertificateAuthorityCertificate();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -94,8 +94,8 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
                 { "commonName", n => { CommonName = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "organizationName", n => { OrganizationName = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TlsCertificateStatus>(); } },
-                { "validity", n => { Validity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ValidityDate>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ValidityDate.CreateFromDiscriminatorValue); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TlsCertificateStatus>(); } },
+                { "validity", n => { Validity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ValidityDate>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ValidityDate.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -112,8 +112,8 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
             writer.WriteStringValue("commonName", CommonName);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("organizationName", OrganizationName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.TlsCertificateStatus>("status", Status);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ValidityDate>("validity", Validity);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.TlsCertificateStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ValidityDate>("validity", Validity);
         }
     }
 }

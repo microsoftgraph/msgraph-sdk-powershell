@@ -5,31 +5,31 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class OrganizationalBranding : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingProperties, IParsable
+    public partial class OrganizationalBranding : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingProperties, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Add different branding based on a locale.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingLocalization>? Localizations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingLocalization>? Localizations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingLocalization> Localizations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingLocalization> Localizations { get; set; }
 #endif
         /// <summary>Collection of branding themes for the tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingTheme>? Themes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingTheme>? Themes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingTheme> Themes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingTheme> Themes { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBranding"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBranding"/> and sets the default values.
         /// </summary>
         public OrganizationalBranding() : base()
         {
@@ -38,12 +38,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBranding"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBranding"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBranding CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBranding CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBranding();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBranding();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -53,8 +53,8 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "localizations", n => { Localizations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingLocalization>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingLocalization.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "themes", n => { Themes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingTheme>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingTheme.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "localizations", n => { Localizations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingLocalization>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingLocalization.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "themes", n => { Themes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingTheme>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingTheme.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -65,8 +65,8 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingLocalization>("localizations", Localizations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingTheme>("themes", Themes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingLocalization>("localizations", Localizations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.OrganizationalBrandingTheme>("themes", Themes);
         }
     }
 }

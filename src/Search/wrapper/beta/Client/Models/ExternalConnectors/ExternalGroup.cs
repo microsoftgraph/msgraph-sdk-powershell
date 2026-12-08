@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ExternalGroup : global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity, IParsable
+    public partial class ExternalGroup : global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The description of the external group. Optional.</summary>
@@ -31,20 +31,20 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         /// <summary>A member added to an externalGroup. You can add Microsoft Entra users, Microsoft Entra groups, or other externalGroups as members.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Identity>? Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Identity>? Members { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Identity> Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Identity> Members { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalGroup"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalGroup"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalGroup CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalGroup CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ExternalGroup();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ExternalGroup();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,7 +56,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
             {
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Identity>(global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Identity.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Identity>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Identity.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
             base.Serialize(writer);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.Identity>("members", Members);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.Identity>("members", Members);
         }
     }
 }

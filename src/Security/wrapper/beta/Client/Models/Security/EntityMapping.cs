@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,7 +23,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityMapping"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityMapping"/> and sets the default values.
         /// </summary>
         public EntityMapping()
         {
@@ -32,32 +32,32 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityMapping"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityMapping"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityMapping CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityMapping CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.security.accountEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AccountEntityMapping(),
-                "#microsoft.graph.security.amazonResourceEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AmazonResourceEntityMapping(),
-                "#microsoft.graph.security.azureResourceEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AzureResourceEntityMapping(),
-                "#microsoft.graph.security.cloudApplicationEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CloudApplicationEntityMapping(),
-                "#microsoft.graph.security.dnsEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DnsEntityMapping(),
-                "#microsoft.graph.security.fileEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.FileEntityMapping(),
-                "#microsoft.graph.security.googleCloudResourceEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.GoogleCloudResourceEntityMapping(),
-                "#microsoft.graph.security.hostEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostEntityMapping(),
-                "#microsoft.graph.security.ipEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.IpEntityMapping(),
-                "#microsoft.graph.security.mailboxEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.MailboxEntityMapping(),
-                "#microsoft.graph.security.mailClusterEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.MailClusterEntityMapping(),
-                "#microsoft.graph.security.mailMessageEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.MailMessageEntityMapping(),
-                "#microsoft.graph.security.oAuthApplicationEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.OAuthApplicationEntityMapping(),
-                "#microsoft.graph.security.processEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ProcessEntityMapping(),
-                "#microsoft.graph.security.registryValueEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RegistryValueEntityMapping(),
-                "#microsoft.graph.security.securityGroupEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityGroupEntityMapping(),
-                "#microsoft.graph.security.urlEntityMapping" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UrlEntityMapping(),
-                _ => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EntityMapping(),
+                "#microsoft.graph.security.accountEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AccountEntityMapping(),
+                "#microsoft.graph.security.amazonResourceEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AmazonResourceEntityMapping(),
+                "#microsoft.graph.security.azureResourceEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AzureResourceEntityMapping(),
+                "#microsoft.graph.security.cloudApplicationEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CloudApplicationEntityMapping(),
+                "#microsoft.graph.security.dnsEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DnsEntityMapping(),
+                "#microsoft.graph.security.fileEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.FileEntityMapping(),
+                "#microsoft.graph.security.googleCloudResourceEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.GoogleCloudResourceEntityMapping(),
+                "#microsoft.graph.security.hostEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostEntityMapping(),
+                "#microsoft.graph.security.ipEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.IpEntityMapping(),
+                "#microsoft.graph.security.mailboxEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.MailboxEntityMapping(),
+                "#microsoft.graph.security.mailClusterEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.MailClusterEntityMapping(),
+                "#microsoft.graph.security.mailMessageEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.MailMessageEntityMapping(),
+                "#microsoft.graph.security.oAuthApplicationEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.OAuthApplicationEntityMapping(),
+                "#microsoft.graph.security.processEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ProcessEntityMapping(),
+                "#microsoft.graph.security.registryValueEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RegistryValueEntityMapping(),
+                "#microsoft.graph.security.securityGroupEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityGroupEntityMapping(),
+                "#microsoft.graph.security.urlEntityMapping" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UrlEntityMapping(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EntityMapping(),
             };
         }
         /// <summary>

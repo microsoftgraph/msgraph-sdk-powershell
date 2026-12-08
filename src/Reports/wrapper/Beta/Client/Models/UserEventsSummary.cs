@@ -5,15 +5,15 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class UserEventsSummary : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class UserEventsSummary : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The authMethod property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.UsageAuthMethod? AuthMethod { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UsageAuthMethod? AuthMethod { get; set; }
         /// <summary>The date and time (UTC) when the event occurred.  The DateTimeOffset type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? EventDateTime { get; set; }
         /// <summary>The specific reason why the event failed (if it was not successful.)</summary>
@@ -25,7 +25,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string FailureReason { get; set; }
 #endif
         /// <summary>The feature property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.FeatureType? Feature { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FeatureType? Feature { get; set; }
         /// <summary>Indicates whether the event was successful or not.</summary>
         public bool? IsSuccess { get; set; }
         /// <summary>The user display name, such as Adele Vance. Supports $filter (eq, startsWith) and $orderby.</summary>
@@ -47,12 +47,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserEventsSummary"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserEventsSummary"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserEventsSummary CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserEventsSummary CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserEventsSummary();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserEventsSummary();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,10 +62,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "authMethod", n => { AuthMethod = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UsageAuthMethod>(); } },
+                { "authMethod", n => { AuthMethod = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UsageAuthMethod>(); } },
                 { "eventDateTime", n => { EventDateTime = n.GetDateTimeOffsetValue(); } },
                 { "failureReason", n => { FailureReason = n.GetStringValue(); } },
-                { "feature", n => { Feature = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.FeatureType>(); } },
+                { "feature", n => { Feature = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FeatureType>(); } },
                 { "isSuccess", n => { IsSuccess = n.GetBoolValue(); } },
                 { "userDisplayName", n => { UserDisplayName = n.GetStringValue(); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
@@ -79,10 +79,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UsageAuthMethod>("authMethod", AuthMethod);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UsageAuthMethod>("authMethod", AuthMethod);
             writer.WriteDateTimeOffsetValue("eventDateTime", EventDateTime);
             writer.WriteStringValue("failureReason", FailureReason);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.FeatureType>("feature", Feature);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FeatureType>("feature", Feature);
             writer.WriteBoolValue("isSuccess", IsSuccess);
             writer.WriteStringValue("userDisplayName", UserDisplayName);
             writer.WriteStringValue("userPrincipalName", UserPrincipalName);

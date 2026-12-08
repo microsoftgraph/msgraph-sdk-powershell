@@ -5,21 +5,21 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// ServiceNow properties including the ServiceNow instanceUrl, connection credentials and other metadata.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class ServiceNowConnection : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class ServiceNowConnection : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Indicates the method used by Intune to authenticate with ServiceNow. Currently supports only web authentication with ServiceNow using the specified app id.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ServiceNowAuthenticationMethod? AuthenticationMethod { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ServiceNowAuthenticationMethod? AuthenticationMethod { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ServiceNowAuthenticationMethod AuthenticationMethod { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ServiceNowAuthenticationMethod AuthenticationMethod { get; set; }
 #endif
         /// <summary>Date Time when connection properties were created. The value cannot be modified and is automatically populated when the connection properties were entered.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -44,16 +44,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Date Time when incidents from ServiceNow were last queried</summary>
         public DateTimeOffset? LastQueriedDateTime { get; set; }
         /// <summary>Status of ServiceNow Connection</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ServiceNowConnectionStatus? ServiceNowConnectionStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ServiceNowConnectionStatus? ServiceNowConnectionStatus { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ServiceNowConnection"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ServiceNowConnection"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ServiceNowConnection CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ServiceNowConnection CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ServiceNowConnection();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ServiceNowConnection();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,13 +63,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "authenticationMethod", n => { AuthenticationMethod = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ServiceNowAuthenticationMethod>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ServiceNowAuthenticationMethod.CreateFromDiscriminatorValue); } },
+                { "authenticationMethod", n => { AuthenticationMethod = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ServiceNowAuthenticationMethod>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ServiceNowAuthenticationMethod.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "incidentApiUrl", n => { IncidentApiUrl = n.GetStringValue(); } },
                 { "instanceUrl", n => { InstanceUrl = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastQueriedDateTime", n => { LastQueriedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "serviceNowConnectionStatus", n => { ServiceNowConnectionStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ServiceNowConnectionStatus>(); } },
+                { "serviceNowConnectionStatus", n => { ServiceNowConnectionStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ServiceNowConnectionStatus>(); } },
             };
         }
         /// <summary>
@@ -80,13 +80,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ServiceNowAuthenticationMethod>("authenticationMethod", AuthenticationMethod);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ServiceNowAuthenticationMethod>("authenticationMethod", AuthenticationMethod);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("incidentApiUrl", IncidentApiUrl);
             writer.WriteStringValue("instanceUrl", InstanceUrl);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteDateTimeOffsetValue("lastQueriedDateTime", LastQueriedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ServiceNowConnectionStatus>("serviceNowConnectionStatus", ServiceNowConnectionStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ServiceNowConnectionStatus>("serviceNowConnectionStatus", ServiceNowConnectionStatus);
         }
     }
 }

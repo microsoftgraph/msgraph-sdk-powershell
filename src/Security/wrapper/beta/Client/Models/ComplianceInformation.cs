@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Collection of the certification controls associated with the certification.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.CertificationControl>? CertificationControls { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CertificationControl>? CertificationControls { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.CertificationControl> CertificationControls { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CertificationControl> CertificationControls { get; set; }
 #endif
         /// <summary>The name of the compliance certification, for example, ISO 27018:2014, GDPR, FedRAMP, and NIST 800-171.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.ComplianceInformation"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ComplianceInformation"/> and sets the default values.
         /// </summary>
         public ComplianceInformation()
         {
@@ -48,12 +48,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.ComplianceInformation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ComplianceInformation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.ComplianceInformation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ComplianceInformation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.ComplianceInformation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ComplianceInformation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,7 +63,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "certificationControls", n => { CertificationControls = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.CertificationControl>(global::Microsoft.Graph.PowerShell.Security.Client.Models.CertificationControl.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "certificationControls", n => { CertificationControls = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CertificationControl>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CertificationControl.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "certificationName", n => { CertificationName = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.CertificationControl>("certificationControls", CertificationControls);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.CertificationControl>("certificationControls", CertificationControls);
             writer.WriteStringValue("certificationName", CertificationName);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);

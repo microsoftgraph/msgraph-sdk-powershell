@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class BrowserSharedCookie : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class BrowserSharedCookie : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The comment for the shared cookie.</summary>
@@ -35,10 +35,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The history of modifications applied to the cookie.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookieHistory>? History { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookieHistory>? History { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookieHistory> History { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookieHistory> History { get; set; }
 #endif
         /// <summary>Controls whether a cookie is a host-only or domain cookie.</summary>
         public bool? HostOnly { get; set; }
@@ -53,10 +53,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The user who last modified the cookie.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>The date and time when the cookie was last modified.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -69,18 +69,18 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string Path { get; set; }
 #endif
         /// <summary>The sourceEnvironment property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookieSourceEnvironment? SourceEnvironment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookieSourceEnvironment? SourceEnvironment { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookieStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookieStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookie"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookie"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookie CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookie CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookie();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookie();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -94,14 +94,14 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "deletedDateTime", n => { DeletedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "history", n => { History = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookieHistory>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookieHistory.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "history", n => { History = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookieHistory>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookieHistory.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "hostOnly", n => { HostOnly = n.GetBoolValue(); } },
                 { "hostOrDomain", n => { HostOrDomain = n.GetStringValue(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "path", n => { Path = n.GetStringValue(); } },
-                { "sourceEnvironment", n => { SourceEnvironment = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookieSourceEnvironment>(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookieStatus>(); } },
+                { "sourceEnvironment", n => { SourceEnvironment = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookieSourceEnvironment>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookieStatus>(); } },
             };
         }
         /// <summary>
@@ -116,14 +116,14 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDateTimeOffsetValue("deletedDateTime", DeletedDateTime);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookieHistory>("history", History);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookieHistory>("history", History);
             writer.WriteBoolValue("hostOnly", HostOnly);
             writer.WriteStringValue("hostOrDomain", HostOrDomain);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("path", Path);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookieSourceEnvironment>("sourceEnvironment", SourceEnvironment);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.BrowserSharedCookieStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookieSourceEnvironment>("sourceEnvironment", SourceEnvironment);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.BrowserSharedCookieStatus>("status", Status);
         }
     }
 }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Notes.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Notes.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
         /// <summary>The createdByIdentity property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Notes.Client.Models.IdentitySet? CreatedByIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.IdentitySet? CreatedByIdentity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Notes.Client.Models.IdentitySet CreatedByIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.IdentitySet CreatedByIdentity { get; set; }
 #endif
         /// <summary>The createdTime property</summary>
         public DateTimeOffset? CreatedTime { get; set; }
@@ -55,20 +55,20 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
         /// <summary>The lastModifiedByIdentity property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Notes.Client.Models.IdentitySet? LastModifiedByIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.IdentitySet? LastModifiedByIdentity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Notes.Client.Models.IdentitySet LastModifiedByIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.IdentitySet LastModifiedByIdentity { get; set; }
 #endif
         /// <summary>The lastModifiedTime property</summary>
         public DateTimeOffset? LastModifiedTime { get; set; }
         /// <summary>The links property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Notes.Client.Models.NotebookLinks? Links { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.NotebookLinks? Links { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Notes.Client.Models.NotebookLinks Links { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.NotebookLinks Links { get; set; }
 #endif
         /// <summary>The name property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -111,9 +111,9 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
         public string Self { get; set; }
 #endif
         /// <summary>The userRole property</summary>
-        public global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenoteUserRole? UserRole { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenoteUserRole? UserRole { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Notes.Client.Models.CopyNotebookModel"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.CopyNotebookModel"/> and sets the default values.
         /// </summary>
         public CopyNotebookModel()
         {
@@ -122,12 +122,12 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Notes.Client.Models.CopyNotebookModel"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.CopyNotebookModel"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Notes.Client.Models.CopyNotebookModel CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.CopyNotebookModel CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Notes.Client.Models.CopyNotebookModel();
+            return new global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.CopyNotebookModel();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -138,21 +138,21 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "createdBy", n => { CreatedBy = n.GetStringValue(); } },
-                { "createdByIdentity", n => { CreatedByIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Notes.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Notes.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "createdByIdentity", n => { CreatedByIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdTime", n => { CreatedTime = n.GetDateTimeOffsetValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "isDefault", n => { IsDefault = n.GetBoolValue(); } },
                 { "isShared", n => { IsShared = n.GetBoolValue(); } },
                 { "lastModifiedBy", n => { LastModifiedBy = n.GetStringValue(); } },
-                { "lastModifiedByIdentity", n => { LastModifiedByIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Notes.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Notes.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "lastModifiedByIdentity", n => { LastModifiedByIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedTime", n => { LastModifiedTime = n.GetDateTimeOffsetValue(); } },
-                { "links", n => { Links = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Notes.Client.Models.NotebookLinks>(global::Microsoft.Graph.PowerShell.Notes.Client.Models.NotebookLinks.CreateFromDiscriminatorValue); } },
+                { "links", n => { Links = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.NotebookLinks>(global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.NotebookLinks.CreateFromDiscriminatorValue); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "sectionGroupsUrl", n => { SectionGroupsUrl = n.GetStringValue(); } },
                 { "sectionsUrl", n => { SectionsUrl = n.GetStringValue(); } },
                 { "self", n => { Self = n.GetStringValue(); } },
-                { "userRole", n => { UserRole = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenoteUserRole>(); } },
+                { "userRole", n => { UserRole = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenoteUserRole>(); } },
             };
         }
         /// <summary>
@@ -163,21 +163,21 @@ namespace Microsoft.Graph.PowerShell.Notes.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("createdBy", CreatedBy);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Notes.Client.Models.IdentitySet>("createdByIdentity", CreatedByIdentity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.IdentitySet>("createdByIdentity", CreatedByIdentity);
             writer.WriteDateTimeOffsetValue("createdTime", CreatedTime);
             writer.WriteStringValue("id", Id);
             writer.WriteBoolValue("isDefault", IsDefault);
             writer.WriteBoolValue("isShared", IsShared);
             writer.WriteStringValue("lastModifiedBy", LastModifiedBy);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Notes.Client.Models.IdentitySet>("lastModifiedByIdentity", LastModifiedByIdentity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.IdentitySet>("lastModifiedByIdentity", LastModifiedByIdentity);
             writer.WriteDateTimeOffsetValue("lastModifiedTime", LastModifiedTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Notes.Client.Models.NotebookLinks>("links", Links);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.NotebookLinks>("links", Links);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("sectionGroupsUrl", SectionGroupsUrl);
             writer.WriteStringValue("sectionsUrl", SectionsUrl);
             writer.WriteStringValue("self", Self);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Notes.Client.Models.OnenoteUserRole>("userRole", UserRole);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Notes.Client.Models.OnenoteUserRole>("userRole", UserRole);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AccessPackageSubject : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class AccessPackageSubject : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Not Supported.</summary>
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The connected organization of the subject. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ConnectedOrganization? ConnectedOrganization { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ConnectedOrganization? ConnectedOrganization { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ConnectedOrganization ConnectedOrganization { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ConnectedOrganization ConnectedOrganization { get; set; }
 #endif
         /// <summary>The identifier of the connected organization of the subject.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -79,7 +79,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         public string PrincipalName { get; set; }
 #endif
         /// <summary>The lifecycle of the subject user, if a guest. The possible values are: notDefined, notGoverned, governed, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageSubjectLifecycle? SubjectLifecycle { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageSubjectLifecycle? SubjectLifecycle { get; set; }
         /// <summary>The resource type of the subject.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -91,12 +91,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageSubject"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageSubject"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageSubject CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageSubject CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageSubject();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageSubject();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -108,14 +108,14 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             {
                 { "altSecId", n => { AltSecId = n.GetStringValue(); } },
                 { "cleanupScheduledDateTime", n => { CleanupScheduledDateTime = n.GetDateTimeOffsetValue(); } },
-                { "connectedOrganization", n => { ConnectedOrganization = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ConnectedOrganization>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ConnectedOrganization.CreateFromDiscriminatorValue); } },
+                { "connectedOrganization", n => { ConnectedOrganization = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ConnectedOrganization>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ConnectedOrganization.CreateFromDiscriminatorValue); } },
                 { "connectedOrganizationId", n => { ConnectedOrganizationId = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "email", n => { Email = n.GetStringValue(); } },
                 { "objectId", n => { ObjectId = n.GetStringValue(); } },
                 { "onPremisesSecurityIdentifier", n => { OnPremisesSecurityIdentifier = n.GetStringValue(); } },
                 { "principalName", n => { PrincipalName = n.GetStringValue(); } },
-                { "subjectLifecycle", n => { SubjectLifecycle = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageSubjectLifecycle>(); } },
+                { "subjectLifecycle", n => { SubjectLifecycle = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageSubjectLifecycle>(); } },
                 { "type", n => { Type = n.GetStringValue(); } },
             };
         }
@@ -129,14 +129,14 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("altSecId", AltSecId);
             writer.WriteDateTimeOffsetValue("cleanupScheduledDateTime", CleanupScheduledDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ConnectedOrganization>("connectedOrganization", ConnectedOrganization);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ConnectedOrganization>("connectedOrganization", ConnectedOrganization);
             writer.WriteStringValue("connectedOrganizationId", ConnectedOrganizationId);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("email", Email);
             writer.WriteStringValue("objectId", ObjectId);
             writer.WriteStringValue("onPremisesSecurityIdentifier", OnPremisesSecurityIdentifier);
             writer.WriteStringValue("principalName", PrincipalName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageSubjectLifecycle>("subjectLifecycle", SubjectLifecycle);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageSubjectLifecycle>("subjectLifecycle", SubjectLifecycle);
             writer.WriteStringValue("type", Type);
         }
     }

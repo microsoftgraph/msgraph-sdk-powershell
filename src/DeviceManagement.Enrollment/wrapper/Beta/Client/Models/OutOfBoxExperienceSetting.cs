@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models
 {
     /// <summary>
     /// The Windows Autopilot Deployment Profile settings used by the device for the out-of-box experience. Supports: $select, $top, $skip. $Search, $orderBy and $filter are not supported.
@@ -16,7 +16,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The deviceUsageType property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.WindowsDeviceUsageType? DeviceUsageType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.WindowsDeviceUsageType? DeviceUsageType { get; set; }
         /// <summary>When TRUE, the link that allows user to start over with a different account on company sign-in is hidden. When false, the link that allows user to start over with a different account on company sign-in is available. Default value is FALSE.</summary>
         public bool? EscapeLinkHidden { get; set; }
         /// <summary>When TRUE, EULA is hidden to the end user during OOBE. When FALSE, EULA is shown to the end user during OOBE. Default value is FALSE.</summary>
@@ -34,9 +34,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         /// <summary>When TRUE, privacy settings is hidden to the end user during OOBE. When FALSE, privacy settings is shown to the end user during OOBE. Default value is FALSE.</summary>
         public bool? PrivacySettingsHidden { get; set; }
         /// <summary>The userType property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.WindowsUserType? UserType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.WindowsUserType? UserType { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.OutOfBoxExperienceSetting"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.OutOfBoxExperienceSetting"/> and sets the default values.
         /// </summary>
         public OutOfBoxExperienceSetting()
         {
@@ -45,12 +45,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.OutOfBoxExperienceSetting"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.OutOfBoxExperienceSetting"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.OutOfBoxExperienceSetting CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.OutOfBoxExperienceSetting CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.OutOfBoxExperienceSetting();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.OutOfBoxExperienceSetting();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -60,13 +60,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "deviceUsageType", n => { DeviceUsageType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.WindowsDeviceUsageType>(); } },
+                { "deviceUsageType", n => { DeviceUsageType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.WindowsDeviceUsageType>(); } },
                 { "escapeLinkHidden", n => { EscapeLinkHidden = n.GetBoolValue(); } },
                 { "eulaHidden", n => { EulaHidden = n.GetBoolValue(); } },
                 { "keyboardSelectionPageSkipped", n => { KeyboardSelectionPageSkipped = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "privacySettingsHidden", n => { PrivacySettingsHidden = n.GetBoolValue(); } },
-                { "userType", n => { UserType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.WindowsUserType>(); } },
+                { "userType", n => { UserType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.WindowsUserType>(); } },
             };
         }
         /// <summary>
@@ -76,13 +76,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.WindowsDeviceUsageType>("deviceUsageType", DeviceUsageType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.WindowsDeviceUsageType>("deviceUsageType", DeviceUsageType);
             writer.WriteBoolValue("escapeLinkHidden", EscapeLinkHidden);
             writer.WriteBoolValue("eulaHidden", EulaHidden);
             writer.WriteBoolValue("keyboardSelectionPageSkipped", KeyboardSelectionPageSkipped);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteBoolValue("privacySettingsHidden", PrivacySettingsHidden);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.WindowsUserType>("userType", UserType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.WindowsUserType>("userType", UserType);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

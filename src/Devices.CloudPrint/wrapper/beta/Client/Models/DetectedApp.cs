@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models
 {
     /// <summary>
     /// A managed or unmanaged app that is installed on a managed device. Unmanaged apps will only appear for devices marked as corporate owned.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DetectedApp : global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Entity, IParsable
+    public partial class DetectedApp : global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Entity, IParsable
     {
         /// <summary>The number of devices that have installed this application</summary>
         public int? DeviceCount { get; set; }
@@ -26,13 +26,13 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>The devices that have the discovered application installed</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDevice>? ManagedDevices { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDevice>? ManagedDevices { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDevice> ManagedDevices { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDevice> ManagedDevices { get; set; }
 #endif
         /// <summary>Indicates the operating system / platform of the discovered application.  Some possible values are Windows, iOS, macOS. The default value is unknown (0).</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DetectedAppPlatformType? Platform { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DetectedAppPlatformType? Platform { get; set; }
         /// <summary>Indicates the publisher of the discovered application. For example: &apos;Microsoft&apos;.  The default value is an empty string.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -54,12 +54,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DetectedApp"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DetectedApp"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DetectedApp CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DetectedApp CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DetectedApp();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DetectedApp();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -71,8 +71,8 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
             {
                 { "deviceCount", n => { DeviceCount = n.GetIntValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "managedDevices", n => { ManagedDevices = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDevice>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDevice.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "platform", n => { Platform = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DetectedAppPlatformType>(); } },
+                { "managedDevices", n => { ManagedDevices = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDevice>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDevice.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "platform", n => { Platform = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DetectedAppPlatformType>(); } },
                 { "publisher", n => { Publisher = n.GetStringValue(); } },
                 { "sizeInByte", n => { SizeInByte = n.GetLongValue(); } },
                 { "version", n => { Version = n.GetStringValue(); } },
@@ -88,8 +88,8 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
             base.Serialize(writer);
             writer.WriteIntValue("deviceCount", DeviceCount);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDevice>("managedDevices", ManagedDevices);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DetectedAppPlatformType>("platform", Platform);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDevice>("managedDevices", ManagedDevices);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DetectedAppPlatformType>("platform", Platform);
             writer.WriteStringValue("publisher", Publisher);
             writer.WriteLongValue("sizeInByte", SizeInByte);
             writer.WriteStringValue("version", Version);

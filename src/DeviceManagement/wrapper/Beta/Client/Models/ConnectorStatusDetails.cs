@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Represent connector status
@@ -24,7 +24,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string ConnectorInstanceId { get; set; }
 #endif
         /// <summary>Connectors name for connector status</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorName? ConnectorName { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorName? ConnectorName { get; set; }
         /// <summary>Event datetime</summary>
         public DateTimeOffset? EventDateTime { get; set; }
         /// <summary>The OdataType property</summary>
@@ -36,9 +36,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Connector health state for connector status</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorHealthState? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorHealthState? Status { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorStatusDetails"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorStatusDetails"/> and sets the default values.
         /// </summary>
         public ConnectorStatusDetails()
         {
@@ -47,12 +47,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorStatusDetails"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorStatusDetails"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorStatusDetails CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorStatusDetails CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorStatusDetails();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorStatusDetails();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,10 +63,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "connectorInstanceId", n => { ConnectorInstanceId = n.GetStringValue(); } },
-                { "connectorName", n => { ConnectorName = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorName>(); } },
+                { "connectorName", n => { ConnectorName = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorName>(); } },
                 { "eventDateTime", n => { EventDateTime = n.GetDateTimeOffsetValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorHealthState>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorHealthState>(); } },
             };
         }
         /// <summary>
@@ -77,10 +77,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("connectorInstanceId", ConnectorInstanceId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorName>("connectorName", ConnectorName);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorName>("connectorName", ConnectorName);
             writer.WriteDateTimeOffsetValue("eventDateTime", EventDateTime);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ConnectorHealthState>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ConnectorHealthState>("status", Status);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

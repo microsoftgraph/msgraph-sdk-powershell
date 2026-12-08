@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,7 +23,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public List<string> NetworkNames { get; set; }
 #endif
         /// <summary>Provides the type of network used when signing in. The possible values are: intranet, extranet, namedNetwork, trusted, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.NetworkType? NetworkType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.NetworkType? NetworkType { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -33,7 +33,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.NetworkLocationDetail"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.NetworkLocationDetail"/> and sets the default values.
         /// </summary>
         public NetworkLocationDetail()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.NetworkLocationDetail"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.NetworkLocationDetail"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Reports.Client.Models.NetworkLocationDetail CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.NetworkLocationDetail CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.NetworkLocationDetail();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.NetworkLocationDetail();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -58,7 +58,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "networkNames", n => { NetworkNames = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "networkType", n => { NetworkType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.NetworkType>(); } },
+                { "networkType", n => { NetworkType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.NetworkType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
         }
@@ -70,7 +70,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("networkNames", NetworkNames);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.NetworkType>("networkType", NetworkType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.NetworkType>("networkType", NetworkType);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);
         }

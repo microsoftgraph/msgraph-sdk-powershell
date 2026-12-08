@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,14 +15,14 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManage
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The aggregation type of the impact. The possible values are: count, percentage, affectedCloudPcCount, affectedCloudPcPercentage, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AggregationType? AggregationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AggregationType? AggregationType { get; set; }
         /// <summary>The detail information of the impact. For example, if the Frontline Cloud PCs near concurrency limit alert is triggered, the details contain the impacted Frontline license SKU name, such as Windows 365 Frontline 2 vCPU/8GB/128GB, and the corresponding impacted value.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.KeyValuePair>? AlertImpactDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.KeyValuePair>? AlertImpactDetails { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.KeyValuePair> AlertImpactDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.KeyValuePair> AlertImpactDetails { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -35,7 +35,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManage
         /// <summary>The number value of the impact. For the aggregation types of count and affectedCloudPcCount, the value indicates the number of affected instances. For example, 6 affectedCloudPcCount means that six Cloud PCs are affected. For the aggregation types of percentage and affectedCloudPcPercentage, the value indicates the percent of affected instances. For example, 12 affectedCloudPcPercentage means that 12% of Cloud PCs are affected.</summary>
         public int? Value { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertImpact"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertImpact"/> and sets the default values.
         /// </summary>
         public AlertImpact()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManage
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertImpact"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertImpact"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertImpact CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertImpact CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AlertImpact();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AlertImpact();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,8 +59,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManage
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "aggregationType", n => { AggregationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AggregationType>(); } },
-                { "alertImpactDetails", n => { AlertImpactDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "aggregationType", n => { AggregationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AggregationType>(); } },
+                { "alertImpactDetails", n => { AlertImpactDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "value", n => { Value = n.GetIntValue(); } },
             };
@@ -72,8 +72,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManage
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceManagement.AggregationType>("aggregationType", AggregationType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.KeyValuePair>("alertImpactDetails", AlertImpactDetails);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagement.AggregationType>("aggregationType", AggregationType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.KeyValuePair>("alertImpactDetails", AlertImpactDetails);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteIntValue("value", Value);
             writer.WriteAdditionalData(AdditionalData);

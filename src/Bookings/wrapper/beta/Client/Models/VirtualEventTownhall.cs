@@ -5,53 +5,53 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class VirtualEventTownhall : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEvent, IParsable
+    public partial class VirtualEventTownhall : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEvent, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The audience to whom the town hall is visible. The possible values are: everyone, organization, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MeetingAudience? Audience { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MeetingAudience? Audience { get; set; }
         /// <summary>The capacity property</summary>
         public int? Capacity { get; set; }
         /// <summary>Identity information of the coorganizers of the town hall.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CommunicationsUserIdentity>? CoOrganizers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CommunicationsUserIdentity>? CoOrganizers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CommunicationsUserIdentity> CoOrganizers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CommunicationsUserIdentity> CoOrganizers { get; set; }
 #endif
         /// <summary>The attendees invited to the town hall. The supported identities are: communicationsUserIdentity and communicationsGuestIdentity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity>? InvitedAttendees { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity>? InvitedAttendees { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity> InvitedAttendees { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity> InvitedAttendees { get; set; }
 #endif
         /// <summary>Indicates whether the town hall is only open to invited people and groups within your organization. The isInviteOnly property can only be true if the value of the audience property is set to organization.</summary>
         public bool? IsInviteOnly { get; set; }
         /// <summary>Registration configuration of the town hall.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventTownhallRegistrationConfiguration? RegistrationConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventTownhallRegistrationConfiguration? RegistrationConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventTownhallRegistrationConfiguration RegistrationConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventTownhallRegistrationConfiguration RegistrationConfiguration { get; set; }
 #endif
         /// <summary>Registration records of the town hall.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventRegistration>? Registrations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventRegistration>? Registrations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventRegistration> Registrations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventRegistration> Registrations { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventTownhall"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventTownhall"/> and sets the default values.
         /// </summary>
         public VirtualEventTownhall() : base()
         {
@@ -60,12 +60,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventTownhall"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventTownhall"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventTownhall CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventTownhall CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventTownhall();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventTownhall();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -75,13 +75,13 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "audience", n => { Audience = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MeetingAudience>(); } },
+                { "audience", n => { Audience = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MeetingAudience>(); } },
                 { "capacity", n => { Capacity = n.GetIntValue(); } },
-                { "coOrganizers", n => { CoOrganizers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CommunicationsUserIdentity>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CommunicationsUserIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "invitedAttendees", n => { InvitedAttendees = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "coOrganizers", n => { CoOrganizers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CommunicationsUserIdentity>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CommunicationsUserIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "invitedAttendees", n => { InvitedAttendees = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isInviteOnly", n => { IsInviteOnly = n.GetBoolValue(); } },
-                { "registrationConfiguration", n => { RegistrationConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventTownhallRegistrationConfiguration>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventTownhallRegistrationConfiguration.CreateFromDiscriminatorValue); } },
-                { "registrations", n => { Registrations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventRegistration>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventRegistration.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "registrationConfiguration", n => { RegistrationConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventTownhallRegistrationConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventTownhallRegistrationConfiguration.CreateFromDiscriminatorValue); } },
+                { "registrations", n => { Registrations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventRegistration>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventRegistration.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -92,13 +92,13 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MeetingAudience>("audience", Audience);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MeetingAudience>("audience", Audience);
             writer.WriteIntValue("capacity", Capacity);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.CommunicationsUserIdentity>("coOrganizers", CoOrganizers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Identity>("invitedAttendees", InvitedAttendees);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.CommunicationsUserIdentity>("coOrganizers", CoOrganizers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Identity>("invitedAttendees", InvitedAttendees);
             writer.WriteBoolValue("isInviteOnly", IsInviteOnly);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventTownhallRegistrationConfiguration>("registrationConfiguration", RegistrationConfiguration);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.VirtualEventRegistration>("registrations", Registrations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventTownhallRegistrationConfiguration>("registrationConfiguration", RegistrationConfiguration);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.VirtualEventRegistration>("registrations", Registrations);
         }
     }
 }

@@ -50,7 +50,7 @@ public sealed class BusinessScenarioDirectiveMigrationTests
             Assert.False(CmdletConfigurator.IsSuppressed(httpMethod, path, config, apiVersion: "beta"));
             var naming = Naming.Resolve(new OperationInfo(httpMethod, path, Kind: kind), config, apiVersion: "beta");
             Assert.Equal(expectedVerb, naming.VerbName);
-            Assert.Equal(expectedNoun, naming.Noun);
+            Assert.Equal(ProfileNames.For(expectedNoun, "beta"), naming.Noun);
         }
     }
 

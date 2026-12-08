@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,44 +15,44 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityG
         /// <summary>The accessReviews property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSet? AccessReviews { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSet? AccessReviews { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSet AccessReviews { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSet AccessReviews { get; set; }
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The appConsent property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AppConsentApprovalRoute? AppConsent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AppConsentApprovalRoute? AppConsent { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AppConsentApprovalRoute AppConsent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AppConsentApprovalRoute AppConsent { get; set; }
 #endif
         /// <summary>The catalogs property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageCatalog>? Catalogs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageCatalog>? Catalogs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageCatalog> Catalogs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageCatalog> Catalogs { get; set; }
 #endif
         /// <summary>The entitlementManagement property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.EntitlementManagement? EntitlementManagement { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.EntitlementManagement? EntitlementManagement { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.EntitlementManagement EntitlementManagement { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.EntitlementManagement EntitlementManagement { get; set; }
 #endif
         /// <summary>The lifecycleWorkflows property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowsContainer? LifecycleWorkflows { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowsContainer? LifecycleWorkflows { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowsContainer LifecycleWorkflows { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowsContainer LifecycleWorkflows { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -65,45 +65,45 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityG
         /// <summary>The permissionsAnalytics property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsAnalyticsAggregation? PermissionsAnalytics { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsAnalyticsAggregation? PermissionsAnalytics { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsAnalyticsAggregation PermissionsAnalytics { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsAnalyticsAggregation PermissionsAnalytics { get; set; }
 #endif
         /// <summary>The permissionsManagement property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsManagement? PermissionsManagement { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsManagement? PermissionsManagement { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsManagement PermissionsManagement { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsManagement PermissionsManagement { get; set; }
 #endif
         /// <summary>The privilegedAccess property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedAccessRoot? PrivilegedAccess { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedAccessRoot? PrivilegedAccess { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedAccessRoot PrivilegedAccess { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedAccessRoot PrivilegedAccess { get; set; }
 #endif
         /// <summary>The roleManagementAlerts property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleManagementAlert? RoleManagementAlerts { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleManagementAlert? RoleManagementAlerts { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleManagementAlert RoleManagementAlerts { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleManagementAlert RoleManagementAlerts { get; set; }
 #endif
         /// <summary>The termsOfUse property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.TermsOfUseContainer? TermsOfUse { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.TermsOfUseContainer? TermsOfUse { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.TermsOfUseContainer TermsOfUse { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.TermsOfUseContainer TermsOfUse { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.IdentityGovernance"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.IdentityGovernance"/> and sets the default values.
         /// </summary>
         public IdentityGovernance()
         {
@@ -112,12 +112,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityG
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.IdentityGovernance"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.IdentityGovernance"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.IdentityGovernance CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.IdentityGovernance CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.IdentityGovernance();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.IdentityGovernance();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -127,17 +127,17 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityG
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "accessReviews", n => { AccessReviews = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSet>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSet.CreateFromDiscriminatorValue); } },
-                { "appConsent", n => { AppConsent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AppConsentApprovalRoute>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AppConsentApprovalRoute.CreateFromDiscriminatorValue); } },
-                { "catalogs", n => { Catalogs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageCatalog>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageCatalog.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "entitlementManagement", n => { EntitlementManagement = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.EntitlementManagement>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.EntitlementManagement.CreateFromDiscriminatorValue); } },
-                { "lifecycleWorkflows", n => { LifecycleWorkflows = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowsContainer>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowsContainer.CreateFromDiscriminatorValue); } },
+                { "accessReviews", n => { AccessReviews = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSet>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSet.CreateFromDiscriminatorValue); } },
+                { "appConsent", n => { AppConsent = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AppConsentApprovalRoute>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AppConsentApprovalRoute.CreateFromDiscriminatorValue); } },
+                { "catalogs", n => { Catalogs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageCatalog>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageCatalog.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "entitlementManagement", n => { EntitlementManagement = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.EntitlementManagement>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.EntitlementManagement.CreateFromDiscriminatorValue); } },
+                { "lifecycleWorkflows", n => { LifecycleWorkflows = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowsContainer>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowsContainer.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "permissionsAnalytics", n => { PermissionsAnalytics = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsAnalyticsAggregation>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsAnalyticsAggregation.CreateFromDiscriminatorValue); } },
-                { "permissionsManagement", n => { PermissionsManagement = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsManagement>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsManagement.CreateFromDiscriminatorValue); } },
-                { "privilegedAccess", n => { PrivilegedAccess = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedAccessRoot>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedAccessRoot.CreateFromDiscriminatorValue); } },
-                { "roleManagementAlerts", n => { RoleManagementAlerts = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleManagementAlert>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleManagementAlert.CreateFromDiscriminatorValue); } },
-                { "termsOfUse", n => { TermsOfUse = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.TermsOfUseContainer>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.TermsOfUseContainer.CreateFromDiscriminatorValue); } },
+                { "permissionsAnalytics", n => { PermissionsAnalytics = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsAnalyticsAggregation>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsAnalyticsAggregation.CreateFromDiscriminatorValue); } },
+                { "permissionsManagement", n => { PermissionsManagement = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsManagement>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsManagement.CreateFromDiscriminatorValue); } },
+                { "privilegedAccess", n => { PrivilegedAccess = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedAccessRoot>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedAccessRoot.CreateFromDiscriminatorValue); } },
+                { "roleManagementAlerts", n => { RoleManagementAlerts = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleManagementAlert>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleManagementAlert.CreateFromDiscriminatorValue); } },
+                { "termsOfUse", n => { TermsOfUse = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.TermsOfUseContainer>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.TermsOfUseContainer.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -147,17 +147,17 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityG
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSet>("accessReviews", AccessReviews);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AppConsentApprovalRoute>("appConsent", AppConsent);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageCatalog>("catalogs", Catalogs);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.EntitlementManagement>("entitlementManagement", EntitlementManagement);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowsContainer>("lifecycleWorkflows", LifecycleWorkflows);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSet>("accessReviews", AccessReviews);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AppConsentApprovalRoute>("appConsent", AppConsent);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageCatalog>("catalogs", Catalogs);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.EntitlementManagement>("entitlementManagement", EntitlementManagement);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IdentityGovernance.LifecycleWorkflowsContainer>("lifecycleWorkflows", LifecycleWorkflows);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsAnalyticsAggregation>("permissionsAnalytics", PermissionsAnalytics);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PermissionsManagement>("permissionsManagement", PermissionsManagement);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PrivilegedAccessRoot>("privilegedAccess", PrivilegedAccess);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleManagementAlert>("roleManagementAlerts", RoleManagementAlerts);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.TermsOfUseContainer>("termsOfUse", TermsOfUse);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsAnalyticsAggregation>("permissionsAnalytics", PermissionsAnalytics);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PermissionsManagement>("permissionsManagement", PermissionsManagement);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PrivilegedAccessRoot>("privilegedAccess", PrivilegedAccess);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleManagementAlert>("roleManagementAlerts", RoleManagementAlerts);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.TermsOfUseContainer>("termsOfUse", TermsOfUse);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

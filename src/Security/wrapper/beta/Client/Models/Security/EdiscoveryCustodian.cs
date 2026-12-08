@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EdiscoveryCustodian : global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DataSourceContainer, IParsable
+    public partial class EdiscoveryCustodian : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DataSourceContainer, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Date and time the custodian acknowledged a hold notification.</summary>
@@ -25,37 +25,37 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Operation entity that represents the latest indexing for the custodian.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryIndexOperation? LastIndexOperation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryIndexOperation? LastIndexOperation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryIndexOperation LastIndexOperation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryIndexOperation LastIndexOperation { get; set; }
 #endif
         /// <summary>Data source entity for SharePoint sites associated with the custodian.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SiteSource>? SiteSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SiteSource>? SiteSources { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SiteSource> SiteSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SiteSource> SiteSources { get; set; }
 #endif
         /// <summary>Data source entity for groups associated with the custodian.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UnifiedGroupSource>? UnifiedGroupSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UnifiedGroupSource>? UnifiedGroupSources { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UnifiedGroupSource> UnifiedGroupSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UnifiedGroupSource> UnifiedGroupSources { get; set; }
 #endif
         /// <summary>Data source entity for a custodian. This is the container for a custodian&apos;s mailbox and OneDrive for Business site.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UserSource>? UserSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UserSource>? UserSources { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UserSource> UserSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UserSource> UserSources { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCustodian"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCustodian"/> and sets the default values.
         /// </summary>
         public EdiscoveryCustodian() : base()
         {
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCustodian"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCustodian"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCustodian CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCustodian CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryCustodian();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryCustodian();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -81,10 +81,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             {
                 { "acknowledgedDateTime", n => { AcknowledgedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "email", n => { Email = n.GetStringValue(); } },
-                { "lastIndexOperation", n => { LastIndexOperation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryIndexOperation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryIndexOperation.CreateFromDiscriminatorValue); } },
-                { "siteSources", n => { SiteSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SiteSource>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SiteSource.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "unifiedGroupSources", n => { UnifiedGroupSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UnifiedGroupSource>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UnifiedGroupSource.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "userSources", n => { UserSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UserSource>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UserSource.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "lastIndexOperation", n => { LastIndexOperation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryIndexOperation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryIndexOperation.CreateFromDiscriminatorValue); } },
+                { "siteSources", n => { SiteSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SiteSource>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SiteSource.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "unifiedGroupSources", n => { UnifiedGroupSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UnifiedGroupSource>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UnifiedGroupSource.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userSources", n => { UserSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UserSource>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UserSource.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -97,10 +97,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("acknowledgedDateTime", AcknowledgedDateTime);
             writer.WriteStringValue("email", Email);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryIndexOperation>("lastIndexOperation", LastIndexOperation);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SiteSource>("siteSources", SiteSources);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UnifiedGroupSource>("unifiedGroupSources", UnifiedGroupSources);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.UserSource>("userSources", UserSources);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryIndexOperation>("lastIndexOperation", LastIndexOperation);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SiteSource>("siteSources", SiteSources);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UnifiedGroupSource>("unifiedGroupSources", UnifiedGroupSources);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.UserSource>("userSources", UserSources);
         }
     }
 }

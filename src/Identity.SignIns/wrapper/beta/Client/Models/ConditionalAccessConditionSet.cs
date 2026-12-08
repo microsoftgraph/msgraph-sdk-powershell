@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,78 +17,78 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The agentContext property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAgentContext? AgentContext { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAgentContext? AgentContext { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAgentContext AgentContext { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAgentContext AgentContext { get; set; }
 #endif
         /// <summary>Agent identity risk levels included in the policy. The possible values are: low, medium, high, unknownFutureValue. This enumeration is multivalued.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAgentIdRiskLevels? AgentIdRiskLevels { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAgentIdRiskLevels? AgentIdRiskLevels { get; set; }
         /// <summary>The agents property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAgents? Agents { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAgents? Agents { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAgents Agents { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAgents Agents { get; set; }
 #endif
         /// <summary>Applications and user actions included in and excluded from the policy. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessApplications? Applications { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessApplications? Applications { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessApplications Applications { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessApplications Applications { get; set; }
 #endif
         /// <summary>Authentication flows included in the policy scope. For more information, see Conditional Access: Authentication flows.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAuthenticationFlows? AuthenticationFlows { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAuthenticationFlows? AuthenticationFlows { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAuthenticationFlows AuthenticationFlows { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAuthenticationFlows AuthenticationFlows { get; set; }
 #endif
         /// <summary>Client applications (service principals and workload identities) included in and excluded from the policy. Either users or clientApplications is required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessClientApplications? ClientApplications { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessClientApplications? ClientApplications { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessClientApplications ClientApplications { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessClientApplications ClientApplications { get; set; }
 #endif
         /// <summary>Client application types included in the policy. The possible values are: all, browser, mobileAppsAndDesktopClients, exchangeActiveSync, easSupported, other. Required.  The easUnsupported enumeration member is deprecated in favor of exchangeActiveSync, which includes EAS supported and unsupported platforms.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessClientApp?>? ClientAppTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessClientApp?>? ClientAppTypes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessClientApp?> ClientAppTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessClientApp?> ClientAppTypes { get; set; }
 #endif
         /// <summary>Devices in the policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessDevices? Devices { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessDevices? Devices { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessDevices Devices { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessDevices Devices { get; set; }
 #endif
         /// <summary>Device states in the policy. To be deprecated and removed. Use the devices property instead.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessDeviceStates? DeviceStates { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessDeviceStates? DeviceStates { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessDeviceStates DeviceStates { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessDeviceStates DeviceStates { get; set; }
 #endif
         /// <summary>Insider risk levels included in the policy. The possible values are: minor, moderate, elevated, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessInsiderRiskLevels? InsiderRiskLevels { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessInsiderRiskLevels? InsiderRiskLevels { get; set; }
         /// <summary>Locations included in and excluded from the policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessLocations? Locations { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessLocations? Locations { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessLocations Locations { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessLocations Locations { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -101,45 +101,45 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Platforms included in and excluded from the policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPlatforms? Platforms { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPlatforms? Platforms { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPlatforms Platforms { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPlatforms Platforms { get; set; }
 #endif
         /// <summary>Service principal risk levels included in the policy. The possible values are: low, medium, high, none, unknownFutureValue.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel?>? ServicePrincipalRiskLevels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel?>? ServicePrincipalRiskLevels { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel?> ServicePrincipalRiskLevels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel?> ServicePrincipalRiskLevels { get; set; }
 #endif
         /// <summary>Sign-in risk levels included in the policy. The possible values are: low, medium, high, hidden, none, unknownFutureValue. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel?>? SignInRiskLevels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel?>? SignInRiskLevels { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel?> SignInRiskLevels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel?> SignInRiskLevels { get; set; }
 #endif
         /// <summary>User risk levels included in the policy. The possible values are: low, medium, high, hidden, none, unknownFutureValue. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel?>? UserRiskLevels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel?>? UserRiskLevels { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel?> UserRiskLevels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel?> UserRiskLevels { get; set; }
 #endif
         /// <summary>Users, groups, and roles included in and excluded from the policy. Either users or clientApplications is required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessUsers? Users { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessUsers? Users { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessUsers Users { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessUsers Users { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessConditionSet"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessConditionSet"/> and sets the default values.
         /// </summary>
         public ConditionalAccessConditionSet()
         {
@@ -148,12 +148,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessConditionSet"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessConditionSet"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessConditionSet CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessConditionSet CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessConditionSet();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessConditionSet();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -163,23 +163,23 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "agentContext", n => { AgentContext = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAgentContext>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAgentContext.CreateFromDiscriminatorValue); } },
-                { "agentIdRiskLevels", n => { AgentIdRiskLevels = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAgentIdRiskLevels>(); } },
-                { "agents", n => { Agents = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAgents>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAgents.CreateFromDiscriminatorValue); } },
-                { "applications", n => { Applications = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessApplications>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessApplications.CreateFromDiscriminatorValue); } },
-                { "authenticationFlows", n => { AuthenticationFlows = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAuthenticationFlows>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAuthenticationFlows.CreateFromDiscriminatorValue); } },
-                { "clientAppTypes", n => { ClientAppTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessClientApp>()?.AsList(); } },
-                { "clientApplications", n => { ClientApplications = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessClientApplications>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessClientApplications.CreateFromDiscriminatorValue); } },
-                { "deviceStates", n => { DeviceStates = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessDeviceStates>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessDeviceStates.CreateFromDiscriminatorValue); } },
-                { "devices", n => { Devices = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessDevices>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessDevices.CreateFromDiscriminatorValue); } },
-                { "insiderRiskLevels", n => { InsiderRiskLevels = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessInsiderRiskLevels>(); } },
-                { "locations", n => { Locations = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessLocations>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessLocations.CreateFromDiscriminatorValue); } },
+                { "agentContext", n => { AgentContext = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAgentContext>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAgentContext.CreateFromDiscriminatorValue); } },
+                { "agentIdRiskLevels", n => { AgentIdRiskLevels = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAgentIdRiskLevels>(); } },
+                { "agents", n => { Agents = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAgents>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAgents.CreateFromDiscriminatorValue); } },
+                { "applications", n => { Applications = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessApplications>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessApplications.CreateFromDiscriminatorValue); } },
+                { "authenticationFlows", n => { AuthenticationFlows = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAuthenticationFlows>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAuthenticationFlows.CreateFromDiscriminatorValue); } },
+                { "clientAppTypes", n => { ClientAppTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessClientApp>()?.AsList(); } },
+                { "clientApplications", n => { ClientApplications = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessClientApplications>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessClientApplications.CreateFromDiscriminatorValue); } },
+                { "deviceStates", n => { DeviceStates = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessDeviceStates>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessDeviceStates.CreateFromDiscriminatorValue); } },
+                { "devices", n => { Devices = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessDevices>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessDevices.CreateFromDiscriminatorValue); } },
+                { "insiderRiskLevels", n => { InsiderRiskLevels = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessInsiderRiskLevels>(); } },
+                { "locations", n => { Locations = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessLocations>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessLocations.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "platforms", n => { Platforms = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPlatforms>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPlatforms.CreateFromDiscriminatorValue); } },
-                { "servicePrincipalRiskLevels", n => { ServicePrincipalRiskLevels = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel>()?.AsList(); } },
-                { "signInRiskLevels", n => { SignInRiskLevels = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel>()?.AsList(); } },
-                { "userRiskLevels", n => { UserRiskLevels = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel>()?.AsList(); } },
-                { "users", n => { Users = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessUsers>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessUsers.CreateFromDiscriminatorValue); } },
+                { "platforms", n => { Platforms = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPlatforms>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPlatforms.CreateFromDiscriminatorValue); } },
+                { "servicePrincipalRiskLevels", n => { ServicePrincipalRiskLevels = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel>()?.AsList(); } },
+                { "signInRiskLevels", n => { SignInRiskLevels = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel>()?.AsList(); } },
+                { "userRiskLevels", n => { UserRiskLevels = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel>()?.AsList(); } },
+                { "users", n => { Users = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessUsers>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessUsers.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -189,23 +189,23 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAgentContext>("agentContext", AgentContext);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAgentIdRiskLevels>("agentIdRiskLevels", AgentIdRiskLevels);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAgents>("agents", Agents);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessApplications>("applications", Applications);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessAuthenticationFlows>("authenticationFlows", AuthenticationFlows);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessClientApplications>("clientApplications", ClientApplications);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessClientApp>("clientAppTypes", ClientAppTypes);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessDevices>("devices", Devices);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessDeviceStates>("deviceStates", DeviceStates);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessInsiderRiskLevels>("insiderRiskLevels", InsiderRiskLevels);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessLocations>("locations", Locations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAgentContext>("agentContext", AgentContext);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAgentIdRiskLevels>("agentIdRiskLevels", AgentIdRiskLevels);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAgents>("agents", Agents);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessApplications>("applications", Applications);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessAuthenticationFlows>("authenticationFlows", AuthenticationFlows);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessClientApplications>("clientApplications", ClientApplications);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessClientApp>("clientAppTypes", ClientAppTypes);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessDevices>("devices", Devices);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessDeviceStates>("deviceStates", DeviceStates);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessInsiderRiskLevels>("insiderRiskLevels", InsiderRiskLevels);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessLocations>("locations", Locations);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessPlatforms>("platforms", Platforms);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel>("servicePrincipalRiskLevels", ServicePrincipalRiskLevels);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel>("signInRiskLevels", SignInRiskLevels);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RiskLevel>("userRiskLevels", UserRiskLevels);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessUsers>("users", Users);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessPlatforms>("platforms", Platforms);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel>("servicePrincipalRiskLevels", ServicePrincipalRiskLevels);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel>("signInRiskLevels", SignInRiskLevels);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RiskLevel>("userRiskLevels", UserRiskLevels);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessUsers>("users", Users);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

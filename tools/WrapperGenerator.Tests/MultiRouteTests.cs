@@ -249,8 +249,8 @@ public sealed class MultiRouteTests
         var files = await Generate(document, [group], apiVersion, useCollisionData: true);
 
         Assert.Equal(3, files.Count);
-        Assert.Contains("RootList", files["GetMgWidget.g.cs"]);
-        Assert.Contains("ParentList", files["GetMgWidget.g.cs"]);
+        Assert.Contains("RootList", files[ProfileNames.For("GetMgWidget.g.cs", apiVersion)]);
+        Assert.Contains("ParentList", files[ProfileNames.For("GetMgWidget.g.cs", apiVersion)]);
     }
 
     [Fact]
@@ -261,10 +261,10 @@ public sealed class MultiRouteTests
         var v1 = await Generate(document, [group], apiVersion: "v1.0");
         var beta = await Generate(document, [group], apiVersion: "beta");
 
-        Assert.Equal(v1.Keys.Order(), beta.Keys.Order());
+        Assert.Equal(v1.Keys.Select(name => ProfileNames.For(name, "beta")).Order(), beta.Keys.Order());
         foreach (var file in v1)
-            Assert.Equal(file.Value.Replace("GetRequestAdapter(\"v1.0\")", "GetRequestAdapter(\"beta\")",
-                StringComparison.Ordinal), beta[file.Key]);
+            Assert.Equal(ProfileNames.For(file.Value.Replace("GetRequestAdapter(\"v1.0\")", "GetRequestAdapter(\"beta\")",
+                StringComparison.Ordinal), "beta"), beta[ProfileNames.For(file.Key, "beta")]);
     }
 
     [Theory]
@@ -289,9 +289,9 @@ public sealed class MultiRouteTests
                     await new PowerShellWrapperGenerationService(document, shared, NullLogger.Instance, profile, entries)
                         .GenerateAsync(CancellationToken.None);
 
-                Assert.True(File.Exists(Path.Combine(output, "GetMgWidget.g.cs")));
+                Assert.True(File.Exists(Path.Combine(output, ProfileNames.For("GetMgWidget.g.cs", profile))));
                 // This path is oracle-suppressed in v1.0, but not beta; authored rules are shared.
-                Assert.Equal(profile == "beta", File.Exists(Path.Combine(output, "GetMgGroupSetting.g.cs")));
+                Assert.Equal(profile == "beta", File.Exists(Path.Combine(output, ProfileNames.For("GetMgGroupSetting.g.cs", profile))));
             }
         }
         finally

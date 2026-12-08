@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TeamsApp : global::Microsoft.Graph.PowerShell.Applications.Client.Models.Entity, IParsable
+    public partial class TeamsApp : global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The details for each version of the app.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.TeamsAppDefinition>? AppDefinitions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TeamsAppDefinition>? AppDefinitions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.TeamsAppDefinition> AppDefinitions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TeamsAppDefinition> AppDefinitions { get; set; }
 #endif
         /// <summary>The name of the catalog app provided by the app developer in the Microsoft Teams zip app package.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -29,7 +29,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>The method of distribution for the app. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.TeamsAppDistributionMethod? DistributionMethod { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TeamsAppDistributionMethod? DistributionMethod { get; set; }
         /// <summary>The ID of the catalog provided by the app developer in the Microsoft Teams zip app package.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -41,12 +41,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.TeamsApp"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TeamsApp"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Applications.Client.Models.TeamsApp CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TeamsApp CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.TeamsApp();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TeamsApp();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,9 +56,9 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "appDefinitions", n => { AppDefinitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.TeamsAppDefinition>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.TeamsAppDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "appDefinitions", n => { AppDefinitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TeamsAppDefinition>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TeamsAppDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "distributionMethod", n => { DistributionMethod = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.TeamsAppDistributionMethod>(); } },
+                { "distributionMethod", n => { DistributionMethod = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TeamsAppDistributionMethod>(); } },
                 { "externalId", n => { ExternalId = n.GetStringValue(); } },
             };
         }
@@ -70,9 +70,9 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.TeamsAppDefinition>("appDefinitions", AppDefinitions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TeamsAppDefinition>("appDefinitions", AppDefinitions);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.TeamsAppDistributionMethod>("distributionMethod", DistributionMethod);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TeamsAppDistributionMethod>("distributionMethod", DistributionMethod);
             writer.WriteStringValue("externalId", ExternalId);
         }
     }

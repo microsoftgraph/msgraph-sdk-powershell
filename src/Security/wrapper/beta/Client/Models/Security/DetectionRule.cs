@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DetectionRule : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class DetectionRule : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Name of the user or application that created the rule. Read-only. Supports $filter (eq, ne, not, in, startsWith, endsWith, contains).</summary>
@@ -33,10 +33,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The detectionAction property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionAction? DetectionAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionAction? DetectionAction { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionAction DetectionAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionAction DetectionAction { get; set; }
 #endif
         /// <summary>Internal detector identifier. Deprecated. This property will be removed from this resource on 2026-10-01.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -69,38 +69,38 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Runtime execution details for the most recent rule run. Supports $filter on the following nested properties:String: lastRunDetails/failureReason  supports eq, ne, not, in, startsWith, endsWith, contains.DateTimeOffset: lastRunDetails/lastRunDateTime  supports eq, ne, not, le, ge, lt, gt.Enum: lastRunDetails/status, lastRunDetails/errorCode  each supports eq, ne, not, in.Deprecated. This property will be removed from this resource on 2026-10-01. Runtime execution details aren&apos;t exposed in the v1.0 API.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RunDetails? LastRunDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RunDetails? LastRunDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RunDetails LastRunDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RunDetails LastRunDetails { get; set; }
 #endif
         /// <summary>The queryCondition property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.QueryCondition? QueryCondition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.QueryCondition? QueryCondition { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.QueryCondition QueryCondition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.QueryCondition QueryCondition { get; set; }
 #endif
         /// <summary>The schedule property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RuleSchedule? Schedule { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RuleSchedule? Schedule { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RuleSchedule Schedule { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RuleSchedule Schedule { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionRuleStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionRuleStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionRule"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionRule"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionRule CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionRule CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionRule();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionRule();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -113,16 +113,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "createdBy", n => { CreatedBy = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "detectionAction", n => { DetectionAction = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionAction.CreateFromDiscriminatorValue); } },
+                { "detectionAction", n => { DetectionAction = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionAction.CreateFromDiscriminatorValue); } },
                 { "detectorId", n => { DetectorId = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
                 { "lastModifiedBy", n => { LastModifiedBy = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "lastRunDetails", n => { LastRunDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RunDetails>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RunDetails.CreateFromDiscriminatorValue); } },
-                { "queryCondition", n => { QueryCondition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.QueryCondition>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.QueryCondition.CreateFromDiscriminatorValue); } },
-                { "schedule", n => { Schedule = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RuleSchedule>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RuleSchedule.CreateFromDiscriminatorValue); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionRuleStatus>(); } },
+                { "lastRunDetails", n => { LastRunDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RunDetails>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RunDetails.CreateFromDiscriminatorValue); } },
+                { "queryCondition", n => { QueryCondition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.QueryCondition>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.QueryCondition.CreateFromDiscriminatorValue); } },
+                { "schedule", n => { Schedule = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RuleSchedule>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RuleSchedule.CreateFromDiscriminatorValue); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionRuleStatus>(); } },
             };
         }
         /// <summary>
@@ -136,16 +136,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteStringValue("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionAction>("detectionAction", DetectionAction);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionAction>("detectionAction", DetectionAction);
             writer.WriteStringValue("detectorId", DetectorId);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteBoolValue("isEnabled", IsEnabled);
             writer.WriteStringValue("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RunDetails>("lastRunDetails", LastRunDetails);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.QueryCondition>("queryCondition", QueryCondition);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.RuleSchedule>("schedule", Schedule);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetectionRuleStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RunDetails>("lastRunDetails", LastRunDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.QueryCondition>("queryCondition", QueryCondition);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.RuleSchedule>("schedule", Schedule);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetectionRuleStatus>("status", Status);
         }
     }
 }

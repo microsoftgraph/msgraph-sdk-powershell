@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The user experience analytics device performance entity contains device boot performance details.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class UserExperienceAnalyticsDevicePerformance : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class UserExperienceAnalyticsDevicePerformance : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Average (mean) number of Blue Screens per device in the last 30 days. Valid values 0 to 9999999</summary>
         public double? AverageBlueScreens { get; set; }
@@ -36,13 +36,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string DeviceName { get; set; }
 #endif
         /// <summary>The diskType property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DiskType? DiskType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DiskType? DiskType { get; set; }
         /// <summary>The user experience analytics device group policy boot time in milliseconds.</summary>
         public int? GroupPolicyBootTimeInMs { get; set; }
         /// <summary>The user experience analytics device group policy login time in milliseconds.</summary>
         public int? GroupPolicyLoginTimeInMs { get; set; }
         /// <summary>The healthStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsHealthState? HealthStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsHealthState? HealthStatus { get; set; }
         /// <summary>The user experience analytics device login score.</summary>
         public int? LoginScore { get; set; }
         /// <summary>The user experience analytics device manufacturer.</summary>
@@ -80,12 +80,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsDevicePerformance"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsDevicePerformance"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsDevicePerformance CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsDevicePerformance CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsDevicePerformance();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsDevicePerformance();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -103,10 +103,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "coreLoginTimeInMs", n => { CoreLoginTimeInMs = n.GetIntValue(); } },
                 { "deviceCount", n => { DeviceCount = n.GetLongValue(); } },
                 { "deviceName", n => { DeviceName = n.GetStringValue(); } },
-                { "diskType", n => { DiskType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DiskType>(); } },
+                { "diskType", n => { DiskType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DiskType>(); } },
                 { "groupPolicyBootTimeInMs", n => { GroupPolicyBootTimeInMs = n.GetIntValue(); } },
                 { "groupPolicyLoginTimeInMs", n => { GroupPolicyLoginTimeInMs = n.GetIntValue(); } },
-                { "healthStatus", n => { HealthStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsHealthState>(); } },
+                { "healthStatus", n => { HealthStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsHealthState>(); } },
                 { "loginScore", n => { LoginScore = n.GetIntValue(); } },
                 { "manufacturer", n => { Manufacturer = n.GetStringValue(); } },
                 { "model", n => { Model = n.GetStringValue(); } },
@@ -133,10 +133,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteIntValue("coreLoginTimeInMs", CoreLoginTimeInMs);
             writer.WriteLongValue("deviceCount", DeviceCount);
             writer.WriteStringValue("deviceName", DeviceName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DiskType>("diskType", DiskType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DiskType>("diskType", DiskType);
             writer.WriteIntValue("groupPolicyBootTimeInMs", GroupPolicyBootTimeInMs);
             writer.WriteIntValue("groupPolicyLoginTimeInMs", GroupPolicyLoginTimeInMs);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsHealthState>("healthStatus", HealthStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsHealthState>("healthStatus", HealthStatus);
             writer.WriteIntValue("loginScore", LoginScore);
             writer.WriteStringValue("manufacturer", Manufacturer);
             writer.WriteStringValue("model", Model);

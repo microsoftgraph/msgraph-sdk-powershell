@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -41,13 +41,13 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Property that represents an access token&apos;s unique identifier and the time when the token was issued.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.TokenDetails? TokenDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.TokenDetails? TokenDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.TokenDetails TokenDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.TokenDetails TokenDetails { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.LinkableIdentifiers"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.LinkableIdentifiers"/> and sets the default values.
         /// </summary>
         public LinkableIdentifiers()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.LinkableIdentifiers"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.LinkableIdentifiers"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Reports.Client.Models.LinkableIdentifiers CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.LinkableIdentifiers CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.LinkableIdentifiers();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.LinkableIdentifiers();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,7 +74,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 { "deviceId", n => { DeviceId = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "sessionId", n => { SessionId = n.GetStringValue(); } },
-                { "tokenDetails", n => { TokenDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.TokenDetails>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.TokenDetails.CreateFromDiscriminatorValue); } },
+                { "tokenDetails", n => { TokenDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.TokenDetails>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.TokenDetails.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -87,7 +87,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             writer.WriteStringValue("deviceId", DeviceId);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("sessionId", SessionId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.TokenDetails>("tokenDetails", TokenDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.TokenDetails>("tokenDetails", TokenDetails);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

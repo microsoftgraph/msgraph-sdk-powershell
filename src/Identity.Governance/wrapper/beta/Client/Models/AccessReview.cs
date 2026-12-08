@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AccessReview : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class AccessReview : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The business flow template identifier. Required on create. This value is case sensitive.</summary>
@@ -23,18 +23,18 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The user who created this review.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserIdentity? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserIdentity? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserIdentity CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserIdentity CreatedBy { get; set; }
 #endif
         /// <summary>The collection of decisions for this access review.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewDecision>? Decisions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewDecision>? Decisions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewDecision> Decisions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewDecision> Decisions { get; set; }
 #endif
         /// <summary>The description provided by the access review creator, to show to the reviewers.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -57,34 +57,34 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The collection of access reviews instances past, present, and future, if this object is a recurring access review.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReview>? Instances { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReview>? Instances { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReview> Instances { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReview> Instances { get; set; }
 #endif
         /// <summary>The collection of decisions for the caller, if the caller is a reviewer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewDecision>? MyDecisions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewDecision>? MyDecisions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewDecision> MyDecisions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewDecision> MyDecisions { get; set; }
 #endif
         /// <summary>The object for which the access review is reviewing the access rights assignments. This identity can be the group for the review of memberships of users in a group, or the app for a review of assignments of users to an application. Required on create.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Identity? ReviewedEntity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Identity? ReviewedEntity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Identity ReviewedEntity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Identity ReviewedEntity { get; set; }
 #endif
         /// <summary>The collection of reviewers for an access review, if access review reviewerType is of type delegated.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewReviewer>? Reviewers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewReviewer>? Reviewers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewReviewer> Reviewers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewReviewer> Reviewers { get; set; }
 #endif
         /// <summary>The relationship type of reviewer to the target object, one of: self, delegated, entityOwners. Required on create.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -97,10 +97,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The settings of an accessReview, see type definition below.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSettings? Settings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSettings? Settings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSettings Settings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSettings Settings { get; set; }
 #endif
         /// <summary>The date and time when the review is scheduled to be start. This date can be in the future.  Required on create.</summary>
         public DateTimeOffset? StartDateTime { get; set; }
@@ -115,12 +115,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReview"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReview"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReview CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReview CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReview();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReview();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -131,17 +131,17 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "businessFlowTemplateId", n => { BusinessFlowTemplateId = n.GetStringValue(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserIdentity>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserIdentity.CreateFromDiscriminatorValue); } },
-                { "decisions", n => { Decisions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewDecision>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewDecision.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserIdentity>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserIdentity.CreateFromDiscriminatorValue); } },
+                { "decisions", n => { Decisions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewDecision>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewDecision.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "endDateTime", n => { EndDateTime = n.GetDateTimeOffsetValue(); } },
-                { "instances", n => { Instances = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReview>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReview.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "myDecisions", n => { MyDecisions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewDecision>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewDecision.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "reviewedEntity", n => { ReviewedEntity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Identity.CreateFromDiscriminatorValue); } },
+                { "instances", n => { Instances = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReview>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReview.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "myDecisions", n => { MyDecisions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewDecision>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewDecision.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "reviewedEntity", n => { ReviewedEntity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Identity.CreateFromDiscriminatorValue); } },
                 { "reviewerType", n => { ReviewerType = n.GetStringValue(); } },
-                { "reviewers", n => { Reviewers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewReviewer>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewReviewer.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSettings>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSettings.CreateFromDiscriminatorValue); } },
+                { "reviewers", n => { Reviewers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewReviewer>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewReviewer.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSettings>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSettings.CreateFromDiscriminatorValue); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
                 { "status", n => { Status = n.GetStringValue(); } },
             };
@@ -155,17 +155,17 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("businessFlowTemplateId", BusinessFlowTemplateId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.UserIdentity>("createdBy", CreatedBy);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewDecision>("decisions", Decisions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.UserIdentity>("createdBy", CreatedBy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewDecision>("decisions", Decisions);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateTimeOffsetValue("endDateTime", EndDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReview>("instances", Instances);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewDecision>("myDecisions", MyDecisions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Identity>("reviewedEntity", ReviewedEntity);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewReviewer>("reviewers", Reviewers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReview>("instances", Instances);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewDecision>("myDecisions", MyDecisions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Identity>("reviewedEntity", ReviewedEntity);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewReviewer>("reviewers", Reviewers);
             writer.WriteStringValue("reviewerType", ReviewerType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessReviewSettings>("settings", Settings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessReviewSettings>("settings", Settings);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
             writer.WriteStringValue("status", Status);
         }

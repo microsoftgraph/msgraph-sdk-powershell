@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -47,9 +47,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string RelatedDetailsUrl { get; set; }
 #endif
         /// <summary>The severity property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostReputationRuleSeverity? Severity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostReputationRuleSeverity? Severity { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostReputationRule"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostReputationRule"/> and sets the default values.
         /// </summary>
         public HostReputationRule()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostReputationRule"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostReputationRule"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostReputationRule CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostReputationRule CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostReputationRule();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostReputationRule();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -77,7 +77,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "relatedDetailsUrl", n => { RelatedDetailsUrl = n.GetStringValue(); } },
-                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostReputationRuleSeverity>(); } },
+                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostReputationRuleSeverity>(); } },
             };
         }
         /// <summary>
@@ -91,7 +91,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("relatedDetailsUrl", RelatedDetailsUrl);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostReputationRuleSeverity>("severity", Severity);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostReputationRuleSeverity>("severity", Severity);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

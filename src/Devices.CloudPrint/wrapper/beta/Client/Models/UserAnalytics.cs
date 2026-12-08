@@ -5,38 +5,38 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class UserAnalytics : global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Entity, IParsable
+    public partial class UserAnalytics : global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The collection of work activities that a user spent time on during and outside of working hours. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ActivityStatistics>? ActivityStatistics { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ActivityStatistics>? ActivityStatistics { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ActivityStatistics> ActivityStatistics { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ActivityStatistics> ActivityStatistics { get; set; }
 #endif
         /// <summary>The current settings for a user to use the analytics API.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Settings? Settings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Settings? Settings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Settings Settings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Settings Settings { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.UserAnalytics"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.UserAnalytics"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.UserAnalytics CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.UserAnalytics CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.UserAnalytics();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.UserAnalytics();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -46,8 +46,8 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "activityStatistics", n => { ActivityStatistics = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ActivityStatistics>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ActivityStatistics.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Settings>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Settings.CreateFromDiscriminatorValue); } },
+                { "activityStatistics", n => { ActivityStatistics = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ActivityStatistics>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ActivityStatistics.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Settings>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Settings.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -58,8 +58,8 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ActivityStatistics>("activityStatistics", ActivityStatistics);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Settings>("settings", Settings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ActivityStatistics>("activityStatistics", ActivityStatistics);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Settings>("settings", Settings);
         }
     }
 }

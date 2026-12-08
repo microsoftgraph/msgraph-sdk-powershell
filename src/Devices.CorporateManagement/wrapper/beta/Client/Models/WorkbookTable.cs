@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WorkbookTable : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Entity, IParsable
+    public partial class WorkbookTable : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The list of all the columns in the table. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableColumn>? Columns { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableColumn>? Columns { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableColumn> Columns { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableColumn> Columns { get; set; }
 #endif
         /// <summary>Indicates whether the first column contains special formatting.</summary>
         public bool? HighlightFirstColumn { get; set; }
@@ -43,10 +43,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The list of all the rows in the table. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableRow>? Rows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableRow>? Rows { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableRow> Rows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableRow> Rows { get; set; }
 #endif
         /// <summary>Indicates whether the columns show banded formatting in which odd columns are highlighted differently from even ones to make reading the table easier.</summary>
         public bool? ShowBandedColumns { get; set; }
@@ -61,10 +61,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The sorting for the table. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableSort? Sort { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableSort? Sort { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableSort Sort { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableSort Sort { get; set; }
 #endif
         /// <summary>A constant value that represents the Table style. The possible values are: TableStyleLight1 through TableStyleLight21, TableStyleMedium1 through TableStyleMedium28, TableStyleStyleDark1 through TableStyleStyleDark11. A custom user-defined style present in the workbook can also be specified.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -77,20 +77,20 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The worksheet containing the current table. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookWorksheet? Worksheet { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookWorksheet? Worksheet { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookWorksheet Worksheet { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookWorksheet Worksheet { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTable"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTable"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTable CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTable CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTable();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTable();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -100,20 +100,20 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "columns", n => { Columns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableColumn>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableColumn.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "columns", n => { Columns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableColumn>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableColumn.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "highlightFirstColumn", n => { HighlightFirstColumn = n.GetBoolValue(); } },
                 { "highlightLastColumn", n => { HighlightLastColumn = n.GetBoolValue(); } },
                 { "legacyId", n => { LegacyId = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "rows", n => { Rows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableRow>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableRow.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "rows", n => { Rows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableRow>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableRow.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "showBandedColumns", n => { ShowBandedColumns = n.GetBoolValue(); } },
                 { "showBandedRows", n => { ShowBandedRows = n.GetBoolValue(); } },
                 { "showFilterButton", n => { ShowFilterButton = n.GetBoolValue(); } },
                 { "showHeaders", n => { ShowHeaders = n.GetBoolValue(); } },
                 { "showTotals", n => { ShowTotals = n.GetBoolValue(); } },
-                { "sort", n => { Sort = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableSort>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableSort.CreateFromDiscriminatorValue); } },
+                { "sort", n => { Sort = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableSort>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableSort.CreateFromDiscriminatorValue); } },
                 { "style", n => { Style = n.GetStringValue(); } },
-                { "worksheet", n => { Worksheet = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookWorksheet>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookWorksheet.CreateFromDiscriminatorValue); } },
+                { "worksheet", n => { Worksheet = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookWorksheet>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookWorksheet.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -124,20 +124,20 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableColumn>("columns", Columns);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableColumn>("columns", Columns);
             writer.WriteBoolValue("highlightFirstColumn", HighlightFirstColumn);
             writer.WriteBoolValue("highlightLastColumn", HighlightLastColumn);
             writer.WriteStringValue("legacyId", LegacyId);
             writer.WriteStringValue("name", Name);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableRow>("rows", Rows);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableRow>("rows", Rows);
             writer.WriteBoolValue("showBandedColumns", ShowBandedColumns);
             writer.WriteBoolValue("showBandedRows", ShowBandedRows);
             writer.WriteBoolValue("showFilterButton", ShowFilterButton);
             writer.WriteBoolValue("showHeaders", ShowHeaders);
             writer.WriteBoolValue("showTotals", ShowTotals);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookTableSort>("sort", Sort);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookTableSort>("sort", Sort);
             writer.WriteStringValue("style", Style);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.WorkbookWorksheet>("worksheet", Worksheet);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.WorkbookWorksheet>("worksheet", Worksheet);
         }
     }
 }

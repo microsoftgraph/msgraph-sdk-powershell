@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SharePointIdentity : global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Identity, IParsable
+    public partial class SharePointIdentity : global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Identity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The sign in name of the SharePoint identity.</summary>
@@ -21,7 +21,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         public string LoginName { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.SharePointIdentity"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.SharePointIdentity"/> and sets the default values.
         /// </summary>
         public SharePointIdentity() : base()
         {
@@ -30,12 +30,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.SharePointIdentity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.SharePointIdentity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.SharePointIdentity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.SharePointIdentity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.SharePointIdentity();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.SharePointIdentity();
         }
         /// <summary>
         /// The deserialization information for the current model

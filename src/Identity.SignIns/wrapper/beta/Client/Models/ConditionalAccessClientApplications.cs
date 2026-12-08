@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Filter that defines rules based on custom security attribute tags to include/exclude agent identities in the policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessFilter? AgentIdServicePrincipalFilter { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessFilter? AgentIdServicePrincipalFilter { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessFilter AgentIdServicePrincipalFilter { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessFilter AgentIdServicePrincipalFilter { get; set; }
 #endif
         /// <summary>Agent identity object IDs excluded from the policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -65,13 +65,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Filter that defines the dynamic-servicePrincipal-syntax rule to include/exclude service principals. A filter can use custom security attributes to include/exclude service principals.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessFilter? ServicePrincipalFilter { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessFilter? ServicePrincipalFilter { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessFilter ServicePrincipalFilter { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessFilter ServicePrincipalFilter { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessClientApplications"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessClientApplications"/> and sets the default values.
         /// </summary>
         public ConditionalAccessClientApplications()
         {
@@ -80,12 +80,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessClientApplications"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessClientApplications"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessClientApplications CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessClientApplications CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessClientApplications();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessClientApplications();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -95,13 +95,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "agentIdServicePrincipalFilter", n => { AgentIdServicePrincipalFilter = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessFilter>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessFilter.CreateFromDiscriminatorValue); } },
+                { "agentIdServicePrincipalFilter", n => { AgentIdServicePrincipalFilter = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessFilter>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessFilter.CreateFromDiscriminatorValue); } },
                 { "excludeAgentIdServicePrincipals", n => { ExcludeAgentIdServicePrincipals = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "excludeServicePrincipals", n => { ExcludeServicePrincipals = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "includeAgentIdServicePrincipals", n => { IncludeAgentIdServicePrincipals = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "includeServicePrincipals", n => { IncludeServicePrincipals = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "servicePrincipalFilter", n => { ServicePrincipalFilter = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessFilter>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessFilter.CreateFromDiscriminatorValue); } },
+                { "servicePrincipalFilter", n => { ServicePrincipalFilter = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessFilter>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessFilter.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -111,13 +111,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessFilter>("agentIdServicePrincipalFilter", AgentIdServicePrincipalFilter);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessFilter>("agentIdServicePrincipalFilter", AgentIdServicePrincipalFilter);
             writer.WriteCollectionOfPrimitiveValues<string>("excludeAgentIdServicePrincipals", ExcludeAgentIdServicePrincipals);
             writer.WriteCollectionOfPrimitiveValues<string>("excludeServicePrincipals", ExcludeServicePrincipals);
             writer.WriteCollectionOfPrimitiveValues<string>("includeAgentIdServicePrincipals", IncludeAgentIdServicePrincipals);
             writer.WriteCollectionOfPrimitiveValues<string>("includeServicePrincipals", IncludeServicePrincipals);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessFilter>("servicePrincipalFilter", ServicePrincipalFilter);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessFilter>("servicePrincipalFilter", ServicePrincipalFilter);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

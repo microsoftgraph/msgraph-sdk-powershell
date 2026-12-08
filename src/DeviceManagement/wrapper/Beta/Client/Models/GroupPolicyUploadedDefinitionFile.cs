@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The entity represents an ADMX (Administrative Template) XML file uploaded by Administrator. The ADMX file contains a collection of group policy definitions and their locations by category path. The group policy definition file also contains the languages supported as determined by the language dependent ADML (Administrative Template) language files.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class GroupPolicyUploadedDefinitionFile : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinitionFile, IParsable
+    public partial class GroupPolicyUploadedDefinitionFile : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinitionFile, IParsable
     {
         /// <summary>The contents of the uploaded ADMX file.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -32,25 +32,25 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The list of operations on the uploaded ADMX file.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperation>? GroupPolicyOperations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperation>? GroupPolicyOperations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperation> GroupPolicyOperations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperation> GroupPolicyOperations { get; set; }
 #endif
         /// <summary>The list of ADML files associated with the uploaded ADMX file.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyUploadedLanguageFile>? GroupPolicyUploadedLanguageFiles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyUploadedLanguageFile>? GroupPolicyUploadedLanguageFiles { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyUploadedLanguageFile> GroupPolicyUploadedLanguageFiles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyUploadedLanguageFile> GroupPolicyUploadedLanguageFiles { get; set; }
 #endif
         /// <summary>Type of Group Policy uploaded definition file status.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFileStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFileStatus? Status { get; set; }
         /// <summary>The uploaded time of the uploaded ADMX file.</summary>
         public DateTimeOffset? UploadDateTime { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFile"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFile"/> and sets the default values.
         /// </summary>
         public GroupPolicyUploadedDefinitionFile() : base()
         {
@@ -59,12 +59,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFile();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFile();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,9 +76,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             {
                 { "content", n => { Content = n.GetByteArrayValue(); } },
                 { "defaultLanguageCode", n => { DefaultLanguageCode = n.GetStringValue(); } },
-                { "groupPolicyOperations", n => { GroupPolicyOperations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperation>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "groupPolicyUploadedLanguageFiles", n => { GroupPolicyUploadedLanguageFiles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyUploadedLanguageFile>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyUploadedLanguageFile.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFileStatus>(); } },
+                { "groupPolicyOperations", n => { GroupPolicyOperations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperation>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "groupPolicyUploadedLanguageFiles", n => { GroupPolicyUploadedLanguageFiles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyUploadedLanguageFile>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyUploadedLanguageFile.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFileStatus>(); } },
                 { "uploadDateTime", n => { UploadDateTime = n.GetDateTimeOffsetValue(); } },
             };
         }
@@ -92,9 +92,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             base.Serialize(writer);
             writer.WriteByteArrayValue("content", Content);
             writer.WriteStringValue("defaultLanguageCode", DefaultLanguageCode);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyOperation>("groupPolicyOperations", GroupPolicyOperations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyUploadedLanguageFile>("groupPolicyUploadedLanguageFiles", GroupPolicyUploadedLanguageFiles);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFileStatus>("status", Status);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyOperation>("groupPolicyOperations", GroupPolicyOperations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyUploadedLanguageFile>("groupPolicyUploadedLanguageFiles", GroupPolicyUploadedLanguageFiles);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyUploadedDefinitionFileStatus>("status", Status);
             writer.WriteDateTimeOffsetValue("uploadDateTime", UploadDateTime);
         }
     }

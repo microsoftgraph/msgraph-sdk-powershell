@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The user experience analytics battery health os performance entity contains battery related information for all operating system versions in their organization.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class UserExperienceAnalyticsBatteryHealthOsPerformance : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class UserExperienceAnalyticsBatteryHealthOsPerformance : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Number of active devices for that os version. Valid values 0 to 2147483647</summary>
         public int? ActiveDevices { get; set; }
@@ -40,7 +40,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string OsBuildNumber { get; set; }
 #endif
         /// <summary>The osHealthStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsHealthState? OsHealthStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsHealthState? OsHealthStatus { get; set; }
         /// <summary>Version of the operating system.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -52,12 +52,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsBatteryHealthOsPerformance"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsBatteryHealthOsPerformance"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsBatteryHealthOsPerformance CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsBatteryHealthOsPerformance CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsBatteryHealthOsPerformance();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsBatteryHealthOsPerformance();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -77,7 +77,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "medianMaxCapacityPercentage", n => { MedianMaxCapacityPercentage = n.GetIntValue(); } },
                 { "osBatteryHealthScore", n => { OsBatteryHealthScore = n.GetIntValue(); } },
                 { "osBuildNumber", n => { OsBuildNumber = n.GetStringValue(); } },
-                { "osHealthStatus", n => { OsHealthStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsHealthState>(); } },
+                { "osHealthStatus", n => { OsHealthStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsHealthState>(); } },
                 { "osVersion", n => { OsVersion = n.GetStringValue(); } },
             };
         }
@@ -99,7 +99,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteIntValue("medianMaxCapacityPercentage", MedianMaxCapacityPercentage);
             writer.WriteIntValue("osBatteryHealthScore", OsBatteryHealthScore);
             writer.WriteStringValue("osBuildNumber", OsBuildNumber);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsHealthState>("osHealthStatus", OsHealthStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsHealthState>("osHealthStatus", OsHealthStatus);
             writer.WriteStringValue("osVersion", OsVersion);
         }
     }

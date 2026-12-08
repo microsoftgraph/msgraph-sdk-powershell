@@ -6,7 +6,7 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Financials.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Financials.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -18,10 +18,10 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The address property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.PostalAddressType? Address { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PostalAddressType? Address { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.PostalAddressType Address { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PostalAddressType Address { get; set; }
 #endif
         /// <summary>The birthDate property</summary>
         public Date? BirthDate { get; set; }
@@ -114,10 +114,10 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The picture property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture>? Picture { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture>? Picture { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture> Picture { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture> Picture { get; set; }
 #endif
         /// <summary>The statisticsGroupCode property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -146,7 +146,7 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The terminationDate property</summary>
         public Date? TerminationDate { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Financials.Client.Models.Employee"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Employee"/> and sets the default values.
         /// </summary>
         public Employee()
         {
@@ -155,12 +155,12 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Financials.Client.Models.Employee"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Employee"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Financials.Client.Models.Employee CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Employee CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Financials.Client.Models.Employee();
+            return new global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Employee();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -170,7 +170,7 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "address", n => { Address = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PostalAddressType>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.PostalAddressType.CreateFromDiscriminatorValue); } },
+                { "address", n => { Address = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PostalAddressType>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PostalAddressType.CreateFromDiscriminatorValue); } },
                 { "birthDate", n => { BirthDate = n.GetDateValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "email", n => { Email = n.GetStringValue(); } },
@@ -185,7 +185,7 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "personalEmail", n => { PersonalEmail = n.GetStringValue(); } },
                 { "phoneNumber", n => { PhoneNumber = n.GetStringValue(); } },
-                { "picture", n => { Picture = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "picture", n => { Picture = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "statisticsGroupCode", n => { StatisticsGroupCode = n.GetStringValue(); } },
                 { "status", n => { Status = n.GetStringValue(); } },
                 { "surname", n => { Surname = n.GetStringValue(); } },
@@ -199,7 +199,7 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.PostalAddressType>("address", Address);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PostalAddressType>("address", Address);
             writer.WriteDateValue("birthDate", BirthDate);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("email", Email);
@@ -214,7 +214,7 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("personalEmail", PersonalEmail);
             writer.WriteStringValue("phoneNumber", PhoneNumber);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture>("picture", Picture);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture>("picture", Picture);
             writer.WriteStringValue("statisticsGroupCode", StatisticsGroupCode);
             writer.WriteStringValue("status", Status);
             writer.WriteStringValue("surname", Surname);

@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PlannerPlanConfiguration : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Entity, IParsable
+    public partial class PlannerPlanConfiguration : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>List the buckets that should be created in the plan.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationBucketDefinition>? Buckets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationBucketDefinition>? Buckets { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationBucketDefinition> Buckets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationBucketDefinition> Buckets { get; set; }
 #endif
         /// <summary>The identity of the creator of the plan configuration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet CreatedBy { get; set; }
 #endif
         /// <summary>The date and time when the plan configuration was created. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -41,30 +41,30 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>The identity of the user who last modified the plan configuration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>The date and time when the plan configuration was last modified. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Localized names for the plan configuration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationLocalization>? Localizations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationLocalization>? Localizations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationLocalization> Localizations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationLocalization> Localizations { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,13 +74,13 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "buckets", n => { Buckets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationBucketDefinition>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationBucketDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "buckets", n => { Buckets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationBucketDefinition>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationBucketDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "defaultLanguage", n => { DefaultLanguage = n.GetStringValue(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "localizations", n => { Localizations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationLocalization>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationLocalization.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "localizations", n => { Localizations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationLocalization>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationLocalization.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -91,13 +91,13 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationBucketDefinition>("buckets", Buckets);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>("createdBy", CreatedBy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationBucketDefinition>("buckets", Buckets);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("defaultLanguage", DefaultLanguage);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationLocalization>("localizations", Localizations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationLocalization>("localizations", Localizations);
         }
     }
 }

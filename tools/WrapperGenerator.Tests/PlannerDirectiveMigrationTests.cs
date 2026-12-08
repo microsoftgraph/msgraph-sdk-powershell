@@ -199,8 +199,8 @@ public sealed class PlannerDirectiveMigrationTests
         var naming = Naming.Resolve(new OperationInfo(HttpMethod.Get, "/groups/{group-id}/planner/plans/{plannerPlan-id}/buckets"),
             config, apiVersion: profile);
         Assert.Equal("Get", naming.VerbName);
-        Assert.Equal("MgGroupPlannerPlanBucket", naming.Noun);
-        Assert.Equal("MgGroupPlannerPlanBucket",
+        Assert.Equal(ProfileNames.For("MgGroupPlannerPlanBucket", profile), naming.Noun);
+        Assert.Equal(ProfileNames.For("MgGroupPlannerPlanBucket", profile),
             CmdletConfigurator.ApplyNounOverrides(HttpMethod.Get, "/groups/{group-id}/planner/plans/{plannerPlan-id}/buckets",
                 naming.Noun, config, apiVersion: profile));
         Assert.Null(CmdletConfigurator.TryGetOverriddenVerb(HttpMethod.Get,

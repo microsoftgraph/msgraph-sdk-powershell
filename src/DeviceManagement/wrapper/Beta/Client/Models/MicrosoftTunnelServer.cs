@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Entity that represents a single Microsoft Tunnel server
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class MicrosoftTunnelServer : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class MicrosoftTunnelServer : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The digest of the current agent image running on this server. Supports: $filter, $select, $top, $skip, $orderby. $search is not supported. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -22,7 +22,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string AgentImageDigest { get; set; }
 #endif
         /// <summary>Microsoft Tunnel server deployment mode. The value is set when the server is registered. Possible values are standaloneRootful, standaloneRootless, podRootful, podRootless. Default value: standaloneRootful. Supports: $filter, $select, $top, $skip, $orderby. $search is not supported. Read-only. Possible values are: standaloneRootful, standaloneRootless, podRootful, podRootless, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftTunnelDeploymentMode? DeploymentMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftTunnelDeploymentMode? DeploymentMode { get; set; }
         /// <summary>The display name of the server. It is the same as the host name during registration and can be changed later. Supports: $filter, $select, $top, $skip, $orderby. $search is not supported. Max allowed length is 200 chars.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -42,16 +42,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string ServerImageDigest { get; set; }
 #endif
         /// <summary>Enum of possible MicrosoftTunnelServer health status types</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftTunnelServerHealthStatus? TunnelServerHealthStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftTunnelServerHealthStatus? TunnelServerHealthStatus { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftTunnelServer"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftTunnelServer"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftTunnelServer CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftTunnelServer CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftTunnelServer();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftTunnelServer();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,11 +62,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "agentImageDigest", n => { AgentImageDigest = n.GetStringValue(); } },
-                { "deploymentMode", n => { DeploymentMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftTunnelDeploymentMode>(); } },
+                { "deploymentMode", n => { DeploymentMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftTunnelDeploymentMode>(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "lastCheckinDateTime", n => { LastCheckinDateTime = n.GetDateTimeOffsetValue(); } },
                 { "serverImageDigest", n => { ServerImageDigest = n.GetStringValue(); } },
-                { "tunnelServerHealthStatus", n => { TunnelServerHealthStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftTunnelServerHealthStatus>(); } },
+                { "tunnelServerHealthStatus", n => { TunnelServerHealthStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftTunnelServerHealthStatus>(); } },
             };
         }
         /// <summary>
@@ -78,11 +78,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("agentImageDigest", AgentImageDigest);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftTunnelDeploymentMode>("deploymentMode", DeploymentMode);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftTunnelDeploymentMode>("deploymentMode", DeploymentMode);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateTimeOffsetValue("lastCheckinDateTime", LastCheckinDateTime);
             writer.WriteStringValue("serverImageDigest", ServerImageDigest);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MicrosoftTunnelServerHealthStatus>("tunnelServerHealthStatus", TunnelServerHealthStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MicrosoftTunnelServerHealthStatus>("tunnelServerHealthStatus", TunnelServerHealthStatus);
         }
     }
 }

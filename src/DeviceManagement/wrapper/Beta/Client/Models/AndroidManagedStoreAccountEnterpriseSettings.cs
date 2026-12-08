@@ -5,38 +5,38 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Enterprise settings for an Android managed store account.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class AndroidManagedStoreAccountEnterpriseSettings : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class AndroidManagedStoreAccountEnterpriseSettings : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Company codes for AndroidManagedStoreAccountEnterpriseSettings</summary>
         public bool? AndroidDeviceOwnerFullyManagedEnrollmentEnabled { get; set; }
         /// <summary>Bind status of the tenant with the Google EMM API</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidManagedStoreAccountBindStatus? BindStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidManagedStoreAccountBindStatus? BindStatus { get; set; }
         /// <summary>Company codes for AndroidManagedStoreAccountEnterpriseSettings</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidEnrollmentCompanyCode>? CompanyCodes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidEnrollmentCompanyCode>? CompanyCodes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidEnrollmentCompanyCode> CompanyCodes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidEnrollmentCompanyCode> CompanyCodes { get; set; }
 #endif
         /// <summary>Indicates if this account is flighting for Android Device Owner Management with CloudDPC.</summary>
         public bool? DeviceOwnerManagementEnabled { get; set; }
         /// <summary>Android for Work device management targeting type for the account</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidManagedStoreAccountEnrollmentTarget? EnrollmentTarget { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidManagedStoreAccountEnrollmentTarget? EnrollmentTarget { get; set; }
         /// <summary>Last completion time for app sync</summary>
         public DateTimeOffset? LastAppSyncDateTime { get; set; }
         /// <summary>Sync status of the tenant with the Google EMM API</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidManagedStoreAccountAppSyncStatus? LastAppSyncStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidManagedStoreAccountAppSyncStatus? LastAppSyncStatus { get; set; }
         /// <summary>Last modification time for Android enterprise settings</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Bind Type of the tenant with the Google EMM API</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedGooglePlayEnterpriseType? ManagedGooglePlayEnterpriseType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedGooglePlayEnterpriseType? ManagedGooglePlayEnterpriseType { get; set; }
         /// <summary>Initial scope tags for MGP apps</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -72,12 +72,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidManagedStoreAccountEnterpriseSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidManagedStoreAccountEnterpriseSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidManagedStoreAccountEnterpriseSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidManagedStoreAccountEnterpriseSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidManagedStoreAccountEnterpriseSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidManagedStoreAccountEnterpriseSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -88,14 +88,14 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "androidDeviceOwnerFullyManagedEnrollmentEnabled", n => { AndroidDeviceOwnerFullyManagedEnrollmentEnabled = n.GetBoolValue(); } },
-                { "bindStatus", n => { BindStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidManagedStoreAccountBindStatus>(); } },
-                { "companyCodes", n => { CompanyCodes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidEnrollmentCompanyCode>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidEnrollmentCompanyCode.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "bindStatus", n => { BindStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidManagedStoreAccountBindStatus>(); } },
+                { "companyCodes", n => { CompanyCodes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidEnrollmentCompanyCode>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidEnrollmentCompanyCode.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "deviceOwnerManagementEnabled", n => { DeviceOwnerManagementEnabled = n.GetBoolValue(); } },
-                { "enrollmentTarget", n => { EnrollmentTarget = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidManagedStoreAccountEnrollmentTarget>(); } },
+                { "enrollmentTarget", n => { EnrollmentTarget = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidManagedStoreAccountEnrollmentTarget>(); } },
                 { "lastAppSyncDateTime", n => { LastAppSyncDateTime = n.GetDateTimeOffsetValue(); } },
-                { "lastAppSyncStatus", n => { LastAppSyncStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidManagedStoreAccountAppSyncStatus>(); } },
+                { "lastAppSyncStatus", n => { LastAppSyncStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidManagedStoreAccountAppSyncStatus>(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "managedGooglePlayEnterpriseType", n => { ManagedGooglePlayEnterpriseType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedGooglePlayEnterpriseType>(); } },
+                { "managedGooglePlayEnterpriseType", n => { ManagedGooglePlayEnterpriseType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedGooglePlayEnterpriseType>(); } },
                 { "managedGooglePlayInitialScopeTagIds", n => { ManagedGooglePlayInitialScopeTagIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "ownerOrganizationName", n => { OwnerOrganizationName = n.GetStringValue(); } },
                 { "ownerUserPrincipalName", n => { OwnerUserPrincipalName = n.GetStringValue(); } },
@@ -111,14 +111,14 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteBoolValue("androidDeviceOwnerFullyManagedEnrollmentEnabled", AndroidDeviceOwnerFullyManagedEnrollmentEnabled);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidManagedStoreAccountBindStatus>("bindStatus", BindStatus);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidEnrollmentCompanyCode>("companyCodes", CompanyCodes);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidManagedStoreAccountBindStatus>("bindStatus", BindStatus);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidEnrollmentCompanyCode>("companyCodes", CompanyCodes);
             writer.WriteBoolValue("deviceOwnerManagementEnabled", DeviceOwnerManagementEnabled);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidManagedStoreAccountEnrollmentTarget>("enrollmentTarget", EnrollmentTarget);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidManagedStoreAccountEnrollmentTarget>("enrollmentTarget", EnrollmentTarget);
             writer.WriteDateTimeOffsetValue("lastAppSyncDateTime", LastAppSyncDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AndroidManagedStoreAccountAppSyncStatus>("lastAppSyncStatus", LastAppSyncStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AndroidManagedStoreAccountAppSyncStatus>("lastAppSyncStatus", LastAppSyncStatus);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedGooglePlayEnterpriseType>("managedGooglePlayEnterpriseType", ManagedGooglePlayEnterpriseType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedGooglePlayEnterpriseType>("managedGooglePlayEnterpriseType", ManagedGooglePlayEnterpriseType);
             writer.WriteCollectionOfPrimitiveValues<string>("managedGooglePlayInitialScopeTagIds", ManagedGooglePlayInitialScopeTagIds);
             writer.WriteStringValue("ownerOrganizationName", OwnerOrganizationName);
             writer.WriteStringValue("ownerUserPrincipalName", OwnerUserPrincipalName);

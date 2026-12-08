@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SimulationAutomation : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class SimulationAutomation : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Identity of the user who created the attack simulation automation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity CreatedBy { get; set; }
 #endif
         /// <summary>Date and time when the attack simulation automation was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -41,10 +41,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Identity of the user who most recently modified the attack simulation automation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity LastModifiedBy { get; set; }
 #endif
         /// <summary>Date and time when the attack simulation automation was most recently modified.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -55,22 +55,22 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>A collection of simulation automation runs.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationAutomationRun>? Runs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationAutomationRun>? Runs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationAutomationRun> Runs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationAutomationRun> Runs { get; set; }
 #endif
         /// <summary>Status of the attack simulation automation. Supports $filter and $orderby. The possible values are: unknown, draft, notRunning, running, completed, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationAutomationStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationAutomationStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationAutomation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationAutomation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationAutomation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationAutomation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationAutomation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationAutomation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -80,16 +80,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastRunDateTime", n => { LastRunDateTime = n.GetDateTimeOffsetValue(); } },
                 { "nextRunDateTime", n => { NextRunDateTime = n.GetDateTimeOffsetValue(); } },
-                { "runs", n => { Runs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationAutomationRun>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationAutomationRun.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationAutomationStatus>(); } },
+                { "runs", n => { Runs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationAutomationRun>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationAutomationRun.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationAutomationStatus>(); } },
             };
         }
         /// <summary>
@@ -100,16 +100,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteDateTimeOffsetValue("lastRunDateTime", LastRunDateTime);
             writer.WriteDateTimeOffsetValue("nextRunDateTime", NextRunDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationAutomationRun>("runs", Runs);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationAutomationStatus>("status", Status);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationAutomationRun>("runs", Runs);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationAutomationStatus>("status", Status);
         }
     }
 }

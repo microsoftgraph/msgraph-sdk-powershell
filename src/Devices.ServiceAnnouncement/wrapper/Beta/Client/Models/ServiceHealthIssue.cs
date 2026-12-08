@@ -5,15 +5,15 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ServiceHealthIssue : global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceAnnouncementBase, IParsable
+    public partial class ServiceHealthIssue : global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceAnnouncementBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The classification property</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthClassificationType? Classification { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthClassificationType? Classification { get; set; }
         /// <summary>The feature name of the service issue.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -41,14 +41,14 @@ namespace Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models
         /// <summary>Indicates whether the issue is resolved.</summary>
         public bool? IsResolved { get; set; }
         /// <summary>The origin property</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthOrigin? Origin { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthOrigin? Origin { get; set; }
         /// <summary>Collection of historical posts for the service issue.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssuePost>? Posts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssuePost>? Posts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssuePost> Posts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssuePost> Posts { get; set; }
 #endif
         /// <summary>Indicates the service affected by the issue.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -59,9 +59,9 @@ namespace Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models
         public string Service { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthStatus? Status { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssue"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssue"/> and sets the default values.
         /// </summary>
         public ServiceHealthIssue() : base()
         {
@@ -70,12 +70,12 @@ namespace Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssue"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssue"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssue CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssue CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssue();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssue();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -85,15 +85,15 @@ namespace Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "classification", n => { Classification = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthClassificationType>(); } },
+                { "classification", n => { Classification = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthClassificationType>(); } },
                 { "feature", n => { Feature = n.GetStringValue(); } },
                 { "featureGroup", n => { FeatureGroup = n.GetStringValue(); } },
                 { "impactDescription", n => { ImpactDescription = n.GetStringValue(); } },
                 { "isResolved", n => { IsResolved = n.GetBoolValue(); } },
-                { "origin", n => { Origin = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthOrigin>(); } },
-                { "posts", n => { Posts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssuePost>(global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssuePost.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "origin", n => { Origin = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthOrigin>(); } },
+                { "posts", n => { Posts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssuePost>(global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssuePost.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "service", n => { Service = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthStatus>(); } },
             };
         }
         /// <summary>
@@ -104,15 +104,15 @@ namespace Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthClassificationType>("classification", Classification);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthClassificationType>("classification", Classification);
             writer.WriteStringValue("feature", Feature);
             writer.WriteStringValue("featureGroup", FeatureGroup);
             writer.WriteStringValue("impactDescription", ImpactDescription);
             writer.WriteBoolValue("isResolved", IsResolved);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthOrigin>("origin", Origin);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssuePost>("posts", Posts);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthOrigin>("origin", Origin);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthIssuePost>("posts", Posts);
             writer.WriteStringValue("service", Service);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.ServiceHealthStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.ServiceHealthStatus>("status", Status);
         }
     }
 }

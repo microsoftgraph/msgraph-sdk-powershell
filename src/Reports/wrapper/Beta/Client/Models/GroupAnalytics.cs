@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class GroupAnalytics : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class GroupAnalytics : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The number of directory roles assigned to the group. Supports $filter (eq, ne, gt, ge, lt, le) and $orderby.</summary>
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The date and time when the group expires. The timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Supports $filter (eq, ne, gt, ge, lt, le) and $orderby.</summary>
         public DateTimeOffset? GroupExpirationDateTime { get; set; }
         /// <summary>The groupType property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.GroupTypeEnum? GroupType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.GroupTypeEnum? GroupType { get; set; }
         /// <summary>The number of owners of the group that are guest users. Supports $filter (eq, ne, gt, ge, lt, le) and $orderby.</summary>
         public long? GuestOwnerCount { get; set; }
         /// <summary>The number of transitive user members of the group that are guest users. Supports $filter (eq, ne, gt, ge, lt, le) and $orderby.</summary>
@@ -113,12 +113,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.GroupAnalytics"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.GroupAnalytics"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.GroupAnalytics CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.GroupAnalytics CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.GroupAnalytics();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.GroupAnalytics();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -135,7 +135,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "dynamicMembershipType", n => { DynamicMembershipType = n.GetStringValue(); } },
                 { "groupExpirationDateTime", n => { GroupExpirationDateTime = n.GetDateTimeOffsetValue(); } },
-                { "groupType", n => { GroupType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.GroupTypeEnum>(); } },
+                { "groupType", n => { GroupType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.GroupTypeEnum>(); } },
                 { "guestOwnerCount", n => { GuestOwnerCount = n.GetLongValue(); } },
                 { "guestTransitiveUserCount", n => { GuestTransitiveUserCount = n.GetLongValue(); } },
                 { "isCloudDistributionListGroup", n => { IsCloudDistributionListGroup = n.GetBoolValue(); } },
@@ -179,7 +179,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("dynamicMembershipType", DynamicMembershipType);
             writer.WriteDateTimeOffsetValue("groupExpirationDateTime", GroupExpirationDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.GroupTypeEnum>("groupType", GroupType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.GroupTypeEnum>("groupType", GroupType);
             writer.WriteLongValue("guestOwnerCount", GuestOwnerCount);
             writer.WriteLongValue("guestTransitiveUserCount", GuestTransitiveUserCount);
             writer.WriteBoolValue("isCloudDistributionListGroup", IsCloudDistributionListGroup);

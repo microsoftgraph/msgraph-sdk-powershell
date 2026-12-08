@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     /// <summary>
     /// Windows Log Collection request entity.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DeviceLogCollectionResponse : global::Microsoft.Graph.PowerShell.Sites.Client.Models.Entity, IParsable
+    public partial class DeviceLogCollectionResponse : global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Entity, IParsable
     {
         /// <summary>The User Principal Name (UPN) of the user that enrolled the device.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -44,16 +44,16 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>The size of the logs in KB. Valid values -1.79769313486232E+308 to 1.79769313486232E+308</summary>
         public double? SizeInKB { get; set; }
         /// <summary>AppLogUploadStatus</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.AppLogUploadState? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AppLogUploadState? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceLogCollectionResponse"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceLogCollectionResponse"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceLogCollectionResponse CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceLogCollectionResponse CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.DeviceLogCollectionResponse();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DeviceLogCollectionResponse();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -72,7 +72,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
                 { "requestedDateTimeUTC", n => { RequestedDateTimeUTC = n.GetDateTimeOffsetValue(); } },
                 { "size", n => { Size = n.GetDoubleValue(); } },
                 { "sizeInKB", n => { SizeInKB = n.GetDoubleValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AppLogUploadState>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AppLogUploadState>(); } },
             };
         }
         /// <summary>
@@ -92,7 +92,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             writer.WriteDateTimeOffsetValue("requestedDateTimeUTC", RequestedDateTimeUTC);
             writer.WriteDoubleValue("size", Size);
             writer.WriteDoubleValue("sizeInKB", SizeInKB);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AppLogUploadState>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AppLogUploadState>("status", Status);
         }
     }
 }

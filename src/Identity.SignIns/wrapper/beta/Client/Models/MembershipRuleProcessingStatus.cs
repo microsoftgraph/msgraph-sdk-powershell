@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -33,9 +33,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Current status of a dynamic group processing. The possible values are: NotStarted, Running, Succeeded, Failed, and UnknownFutureValue.  Required. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MembershipRuleProcessingStatusDetails? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MembershipRuleProcessingStatusDetails? Status { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MembershipRuleProcessingStatus"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MembershipRuleProcessingStatus"/> and sets the default values.
         /// </summary>
         public MembershipRuleProcessingStatus()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MembershipRuleProcessingStatus"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MembershipRuleProcessingStatus"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MembershipRuleProcessingStatus CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MembershipRuleProcessingStatus CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MembershipRuleProcessingStatus();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MembershipRuleProcessingStatus();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
                 { "errorMessage", n => { ErrorMessage = n.GetStringValue(); } },
                 { "lastMembershipUpdated", n => { LastMembershipUpdated = n.GetDateTimeOffsetValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MembershipRuleProcessingStatusDetails>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MembershipRuleProcessingStatusDetails>(); } },
             };
         }
         /// <summary>
@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             writer.WriteStringValue("errorMessage", ErrorMessage);
             writer.WriteDateTimeOffsetValue("lastMembershipUpdated", LastMembershipUpdated);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MembershipRuleProcessingStatusDetails>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MembershipRuleProcessingStatusDetails>("status", Status);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

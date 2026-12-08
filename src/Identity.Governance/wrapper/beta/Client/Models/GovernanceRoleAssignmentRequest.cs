@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class GovernanceRoleAssignmentRequest : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class GovernanceRoleAssignmentRequest : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Required. The state of the assignment. The possible values are: Eligible (for eligible assignment),  Active (if it is directly assigned), Active (by administrators, or activated on an eligible assignment by the users).</summary>
@@ -41,10 +41,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Read-only. The resource that the request aims to.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceResource? Resource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceResource? Resource { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceResource Resource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceResource Resource { get; set; }
 #endif
         /// <summary>Required. The unique identifier of the Azure resource that is associated with the role assignment request. Azure resources can include subscriptions, resource groups, virtual machines, and SQL databases.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -57,10 +57,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Read-only. The role definition that the request aims to.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleDefinition? RoleDefinition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleDefinition? RoleDefinition { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleDefinition RoleDefinition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleDefinition RoleDefinition { get; set; }
 #endif
         /// <summary>Required. The identifier of the Azure role definition that the role assignment request is associated with.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -73,26 +73,26 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The schedule object of the role assignment request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceSchedule? Schedule { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceSchedule? Schedule { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceSchedule Schedule { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceSchedule Schedule { get; set; }
 #endif
         /// <summary>The status of the role assignment request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequestStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequestStatus? Status { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequestStatus Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequestStatus Status { get; set; }
 #endif
         /// <summary>Read-only. The user/group principal.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceSubject? Subject { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceSubject? Subject { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceSubject Subject { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceSubject Subject { get; set; }
 #endif
         /// <summary>Required. The unique identifier of the principal or subject that the role assignment request is associated with. Principals can be users, groups, or service principals.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -113,12 +113,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequest"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequest"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequest CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequest CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequest();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequest();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -132,13 +132,13 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
                 { "linkedEligibleRoleAssignmentId", n => { LinkedEligibleRoleAssignmentId = n.GetStringValue(); } },
                 { "reason", n => { Reason = n.GetStringValue(); } },
                 { "requestedDateTime", n => { RequestedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "resource", n => { Resource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceResource>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceResource.CreateFromDiscriminatorValue); } },
+                { "resource", n => { Resource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceResource>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceResource.CreateFromDiscriminatorValue); } },
                 { "resourceId", n => { ResourceId = n.GetStringValue(); } },
-                { "roleDefinition", n => { RoleDefinition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleDefinition>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleDefinition.CreateFromDiscriminatorValue); } },
+                { "roleDefinition", n => { RoleDefinition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleDefinition>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleDefinition.CreateFromDiscriminatorValue); } },
                 { "roleDefinitionId", n => { RoleDefinitionId = n.GetStringValue(); } },
-                { "schedule", n => { Schedule = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceSchedule>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceSchedule.CreateFromDiscriminatorValue); } },
-                { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequestStatus>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequestStatus.CreateFromDiscriminatorValue); } },
-                { "subject", n => { Subject = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceSubject>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceSubject.CreateFromDiscriminatorValue); } },
+                { "schedule", n => { Schedule = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceSchedule>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceSchedule.CreateFromDiscriminatorValue); } },
+                { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequestStatus>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequestStatus.CreateFromDiscriminatorValue); } },
+                { "subject", n => { Subject = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceSubject>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceSubject.CreateFromDiscriminatorValue); } },
                 { "subjectId", n => { SubjectId = n.GetStringValue(); } },
                 { "type", n => { Type = n.GetStringValue(); } },
             };
@@ -155,13 +155,13 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             writer.WriteStringValue("linkedEligibleRoleAssignmentId", LinkedEligibleRoleAssignmentId);
             writer.WriteStringValue("reason", Reason);
             writer.WriteDateTimeOffsetValue("requestedDateTime", RequestedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceResource>("resource", Resource);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceResource>("resource", Resource);
             writer.WriteStringValue("resourceId", ResourceId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleDefinition>("roleDefinition", RoleDefinition);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleDefinition>("roleDefinition", RoleDefinition);
             writer.WriteStringValue("roleDefinitionId", RoleDefinitionId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceSchedule>("schedule", Schedule);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequestStatus>("status", Status);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceSubject>("subject", Subject);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceSchedule>("schedule", Schedule);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleAssignmentRequestStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceSubject>("subject", Subject);
             writer.WriteStringValue("subjectId", SubjectId);
             writer.WriteStringValue("type", Type);
         }

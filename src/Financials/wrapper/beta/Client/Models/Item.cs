@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Financials.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Financials.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -41,10 +41,10 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The itemCategory property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.ItemCategory? ItemCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ItemCategory? ItemCategory { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.ItemCategory ItemCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ItemCategory ItemCategory { get; set; }
 #endif
         /// <summary>The itemCategoryCode property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -77,10 +77,10 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The picture property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture>? Picture { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture>? Picture { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture> Picture { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture> Picture { get; set; }
 #endif
         /// <summary>The priceIncludesTax property</summary>
         public bool? PriceIncludesTax { get; set; }
@@ -107,7 +107,7 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The unitPrice property</summary>
         public decimal? UnitPrice { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item"/> and sets the default values.
         /// </summary>
         public Item()
         {
@@ -116,12 +116,12 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item();
+            return new global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -137,13 +137,13 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
                 { "gtin", n => { Gtin = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetGuidValue(); } },
                 { "inventory", n => { Inventory = n.GetDecimalValue(); } },
-                { "itemCategory", n => { ItemCategory = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.ItemCategory>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.ItemCategory.CreateFromDiscriminatorValue); } },
+                { "itemCategory", n => { ItemCategory = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ItemCategory>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ItemCategory.CreateFromDiscriminatorValue); } },
                 { "itemCategoryCode", n => { ItemCategoryCode = n.GetStringValue(); } },
                 { "itemCategoryId", n => { ItemCategoryId = n.GetGuidValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "number", n => { Number = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "picture", n => { Picture = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "picture", n => { Picture = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "priceIncludesTax", n => { PriceIncludesTax = n.GetBoolValue(); } },
                 { "taxGroupCode", n => { TaxGroupCode = n.GetStringValue(); } },
                 { "taxGroupId", n => { TaxGroupId = n.GetGuidValue(); } },
@@ -165,13 +165,13 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
             writer.WriteStringValue("gtin", Gtin);
             writer.WriteGuidValue("id", Id);
             writer.WriteDecimalValue("inventory", Inventory);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.ItemCategory>("itemCategory", ItemCategory);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.ItemCategory>("itemCategory", ItemCategory);
             writer.WriteStringValue("itemCategoryCode", ItemCategoryCode);
             writer.WriteGuidValue("itemCategoryId", ItemCategoryId);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("number", Number);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Picture>("picture", Picture);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Picture>("picture", Picture);
             writer.WriteBoolValue("priceIncludesTax", PriceIncludesTax);
             writer.WriteStringValue("taxGroupCode", TaxGroupCode);
             writer.WriteGuidValue("taxGroupId", TaxGroupId);

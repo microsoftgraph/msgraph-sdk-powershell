@@ -5,31 +5,31 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class RecycleBin : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.BaseItem, IParsable
+    public partial class RecycleBin : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.BaseItem, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>List of the recycleBinItems deleted by a user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBinItem>? Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBinItem>? Items { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBinItem> Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBinItem> Items { get; set; }
 #endif
         /// <summary>Settings of the recycleBin.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBinSettings? Settings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBinSettings? Settings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBinSettings Settings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBinSettings Settings { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBin"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBin"/> and sets the default values.
         /// </summary>
         public RecycleBin() : base()
         {
@@ -38,12 +38,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBin"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBin"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBin CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBin CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBin();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBin();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -53,8 +53,8 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBinItem>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBinItem.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBinSettings>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBinSettings.CreateFromDiscriminatorValue); } },
+                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBinItem>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBinItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBinSettings>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBinSettings.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -65,8 +65,8 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBinItem>("items", Items);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RecycleBinSettings>("settings", Settings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBinItem>("items", Items);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RecycleBinSettings>("settings", Settings);
         }
     }
 }

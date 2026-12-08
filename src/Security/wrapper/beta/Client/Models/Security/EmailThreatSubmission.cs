@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EmailThreatSubmission : global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatSubmission, IParsable
+    public partial class EmailThreatSubmission : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatSubmission, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>If the email is phishing simulation, this field won&apos;t be null.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AttackSimulationInfo? AttackSimulationInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AttackSimulationInfo? AttackSimulationInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AttackSimulationInfo AttackSimulationInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AttackSimulationInfo AttackSimulationInfo { get; set; }
 #endif
         /// <summary>Specifies the internet message ID of the email being submitted. This information is present in the email header.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -29,7 +29,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string InternetMessageId { get; set; }
 #endif
         /// <summary>The original category of the submission. The possible values are: notJunk, spam, phishing, malware and unkownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SubmissionCategory? OriginalCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SubmissionCategory? OriginalCategory { get; set; }
         /// <summary>Specifies the date and time stamp when the email was received.</summary>
         public DateTimeOffset? ReceivedDateTime { get; set; }
         /// <summary>Specifies the email address (in smtp format) of the recipient who received the email.</summary>
@@ -67,13 +67,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>It&apos;s used to automatically add allows for the components such as URL, file, sender; which are deemed bad by Microsoft so that similar messages in the future can be allowed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TenantAllowOrBlockListAction? TenantAllowOrBlockListAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TenantAllowOrBlockListAction? TenantAllowOrBlockListAction { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TenantAllowOrBlockListAction TenantAllowOrBlockListAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TenantAllowOrBlockListAction TenantAllowOrBlockListAction { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmission"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmission"/> and sets the default values.
         /// </summary>
         public EmailThreatSubmission() : base()
         {
@@ -82,12 +82,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmission"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmission"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmission CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmission CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EmailThreatSubmission();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EmailThreatSubmission();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -97,15 +97,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "attackSimulationInfo", n => { AttackSimulationInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AttackSimulationInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AttackSimulationInfo.CreateFromDiscriminatorValue); } },
+                { "attackSimulationInfo", n => { AttackSimulationInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AttackSimulationInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AttackSimulationInfo.CreateFromDiscriminatorValue); } },
                 { "internetMessageId", n => { InternetMessageId = n.GetStringValue(); } },
-                { "originalCategory", n => { OriginalCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SubmissionCategory>(); } },
+                { "originalCategory", n => { OriginalCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SubmissionCategory>(); } },
                 { "receivedDateTime", n => { ReceivedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "recipientEmailAddress", n => { RecipientEmailAddress = n.GetStringValue(); } },
                 { "sender", n => { Sender = n.GetStringValue(); } },
                 { "senderIP", n => { SenderIP = n.GetStringValue(); } },
                 { "subject", n => { Subject = n.GetStringValue(); } },
-                { "tenantAllowOrBlockListAction", n => { TenantAllowOrBlockListAction = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TenantAllowOrBlockListAction>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TenantAllowOrBlockListAction.CreateFromDiscriminatorValue); } },
+                { "tenantAllowOrBlockListAction", n => { TenantAllowOrBlockListAction = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TenantAllowOrBlockListAction>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TenantAllowOrBlockListAction.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -116,15 +116,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AttackSimulationInfo>("attackSimulationInfo", AttackSimulationInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AttackSimulationInfo>("attackSimulationInfo", AttackSimulationInfo);
             writer.WriteStringValue("internetMessageId", InternetMessageId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SubmissionCategory>("originalCategory", OriginalCategory);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SubmissionCategory>("originalCategory", OriginalCategory);
             writer.WriteDateTimeOffsetValue("receivedDateTime", ReceivedDateTime);
             writer.WriteStringValue("recipientEmailAddress", RecipientEmailAddress);
             writer.WriteStringValue("sender", Sender);
             writer.WriteStringValue("senderIP", SenderIP);
             writer.WriteStringValue("subject", Subject);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.TenantAllowOrBlockListAction>("tenantAllowOrBlockListAction", TenantAllowOrBlockListAction);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.TenantAllowOrBlockListAction>("tenantAllowOrBlockListAction", TenantAllowOrBlockListAction);
         }
     }
 }

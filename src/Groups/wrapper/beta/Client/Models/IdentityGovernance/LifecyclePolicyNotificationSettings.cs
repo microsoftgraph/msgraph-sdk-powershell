@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models.IdentityGovernance
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentityGovernance
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models.IdentityGovernance
         public List<int?> OffsetsAfterNonComplianceInDays { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentityGovernance.LifecyclePolicyNotificationSettings"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentityGovernance.LifecyclePolicyNotificationSettings"/> and sets the default values.
         /// </summary>
         public LifecyclePolicyNotificationSettings()
         {
@@ -48,12 +48,12 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models.IdentityGovernance
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentityGovernance.LifecyclePolicyNotificationSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentityGovernance.LifecyclePolicyNotificationSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentityGovernance.LifecyclePolicyNotificationSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentityGovernance.LifecyclePolicyNotificationSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentityGovernance.LifecyclePolicyNotificationSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentityGovernance.LifecyclePolicyNotificationSettings();
         }
         /// <summary>
         /// The deserialization information for the current model

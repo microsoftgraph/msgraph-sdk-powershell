@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SecurityAction : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class SecurityAction : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Reason for invoking this action.</summary>
@@ -51,10 +51,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Error info when the action fails.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ResultInfo? ErrorInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ResultInfo? ErrorInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ResultInfo ErrorInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ResultInfo ErrorInfo { get; set; }
 #endif
         /// <summary>Timestamp when this action was last updated. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? LastActionDateTime { get; set; }
@@ -69,21 +69,21 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Collection of parameters (key-value pairs) necessary to invoke the action, for example, URL or fileHash to block.). Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair>? Parameters { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair>? Parameters { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair> Parameters { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair> Parameters { get; set; }
 #endif
         /// <summary>Collection of securityActionState to keep the history of an action.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityActionState>? States { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityActionState>? States { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityActionState> States { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityActionState> States { get; set; }
 #endif
         /// <summary>Status of the action. The possible values are: NotStarted, Running, Completed, Failed.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.OperationStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.OperationStatus? Status { get; set; }
         /// <summary>The user principal name of the signed-in user that submitted  (POST) the action. The user should be extracted from the auth token and not entered manually by the calling application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -95,20 +95,20 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Complex Type containing details about the Security product/service vendor, provider, and sub-provider (for example, vendor=Microsoft; provider=Windows Defender ATP; sub-provider=AppLocker).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityAction"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityAction"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityAction CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityAction CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityAction();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityAction();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -124,14 +124,14 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "clientContext", n => { ClientContext = n.GetStringValue(); } },
                 { "completedDateTime", n => { CompletedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "errorInfo", n => { ErrorInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ResultInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ResultInfo.CreateFromDiscriminatorValue); } },
+                { "errorInfo", n => { ErrorInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ResultInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ResultInfo.CreateFromDiscriminatorValue); } },
                 { "lastActionDateTime", n => { LastActionDateTime = n.GetDateTimeOffsetValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "parameters", n => { Parameters = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "states", n => { States = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityActionState>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityActionState.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.OperationStatus>(); } },
+                { "parameters", n => { Parameters = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "states", n => { States = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityActionState>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityActionState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.OperationStatus>(); } },
                 { "user", n => { User = n.GetStringValue(); } },
-                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
+                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -148,14 +148,14 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteStringValue("clientContext", ClientContext);
             writer.WriteDateTimeOffsetValue("completedDateTime", CompletedDateTime);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ResultInfo>("errorInfo", ErrorInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ResultInfo>("errorInfo", ErrorInfo);
             writer.WriteDateTimeOffsetValue("lastActionDateTime", LastActionDateTime);
             writer.WriteStringValue("name", Name);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.KeyValuePair>("parameters", Parameters);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityActionState>("states", States);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.OperationStatus>("status", Status);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.KeyValuePair>("parameters", Parameters);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityActionState>("states", States);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.OperationStatus>("status", Status);
             writer.WriteStringValue("user", User);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
         }
     }
 }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DeviceProfile : global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity, IParsable
+    public partial class DeviceProfile : global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The Microsoft Entra device identifier. Read-only.</summary>
@@ -37,7 +37,7 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         public string DeviceName { get; private set; }
 #endif
         /// <summary>The hotpatchReadiness property</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.HotpatchReadiness? HotpatchReadiness { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.HotpatchReadiness? HotpatchReadiness { get; set; }
         /// <summary>The Windows build installed on the device. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         public string OsBuild { get; private set; }
 #endif
         /// <summary>The osStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.OsStatus? OsStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.OsStatus? OsStatus { get; set; }
         /// <summary>The Windows version installed on the device. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -67,12 +67,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.DeviceProfile();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -85,9 +85,9 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
                 { "azureAdDeviceId", n => { AzureAdDeviceId = n.GetStringValue(); } },
                 { "deviceModel", n => { DeviceModel = n.GetStringValue(); } },
                 { "deviceName", n => { DeviceName = n.GetStringValue(); } },
-                { "hotpatchReadiness", n => { HotpatchReadiness = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.HotpatchReadiness>(); } },
+                { "hotpatchReadiness", n => { HotpatchReadiness = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.HotpatchReadiness>(); } },
                 { "osBuild", n => { OsBuild = n.GetStringValue(); } },
-                { "osStatus", n => { OsStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.OsStatus>(); } },
+                { "osStatus", n => { OsStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.OsStatus>(); } },
                 { "osVersion", n => { OsVersion = n.GetStringValue(); } },
                 { "serialNumber", n => { SerialNumber = n.GetStringValue(); } },
             };
@@ -100,8 +100,8 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.HotpatchReadiness>("hotpatchReadiness", HotpatchReadiness);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.OsStatus>("osStatus", OsStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.HotpatchReadiness>("hotpatchReadiness", HotpatchReadiness);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.OsStatus>("osStatus", OsStatus);
         }
     }
 }

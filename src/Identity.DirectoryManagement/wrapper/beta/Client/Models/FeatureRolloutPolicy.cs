@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class FeatureRolloutPolicy : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Entity, IParsable
+    public partial class FeatureRolloutPolicy : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Nullable. Specifies a list of directoryObject resources that feature is enabled for.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject>? AppliesTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject>? AppliesTo { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject> AppliesTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject> AppliesTo { get; set; }
 #endif
         /// <summary>A description for this feature rollout policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -37,7 +37,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>The feature property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.StagedFeatureName? Feature { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.StagedFeatureName? Feature { get; set; }
         /// <summary>Indicates whether this feature rollout policy should be applied to the entire organization.</summary>
         public bool? IsAppliedToOrganization { get; set; }
         /// <summary>Indicates whether the feature rollout is enabled.</summary>
@@ -45,12 +45,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FeatureRolloutPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FeatureRolloutPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FeatureRolloutPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FeatureRolloutPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.FeatureRolloutPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.FeatureRolloutPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -60,10 +60,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "appliesTo", n => { AppliesTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "appliesTo", n => { AppliesTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "feature", n => { Feature = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.StagedFeatureName>(); } },
+                { "feature", n => { Feature = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.StagedFeatureName>(); } },
                 { "isAppliedToOrganization", n => { IsAppliedToOrganization = n.GetBoolValue(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
             };
@@ -76,10 +76,10 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DirectoryObject>("appliesTo", AppliesTo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DirectoryObject>("appliesTo", AppliesTo);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.StagedFeatureName>("feature", Feature);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.StagedFeatureName>("feature", Feature);
             writer.WriteBoolValue("isAppliedToOrganization", IsAppliedToOrganization);
             writer.WriteBoolValue("isEnabled", IsEnabled);
         }

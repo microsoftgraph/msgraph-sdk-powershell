@@ -5,44 +5,44 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Policy : global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity, IParsable
+    public partial class Policy : global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The catalog entries that apply to devices targeted by the policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog>? ApplicableCatalogs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog>? ApplicableCatalogs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog> ApplicableCatalogs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog> ApplicableCatalogs { get; set; }
 #endif
         /// <summary>The existing applicable-content collection. For driver and feature update applicability, use applicableCatalogs.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent>? ApplicableContent { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent>? ApplicableContent { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent> ApplicableContent { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent> ApplicableContent { get; set; }
 #endif
         /// <summary>The approved rule of the policy that determines which published content matches the rule on an ongoing basis.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule>? ApprovalRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule>? ApprovalRules { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule> ApprovalRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule> ApprovalRules { get; set; }
 #endif
         /// <summary>The update content approvals associated with the policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval>? Approvals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval>? Approvals { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval> Approvals { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval> Approvals { get; set; }
 #endif
         /// <summary>The date and time when the policy is created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Read-only.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -67,20 +67,20 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         /// <summary>The deployment rings that define targeting, deferral, and pause settings for the policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Ring>? Rings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Ring>? Rings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Ring> Rings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Ring> Rings { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Policy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Policy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Policy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Policy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Policy();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Policy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -90,15 +90,15 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "applicableCatalogs", n => { ApplicableCatalogs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "applicableContent", n => { ApplicableContent = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "approvalRules", n => { ApprovalRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "approvals", n => { Approvals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "applicableCatalogs", n => { ApplicableCatalogs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "applicableContent", n => { ApplicableContent = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "approvalRules", n => { ApprovalRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "approvals", n => { Approvals = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "rings", n => { Rings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Ring>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Ring.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "rings", n => { Rings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Ring>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Ring.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -109,15 +109,15 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog>("applicableCatalogs", ApplicableCatalogs);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent>("applicableContent", ApplicableContent);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule>("approvalRules", ApprovalRules);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval>("approvals", Approvals);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableCatalog>("applicableCatalogs", ApplicableCatalogs);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApplicableContent>("applicableContent", ApplicableContent);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.ApprovalRule>("approvalRules", ApprovalRules);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.PolicyApproval>("approvals", Approvals);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.Ring>("rings", Rings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.Ring>("rings", Rings);
         }
     }
 }

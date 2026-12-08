@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class KnownIssue : global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Entity, IParsable
+    public partial class KnownIssue : global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The description of the particular known issue.</summary>
@@ -23,30 +23,30 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         /// <summary>The knownIssueHistories property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssueHistoryItem>? KnownIssueHistories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssueHistoryItem>? KnownIssueHistories { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssueHistoryItem> KnownIssueHistories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssueHistoryItem> KnownIssueHistories { get; set; }
 #endif
         /// <summary>The date and time when the known issue was last updated. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Read-only.</summary>
         public DateTimeOffset? LastUpdatedDateTime { get; set; }
         /// <summary>Knowledge base article associated with the release when the known issue was first reported.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle? OriginatingKnowledgeBaseArticle { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle? OriginatingKnowledgeBaseArticle { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle OriginatingKnowledgeBaseArticle { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle OriginatingKnowledgeBaseArticle { get; set; }
 #endif
         /// <summary>The date and time when the known issue was resolved or mitigated. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? ResolvedDateTime { get; set; }
         /// <summary>Knowledge base article associated with the release when the known issue was resolved or mitigated.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle? ResolvingKnowledgeBaseArticle { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle? ResolvingKnowledgeBaseArticle { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle ResolvingKnowledgeBaseArticle { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle ResolvingKnowledgeBaseArticle { get; set; }
 #endif
         /// <summary>The safeguardHoldIds property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         /// <summary>The date and time when the known issue was first reported. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? StartDateTime { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.WindowsReleaseHealthStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.WindowsReleaseHealthStatus? Status { get; set; }
         /// <summary>The title of the known issue.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -79,12 +79,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssue();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -95,14 +95,14 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "knownIssueHistories", n => { KnownIssueHistories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssueHistoryItem>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssueHistoryItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "knownIssueHistories", n => { KnownIssueHistories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssueHistoryItem>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssueHistoryItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "lastUpdatedDateTime", n => { LastUpdatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "originatingKnowledgeBaseArticle", n => { OriginatingKnowledgeBaseArticle = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle.CreateFromDiscriminatorValue); } },
+                { "originatingKnowledgeBaseArticle", n => { OriginatingKnowledgeBaseArticle = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle.CreateFromDiscriminatorValue); } },
                 { "resolvedDateTime", n => { ResolvedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "resolvingKnowledgeBaseArticle", n => { ResolvingKnowledgeBaseArticle = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle.CreateFromDiscriminatorValue); } },
+                { "resolvingKnowledgeBaseArticle", n => { ResolvingKnowledgeBaseArticle = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle.CreateFromDiscriminatorValue); } },
                 { "safeguardHoldIds", n => { SafeguardHoldIds = n.GetCollectionOfPrimitiveValues<int?>()?.AsList(); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.WindowsReleaseHealthStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.WindowsReleaseHealthStatus>(); } },
                 { "title", n => { Title = n.GetStringValue(); } },
                 { "webViewUrl", n => { WebViewUrl = n.GetStringValue(); } },
             };
@@ -116,14 +116,14 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("description", Description);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssueHistoryItem>("knownIssueHistories", KnownIssueHistories);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnownIssueHistoryItem>("knownIssueHistories", KnownIssueHistories);
             writer.WriteDateTimeOffsetValue("lastUpdatedDateTime", LastUpdatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle>("originatingKnowledgeBaseArticle", OriginatingKnowledgeBaseArticle);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle>("originatingKnowledgeBaseArticle", OriginatingKnowledgeBaseArticle);
             writer.WriteDateTimeOffsetValue("resolvedDateTime", ResolvedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle>("resolvingKnowledgeBaseArticle", ResolvingKnowledgeBaseArticle);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.KnowledgeBaseArticle>("resolvingKnowledgeBaseArticle", ResolvingKnowledgeBaseArticle);
             writer.WriteCollectionOfPrimitiveValues<int?>("safeguardHoldIds", SafeguardHoldIds);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsUpdates.WindowsReleaseHealthStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsUpdates.WindowsReleaseHealthStatus>("status", Status);
             writer.WriteStringValue("title", Title);
             writer.WriteStringValue("webViewUrl", WebViewUrl);
         }

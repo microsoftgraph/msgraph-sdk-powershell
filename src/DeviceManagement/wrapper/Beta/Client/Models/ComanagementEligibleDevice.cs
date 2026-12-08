@@ -5,16 +5,16 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Device Co-Management eligibility state
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class ComanagementEligibleDevice : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class ComanagementEligibleDevice : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Device registration status.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceRegistrationState? ClientRegistrationStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceRegistrationState? ClientRegistrationStatus { get; set; }
         /// <summary>DeviceName</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -24,13 +24,13 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string DeviceName { get; set; }
 #endif
         /// <summary>Device type.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceType? DeviceType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceType? DeviceType { get; set; }
         /// <summary>EntitySource</summary>
         public int? EntitySource { get; set; }
         /// <summary>Management agent type.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementAgentType? ManagementAgents { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementAgentType? ManagementAgents { get; set; }
         /// <summary>Management state of device in Microsoft Intune.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementState? ManagementState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementState? ManagementState { get; set; }
         /// <summary>Manufacturer</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -72,7 +72,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string OsVersion { get; set; }
 #endif
         /// <summary>Owner type of device.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OwnerType? OwnerType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OwnerType? OwnerType { get; set; }
         /// <summary>ReferenceId</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -90,7 +90,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string SerialNumber { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ComanagementEligibleType? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ComanagementEligibleType? Status { get; set; }
         /// <summary>UPN</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -126,12 +126,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ComanagementEligibleDevice"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ComanagementEligibleDevice"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ComanagementEligibleDevice CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ComanagementEligibleDevice CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ComanagementEligibleDevice();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ComanagementEligibleDevice();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -141,21 +141,21 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "clientRegistrationStatus", n => { ClientRegistrationStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceRegistrationState>(); } },
+                { "clientRegistrationStatus", n => { ClientRegistrationStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceRegistrationState>(); } },
                 { "deviceName", n => { DeviceName = n.GetStringValue(); } },
-                { "deviceType", n => { DeviceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceType>(); } },
+                { "deviceType", n => { DeviceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceType>(); } },
                 { "entitySource", n => { EntitySource = n.GetIntValue(); } },
-                { "managementAgents", n => { ManagementAgents = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementAgentType>(); } },
-                { "managementState", n => { ManagementState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementState>(); } },
+                { "managementAgents", n => { ManagementAgents = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementAgentType>(); } },
+                { "managementState", n => { ManagementState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementState>(); } },
                 { "manufacturer", n => { Manufacturer = n.GetStringValue(); } },
                 { "mdmStatus", n => { MdmStatus = n.GetStringValue(); } },
                 { "model", n => { Model = n.GetStringValue(); } },
                 { "osDescription", n => { OsDescription = n.GetStringValue(); } },
                 { "osVersion", n => { OsVersion = n.GetStringValue(); } },
-                { "ownerType", n => { OwnerType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OwnerType>(); } },
+                { "ownerType", n => { OwnerType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OwnerType>(); } },
                 { "referenceId", n => { ReferenceId = n.GetStringValue(); } },
                 { "serialNumber", n => { SerialNumber = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ComanagementEligibleType>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ComanagementEligibleType>(); } },
                 { "upn", n => { Upn = n.GetStringValue(); } },
                 { "userEmail", n => { UserEmail = n.GetStringValue(); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
@@ -170,21 +170,21 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceRegistrationState>("clientRegistrationStatus", ClientRegistrationStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceRegistrationState>("clientRegistrationStatus", ClientRegistrationStatus);
             writer.WriteStringValue("deviceName", DeviceName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceType>("deviceType", DeviceType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceType>("deviceType", DeviceType);
             writer.WriteIntValue("entitySource", EntitySource);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementAgentType>("managementAgents", ManagementAgents);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagementState>("managementState", ManagementState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementAgentType>("managementAgents", ManagementAgents);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagementState>("managementState", ManagementState);
             writer.WriteStringValue("manufacturer", Manufacturer);
             writer.WriteStringValue("mdmStatus", MdmStatus);
             writer.WriteStringValue("model", Model);
             writer.WriteStringValue("osDescription", OsDescription);
             writer.WriteStringValue("osVersion", OsVersion);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.OwnerType>("ownerType", OwnerType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.OwnerType>("ownerType", OwnerType);
             writer.WriteStringValue("referenceId", ReferenceId);
             writer.WriteStringValue("serialNumber", SerialNumber);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ComanagementEligibleType>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ComanagementEligibleType>("status", Status);
             writer.WriteStringValue("upn", Upn);
             writer.WriteStringValue("userEmail", UserEmail);
             writer.WriteStringValue("userId", UserId);

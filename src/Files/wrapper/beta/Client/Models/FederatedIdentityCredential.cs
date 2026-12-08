@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class FederatedIdentityCredential : global::Microsoft.Graph.PowerShell.Files.Client.Models.Entity, IParsable
+    public partial class FederatedIdentityCredential : global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The audience that can appear in the external token. This field is mandatory and should be set to api://AzureADTokenExchange for Microsoft Entra ID. It says what Microsoft identity platform should accept in the aud claim in the incoming token. This value represents Microsoft Entra ID in your external identity provider and has no fixed value across identity providers - you may need to create a new application registration in your identity provider to serve as the audience of this token. This field can only accept a single value and has a limit of 600 characters. Required.</summary>
@@ -23,10 +23,10 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>Nullable.  Defaults to null if not set. Enables the use of claims matching expressions against specified claims. If claimsMatchingExpression is defined, subject must be null. For the list of supported expression syntax and claims, visit the Flexible FIC reference.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.FederatedIdentityExpression? ClaimsMatchingExpression { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FederatedIdentityExpression? ClaimsMatchingExpression { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.FederatedIdentityExpression ClaimsMatchingExpression { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FederatedIdentityExpression ClaimsMatchingExpression { get; set; }
 #endif
         /// <summary>The un-validated, user-provided description of the federated identity credential. It has a limit of 600 characters. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -63,12 +63,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.FederatedIdentityCredential"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FederatedIdentityCredential"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Files.Client.Models.FederatedIdentityCredential CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FederatedIdentityCredential CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.FederatedIdentityCredential();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FederatedIdentityCredential();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -79,7 +79,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "audiences", n => { Audiences = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "claimsMatchingExpression", n => { ClaimsMatchingExpression = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.FederatedIdentityExpression>(global::Microsoft.Graph.PowerShell.Files.Client.Models.FederatedIdentityExpression.CreateFromDiscriminatorValue); } },
+                { "claimsMatchingExpression", n => { ClaimsMatchingExpression = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FederatedIdentityExpression>(global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FederatedIdentityExpression.CreateFromDiscriminatorValue); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "issuer", n => { Issuer = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
@@ -95,7 +95,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteCollectionOfPrimitiveValues<string>("audiences", Audiences);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.FederatedIdentityExpression>("claimsMatchingExpression", ClaimsMatchingExpression);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.FederatedIdentityExpression>("claimsMatchingExpression", ClaimsMatchingExpression);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("issuer", Issuer);
             writer.WriteStringValue("name", Name);

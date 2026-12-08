@@ -5,25 +5,25 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The definition value entity stores the value for a single group policy definition.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class GroupPolicyDefinitionValue : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class GroupPolicyDefinitionValue : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Group Policy Configuration Type</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyConfigurationType? ConfigurationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyConfigurationType? ConfigurationType { get; set; }
         /// <summary>The date and time the object was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>The associated group policy definition with the value.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinition? Definition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinition? Definition { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinition Definition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinition Definition { get; set; }
 #endif
         /// <summary>Enables or disables the associated group policy definition.</summary>
         public bool? Enabled { get; set; }
@@ -32,20 +32,20 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The associated group policy presentation values with the definition value.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyPresentationValue>? PresentationValues { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyPresentationValue>? PresentationValues { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyPresentationValue> PresentationValues { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyPresentationValue> PresentationValues { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinitionValue"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinitionValue"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinitionValue CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinitionValue CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinitionValue();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinitionValue();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -55,12 +55,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "configurationType", n => { ConfigurationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyConfigurationType>(); } },
+                { "configurationType", n => { ConfigurationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyConfigurationType>(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "definition", n => { Definition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinition>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinition.CreateFromDiscriminatorValue); } },
+                { "definition", n => { Definition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinition>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinition.CreateFromDiscriminatorValue); } },
                 { "enabled", n => { Enabled = n.GetBoolValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "presentationValues", n => { PresentationValues = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyPresentationValue>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyPresentationValue.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "presentationValues", n => { PresentationValues = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyPresentationValue>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyPresentationValue.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -71,12 +71,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyConfigurationType>("configurationType", ConfigurationType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyConfigurationType>("configurationType", ConfigurationType);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyDefinition>("definition", Definition);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyDefinition>("definition", Definition);
             writer.WriteBoolValue("enabled", Enabled);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyPresentationValue>("presentationValues", PresentationValues);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyPresentationValue>("presentationValues", PresentationValues);
         }
     }
 }

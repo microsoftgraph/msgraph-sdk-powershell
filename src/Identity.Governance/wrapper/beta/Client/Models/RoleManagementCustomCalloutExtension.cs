@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class RoleManagementCustomCalloutExtension : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomCalloutExtension, IParsable
+    public partial class RoleManagementCustomCalloutExtension : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomCalloutExtension, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The custom attribute names to include in the callout payload.</summary>
@@ -23,11 +23,11 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Indicates whether the custom extension is enabled.</summary>
         public bool? IsEnabled { get; set; }
         /// <summary>The resourceType property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionResourceType? ResourceType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionResourceType? ResourceType { get; set; }
         /// <summary>The type property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomCalloutExtensionType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomCalloutExtensionType? Type { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleManagementCustomCalloutExtension"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleManagementCustomCalloutExtension"/> and sets the default values.
         /// </summary>
         public RoleManagementCustomCalloutExtension() : base()
         {
@@ -36,12 +36,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleManagementCustomCalloutExtension"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleManagementCustomCalloutExtension"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleManagementCustomCalloutExtension CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleManagementCustomCalloutExtension CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RoleManagementCustomCalloutExtension();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RoleManagementCustomCalloutExtension();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -53,8 +53,8 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             {
                 { "customAttributes", n => { CustomAttributes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
-                { "resourceType", n => { ResourceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionResourceType>(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomCalloutExtensionType>(); } },
+                { "resourceType", n => { ResourceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionResourceType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomCalloutExtensionType>(); } },
             };
         }
         /// <summary>
@@ -67,8 +67,8 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
             base.Serialize(writer);
             writer.WriteCollectionOfPrimitiveValues<string>("customAttributes", CustomAttributes);
             writer.WriteBoolValue("isEnabled", IsEnabled);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionResourceType>("resourceType", ResourceType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomCalloutExtensionType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionResourceType>("resourceType", ResourceType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomCalloutExtensionType>("type", Type);
         }
     }
 }

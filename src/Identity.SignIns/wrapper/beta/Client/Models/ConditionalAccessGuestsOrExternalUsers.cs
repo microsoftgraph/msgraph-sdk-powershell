@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,13 +17,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The tenant IDs of the selected types of external users. Either all B2B tenant or a collection of tenant IDs. External tenants can be specified only when the property guestOrExternalUserTypes isn&apos;t null or an empty String.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessExternalTenants? ExternalTenants { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessExternalTenants? ExternalTenants { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessExternalTenants ExternalTenants { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessExternalTenants ExternalTenants { get; set; }
 #endif
         /// <summary>The guestOrExternalUserTypes property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessGuestOrExternalUserTypes? GuestOrExternalUserTypes { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessGuestOrExternalUserTypes? GuestOrExternalUserTypes { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -33,7 +33,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessGuestsOrExternalUsers"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessGuestsOrExternalUsers"/> and sets the default values.
         /// </summary>
         public ConditionalAccessGuestsOrExternalUsers()
         {
@@ -42,12 +42,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessGuestsOrExternalUsers"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessGuestsOrExternalUsers"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessGuestsOrExternalUsers CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessGuestsOrExternalUsers CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessGuestsOrExternalUsers();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessGuestsOrExternalUsers();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -57,8 +57,8 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "externalTenants", n => { ExternalTenants = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessExternalTenants>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessExternalTenants.CreateFromDiscriminatorValue); } },
-                { "guestOrExternalUserTypes", n => { GuestOrExternalUserTypes = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessGuestOrExternalUserTypes>(); } },
+                { "externalTenants", n => { ExternalTenants = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessExternalTenants>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessExternalTenants.CreateFromDiscriminatorValue); } },
+                { "guestOrExternalUserTypes", n => { GuestOrExternalUserTypes = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessGuestOrExternalUserTypes>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
         }
@@ -69,8 +69,8 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessExternalTenants>("externalTenants", ExternalTenants);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessGuestOrExternalUserTypes>("guestOrExternalUserTypes", GuestOrExternalUserTypes);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessExternalTenants>("externalTenants", ExternalTenants);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessGuestOrExternalUserTypes>("guestOrExternalUserTypes", GuestOrExternalUserTypes);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);
         }

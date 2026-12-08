@@ -5,23 +5,23 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Windows Driver Update Profile
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class WindowsDriverUpdateProfile : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class WindowsDriverUpdateProfile : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>An enum type to represent approval type of a driver update profile.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriverUpdateProfileApprovalType? ApprovalType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriverUpdateProfileApprovalType? ApprovalType { get; set; }
         /// <summary>The list of group assignments of the profile.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileAssignment>? Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileAssignment>? Assignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileAssignment> Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileAssignment> Assignments { get; set; }
 #endif
         /// <summary>The date time that the profile was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -48,18 +48,18 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Driver inventories for this profile.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateInventory>? DriverInventories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateInventory>? DriverInventories { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateInventory> DriverInventories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateInventory> DriverInventories { get; set; }
 #endif
         /// <summary>Driver inventory sync status for this profile.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus? InventorySyncStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus? InventorySyncStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus InventorySyncStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus InventorySyncStatus { get; set; }
 #endif
         /// <summary>The date time that the profile was last modified.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -76,12 +76,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfile();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfile();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -91,15 +91,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "approvalType", n => { ApprovalType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriverUpdateProfileApprovalType>(); } },
-                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileAssignment>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "approvalType", n => { ApprovalType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriverUpdateProfileApprovalType>(); } },
+                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileAssignment>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "deploymentDeferralInDays", n => { DeploymentDeferralInDays = n.GetIntValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "deviceReporting", n => { DeviceReporting = n.GetIntValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "driverInventories", n => { DriverInventories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateInventory>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateInventory.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "inventorySyncStatus", n => { InventorySyncStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus.CreateFromDiscriminatorValue); } },
+                { "driverInventories", n => { DriverInventories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateInventory>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateInventory.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "inventorySyncStatus", n => { InventorySyncStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "newUpdates", n => { NewUpdates = n.GetIntValue(); } },
                 { "roleScopeTagIds", n => { RoleScopeTagIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -113,15 +113,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DriverUpdateProfileApprovalType>("approvalType", ApprovalType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileAssignment>("assignments", Assignments);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DriverUpdateProfileApprovalType>("approvalType", ApprovalType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileAssignment>("assignments", Assignments);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteIntValue("deploymentDeferralInDays", DeploymentDeferralInDays);
             writer.WriteStringValue("description", Description);
             writer.WriteIntValue("deviceReporting", DeviceReporting);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateInventory>("driverInventories", DriverInventories);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus>("inventorySyncStatus", InventorySyncStatus);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateInventory>("driverInventories", DriverInventories);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.WindowsDriverUpdateProfileInventorySyncStatus>("inventorySyncStatus", InventorySyncStatus);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteIntValue("newUpdates", NewUpdates);
             writer.WriteCollectionOfPrimitiveValues<string>("roleScopeTagIds", RoleScopeTagIds);

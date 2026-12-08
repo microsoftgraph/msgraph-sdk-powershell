@@ -5,86 +5,86 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AccessReviewInstance : global::Microsoft.Graph.PowerShell.Teams.Client.Models.Entity, IParsable
+    public partial class AccessReviewInstance : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Returns the collection of reviewers who were contacted to complete this review. While the reviewers and fallbackReviewers properties of the accessReviewScheduleDefinition might specify group owners or managers as reviewers, contactedReviewers returns their individual identities. Supports $select. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewer>? ContactedReviewers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewer>? ContactedReviewers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewer> ContactedReviewers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewer> ContactedReviewers { get; set; }
 #endif
         /// <summary>Each user reviewed in an accessReviewInstance has a decision item representing if they were approved, denied, or not yet reviewed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewInstanceDecisionItem>? Decisions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewInstanceDecisionItem>? Decisions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewInstanceDecisionItem> Decisions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewInstanceDecisionItem> Decisions { get; set; }
 #endif
         /// <summary>There&apos;s exactly one accessReviewScheduleDefinition associated with each instance. It&apos;s the parent schedule for the instance, where instances are created for each recurrence of a review definition and each group selected to review by the definition.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewScheduleDefinition? Definition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewScheduleDefinition? Definition { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewScheduleDefinition Definition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewScheduleDefinition Definition { get; set; }
 #endif
         /// <summary>The identities of users who delegated this review instance to the current reviewer. Null if the instance wasn&apos;t delegated. Only returned via filterByCurrentUser when explicitly requested via $select. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.UserIdentity>? DelegatedBy { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.UserIdentity>? DelegatedBy { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.UserIdentity> DelegatedBy { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.UserIdentity> DelegatedBy { get; set; }
 #endif
         /// <summary>DateTime when review instance is scheduled to end. The DatetimeOffset type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Supports $select. Read-only.</summary>
         public DateTimeOffset? EndDateTime { get; set; }
         /// <summary>Collection of errors in an access review instance lifecycle. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewError>? Errors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewError>? Errors { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewError> Errors { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewError> Errors { get; set; }
 #endif
         /// <summary>This collection of reviewer scopes is used to define the list of fallback reviewers. These fallback reviewers are notified to take action if no users are found from the list of reviewers specified. This could occur when either the group owner is specified as the reviewer but the group owner doesn&apos;t exist, or manager is specified as reviewer but a user&apos;s manager doesn&apos;t exist. Supports $select.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewerScope>? FallbackReviewers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewerScope>? FallbackReviewers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewerScope> FallbackReviewers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewerScope> FallbackReviewers { get; set; }
 #endif
         /// <summary>This collection of access review scopes is used to define who the reviewers are. Supports $select. For examples of options for assigning reviewers, see Assign reviewers to your access review definition using the Microsoft Graph API.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewerScope>? Reviewers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewerScope>? Reviewers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewerScope> Reviewers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewerScope> Reviewers { get; set; }
 #endif
         /// <summary>Created based on scope and instanceEnumerationScope at the accessReviewScheduleDefinition level. Defines the scope of users reviewed in a group. Supports $select and $filter (contains only). Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewScope? Scope { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewScope? Scope { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewScope Scope { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewScope Scope { get; set; }
 #endif
         /// <summary>If the instance has multiple stages, this returns the collection of stages. A new stage will only be created when the previous stage ends. The existence, number, and settings of stages on a review instance are created based on the accessReviewStageSettings on the parent accessReviewScheduleDefinition.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewStage>? Stages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewStage>? Stages { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewStage> Stages { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewStage> Stages { get; set; }
 #endif
         /// <summary>DateTime when review instance is scheduled to start. May be in the future. The DateTimeOffset type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Supports $select. Read-only.</summary>
         public DateTimeOffset? StartDateTime { get; set; }
@@ -99,12 +99,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewInstance"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewInstance"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewInstance CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewInstance CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewInstance();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewInstance();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -114,16 +114,16 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "contactedReviewers", n => { ContactedReviewers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewer>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewer.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "decisions", n => { Decisions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewInstanceDecisionItem>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewInstanceDecisionItem.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "definition", n => { Definition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewScheduleDefinition>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewScheduleDefinition.CreateFromDiscriminatorValue); } },
-                { "delegatedBy", n => { DelegatedBy = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.UserIdentity>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.UserIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "contactedReviewers", n => { ContactedReviewers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewer>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewer.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "decisions", n => { Decisions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewInstanceDecisionItem>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewInstanceDecisionItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "definition", n => { Definition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewScheduleDefinition>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewScheduleDefinition.CreateFromDiscriminatorValue); } },
+                { "delegatedBy", n => { DelegatedBy = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.UserIdentity>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.UserIdentity.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "endDateTime", n => { EndDateTime = n.GetDateTimeOffsetValue(); } },
-                { "errors", n => { Errors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewError>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewError.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "fallbackReviewers", n => { FallbackReviewers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewerScope>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewerScope.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "reviewers", n => { Reviewers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewerScope>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewerScope.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "scope", n => { Scope = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewScope>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewScope.CreateFromDiscriminatorValue); } },
-                { "stages", n => { Stages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewStage>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewStage.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "errors", n => { Errors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewError>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewError.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "fallbackReviewers", n => { FallbackReviewers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewerScope>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewerScope.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "reviewers", n => { Reviewers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewerScope>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewerScope.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "scope", n => { Scope = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewScope>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewScope.CreateFromDiscriminatorValue); } },
+                { "stages", n => { Stages = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewStage>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewStage.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
                 { "status", n => { Status = n.GetStringValue(); } },
             };
@@ -136,16 +136,16 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewer>("contactedReviewers", ContactedReviewers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewInstanceDecisionItem>("decisions", Decisions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewScheduleDefinition>("definition", Definition);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.UserIdentity>("delegatedBy", DelegatedBy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewer>("contactedReviewers", ContactedReviewers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewInstanceDecisionItem>("decisions", Decisions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewScheduleDefinition>("definition", Definition);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.UserIdentity>("delegatedBy", DelegatedBy);
             writer.WriteDateTimeOffsetValue("endDateTime", EndDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewError>("errors", Errors);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewerScope>("fallbackReviewers", FallbackReviewers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewReviewerScope>("reviewers", Reviewers);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewScope>("scope", Scope);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AccessReviewStage>("stages", Stages);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewError>("errors", Errors);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewerScope>("fallbackReviewers", FallbackReviewers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewReviewerScope>("reviewers", Reviewers);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewScope>("scope", Scope);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AccessReviewStage>("stages", Stages);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
             writer.WriteStringValue("status", Status);
         }

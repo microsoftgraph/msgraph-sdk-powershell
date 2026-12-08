@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DeviceTemplate : global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DirectoryObject, IParsable
+    public partial class DeviceTemplate : global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DirectoryObject, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>A tenant-defined name for the party that&apos;s responsible for provisioning and managing devices on the Microsoft Entra tenant. For example, Tailwind Traders (the manufacturer) makes security cameras that are installed in customer buildings and managed by Lakeshore Retail (the device authority). This value is provided to the customer by the device authority (manufacturer or reseller).</summary>
@@ -23,10 +23,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>Collection of device objects created based on this template.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Device>? DeviceInstances { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Device>? DeviceInstances { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Device> DeviceInstances { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Device> DeviceInstances { get; set; }
 #endif
         /// <summary>Manufacturer name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -71,13 +71,13 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>Collection of directory objects that can manage the device template and the related deviceInstances. Owners can be represented as service principals, users, or applications. An owner has full privileges over the device template and doesn&apos;t require other administrator roles to create, update, or delete devices from this template, as well as to add or remove template owners. There can be a maximum of 100 owners on a device template.  Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DirectoryObject>? Owners { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DirectoryObject>? Owners { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DirectoryObject> Owners { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DirectoryObject> Owners { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DeviceTemplate"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DeviceTemplate"/> and sets the default values.
         /// </summary>
         public DeviceTemplate() : base()
         {
@@ -86,12 +86,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DeviceTemplate"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DeviceTemplate"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DeviceTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DeviceTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DeviceTemplate();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DeviceTemplate();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -102,13 +102,13 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "deviceAuthority", n => { DeviceAuthority = n.GetStringValue(); } },
-                { "deviceInstances", n => { DeviceInstances = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Device>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Device.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceInstances", n => { DeviceInstances = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Device>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Device.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "manufacturer", n => { Manufacturer = n.GetStringValue(); } },
                 { "model", n => { Model = n.GetStringValue(); } },
                 { "mutualTlsOauthConfigurationId", n => { MutualTlsOauthConfigurationId = n.GetStringValue(); } },
                 { "mutualTlsOauthConfigurationTenantId", n => { MutualTlsOauthConfigurationTenantId = n.GetStringValue(); } },
                 { "operatingSystem", n => { OperatingSystem = n.GetStringValue(); } },
-                { "owners", n => { Owners = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "owners", n => { Owners = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -120,13 +120,13 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("deviceAuthority", DeviceAuthority);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Device>("deviceInstances", DeviceInstances);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Device>("deviceInstances", DeviceInstances);
             writer.WriteStringValue("manufacturer", Manufacturer);
             writer.WriteStringValue("model", Model);
             writer.WriteStringValue("mutualTlsOauthConfigurationId", MutualTlsOauthConfigurationId);
             writer.WriteStringValue("mutualTlsOauthConfigurationTenantId", MutualTlsOauthConfigurationTenantId);
             writer.WriteStringValue("operatingSystem", OperatingSystem);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DirectoryObject>("owners", Owners);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DirectoryObject>("owners", Owners);
         }
     }
 }

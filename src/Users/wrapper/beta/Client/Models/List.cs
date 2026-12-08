@@ -5,36 +5,36 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class List : global::Microsoft.Graph.PowerShell.Users.Client.Models.BaseItem, IParsable
+    public partial class List : global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.BaseItem, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The recent activities that took place within this list.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ItemActivityOLD>? Activities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ItemActivityOLD>? Activities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ItemActivityOLD> Activities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ItemActivityOLD> Activities { get; set; }
 #endif
         /// <summary>The collection of field definitions for this list.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition>? Columns { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition>? Columns { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition> Columns { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition> Columns { get; set; }
 #endif
         /// <summary>The collection of content types present in this list.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentType>? ContentTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentType>? ContentTypes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentType> ContentTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentType> ContentTypes { get; set; }
 #endif
         /// <summary>The displayable title of the list.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,71 +47,71 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>Allows access to the list as a drive resource with driveItems. Only present on document libraries.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.Drive? Drive { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Drive? Drive { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.Drive Drive { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Drive Drive { get; set; }
 #endif
         /// <summary>The total count of items in the list. Read-only.</summary>
         public int? ItemCount { get; set; }
         /// <summary>All items contained in the list.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ListItem>? Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ListItem>? Items { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.ListItem> Items { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ListItem> Items { get; set; }
 #endif
         /// <summary>Contains more details about the list.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ListInfo? ListProp { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ListInfo? ListProp { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.ListInfo ListProp { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ListInfo ListProp { get; set; }
 #endif
         /// <summary>The collection of long-running operations on the list.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.RichLongRunningOperation>? Operations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.RichLongRunningOperation>? Operations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.RichLongRunningOperation> Operations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.RichLongRunningOperation> Operations { get; set; }
 #endif
         /// <summary>The set of permissions for the item. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Permission>? Permissions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Permission>? Permissions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Permission> Permissions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Permission> Permissions { get; set; }
 #endif
         /// <summary>Returns identifiers useful for SharePoint REST compatibility. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SharepointIds? SharepointIds { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SharepointIds? SharepointIds { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SharepointIds SharepointIds { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SharepointIds SharepointIds { get; set; }
 #endif
         /// <summary>The set of subscriptions on the list.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Subscription>? Subscriptions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Subscription>? Subscriptions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Subscription> Subscriptions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Subscription> Subscriptions { get; set; }
 #endif
         /// <summary>If present, indicates that the list is system-managed. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SystemFacet? System { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SystemFacet? System { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.SystemFacet System { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SystemFacet System { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.List"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.List"/> and sets the default values.
         /// </summary>
         public List() : base()
         {
@@ -120,12 +120,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.List"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.List"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Client.Models.List CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.List CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.List();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.List();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -135,19 +135,19 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "activities", n => { Activities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ItemActivityOLD>(global::Microsoft.Graph.PowerShell.Users.Client.Models.ItemActivityOLD.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "columns", n => { Columns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition>(global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "contentTypes", n => { ContentTypes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentType>(global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentType.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "activities", n => { Activities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ItemActivityOLD>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ItemActivityOLD.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "columns", n => { Columns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "contentTypes", n => { ContentTypes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentType>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentType.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "drive", n => { Drive = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.Drive>(global::Microsoft.Graph.PowerShell.Users.Client.Models.Drive.CreateFromDiscriminatorValue); } },
+                { "drive", n => { Drive = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Drive>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Drive.CreateFromDiscriminatorValue); } },
                 { "itemCount", n => { ItemCount = n.GetIntValue(); } },
-                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ListItem>(global::Microsoft.Graph.PowerShell.Users.Client.Models.ListItem.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "list", n => { ListProp = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ListInfo>(global::Microsoft.Graph.PowerShell.Users.Client.Models.ListInfo.CreateFromDiscriminatorValue); } },
-                { "operations", n => { Operations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.RichLongRunningOperation>(global::Microsoft.Graph.PowerShell.Users.Client.Models.RichLongRunningOperation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "permissions", n => { Permissions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Permission>(global::Microsoft.Graph.PowerShell.Users.Client.Models.Permission.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "sharepointIds", n => { SharepointIds = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SharepointIds>(global::Microsoft.Graph.PowerShell.Users.Client.Models.SharepointIds.CreateFromDiscriminatorValue); } },
-                { "subscriptions", n => { Subscriptions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Subscription>(global::Microsoft.Graph.PowerShell.Users.Client.Models.Subscription.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "system", n => { System = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SystemFacet>(global::Microsoft.Graph.PowerShell.Users.Client.Models.SystemFacet.CreateFromDiscriminatorValue); } },
+                { "items", n => { Items = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ListItem>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ListItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "list", n => { ListProp = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ListInfo>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ListInfo.CreateFromDiscriminatorValue); } },
+                { "operations", n => { Operations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.RichLongRunningOperation>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.RichLongRunningOperation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "permissions", n => { Permissions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Permission>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Permission.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sharepointIds", n => { SharepointIds = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SharepointIds>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SharepointIds.CreateFromDiscriminatorValue); } },
+                { "subscriptions", n => { Subscriptions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Subscription>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Subscription.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "system", n => { System = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SystemFacet>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SystemFacet.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -158,19 +158,19 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ItemActivityOLD>("activities", Activities);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ColumnDefinition>("columns", Columns);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ContentType>("contentTypes", ContentTypes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ItemActivityOLD>("activities", Activities);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ColumnDefinition>("columns", Columns);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ContentType>("contentTypes", ContentTypes);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.Drive>("drive", Drive);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Drive>("drive", Drive);
             writer.WriteIntValue("itemCount", ItemCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.ListItem>("items", Items);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.ListInfo>("list", ListProp);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.RichLongRunningOperation>("operations", Operations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Permission>("permissions", Permissions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SharepointIds>("sharepointIds", SharepointIds);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Subscription>("subscriptions", Subscriptions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.SystemFacet>("system", System);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ListItem>("items", Items);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.ListInfo>("list", ListProp);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.RichLongRunningOperation>("operations", Operations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Permission>("permissions", Permissions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SharepointIds>("sharepointIds", SharepointIds);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Subscription>("subscriptions", Subscriptions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SystemFacet>("system", System);
         }
     }
 }

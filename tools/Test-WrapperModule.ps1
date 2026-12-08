@@ -459,7 +459,8 @@ $targets = @(
         [pscustomobject]@{ Name = [System.IO.Path]::GetFileNameWithoutExtension($p); Path = (Resolve-Path $p).Path; SkipStaleness = $true }
     }
     foreach ($name in $Module) {
-        $found = @(Get-ChildItem (Join-Path $ArtifactsLocation $name) -Filter '*.nupkg' -File -ErrorAction SilentlyContinue |
+        $profileSegment = if ($ApiVersion -eq 'beta') { 'Beta.' } else { '' }
+        $found = @(Get-ChildItem (Join-Path $ArtifactsLocation $name) -Filter "Microsoft.Graph.Wrapper.$profileSegment$name.*.nupkg" -File -ErrorAction SilentlyContinue |
             Sort-Object LastWriteTimeUtc -Descending)
         [pscustomobject]@{ Name = $name; Path = if ($found) { $found[0].FullName } else { $null }; SkipStaleness = $false }
     }

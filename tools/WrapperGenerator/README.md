@@ -178,8 +178,17 @@ compile against — that is the reason one script owns both rather than two run 
 Import-Module .\src\Mail\wrapper\v1.0\bin\Debug\netstandard2.0\Microsoft.Graph.Wrapper.Mail.psd1
 ```
 
-The module is named `Microsoft.Graph.Wrapper.{Module}`, so it imports side by side with an
-installed `Microsoft.Graph.{Module}` without colliding.
+Stable modules are named `Microsoft.Graph.Wrapper.{Module}` and keep commands such as
+`Get-MgUser`. Beta modules are named `Microsoft.Graph.Wrapper.Beta.{Module}` and export
+`Get-MgBetaUser`, `New-MgBetaUser`, and the corresponding prefixed commands for every verb.
+The profile prefix is applied after curated and oracle-derived naming, preserving their
+verbs and noun suffixes.
+
+Both profiles can be imported in either order in the same PowerShell 7 process. Beta wrapper
+and client namespaces start with `Microsoft.Graph.PowerShell.Beta.`, and their assembly names
+start with `Microsoft.Graph.Wrapper.Beta.`; stable identities are unchanged. Manifest GUIDs
+and package IDs are also distinct. Each command retains its own `v1.0` or `beta` endpoint while
+both profiles share Authentication's session and dependency closure.
 
 **The switches you will actually reach for:**
 
@@ -219,6 +228,27 @@ to the generated modules. Wrapper packages must carry only their own assemblies,
 preloads of Authentication/Kiota dependencies. `tools/Test-WrapperAuthentication.ps1` verifies
 normally unpacked SchemaExtensions packages in both profiles using real offline Connect sessions,
 authenticated HTTP capture, typed JSON, session invalidation, and assembly-identity checks.
+`tools/Test-WrapperProfileCoexistence.ps1` verifies both installed SchemaExtensions packages
+together, including item/list dispatch, typed CRUD, PATCH204 without readback, reconnect,
+request-context changes, and dependency ownership:
+
+```powershell
+.\tools\Build-WrapperModule.ps1 -Module SchemaExtensions -ApiVersion v1.0 -SkipKiota -Pack
+.\tools\Build-WrapperModule.ps1 -Module SchemaExtensions -ApiVersion beta -SkipKiota -Pack
+# Put the locally packaged Authentication module on PSModulePath first.
+pwsh -NoProfile -File .\tools\Test-WrapperProfileCoexistence.ps1 `
+    -StablePackagePath <stable.nupkg> -BetaPackagePath <beta.nupkg> -ImportOrder StableFirst
+pwsh -NoProfile -File .\tools\Test-WrapperProfileCoexistence.ps1 `
+    -StablePackagePath <stable.nupkg> -BetaPackagePath <beta.nupkg> -ImportOrder BetaFirst
+```
+
+Supply both `-StableUsersPackagePath` and `-BetaUsersPackagePath` to also exercise
+`Get-MgUser` and `Get-MgBetaUser` with typed, authenticated requests. Repeat with
+`-Environment USGov` to check a sovereign Graph endpoint without live requests.
+
+`-SkipKiota` requires the existing client's namespace to match the requested profile. If it
+does not, regenerate without that switch. The package smoke test selects the requested
+`-ApiVersion` even when stable and beta packages share an artifacts directory.
 
 **Check it** — the smoke test reads the **package**, not `bin/`, in a fresh pwsh process per
 module. Importing build output proves the compiler ran; it does not prove the artifact a user

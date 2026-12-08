@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The Group Policy migration report.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class GroupPolicyMigrationReport : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class GroupPolicyMigrationReport : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The date and time at which the GroupPolicyMigrationReport was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -32,15 +32,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>A list of group policy settings to MDM/Intune mappings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingMapping>? GroupPolicySettingMappings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingMapping>? GroupPolicySettingMappings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingMapping> GroupPolicySettingMappings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingMapping> GroupPolicySettingMappings { get; set; }
 #endif
         /// <summary>The date and time at which the GroupPolicyMigrationReport was last modified.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Indicates if the Group Policy Object file is covered and ready for Intune migration.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyMigrationReadiness? MigrationReadiness { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyMigrationReadiness? MigrationReadiness { get; set; }
         /// <summary>The distinguished name of the OU.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -68,20 +68,20 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>A list of unsupported group policy extensions inside the Group Policy Object.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UnsupportedGroupPolicyExtension>? UnsupportedGroupPolicyExtensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UnsupportedGroupPolicyExtension>? UnsupportedGroupPolicyExtensions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UnsupportedGroupPolicyExtension> UnsupportedGroupPolicyExtensions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UnsupportedGroupPolicyExtension> UnsupportedGroupPolicyExtensions { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyMigrationReport"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyMigrationReport"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyMigrationReport CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyMigrationReport CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyMigrationReport();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyMigrationReport();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -96,16 +96,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "groupPolicyCreatedDateTime", n => { GroupPolicyCreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "groupPolicyLastModifiedDateTime", n => { GroupPolicyLastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "groupPolicyObjectId", n => { GroupPolicyObjectId = n.GetGuidValue(); } },
-                { "groupPolicySettingMappings", n => { GroupPolicySettingMappings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingMapping>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingMapping.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "groupPolicySettingMappings", n => { GroupPolicySettingMappings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingMapping>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingMapping.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "migrationReadiness", n => { MigrationReadiness = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyMigrationReadiness>(); } },
+                { "migrationReadiness", n => { MigrationReadiness = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyMigrationReadiness>(); } },
                 { "ouDistinguishedName", n => { OuDistinguishedName = n.GetStringValue(); } },
                 { "roleScopeTagIds", n => { RoleScopeTagIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "supportedSettingsCount", n => { SupportedSettingsCount = n.GetIntValue(); } },
                 { "supportedSettingsPercent", n => { SupportedSettingsPercent = n.GetIntValue(); } },
                 { "targetedInActiveDirectory", n => { TargetedInActiveDirectory = n.GetBoolValue(); } },
                 { "totalSettingsCount", n => { TotalSettingsCount = n.GetIntValue(); } },
-                { "unsupportedGroupPolicyExtensions", n => { UnsupportedGroupPolicyExtensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UnsupportedGroupPolicyExtension>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UnsupportedGroupPolicyExtension.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "unsupportedGroupPolicyExtensions", n => { UnsupportedGroupPolicyExtensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UnsupportedGroupPolicyExtension>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UnsupportedGroupPolicyExtension.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -121,16 +121,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteDateTimeOffsetValue("groupPolicyCreatedDateTime", GroupPolicyCreatedDateTime);
             writer.WriteDateTimeOffsetValue("groupPolicyLastModifiedDateTime", GroupPolicyLastModifiedDateTime);
             writer.WriteGuidValue("groupPolicyObjectId", GroupPolicyObjectId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicySettingMapping>("groupPolicySettingMappings", GroupPolicySettingMappings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicySettingMapping>("groupPolicySettingMappings", GroupPolicySettingMappings);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.GroupPolicyMigrationReadiness>("migrationReadiness", MigrationReadiness);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.GroupPolicyMigrationReadiness>("migrationReadiness", MigrationReadiness);
             writer.WriteStringValue("ouDistinguishedName", OuDistinguishedName);
             writer.WriteCollectionOfPrimitiveValues<string>("roleScopeTagIds", RoleScopeTagIds);
             writer.WriteIntValue("supportedSettingsCount", SupportedSettingsCount);
             writer.WriteIntValue("supportedSettingsPercent", SupportedSettingsPercent);
             writer.WriteBoolValue("targetedInActiveDirectory", TargetedInActiveDirectory);
             writer.WriteIntValue("totalSettingsCount", TotalSettingsCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UnsupportedGroupPolicyExtension>("unsupportedGroupPolicyExtensions", UnsupportedGroupPolicyExtensions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UnsupportedGroupPolicyExtension>("unsupportedGroupPolicyExtensions", UnsupportedGroupPolicyExtensions);
         }
     }
 }

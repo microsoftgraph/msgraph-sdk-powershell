@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// A termsAndConditionsAcceptanceStatus entity represents the acceptance status of a given Terms and Conditions (T&amp;C) policy by a given user. Users must accept the most up-to-date version of the terms in order to retain access to the Company Portal.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class TermsAndConditionsAcceptanceStatus : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class TermsAndConditionsAcceptanceStatus : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>DateTime when the terms were last accepted by the user.</summary>
         public DateTimeOffset? AcceptedDateTime { get; set; }
@@ -20,10 +20,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Navigation link to the terms and conditions that are assigned.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TermsAndConditions? TermsAndConditions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TermsAndConditions? TermsAndConditions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TermsAndConditions TermsAndConditions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TermsAndConditions TermsAndConditions { get; set; }
 #endif
         /// <summary>Display name of the user whose acceptance the entity represents.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TermsAndConditionsAcceptanceStatus"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TermsAndConditionsAcceptanceStatus"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TermsAndConditionsAcceptanceStatus CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TermsAndConditionsAcceptanceStatus CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TermsAndConditionsAcceptanceStatus();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TermsAndConditionsAcceptanceStatus();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             {
                 { "acceptedDateTime", n => { AcceptedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "acceptedVersion", n => { AcceptedVersion = n.GetIntValue(); } },
-                { "termsAndConditions", n => { TermsAndConditions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TermsAndConditions>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TermsAndConditions.CreateFromDiscriminatorValue); } },
+                { "termsAndConditions", n => { TermsAndConditions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TermsAndConditions>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TermsAndConditions.CreateFromDiscriminatorValue); } },
                 { "userDisplayName", n => { UserDisplayName = n.GetStringValue(); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
             };
@@ -76,7 +76,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("acceptedDateTime", AcceptedDateTime);
             writer.WriteIntValue("acceptedVersion", AcceptedVersion);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.TermsAndConditions>("termsAndConditions", TermsAndConditions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.TermsAndConditions>("termsAndConditions", TermsAndConditions);
             writer.WriteStringValue("userDisplayName", UserDisplayName);
             writer.WriteStringValue("userPrincipalName", UserPrincipalName);
         }

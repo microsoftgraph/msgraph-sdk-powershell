@@ -5,19 +5,19 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SensitivityLabel : global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Entity, IParsable
+    public partial class SensitivityLabel : global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The actionSource property</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.LabelActionSource? ActionSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.LabelActionSource? ActionSource { get; set; }
         /// <summary>The applicableTo property</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SensitivityLabelTarget? ApplicableTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SensitivityLabelTarget? ApplicableTo { get; set; }
         /// <summary>The applicationMode property</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ApplicationMode? ApplicationMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ApplicationMode? ApplicationMode { get; set; }
         /// <summary>The autoTooltip property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -81,18 +81,18 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>The rights property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.UsageRightsIncluded? Rights { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.UsageRightsIncluded? Rights { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.UsageRightsIncluded Rights { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.UsageRightsIncluded Rights { get; set; }
 #endif
         /// <summary>The sublabels property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SensitivityLabel>? Sublabels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SensitivityLabel>? Sublabels { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SensitivityLabel> Sublabels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SensitivityLabel> Sublabels { get; set; }
 #endif
         /// <summary>The toolTip property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -105,12 +105,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SensitivityLabel"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SensitivityLabel"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SensitivityLabel CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SensitivityLabel CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SensitivityLabel();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SensitivityLabel();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -120,9 +120,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "actionSource", n => { ActionSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.LabelActionSource>(); } },
-                { "applicableTo", n => { ApplicableTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SensitivityLabelTarget>(); } },
-                { "applicationMode", n => { ApplicationMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ApplicationMode>(); } },
+                { "actionSource", n => { ActionSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.LabelActionSource>(); } },
+                { "applicableTo", n => { ApplicableTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SensitivityLabelTarget>(); } },
+                { "applicationMode", n => { ApplicationMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ApplicationMode>(); } },
                 { "autoTooltip", n => { AutoTooltip = n.GetStringValue(); } },
                 { "color", n => { Color = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
@@ -135,8 +135,8 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
                 { "locale", n => { Locale = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "priority", n => { Priority = n.GetIntValue(); } },
-                { "rights", n => { Rights = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.UsageRightsIncluded>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.UsageRightsIncluded.CreateFromDiscriminatorValue); } },
-                { "sublabels", n => { Sublabels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SensitivityLabel>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SensitivityLabel.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "rights", n => { Rights = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.UsageRightsIncluded>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.UsageRightsIncluded.CreateFromDiscriminatorValue); } },
+                { "sublabels", n => { Sublabels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SensitivityLabel>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SensitivityLabel.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "toolTip", n => { ToolTip = n.GetStringValue(); } },
             };
         }
@@ -148,9 +148,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.LabelActionSource>("actionSource", ActionSource);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SensitivityLabelTarget>("applicableTo", ApplicableTo);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ApplicationMode>("applicationMode", ApplicationMode);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.LabelActionSource>("actionSource", ActionSource);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SensitivityLabelTarget>("applicableTo", ApplicableTo);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ApplicationMode>("applicationMode", ApplicationMode);
             writer.WriteStringValue("autoTooltip", AutoTooltip);
             writer.WriteStringValue("color", Color);
             writer.WriteStringValue("description", Description);
@@ -163,8 +163,8 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
             writer.WriteStringValue("locale", Locale);
             writer.WriteStringValue("name", Name);
             writer.WriteIntValue("priority", Priority);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.UsageRightsIncluded>("rights", Rights);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SensitivityLabel>("sublabels", Sublabels);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.UsageRightsIncluded>("rights", Rights);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SensitivityLabel>("sublabels", Sublabels);
             writer.WriteStringValue("toolTip", ToolTip);
         }
     }

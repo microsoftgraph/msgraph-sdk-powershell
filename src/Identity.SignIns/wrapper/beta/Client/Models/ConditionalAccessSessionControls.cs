@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,36 +17,36 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Session control to enforce application restrictions. Only Exchange Online and Sharepoint Online support this session control.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ApplicationEnforcedRestrictionsSessionControl? ApplicationEnforcedRestrictions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ApplicationEnforcedRestrictionsSessionControl? ApplicationEnforcedRestrictions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ApplicationEnforcedRestrictionsSessionControl ApplicationEnforcedRestrictions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ApplicationEnforcedRestrictionsSessionControl ApplicationEnforcedRestrictions { get; set; }
 #endif
         /// <summary>Session control to apply cloud app security.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CloudAppSecuritySessionControl? CloudAppSecurity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CloudAppSecuritySessionControl? CloudAppSecurity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CloudAppSecuritySessionControl CloudAppSecurity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CloudAppSecuritySessionControl CloudAppSecurity { get; set; }
 #endif
         /// <summary>Session control for continuous access evaluation settings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ContinuousAccessEvaluationSessionControl? ContinuousAccessEvaluation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ContinuousAccessEvaluationSessionControl? ContinuousAccessEvaluation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ContinuousAccessEvaluationSessionControl ContinuousAccessEvaluation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ContinuousAccessEvaluationSessionControl ContinuousAccessEvaluation { get; set; }
 #endif
         /// <summary>Session control that determines whether it&apos;s acceptable for Microsoft Entra ID to extend existing sessions based on information collected prior to an outage or not.</summary>
         public bool? DisableResilienceDefaults { get; set; }
         /// <summary>Session control to link to Global Secure Access security profiles or filtering profiles.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.GlobalSecureAccessFilteringProfileSessionControl? GlobalSecureAccessFilteringProfile { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.GlobalSecureAccessFilteringProfileSessionControl? GlobalSecureAccessFilteringProfile { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.GlobalSecureAccessFilteringProfileSessionControl GlobalSecureAccessFilteringProfile { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.GlobalSecureAccessFilteringProfileSessionControl GlobalSecureAccessFilteringProfile { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -59,29 +59,29 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Session control to define whether to persist cookies or not. All apps should be selected for this session control to work correctly.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PersistentBrowserSessionControl? PersistentBrowser { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PersistentBrowserSessionControl? PersistentBrowser { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PersistentBrowserSessionControl PersistentBrowser { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PersistentBrowserSessionControl PersistentBrowser { get; set; }
 #endif
         /// <summary>Session control to require sign in sessions to be bound to a device.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecureSignInSessionControl? SecureSignInSession { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecureSignInSessionControl? SecureSignInSession { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecureSignInSessionControl SecureSignInSession { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecureSignInSessionControl SecureSignInSession { get; set; }
 #endif
         /// <summary>Session control to enforce signin frequency.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencySessionControl? SignInFrequency { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencySessionControl? SignInFrequency { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencySessionControl SignInFrequency { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencySessionControl SignInFrequency { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessSessionControls"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessSessionControls"/> and sets the default values.
         /// </summary>
         public ConditionalAccessSessionControls()
         {
@@ -90,12 +90,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessSessionControls"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessSessionControls"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessSessionControls CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessSessionControls CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ConditionalAccessSessionControls();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ConditionalAccessSessionControls();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -105,15 +105,15 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "applicationEnforcedRestrictions", n => { ApplicationEnforcedRestrictions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ApplicationEnforcedRestrictionsSessionControl>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ApplicationEnforcedRestrictionsSessionControl.CreateFromDiscriminatorValue); } },
-                { "cloudAppSecurity", n => { CloudAppSecurity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CloudAppSecuritySessionControl>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CloudAppSecuritySessionControl.CreateFromDiscriminatorValue); } },
-                { "continuousAccessEvaluation", n => { ContinuousAccessEvaluation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ContinuousAccessEvaluationSessionControl>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ContinuousAccessEvaluationSessionControl.CreateFromDiscriminatorValue); } },
+                { "applicationEnforcedRestrictions", n => { ApplicationEnforcedRestrictions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ApplicationEnforcedRestrictionsSessionControl>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ApplicationEnforcedRestrictionsSessionControl.CreateFromDiscriminatorValue); } },
+                { "cloudAppSecurity", n => { CloudAppSecurity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CloudAppSecuritySessionControl>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CloudAppSecuritySessionControl.CreateFromDiscriminatorValue); } },
+                { "continuousAccessEvaluation", n => { ContinuousAccessEvaluation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ContinuousAccessEvaluationSessionControl>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ContinuousAccessEvaluationSessionControl.CreateFromDiscriminatorValue); } },
                 { "disableResilienceDefaults", n => { DisableResilienceDefaults = n.GetBoolValue(); } },
-                { "globalSecureAccessFilteringProfile", n => { GlobalSecureAccessFilteringProfile = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.GlobalSecureAccessFilteringProfileSessionControl>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.GlobalSecureAccessFilteringProfileSessionControl.CreateFromDiscriminatorValue); } },
+                { "globalSecureAccessFilteringProfile", n => { GlobalSecureAccessFilteringProfile = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.GlobalSecureAccessFilteringProfileSessionControl>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.GlobalSecureAccessFilteringProfileSessionControl.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "persistentBrowser", n => { PersistentBrowser = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PersistentBrowserSessionControl>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PersistentBrowserSessionControl.CreateFromDiscriminatorValue); } },
-                { "secureSignInSession", n => { SecureSignInSession = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecureSignInSessionControl>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecureSignInSessionControl.CreateFromDiscriminatorValue); } },
-                { "signInFrequency", n => { SignInFrequency = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencySessionControl>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencySessionControl.CreateFromDiscriminatorValue); } },
+                { "persistentBrowser", n => { PersistentBrowser = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PersistentBrowserSessionControl>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PersistentBrowserSessionControl.CreateFromDiscriminatorValue); } },
+                { "secureSignInSession", n => { SecureSignInSession = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecureSignInSessionControl>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecureSignInSessionControl.CreateFromDiscriminatorValue); } },
+                { "signInFrequency", n => { SignInFrequency = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencySessionControl>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencySessionControl.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -123,15 +123,15 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ApplicationEnforcedRestrictionsSessionControl>("applicationEnforcedRestrictions", ApplicationEnforcedRestrictions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CloudAppSecuritySessionControl>("cloudAppSecurity", CloudAppSecurity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ContinuousAccessEvaluationSessionControl>("continuousAccessEvaluation", ContinuousAccessEvaluation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ApplicationEnforcedRestrictionsSessionControl>("applicationEnforcedRestrictions", ApplicationEnforcedRestrictions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CloudAppSecuritySessionControl>("cloudAppSecurity", CloudAppSecurity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ContinuousAccessEvaluationSessionControl>("continuousAccessEvaluation", ContinuousAccessEvaluation);
             writer.WriteBoolValue("disableResilienceDefaults", DisableResilienceDefaults);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.GlobalSecureAccessFilteringProfileSessionControl>("globalSecureAccessFilteringProfile", GlobalSecureAccessFilteringProfile);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.GlobalSecureAccessFilteringProfileSessionControl>("globalSecureAccessFilteringProfile", GlobalSecureAccessFilteringProfile);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PersistentBrowserSessionControl>("persistentBrowser", PersistentBrowser);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecureSignInSessionControl>("secureSignInSession", SecureSignInSession);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SignInFrequencySessionControl>("signInFrequency", SignInFrequency);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PersistentBrowserSessionControl>("persistentBrowser", PersistentBrowser);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecureSignInSessionControl>("secureSignInSession", SecureSignInSession);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SignInFrequencySessionControl>("signInFrequency", SignInFrequency);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

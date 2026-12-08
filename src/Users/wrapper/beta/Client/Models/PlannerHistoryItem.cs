@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PlannerHistoryItem : global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerDelta, IParsable
+    public partial class PlannerHistoryItem : global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerDelta, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The identity of the user or application that performed the change.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet? Actor { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet? Actor { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet Actor { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet Actor { get; set; }
 #endif
         /// <summary>The ID of the entity that was changed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -29,9 +29,9 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         public string EntityId { get; set; }
 #endif
         /// <summary>The entityType property</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.HistoryEntityType? EntityType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HistoryEntityType? EntityType { get; set; }
         /// <summary>The eventType property</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Client.Models.HistoryEventType? EventType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HistoryEventType? EventType { get; set; }
         /// <summary>The date and time when the change occurred. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.</summary>
         public DateTimeOffset? OccurredDateTime { get; set; }
         /// <summary>The ID of the plan that contains the changed entity.</summary>
@@ -45,12 +45,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerHistoryItem"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerHistoryItem"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerHistoryItem CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerHistoryItem CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.PlannerHistoryItem();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PlannerHistoryItem();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -60,10 +60,10 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "actor", n => { Actor = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "actor", n => { Actor = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "entityId", n => { EntityId = n.GetStringValue(); } },
-                { "entityType", n => { EntityType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.HistoryEntityType>(); } },
-                { "eventType", n => { EventType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.HistoryEventType>(); } },
+                { "entityType", n => { EntityType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HistoryEntityType>(); } },
+                { "eventType", n => { EventType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HistoryEventType>(); } },
                 { "occurredDateTime", n => { OccurredDateTime = n.GetDateTimeOffsetValue(); } },
                 { "planId", n => { PlanId = n.GetStringValue(); } },
             };
@@ -76,10 +76,10 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.IdentitySet>("actor", Actor);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.IdentitySet>("actor", Actor);
             writer.WriteStringValue("entityId", EntityId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.HistoryEntityType>("entityType", EntityType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Client.Models.HistoryEventType>("eventType", EventType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HistoryEntityType>("entityType", EntityType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.HistoryEventType>("eventType", EventType);
             writer.WriteDateTimeOffsetValue("occurredDateTime", OccurredDateTime);
             writer.WriteStringValue("planId", PlanId);
         }

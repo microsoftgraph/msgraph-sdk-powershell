@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// MacOS software update state summary for a device and user
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class MacOSSoftwareUpdateStateSummary : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class MacOSSoftwareUpdateStateSummary : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Human readable name of the software update</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -32,9 +32,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string ProductKey { get; set; }
 #endif
         /// <summary>MacOS Software Update State</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MacOSSoftwareUpdateState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MacOSSoftwareUpdateState? State { get; set; }
         /// <summary>MacOS Software Update Category</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MacOSSoftwareUpdateCategory? UpdateCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MacOSSoftwareUpdateCategory? UpdateCategory { get; set; }
         /// <summary>Version of the software update</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -46,12 +46,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MacOSSoftwareUpdateStateSummary"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MacOSSoftwareUpdateStateSummary"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MacOSSoftwareUpdateStateSummary CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MacOSSoftwareUpdateStateSummary CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MacOSSoftwareUpdateStateSummary();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MacOSSoftwareUpdateStateSummary();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -64,8 +64,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "lastUpdatedDateTime", n => { LastUpdatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "productKey", n => { ProductKey = n.GetStringValue(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MacOSSoftwareUpdateState>(); } },
-                { "updateCategory", n => { UpdateCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MacOSSoftwareUpdateCategory>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MacOSSoftwareUpdateState>(); } },
+                { "updateCategory", n => { UpdateCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MacOSSoftwareUpdateCategory>(); } },
                 { "updateVersion", n => { UpdateVersion = n.GetStringValue(); } },
             };
         }
@@ -80,8 +80,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateTimeOffsetValue("lastUpdatedDateTime", LastUpdatedDateTime);
             writer.WriteStringValue("productKey", ProductKey);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MacOSSoftwareUpdateState>("state", State);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MacOSSoftwareUpdateCategory>("updateCategory", UpdateCategory);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MacOSSoftwareUpdateState>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MacOSSoftwareUpdateCategory>("updateCategory", UpdateCategory);
             writer.WriteStringValue("updateVersion", UpdateVersion);
         }
     }

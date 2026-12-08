@@ -5,55 +5,55 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ExchangeProtectionPolicy : global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionPolicyBase, IParsable
+    public partial class ExchangeProtectionPolicy : global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionPolicyBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The mailbox exclusion units associated with the Exchange protection policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxExclusionUnit>? MailboxExclusionUnits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxExclusionUnit>? MailboxExclusionUnits { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxExclusionUnit> MailboxExclusionUnits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxExclusionUnit> MailboxExclusionUnits { get; set; }
 #endif
         /// <summary>The list of bulk addition jobs for mailbox exclusion units associated with the Exchange protection policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxExclusionUnitsBulkAdditionJob>? MailboxExclusionUnitsBulkAdditionJobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxExclusionUnitsBulkAdditionJob>? MailboxExclusionUnitsBulkAdditionJobs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxExclusionUnitsBulkAdditionJob> MailboxExclusionUnitsBulkAdditionJobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxExclusionUnitsBulkAdditionJob> MailboxExclusionUnitsBulkAdditionJobs { get; set; }
 #endif
         /// <summary>The rules associated with the Exchange protection policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionRule>? MailboxInclusionRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionRule>? MailboxInclusionRules { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionRule> MailboxInclusionRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionRule> MailboxInclusionRules { get; set; }
 #endif
         /// <summary>The protection units (mailboxes) that are  protected under the Exchange protection policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnit>? MailboxProtectionUnits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnit>? MailboxProtectionUnits { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnit> MailboxProtectionUnits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnit> MailboxProtectionUnits { get; set; }
 #endif
         /// <summary>The mailboxProtectionUnitsBulkAdditionJobs property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnitsBulkAdditionJob>? MailboxProtectionUnitsBulkAdditionJobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnitsBulkAdditionJob>? MailboxProtectionUnitsBulkAdditionJobs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnitsBulkAdditionJob> MailboxProtectionUnitsBulkAdditionJobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnitsBulkAdditionJob> MailboxProtectionUnitsBulkAdditionJobs { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ExchangeProtectionPolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ExchangeProtectionPolicy"/> and sets the default values.
         /// </summary>
         public ExchangeProtectionPolicy() : base()
         {
@@ -62,12 +62,12 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ExchangeProtectionPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ExchangeProtectionPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ExchangeProtectionPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ExchangeProtectionPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ExchangeProtectionPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ExchangeProtectionPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -77,11 +77,11 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "mailboxExclusionUnits", n => { MailboxExclusionUnits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxExclusionUnit>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxExclusionUnit.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "mailboxExclusionUnitsBulkAdditionJobs", n => { MailboxExclusionUnitsBulkAdditionJobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxExclusionUnitsBulkAdditionJob>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxExclusionUnitsBulkAdditionJob.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "mailboxInclusionRules", n => { MailboxInclusionRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionRule>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionRule.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "mailboxProtectionUnits", n => { MailboxProtectionUnits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnit>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnit.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "mailboxProtectionUnitsBulkAdditionJobs", n => { MailboxProtectionUnitsBulkAdditionJobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnitsBulkAdditionJob>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnitsBulkAdditionJob.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mailboxExclusionUnits", n => { MailboxExclusionUnits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxExclusionUnit>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxExclusionUnit.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mailboxExclusionUnitsBulkAdditionJobs", n => { MailboxExclusionUnitsBulkAdditionJobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxExclusionUnitsBulkAdditionJob>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxExclusionUnitsBulkAdditionJob.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mailboxInclusionRules", n => { MailboxInclusionRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionRule>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionRule.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mailboxProtectionUnits", n => { MailboxProtectionUnits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnit>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnit.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mailboxProtectionUnitsBulkAdditionJobs", n => { MailboxProtectionUnitsBulkAdditionJobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnitsBulkAdditionJob>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnitsBulkAdditionJob.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -92,11 +92,11 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxExclusionUnit>("mailboxExclusionUnits", MailboxExclusionUnits);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxExclusionUnitsBulkAdditionJob>("mailboxExclusionUnitsBulkAdditionJobs", MailboxExclusionUnitsBulkAdditionJobs);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionRule>("mailboxInclusionRules", MailboxInclusionRules);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnit>("mailboxProtectionUnits", MailboxProtectionUnits);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnitsBulkAdditionJob>("mailboxProtectionUnitsBulkAdditionJobs", MailboxProtectionUnitsBulkAdditionJobs);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxExclusionUnit>("mailboxExclusionUnits", MailboxExclusionUnits);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxExclusionUnitsBulkAdditionJob>("mailboxExclusionUnitsBulkAdditionJobs", MailboxExclusionUnitsBulkAdditionJobs);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionRule>("mailboxInclusionRules", MailboxInclusionRules);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnit>("mailboxProtectionUnits", MailboxProtectionUnits);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnitsBulkAdditionJob>("mailboxProtectionUnitsBulkAdditionJobs", MailboxProtectionUnitsBulkAdditionJobs);
         }
     }
 }

@@ -5,22 +5,22 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ActivityLogBase : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Entity, IParsable
+    public partial class ActivityLogBase : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The activityType property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ActivityLogOperationType? ActivityType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ActivityLogOperationType? ActivityType { get; set; }
         /// <summary>Contains error details if an error occurred while processing this activity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError? Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError? Error { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError Error { get; set; }
 #endif
         /// <summary>Timestamp of activity completion.</summary>
         public DateTimeOffset? EventDateTime { get; set; }
@@ -33,20 +33,20 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         public string PerformedBy { get; set; }
 #endif
         /// <summary>The resultStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ActivityLogResultStatus? ResultStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ActivityLogResultStatus? ResultStatus { get; set; }
         /// <summary>The serviceType property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ServiceType? ServiceType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ServiceType? ServiceType { get; set; }
         /// <summary>The severity property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ActivityLogSeverity? Severity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ActivityLogSeverity? Severity { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ActivityLogBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ActivityLogBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ActivityLogBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ActivityLogBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ActivityLogBase();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ActivityLogBase();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,13 +56,13 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "activityType", n => { ActivityType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ActivityLogOperationType>(); } },
-                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
+                { "activityType", n => { ActivityType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ActivityLogOperationType>(); } },
+                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
                 { "eventDateTime", n => { EventDateTime = n.GetDateTimeOffsetValue(); } },
                 { "performedBy", n => { PerformedBy = n.GetStringValue(); } },
-                { "resultStatus", n => { ResultStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ActivityLogResultStatus>(); } },
-                { "serviceType", n => { ServiceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ServiceType>(); } },
-                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ActivityLogSeverity>(); } },
+                { "resultStatus", n => { ResultStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ActivityLogResultStatus>(); } },
+                { "serviceType", n => { ServiceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ServiceType>(); } },
+                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ActivityLogSeverity>(); } },
             };
         }
         /// <summary>
@@ -73,13 +73,13 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ActivityLogOperationType>("activityType", ActivityType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError>("error", Error);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ActivityLogOperationType>("activityType", ActivityType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError>("error", Error);
             writer.WriteDateTimeOffsetValue("eventDateTime", EventDateTime);
             writer.WriteStringValue("performedBy", PerformedBy);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ActivityLogResultStatus>("resultStatus", ResultStatus);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ServiceType>("serviceType", ServiceType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ActivityLogSeverity>("severity", Severity);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ActivityLogResultStatus>("resultStatus", ResultStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ServiceType>("serviceType", ServiceType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ActivityLogSeverity>("severity", Severity);
         }
     }
 }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TenantRelationshipAccessPolicyBase : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PolicyBase, IParsable
+    public partial class TenantRelationshipAccessPolicyBase : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PolicyBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The raw JSON definition of the cross-tenant access policy. Deprecated. Do not use.</summary>
@@ -21,7 +21,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public List<string> Definition { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TenantRelationshipAccessPolicyBase"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TenantRelationshipAccessPolicyBase"/> and sets the default values.
         /// </summary>
         public TenantRelationshipAccessPolicyBase() : base()
         {
@@ -30,16 +30,16 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TenantRelationshipAccessPolicyBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TenantRelationshipAccessPolicyBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TenantRelationshipAccessPolicyBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TenantRelationshipAccessPolicyBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.crossTenantAccessPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.CrossTenantAccessPolicy(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TenantRelationshipAccessPolicyBase(),
+                "#microsoft.graph.crossTenantAccessPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.CrossTenantAccessPolicy(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TenantRelationshipAccessPolicyBase(),
             };
         }
         /// <summary>

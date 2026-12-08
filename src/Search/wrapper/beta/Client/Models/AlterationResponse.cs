@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -33,15 +33,15 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>Defines the details of alteration information for the spelling correction.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAlteration? QueryAlteration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAlteration? QueryAlteration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAlteration QueryAlteration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAlteration QueryAlteration { get; set; }
 #endif
         /// <summary>Defines the type of the spelling correction. Possible values are suggestion, modification.</summary>
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAlterationType? QueryAlterationType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAlterationType? QueryAlterationType { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.AlterationResponse"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.AlterationResponse"/> and sets the default values.
         /// </summary>
         public AlterationResponse()
         {
@@ -50,12 +50,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.AlterationResponse"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.AlterationResponse"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Search.Client.Models.AlterationResponse CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.AlterationResponse CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.AlterationResponse();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.AlterationResponse();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,8 +67,8 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "originalQueryString", n => { OriginalQueryString = n.GetStringValue(); } },
-                { "queryAlteration", n => { QueryAlteration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAlteration>(global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAlteration.CreateFromDiscriminatorValue); } },
-                { "queryAlterationType", n => { QueryAlterationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAlterationType>(); } },
+                { "queryAlteration", n => { QueryAlteration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAlteration>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAlteration.CreateFromDiscriminatorValue); } },
+                { "queryAlterationType", n => { QueryAlterationType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAlterationType>(); } },
             };
         }
         /// <summary>
@@ -80,8 +80,8 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("originalQueryString", OriginalQueryString);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAlteration>("queryAlteration", QueryAlteration);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAlterationType>("queryAlterationType", QueryAlterationType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAlteration>("queryAlteration", QueryAlteration);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAlterationType>("queryAlterationType", QueryAlterationType);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

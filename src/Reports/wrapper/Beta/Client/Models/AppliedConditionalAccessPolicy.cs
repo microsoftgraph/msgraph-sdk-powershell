@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,15 +17,15 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>The custom authentication strength enforced in a Conditional Access policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationStrength? AuthenticationStrength { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationStrength? AuthenticationStrength { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationStrength AuthenticationStrength { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationStrength AuthenticationStrength { get; set; }
 #endif
         /// <summary>Refers to the conditional access policy conditions that aren&apos;t satisfied. The possible values are: none, application, users, devicePlatform, location, clientType, signInRisk, userRisk, time, deviceState, client,ipAddressSeenByAzureAD,ipAddressSeenByResourceProvider,unknownFutureValue,servicePrincipals,servicePrincipalRisk, authenticationFlows, insiderRisk . Use the Prefer: include-unknown-enum-members request header to get the following values in this evolvable enum: servicePrincipals,servicePrincipalRisk, authenticationFlows, insiderRisk. conditionalAccessConditions is a multi-valued enumeration and the property can contain multiple values in a comma-separated list.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessConditions? ConditionsNotSatisfied { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessConditions? ConditionsNotSatisfied { get; set; }
         /// <summary>Refers to the conditional access policy conditions that are satisfied. The possible values are: none, application, users, devicePlatform, location, clientType, signInRisk, userRisk, time, deviceState, client,ipAddressSeenByAzureAD,ipAddressSeenByResourceProvider,unknownFutureValue,servicePrincipals,servicePrincipalRisk, authenticationFlows, insiderRisk. Use the Prefer: include-unknown-enum-members request header to get the following values in this evolvable enum: servicePrincipals,servicePrincipalRisk, authenticationFlows, insiderRisk. conditionalAccessConditions is a multi-valued enumeration and the property can contain multiple values in a comma-separated list.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessConditions? ConditionsSatisfied { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessConditions? ConditionsSatisfied { get; set; }
         /// <summary>Name of the conditional access policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -53,10 +53,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>List of key-value pairs containing each matched exclude condition in the conditional access policy. Example: [{&apos;devicePlatform&apos; : &apos;DevicePlatform&apos;}] means the policy didn&apos;t apply, because the DevicePlatform condition was a match.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessRuleSatisfied>? ExcludeRulesSatisfied { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessRuleSatisfied>? ExcludeRulesSatisfied { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessRuleSatisfied> ExcludeRulesSatisfied { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessRuleSatisfied> ExcludeRulesSatisfied { get; set; }
 #endif
         /// <summary>Identifier of the conditional access policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -69,10 +69,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>List of key-value pairs containing each matched include condition in the conditional access policy. Example: [{ &apos;application&apos; : &apos;AllApps&apos;}, {&apos;users&apos;: &apos;Group&apos;}], meaning Application condition was a match because AllApps are included and Users condition was a match because the user was part of the included Group rule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessRuleSatisfied>? IncludeRulesSatisfied { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessRuleSatisfied>? IncludeRulesSatisfied { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessRuleSatisfied> IncludeRulesSatisfied { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessRuleSatisfied> IncludeRulesSatisfied { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -83,7 +83,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Indicates the result of the CA policy that was triggered. The possible values are: success, failure, notApplied (policy isn&apos;t applied because policy conditions weren&apos;t met), notEnabled (this is due to the policy in a disabled state), unknown, unknownFutureValue, reportOnlySuccess, reportOnlyFailure, reportOnlyNotApplied, reportOnlyInterrupted, notAppliedAllAppsExclusion, reportOnlyNotAppliedAllAppsExclusion. Use the Prefer: include-unknown-enum-members request header to get the following values in this evolvable enum: reportOnlySuccess, reportOnlyFailure, reportOnlyNotApplied, reportOnlyInterrupted, notAppliedAllAppsExclusion, reportOnlyNotAppliedAllAppsExclusion. The notAppliedAllAppsExclusion and reportOnlyNotAppliedAllAppsExclusion values indicate that an enabled all-apps exclusion skipped an enabled policy or a report-only policy, respectively. In these values, reportOnly refers to the policy&apos;s mode, not the exclusion&apos;s mode. If the exclusion itself is in report-only mode, policy evaluation continues normally and neither exclusion-specific result applies.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedConditionalAccessPolicyResult? Result { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedConditionalAccessPolicyResult? Result { get; set; }
         /// <summary>Refers to the session controls that a sign-in activity didn&apos;t satisfy. (Example: Application enforced Restrictions).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -93,7 +93,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public List<string> SessionControlsNotSatisfied { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedConditionalAccessPolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedConditionalAccessPolicy"/> and sets the default values.
         /// </summary>
         public AppliedConditionalAccessPolicy()
         {
@@ -102,12 +102,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedConditionalAccessPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedConditionalAccessPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedConditionalAccessPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedConditionalAccessPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedConditionalAccessPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedConditionalAccessPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -117,17 +117,17 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "authenticationStrength", n => { AuthenticationStrength = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationStrength>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationStrength.CreateFromDiscriminatorValue); } },
-                { "conditionsNotSatisfied", n => { ConditionsNotSatisfied = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessConditions>(); } },
-                { "conditionsSatisfied", n => { ConditionsSatisfied = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessConditions>(); } },
+                { "authenticationStrength", n => { AuthenticationStrength = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationStrength>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationStrength.CreateFromDiscriminatorValue); } },
+                { "conditionsNotSatisfied", n => { ConditionsNotSatisfied = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessConditions>(); } },
+                { "conditionsSatisfied", n => { ConditionsSatisfied = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessConditions>(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "enforcedGrantControls", n => { EnforcedGrantControls = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "enforcedSessionControls", n => { EnforcedSessionControls = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "excludeRulesSatisfied", n => { ExcludeRulesSatisfied = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessRuleSatisfied>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessRuleSatisfied.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "excludeRulesSatisfied", n => { ExcludeRulesSatisfied = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessRuleSatisfied>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessRuleSatisfied.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
-                { "includeRulesSatisfied", n => { IncludeRulesSatisfied = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessRuleSatisfied>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessRuleSatisfied.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "includeRulesSatisfied", n => { IncludeRulesSatisfied = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessRuleSatisfied>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessRuleSatisfied.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "result", n => { Result = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedConditionalAccessPolicyResult>(); } },
+                { "result", n => { Result = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedConditionalAccessPolicyResult>(); } },
                 { "sessionControlsNotSatisfied", n => { SessionControlsNotSatisfied = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
@@ -138,17 +138,17 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuthenticationStrength>("authenticationStrength", AuthenticationStrength);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessConditions>("conditionsNotSatisfied", ConditionsNotSatisfied);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessConditions>("conditionsSatisfied", ConditionsSatisfied);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuthenticationStrength>("authenticationStrength", AuthenticationStrength);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessConditions>("conditionsNotSatisfied", ConditionsNotSatisfied);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessConditions>("conditionsSatisfied", ConditionsSatisfied);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteCollectionOfPrimitiveValues<string>("enforcedGrantControls", EnforcedGrantControls);
             writer.WriteCollectionOfPrimitiveValues<string>("enforcedSessionControls", EnforcedSessionControls);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessRuleSatisfied>("excludeRulesSatisfied", ExcludeRulesSatisfied);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessRuleSatisfied>("excludeRulesSatisfied", ExcludeRulesSatisfied);
             writer.WriteStringValue("id", Id);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ConditionalAccessRuleSatisfied>("includeRulesSatisfied", IncludeRulesSatisfied);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ConditionalAccessRuleSatisfied>("includeRulesSatisfied", IncludeRulesSatisfied);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AppliedConditionalAccessPolicyResult>("result", Result);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AppliedConditionalAccessPolicyResult>("result", Result);
             writer.WriteCollectionOfPrimitiveValues<string>("sessionControlsNotSatisfied", SessionControlsNotSatisfied);
             writer.WriteAdditionalData(AdditionalData);
         }

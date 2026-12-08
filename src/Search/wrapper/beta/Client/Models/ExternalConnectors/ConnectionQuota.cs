@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ConnectionQuota : global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity, IParsable
+    public partial class ConnectionQuota : global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The minimum of two values, one representing the items remaining in the connection and the other remaining items at tenant-level. The following equation represents the formula used to calculate the minimum number: min ({max capacity in the connection} – {number of items in the connection}, {tenant quota} – {number of items indexed in all connections}). If the connection is not monetized, such as in a preview connector or preview content experience, then this property is simply the number of remaining items in the connection.</summary>
@@ -17,12 +17,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionQuota"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionQuota"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionQuota CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionQuota CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.ExternalConnectors.ConnectionQuota();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ExternalConnectors.ConnectionQuota();
         }
         /// <summary>
         /// The deserialization information for the current model

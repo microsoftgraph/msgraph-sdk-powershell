@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,26 +17,26 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>The cameras property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral>? Cameras { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral>? Cameras { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral> Cameras { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral> Cameras { get; set; }
 #endif
         /// <summary>The configuration for the content camera.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkContentCameraConfiguration? ContentCameraConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkContentCameraConfiguration? ContentCameraConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkContentCameraConfiguration ContentCameraConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkContentCameraConfiguration ContentCameraConfiguration { get; set; }
 #endif
         /// <summary>The defaultContentCamera property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral? DefaultContentCamera { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral? DefaultContentCamera { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral DefaultContentCamera { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral DefaultContentCamera { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkCameraConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkCameraConfiguration"/> and sets the default values.
         /// </summary>
         public TeamworkCameraConfiguration()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkCameraConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkCameraConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkCameraConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkCameraConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkCameraConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkCameraConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -71,9 +71,9 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "cameras", n => { Cameras = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "contentCameraConfiguration", n => { ContentCameraConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkContentCameraConfiguration>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkContentCameraConfiguration.CreateFromDiscriminatorValue); } },
-                { "defaultContentCamera", n => { DefaultContentCamera = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral.CreateFromDiscriminatorValue); } },
+                { "cameras", n => { Cameras = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "contentCameraConfiguration", n => { ContentCameraConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkContentCameraConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkContentCameraConfiguration.CreateFromDiscriminatorValue); } },
+                { "defaultContentCamera", n => { DefaultContentCamera = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
         }
@@ -84,9 +84,9 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral>("cameras", Cameras);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkContentCameraConfiguration>("contentCameraConfiguration", ContentCameraConfiguration);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral>("defaultContentCamera", DefaultContentCamera);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral>("cameras", Cameras);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkContentCameraConfiguration>("contentCameraConfiguration", ContentCameraConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral>("defaultContentCamera", DefaultContentCamera);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);
         }

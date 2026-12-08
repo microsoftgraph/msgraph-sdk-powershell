@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -39,9 +39,9 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The possible values are: other, home, work, blog, profile.</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WebsiteType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WebsiteType? Type { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Website"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Website"/> and sets the default values.
         /// </summary>
         public Website()
         {
@@ -50,12 +50,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Website"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Website"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Website CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Website CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Website();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Website();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -68,7 +68,7 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
                 { "address", n => { Address = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WebsiteType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WebsiteType>(); } },
             };
         }
         /// <summary>
@@ -81,7 +81,7 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
             writer.WriteStringValue("address", Address);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WebsiteType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WebsiteType>("type", Type);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

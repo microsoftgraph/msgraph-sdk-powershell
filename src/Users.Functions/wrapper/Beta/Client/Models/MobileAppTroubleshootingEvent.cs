@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models
 {
     /// <summary>
     /// Event representing a users device application install status.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class MobileAppTroubleshootingEvent : global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.DeviceManagementTroubleshootingEvent, IParsable
+    public partial class MobileAppTroubleshootingEvent : global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.DeviceManagementTroubleshootingEvent, IParsable
     {
         /// <summary>Intune application identifier.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -24,10 +24,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>Indicates collection of App Log Upload Request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppLogCollectionRequest>? AppLogCollectionRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppLogCollectionRequest>? AppLogCollectionRequests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppLogCollectionRequest> AppLogCollectionRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppLogCollectionRequest> AppLogCollectionRequests { get; set; }
 #endif
         /// <summary>Device identifier created or collected by Intune.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -40,10 +40,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>Intune Mobile Application Troubleshooting History Item</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MobileAppTroubleshootingHistoryItem>? History { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MobileAppTroubleshootingHistoryItem>? History { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MobileAppTroubleshootingHistoryItem> History { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MobileAppTroubleshootingHistoryItem> History { get; set; }
 #endif
         /// <summary>Device identifier created or collected by Intune.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MobileAppTroubleshootingEvent"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MobileAppTroubleshootingEvent"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MobileAppTroubleshootingEvent CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MobileAppTroubleshootingEvent CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MobileAppTroubleshootingEvent();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MobileAppTroubleshootingEvent();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -79,10 +79,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "appLogCollectionRequests", n => { AppLogCollectionRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppLogCollectionRequest>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppLogCollectionRequest.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "appLogCollectionRequests", n => { AppLogCollectionRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppLogCollectionRequest>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppLogCollectionRequest.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "applicationId", n => { ApplicationId = n.GetStringValue(); } },
                 { "deviceId", n => { DeviceId = n.GetStringValue(); } },
-                { "history", n => { History = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MobileAppTroubleshootingHistoryItem>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MobileAppTroubleshootingHistoryItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "history", n => { History = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MobileAppTroubleshootingHistoryItem>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MobileAppTroubleshootingHistoryItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "managedDeviceIdentifier", n => { ManagedDeviceIdentifier = n.GetStringValue(); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
             };
@@ -96,9 +96,9 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("applicationId", ApplicationId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppLogCollectionRequest>("appLogCollectionRequests", AppLogCollectionRequests);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppLogCollectionRequest>("appLogCollectionRequests", AppLogCollectionRequests);
             writer.WriteStringValue("deviceId", DeviceId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.MobileAppTroubleshootingHistoryItem>("history", History);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.MobileAppTroubleshootingHistoryItem>("history", History);
             writer.WriteStringValue("managedDeviceIdentifier", ManagedDeviceIdentifier);
             writer.WriteStringValue("userId", UserId);
         }

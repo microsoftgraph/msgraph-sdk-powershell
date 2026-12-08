@@ -5,36 +5,36 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class MeetingRegistrationBase : global::Microsoft.Graph.PowerShell.Groups.Client.Models.Entity, IParsable
+    public partial class MeetingRegistrationBase : global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Specifies who can register for the meeting.</summary>
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.MeetingAudience? AllowedRegistrant { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.MeetingAudience? AllowedRegistrant { get; set; }
         /// <summary>Registrants of the online meeting.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.MeetingRegistrantBase>? Registrants { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.MeetingRegistrantBase>? Registrants { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.MeetingRegistrantBase> Registrants { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.MeetingRegistrantBase> Registrants { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.MeetingRegistrationBase"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.MeetingRegistrationBase"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Groups.Client.Models.MeetingRegistrationBase CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.MeetingRegistrationBase CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.meetingRegistration" => new global::Microsoft.Graph.PowerShell.Groups.Client.Models.MeetingRegistration(),
-                _ => new global::Microsoft.Graph.PowerShell.Groups.Client.Models.MeetingRegistrationBase(),
+                "#microsoft.graph.meetingRegistration" => new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.MeetingRegistration(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.MeetingRegistrationBase(),
             };
         }
         /// <summary>
@@ -45,8 +45,8 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "allowedRegistrant", n => { AllowedRegistrant = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.MeetingAudience>(); } },
-                { "registrants", n => { Registrants = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.MeetingRegistrantBase>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.MeetingRegistrantBase.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "allowedRegistrant", n => { AllowedRegistrant = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.MeetingAudience>(); } },
+                { "registrants", n => { Registrants = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.MeetingRegistrantBase>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.MeetingRegistrantBase.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -57,8 +57,8 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.MeetingAudience>("allowedRegistrant", AllowedRegistrant);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.MeetingRegistrantBase>("registrants", Registrants);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.MeetingAudience>("allowedRegistrant", AllowedRegistrant);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.MeetingRegistrantBase>("registrants", Registrants);
         }
     }
 }

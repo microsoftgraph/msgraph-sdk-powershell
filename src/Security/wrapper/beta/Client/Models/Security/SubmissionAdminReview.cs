@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -33,9 +33,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Specifies the date time when the review occurred.</summary>
         public DateTimeOffset? ReviewDateTime { get; set; }
         /// <summary>Specifies what the review result was. The possible values are: notJunk, spam, phishing, malware, allowedByPolicy, blockedByPolicy, spoof, unknown, noResultAvailable, unknownFutureValue, beingAnalyzed, notSubmittedToMicrosoft, phishingSimulation, allowedDueToOrganizationOverride, blockedDueToOrganizationOverride, allowedDueToUserOverride, blockedDueToUserOverride, itemNotfound, threatsFound, noThreatsFound, domainImpersonation, userImpersonation, brandImpersonation, authenticationFailure, spoofedBlocked, spoofedAllowed, bulk, and reasonLostInTransit. You must use the Prefer: include-unknown-enum-members request header to get the following values in this evolvable enum: beingAnalyzed, notSubmittedToMicrosoft, phishingSimulation, allowedDueToOrganizationOverride, blockedDueToOrganizationOverride, allowedDueToUserOverride, blockedDueToUserOverride, itemNotfound, threatsFound, noThreatsFound, domainImpersonation, userImpersonation, brandImpersonation, authenticationFailure, spoofedBlocked, spoofedAllowed, bulk, and reasonLostInTransit.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SubmissionResultCategory? ReviewResult { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SubmissionResultCategory? ReviewResult { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SubmissionAdminReview"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SubmissionAdminReview"/> and sets the default values.
         /// </summary>
         public SubmissionAdminReview()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SubmissionAdminReview"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SubmissionAdminReview"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SubmissionAdminReview CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SubmissionAdminReview CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SubmissionAdminReview();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SubmissionAdminReview();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "reviewBy", n => { ReviewBy = n.GetStringValue(); } },
                 { "reviewDateTime", n => { ReviewDateTime = n.GetDateTimeOffsetValue(); } },
-                { "reviewResult", n => { ReviewResult = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SubmissionResultCategory>(); } },
+                { "reviewResult", n => { ReviewResult = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SubmissionResultCategory>(); } },
             };
         }
         /// <summary>
@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("reviewBy", ReviewBy);
             writer.WriteDateTimeOffsetValue("reviewDateTime", ReviewDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SubmissionResultCategory>("reviewResult", ReviewResult);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SubmissionResultCategory>("reviewResult", ReviewResult);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

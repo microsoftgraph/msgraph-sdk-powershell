@@ -5,30 +5,30 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class UserRegistrationActivitySummary : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class UserRegistrationActivitySummary : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The authMethod property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.UsageAuthMethod? AuthMethod { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UsageAuthMethod? AuthMethod { get; set; }
         /// <summary>The total number of failed activities for the corresponding authMethod and feature. Supports $filter (eq).</summary>
         public long? FailureActivityCount { get; set; }
         /// <summary>The feature property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.FeatureType? Feature { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FeatureType? Feature { get; set; }
         /// <summary>The total number of successful activities for the corresponding authMethod and feature. Supports $filter (gt, lt).</summary>
         public long? SuccessfulActivityCount { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationActivitySummary"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationActivitySummary"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationActivitySummary CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationActivitySummary CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationActivitySummary();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationActivitySummary();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -38,9 +38,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "authMethod", n => { AuthMethod = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UsageAuthMethod>(); } },
+                { "authMethod", n => { AuthMethod = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UsageAuthMethod>(); } },
                 { "failureActivityCount", n => { FailureActivityCount = n.GetLongValue(); } },
-                { "feature", n => { Feature = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.FeatureType>(); } },
+                { "feature", n => { Feature = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FeatureType>(); } },
                 { "successfulActivityCount", n => { SuccessfulActivityCount = n.GetLongValue(); } },
             };
         }
@@ -52,9 +52,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UsageAuthMethod>("authMethod", AuthMethod);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UsageAuthMethod>("authMethod", AuthMethod);
             writer.WriteLongValue("failureActivityCount", FailureActivityCount);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.FeatureType>("feature", Feature);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.FeatureType>("feature", Feature);
             writer.WriteLongValue("successfulActivityCount", SuccessfulActivityCount);
         }
     }

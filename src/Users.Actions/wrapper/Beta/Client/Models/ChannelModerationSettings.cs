@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -27,11 +27,11 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Indicates who is allowed to reply to the teams channel. The possible values are: everyone, authorAndModerators, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ReplyRestriction? ReplyRestriction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ReplyRestriction? ReplyRestriction { get; set; }
         /// <summary>Indicates who is allowed to post messages to teams channel. The possible values are: everyone, everyoneExceptGuests, moderators, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.UserNewMessageRestriction? UserNewMessageRestriction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.UserNewMessageRestriction? UserNewMessageRestriction { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ChannelModerationSettings"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ChannelModerationSettings"/> and sets the default values.
         /// </summary>
         public ChannelModerationSettings()
         {
@@ -40,12 +40,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ChannelModerationSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ChannelModerationSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ChannelModerationSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ChannelModerationSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ChannelModerationSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ChannelModerationSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -58,8 +58,8 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
                 { "allowNewMessageFromBots", n => { AllowNewMessageFromBots = n.GetBoolValue(); } },
                 { "allowNewMessageFromConnectors", n => { AllowNewMessageFromConnectors = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "replyRestriction", n => { ReplyRestriction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ReplyRestriction>(); } },
-                { "userNewMessageRestriction", n => { UserNewMessageRestriction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.UserNewMessageRestriction>(); } },
+                { "replyRestriction", n => { ReplyRestriction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ReplyRestriction>(); } },
+                { "userNewMessageRestriction", n => { UserNewMessageRestriction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.UserNewMessageRestriction>(); } },
             };
         }
         /// <summary>
@@ -72,8 +72,8 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
             writer.WriteBoolValue("allowNewMessageFromBots", AllowNewMessageFromBots);
             writer.WriteBoolValue("allowNewMessageFromConnectors", AllowNewMessageFromConnectors);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ReplyRestriction>("replyRestriction", ReplyRestriction);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.UserNewMessageRestriction>("userNewMessageRestriction", UserNewMessageRestriction);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ReplyRestriction>("replyRestriction", ReplyRestriction);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.UserNewMessageRestriction>("userNewMessageRestriction", UserNewMessageRestriction);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

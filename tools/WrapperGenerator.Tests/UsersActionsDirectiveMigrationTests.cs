@@ -33,7 +33,7 @@ public sealed class UsersActionsDirectiveMigrationTests
         var legacy = Assert.Single(LoadSpec("openApiDocs", profile).Paths[legacyPath].Operations!);
         Assert.Equal(legacy.Value.OperationId, operation.Value.OperationId);
         AssertAction(operation.Value);
-        AssertName(path, verb, noun, new GeneratorConfig("Test.Client", "unused"), profile);
+        AssertName(path, verb, ProfileNames.For(noun, profile), new GeneratorConfig("Test.Client", "unused"), profile);
     }
 
     [Theory]
@@ -173,7 +173,7 @@ public sealed class UsersActionsDirectiveMigrationTests
         AssertAction(operation.Value);
         var config = new GeneratorConfig("Test.Client", "unused", derived);
         Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Post, path, config, apiVersion: profile));
-        AssertName(path, verb, noun, config, profile);
+        AssertName(path, verb, ProfileNames.For(noun, profile), config, profile);
     }
 
     [Theory]
@@ -221,8 +221,8 @@ public sealed class UsersActionsDirectiveMigrationTests
             }
             foreach (var (stem, path) in new[]
             {
-                ("RemoveMgAllUserDeviceFromManagement", "/users/{user-id}/removeAllDevicesFromManagement"),
-                ("UpdateMgUserPassword", "/users/{user-id}/changePassword"),
+                (ProfileNames.For("RemoveMgAllUserDeviceFromManagement", profile), "/users/{user-id}/removeAllDevicesFromManagement"),
+                (ProfileNames.For("UpdateMgUserPassword", profile), "/users/{user-id}/changePassword"),
             })
             {
                 var source = File.ReadAllText(Path.Combine(output, stem + ".g.cs"));
@@ -233,16 +233,16 @@ public sealed class UsersActionsDirectiveMigrationTests
             }
             if (profile == "beta")
             {
-                Assert.True(File.Exists(Path.Combine(output, "GetMgUserOwnedObjectByType.g.cs")));
-                Assert.True(File.Exists(Path.Combine(output, "InvokeMgInvalidateAllUserRefreshToken.g.cs")));
+                Assert.True(File.Exists(Path.Combine(output, ProfileNames.For("GetMgUserOwnedObjectByType.g.cs", profile))));
+                Assert.True(File.Exists(Path.Combine(output, ProfileNames.For("InvokeMgInvalidateAllUserRefreshToken.g.cs", profile))));
                 foreach (var action in new[] { "AddSelfAsSponsor", "Attest", "RemoveSelfAsSponsor" })
                 {
-                    var source = File.ReadAllText(Path.Combine(output, "InvokeMgUser" + action + ".g.cs"));
+                    var source = File.ReadAllText(Path.Combine(output, ProfileNames.For("InvokeMgUser", profile) + action + ".g.cs"));
                     Assert.Contains("microsoft.graph.identityGovernance.", source, StringComparison.Ordinal);
                     Assert.Contains("SupportsShouldProcess = true", source, StringComparison.Ordinal);
                 }
             }
-            var expectedNeighbor = profile == "v1.0" && derived ? "SendMgUserMail" : "InvokeMgUserSendMail";
+            var expectedNeighbor = profile == "v1.0" && derived ? ProfileNames.For("SendMgUserMail", profile) : ProfileNames.For("InvokeMgUserSendMail", profile);
             Assert.True(File.Exists(Path.Combine(output, expectedNeighbor + ".g.cs")));
         }
         finally
@@ -259,7 +259,7 @@ public sealed class UsersActionsDirectiveMigrationTests
     {
         var name = Naming.Resolve(new OperationInfo(HttpMethod.Post, path, Kind: OperationKind.Action), config, apiVersion: profile);
         Assert.Equal(verb, name.VerbName);
-        Assert.Equal("Mg" + noun, name.Noun);
+        Assert.Equal(ProfileNames.For("Mg" + noun, profile), name.Noun);
         Assert.Equal(path, name.SourcePath);
         Assert.Equal("POST", name.SourceMethod);
     }

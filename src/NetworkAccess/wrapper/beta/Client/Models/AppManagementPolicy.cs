@@ -5,33 +5,33 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AppManagementPolicy : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PolicyBase, IParsable
+    public partial class AppManagementPolicy : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PolicyBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Collection of application and service principals to which a policy is applied.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DirectoryObject>? AppliesTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DirectoryObject>? AppliesTo { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DirectoryObject> AppliesTo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DirectoryObject> AppliesTo { get; set; }
 #endif
         /// <summary>Denotes whether the policy is enabled.</summary>
         public bool? IsEnabled { get; set; }
         /// <summary>Restrictions that apply to an application or service principal object.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CustomAppManagementConfiguration? Restrictions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CustomAppManagementConfiguration? Restrictions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CustomAppManagementConfiguration Restrictions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CustomAppManagementConfiguration Restrictions { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.AppManagementPolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.AppManagementPolicy"/> and sets the default values.
         /// </summary>
         public AppManagementPolicy() : base()
         {
@@ -40,12 +40,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.AppManagementPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.AppManagementPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.AppManagementPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.AppManagementPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.AppManagementPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.AppManagementPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -55,9 +55,9 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "appliesTo", n => { AppliesTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "appliesTo", n => { AppliesTo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
-                { "restrictions", n => { Restrictions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CustomAppManagementConfiguration>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CustomAppManagementConfiguration.CreateFromDiscriminatorValue); } },
+                { "restrictions", n => { Restrictions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CustomAppManagementConfiguration>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CustomAppManagementConfiguration.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -68,9 +68,9 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DirectoryObject>("appliesTo", AppliesTo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DirectoryObject>("appliesTo", AppliesTo);
             writer.WriteBoolValue("isEnabled", IsEnabled);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CustomAppManagementConfiguration>("restrictions", Restrictions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CustomAppManagementConfiguration>("restrictions", Restrictions);
         }
     }
 }

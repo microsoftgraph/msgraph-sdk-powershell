@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The user experience analytics device startup history entity contains device boot performance history details.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class UserExperienceAnalyticsDeviceStartupHistory : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class UserExperienceAnalyticsDeviceStartupHistory : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>The device core boot time in milliseconds. Supports: $select, $OrderBy. Read-only.</summary>
         public int? CoreBootTimeInMs { get; set; }
@@ -46,7 +46,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The time for desktop to become responsive during login process in milliseconds. Supports: $select, $OrderBy. Read-only.</summary>
         public int? ResponsiveDesktopTimeInMs { get; set; }
         /// <summary>Operating System restart category.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsOperatingSystemRestartCategory? RestartCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsOperatingSystemRestartCategory? RestartCategory { get; set; }
         /// <summary>OS restart fault bucket. The fault bucket is used to find additional information about a system crash. Supports: $select, $OrderBy. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -72,12 +72,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsDeviceStartupHistory"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsDeviceStartupHistory"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsDeviceStartupHistory CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsDeviceStartupHistory CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsDeviceStartupHistory();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsDeviceStartupHistory();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -97,7 +97,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "isFirstLogin", n => { IsFirstLogin = n.GetBoolValue(); } },
                 { "operatingSystemVersion", n => { OperatingSystemVersion = n.GetStringValue(); } },
                 { "responsiveDesktopTimeInMs", n => { ResponsiveDesktopTimeInMs = n.GetIntValue(); } },
-                { "restartCategory", n => { RestartCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsOperatingSystemRestartCategory>(); } },
+                { "restartCategory", n => { RestartCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsOperatingSystemRestartCategory>(); } },
                 { "restartFaultBucket", n => { RestartFaultBucket = n.GetStringValue(); } },
                 { "restartStopCode", n => { RestartStopCode = n.GetStringValue(); } },
                 { "startTime", n => { StartTime = n.GetDateTimeOffsetValue(); } },
@@ -123,7 +123,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteBoolValue("isFirstLogin", IsFirstLogin);
             writer.WriteStringValue("operatingSystemVersion", OperatingSystemVersion);
             writer.WriteIntValue("responsiveDesktopTimeInMs", ResponsiveDesktopTimeInMs);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsOperatingSystemRestartCategory>("restartCategory", RestartCategory);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsOperatingSystemRestartCategory>("restartCategory", RestartCategory);
             writer.WriteStringValue("restartFaultBucket", RestartFaultBucket);
             writer.WriteStringValue("restartStopCode", RestartStopCode);
             writer.WriteDateTimeOffsetValue("startTime", StartTime);

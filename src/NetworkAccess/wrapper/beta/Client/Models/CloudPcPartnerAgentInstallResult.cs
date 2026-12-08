@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -23,7 +23,7 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         public string ErrorMessage { get; set; }
 #endif
         /// <summary>The status of a partner agent installation. The possible values are: installed, installFailed, installing, uninstalling, uninstallFailed and licensed. Read-Only.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallStatus? InstallStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallStatus? InstallStatus { get; set; }
         /// <summary>Indicates whether the partner agent is a third party. When true, the agent is a third-party (non-Microsoft) agent and when false, the agent is a Microsoft agent or isn&apos;t known.  The default value is false.</summary>
         public bool? IsThirdPartyPartner { get; set; }
         /// <summary>The OdataType property</summary>
@@ -35,11 +35,11 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The name of the first-party or third-party partner agent. Possible values for third-party partners are Citrix, VMware and HP. Read-Only.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudPcPartnerAgentName? PartnerAgentName { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudPcPartnerAgentName? PartnerAgentName { get; set; }
         /// <summary>Indicates whether the partner agent installation should be retried. The default value is false.</summary>
         public bool? Retriable { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallResult"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallResult"/> and sets the default values.
         /// </summary>
         public CloudPcPartnerAgentInstallResult()
         {
@@ -48,12 +48,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallResult"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallResult"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallResult CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallResult CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallResult();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallResult();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -64,10 +64,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "errorMessage", n => { ErrorMessage = n.GetStringValue(); } },
-                { "installStatus", n => { InstallStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallStatus>(); } },
+                { "installStatus", n => { InstallStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallStatus>(); } },
                 { "isThirdPartyPartner", n => { IsThirdPartyPartner = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "partnerAgentName", n => { PartnerAgentName = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudPcPartnerAgentName>(); } },
+                { "partnerAgentName", n => { PartnerAgentName = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudPcPartnerAgentName>(); } },
                 { "retriable", n => { Retriable = n.GetBoolValue(); } },
             };
         }
@@ -79,10 +79,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("errorMessage", ErrorMessage);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallStatus>("installStatus", InstallStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudPcPartnerAgentInstallStatus>("installStatus", InstallStatus);
             writer.WriteBoolValue("isThirdPartyPartner", IsThirdPartyPartner);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.CloudPcPartnerAgentName>("partnerAgentName", PartnerAgentName);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.CloudPcPartnerAgentName>("partnerAgentName", PartnerAgentName);
             writer.WriteBoolValue("retriable", Retriable);
             writer.WriteAdditionalData(AdditionalData);
         }

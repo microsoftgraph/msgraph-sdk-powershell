@@ -37,9 +37,9 @@ public sealed class DirectoryManagementDirectiveMigrationTests
             Assert.False(Suppressed(HttpMethod.Get, list));
             Assert.False(Suppressed(HttpMethod.Get, item));
             Assert.False(Suppressed(HttpMethod.Get, list + "/$count"));
-            Assert.Equal("MgDirectoryDeletedItemAs" + suffix, Resolve(HttpMethod.Get, list).Noun);
-            Assert.Equal("MgDirectoryDeletedItemAs" + suffix, Resolve(HttpMethod.Get, item).Noun);
-            Assert.Equal("MgDirectoryDeletedItemCountAs" + suffix, Resolve(HttpMethod.Get, list + "/$count").Noun);
+            Assert.Equal(ProfileNames.For("MgDirectoryDeletedItemAs", profile) + suffix, Resolve(HttpMethod.Get, list).Noun);
+            Assert.Equal(ProfileNames.For("MgDirectoryDeletedItemAs", profile) + suffix, Resolve(HttpMethod.Get, item).Noun);
+            Assert.Equal(ProfileNames.For("MgDirectoryDeletedItemCountAs", profile) + suffix, Resolve(HttpMethod.Get, list + "/$count").Noun);
         }
         foreach (var navigation in new[]
         {
@@ -57,19 +57,19 @@ public sealed class DirectoryManagementDirectiveMigrationTests
         }
         Assert.False(Suppressed(HttpMethod.Get, "/policies/featureRolloutPolicies/{featureRolloutPolicy-id}/appliesTo/$ref"));
         Assert.False(Suppressed(HttpMethod.Delete, "/administrativeUnits/{administrativeUnit-id}/members/$ref"));
-        AssertCrudNames("/directoryRoleTemplates", "{directoryRoleTemplate-id}", "MgDirectoryRoleTemplate");
-        AssertCrudNames("/contacts", "{orgContact-id}", "MgContact", create: false);
-        Assert.Equal("MgContactDirectReport", Resolve(HttpMethod.Get, "/contacts/{orgContact-id}/directReports").Noun);
-        Assert.Equal("MgDirectoryRoleTemplateCount", Resolve(HttpMethod.Get, "/directoryRoleTemplates/$count").Noun);
+        AssertCrudNames("/directoryRoleTemplates", "{directoryRoleTemplate-id}", ProfileNames.For("MgDirectoryRoleTemplate", profile));
+        AssertCrudNames("/contacts", "{orgContact-id}", ProfileNames.For("MgContact", profile), create: false);
+        Assert.Equal(ProfileNames.For("MgContactDirectReport", profile), Resolve(HttpMethod.Get, "/contacts/{orgContact-id}/directReports").Noun);
+        Assert.Equal(ProfileNames.For("MgDirectoryRoleTemplateCount", profile), Resolve(HttpMethod.Get, "/directoryRoleTemplates/$count").Noun);
         Assert.False(Suppressed(HttpMethod.Get, "/contacts/delta()"));
         Assert.False(Suppressed(HttpMethod.Get, "/directoryRoleTemplates/delta()"));
         if (profile == "beta")
         {
-            AssertCrudNames("/directorySettingTemplates", "{directorySettingTemplate-id}", "MgDirectorySettingTemplate");
-            AssertCrudNames("/settings", "{directorySetting-id}", "MgDirectorySetting");
-            Assert.Equal("MgSettingCount", Resolve(HttpMethod.Get, "/settings/$count").Noun);
-            Assert.Equal("MgSettingTemplate", Resolve(HttpMethod.Get, "/settings/{directorySetting-id}/template").Noun);
-            Assert.Equal("MgGroupSetting", Resolve(HttpMethod.Get, "/groups/{group-id}/settings").Noun);
+            AssertCrudNames("/directorySettingTemplates", "{directorySettingTemplate-id}", ProfileNames.For("MgDirectorySettingTemplate", profile));
+            AssertCrudNames("/settings", "{directorySetting-id}", ProfileNames.For("MgDirectorySetting", profile));
+            Assert.Equal(ProfileNames.For("MgSettingCount", profile), Resolve(HttpMethod.Get, "/settings/$count").Noun);
+            Assert.Equal(ProfileNames.For("MgSettingTemplate", profile), Resolve(HttpMethod.Get, "/settings/{directorySetting-id}/template").Noun);
+            Assert.Equal(ProfileNames.For("MgGroupSetting", profile), Resolve(HttpMethod.Get, "/groups/{group-id}/settings").Noun);
         }
 
         bool Suppressed(HttpMethod method, string path) => CmdletConfigurator.IsSuppressed(method, path, config, apiVersion: profile);
@@ -97,7 +97,7 @@ public sealed class DirectoryManagementDirectiveMigrationTests
         var naming = Naming.Resolve(new OperationInfo(HttpMethod.Delete,
             "/devices/{device-id}/registeredOwners/{directoryObject-id}/$ref"),
             new GeneratorConfig("Test.Client", "unused", derived), apiVersion: profile);
-        Assert.Equal(expected, naming.Noun);
+        Assert.Equal(ProfileNames.For(expected, profile), naming.Noun);
     }
 
     [Theory]
@@ -231,9 +231,9 @@ public sealed class DirectoryManagementDirectiveMigrationTests
         var config = new GeneratorConfig("Test.Client", "unused", derived);
         Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Delete, collection, config, apiVersion: "beta"));
         Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Delete, item, config, apiVersion: "beta"));
-        Assert.Equal("MgAdministrativeUnitMemberReferenceByUri",
+        Assert.Equal(ProfileNames.For("MgAdministrativeUnitMemberReferenceByUri", "beta"),
             Naming.Resolve(new OperationInfo(HttpMethod.Delete, collection), config, apiVersion: "beta").Noun);
-        Assert.Equal("MgAdministrativeUnitMemberByRef",
+        Assert.Equal(ProfileNames.For("MgAdministrativeUnitMemberByRef", "beta"),
             Naming.Resolve(new OperationInfo(HttpMethod.Delete, item), config, apiVersion: "beta").Noun);
     }
 

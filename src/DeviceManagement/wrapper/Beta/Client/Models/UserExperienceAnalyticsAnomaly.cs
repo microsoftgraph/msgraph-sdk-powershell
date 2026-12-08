@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The user experience analytics anomaly entity contains anomaly details.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class UserExperienceAnalyticsAnomaly : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class UserExperienceAnalyticsAnomaly : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Indicates the first occurrence date and time for the anomaly.</summary>
         public DateTimeOffset? AnomalyFirstOccurrenceDateTime { get; set; }
@@ -34,7 +34,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string AnomalyName { get; set; }
 #endif
         /// <summary>Indicates the category of the anomaly. Eg: anomaly type can be device, application, stop error, driver or other.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalyType? AnomalyType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalyType? AnomalyType { get; set; }
         /// <summary>The name of the application or module that caused the anomaly.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -78,18 +78,18 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string IssueId { get; set; }
 #endif
         /// <summary>Indicates the severity of the anomaly. Eg: anomaly severity can be high, medium, low, informational or other.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverity? Severity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverity? Severity { get; set; }
         /// <summary>Indicates the state of the anomaly. Eg: anomaly severity can be new, active, disabled, removed or other.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalyState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalyState? State { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomaly"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomaly"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomaly CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomaly CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomaly();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomaly();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -103,15 +103,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "anomalyId", n => { AnomalyId = n.GetStringValue(); } },
                 { "anomalyLatestOccurrenceDateTime", n => { AnomalyLatestOccurrenceDateTime = n.GetDateTimeOffsetValue(); } },
                 { "anomalyName", n => { AnomalyName = n.GetStringValue(); } },
-                { "anomalyType", n => { AnomalyType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalyType>(); } },
+                { "anomalyType", n => { AnomalyType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalyType>(); } },
                 { "assetName", n => { AssetName = n.GetStringValue(); } },
                 { "assetPublisher", n => { AssetPublisher = n.GetStringValue(); } },
                 { "assetVersion", n => { AssetVersion = n.GetStringValue(); } },
                 { "detectionModelId", n => { DetectionModelId = n.GetStringValue(); } },
                 { "deviceImpactedCount", n => { DeviceImpactedCount = n.GetIntValue(); } },
                 { "issueId", n => { IssueId = n.GetStringValue(); } },
-                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverity>(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalyState>(); } },
+                { "severity", n => { Severity = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverity>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalyState>(); } },
             };
         }
         /// <summary>
@@ -126,15 +126,15 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("anomalyId", AnomalyId);
             writer.WriteDateTimeOffsetValue("anomalyLatestOccurrenceDateTime", AnomalyLatestOccurrenceDateTime);
             writer.WriteStringValue("anomalyName", AnomalyName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalyType>("anomalyType", AnomalyType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalyType>("anomalyType", AnomalyType);
             writer.WriteStringValue("assetName", AssetName);
             writer.WriteStringValue("assetPublisher", AssetPublisher);
             writer.WriteStringValue("assetVersion", AssetVersion);
             writer.WriteStringValue("detectionModelId", DetectionModelId);
             writer.WriteIntValue("deviceImpactedCount", DeviceImpactedCount);
             writer.WriteStringValue("issueId", IssueId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverity>("severity", Severity);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalyState>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalySeverity>("severity", Severity);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.UserExperienceAnalyticsAnomalyState>("state", State);
         }
     }
 }

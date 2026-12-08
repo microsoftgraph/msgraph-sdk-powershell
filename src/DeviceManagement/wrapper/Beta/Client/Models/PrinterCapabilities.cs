@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -27,10 +27,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The color modes supported by the printer. Valid values are described in the following table.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintColorMode?>? ColorModes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintColorMode?>? ColorModes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintColorMode?> ColorModes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintColorMode?> ColorModes { get; set; }
 #endif
         /// <summary>A list of supported content (MIME) types that the printer supports. It isn&apos;t guaranteed that the Universal Print service supports printing all of these MIME types.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -43,10 +43,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The range of copies per job supported by the printer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange? CopiesPerJob { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange? CopiesPerJob { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange CopiesPerJob { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange CopiesPerJob { get; set; }
 #endif
         /// <summary>The list of print resolutions in DPI that are supported by the printer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -59,34 +59,34 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The list of duplex modes that are supported by the printer. Valid values are described in the following table.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintDuplexMode?>? DuplexModes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintDuplexMode?>? DuplexModes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintDuplexMode?> DuplexModes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintDuplexMode?> DuplexModes { get; set; }
 #endif
         /// <summary>The feedDirections property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrinterFeedDirection?>? FeedDirections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrinterFeedDirection?>? FeedDirections { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrinterFeedDirection?> FeedDirections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrinterFeedDirection?> FeedDirections { get; set; }
 #endif
         /// <summary>The list of feed orientations that are supported by the printer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrinterFeedOrientation?>? FeedOrientations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrinterFeedOrientation?>? FeedOrientations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrinterFeedOrientation?> FeedOrientations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrinterFeedOrientation?> FeedOrientations { get; set; }
 #endif
         /// <summary>Finishing processes the printer supports for a printed document.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintFinishing?>? Finishings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintFinishing?>? Finishings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintFinishing?> Finishings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintFinishing?> Finishings { get; set; }
 #endif
         /// <summary>Supported input bins for the printer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -135,10 +135,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The presentation directions supported by the printer. Supported values are described in the following table.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintMultipageLayout?>? MultipageLayouts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintMultipageLayout?>? MultipageLayouts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintMultipageLayout?> MultipageLayouts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintMultipageLayout?> MultipageLayouts { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -151,10 +151,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The print orientations supported by the printer. Valid values are described in the following table.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintOrientation?>? Orientations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintOrientation?>? Orientations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintOrientation?> Orientations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintOrientation?> Orientations { get; set; }
 #endif
         /// <summary>The printer&apos;s supported output bins (trays).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -175,10 +175,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The print qualities supported by the printer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintQuality?>? Qualities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintQuality?>? Qualities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintQuality?> Qualities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintQuality?> Qualities { get; set; }
 #endif
         /// <summary>A list of supported right margins(in microns) for the printer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -191,26 +191,26 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Supported print scalings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintScaling?>? Scalings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintScaling?>? Scalings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintScaling?> Scalings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintScaling?> Scalings { get; set; }
 #endif
         /// <summary>The supportedColorConfigurations property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintColorConfiguration?>? SupportedColorConfigurations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintColorConfiguration?>? SupportedColorConfigurations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintColorConfiguration?> SupportedColorConfigurations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintColorConfiguration?> SupportedColorConfigurations { get; set; }
 #endif
         /// <summary>The supportedCopiesPerJob property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange? SupportedCopiesPerJob { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange? SupportedCopiesPerJob { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange SupportedCopiesPerJob { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange SupportedCopiesPerJob { get; set; }
 #endif
         /// <summary>The supportedDocumentMimeTypes property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -223,18 +223,18 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The supportedDuplexConfigurations property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintDuplexConfiguration?>? SupportedDuplexConfigurations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintDuplexConfiguration?>? SupportedDuplexConfigurations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintDuplexConfiguration?> SupportedDuplexConfigurations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintDuplexConfiguration?> SupportedDuplexConfigurations { get; set; }
 #endif
         /// <summary>The supportedFinishings property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintFinishing?>? SupportedFinishings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintFinishing?>? SupportedFinishings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintFinishing?> SupportedFinishings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintFinishing?> SupportedFinishings { get; set; }
 #endif
         /// <summary>The supportedMediaColors property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -255,18 +255,18 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The supportedMediaTypes property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintMediaType?>? SupportedMediaTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintMediaType?>? SupportedMediaTypes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintMediaType?> SupportedMediaTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintMediaType?> SupportedMediaTypes { get; set; }
 #endif
         /// <summary>The supportedOrientations property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintOrientation?>? SupportedOrientations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintOrientation?>? SupportedOrientations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintOrientation?> SupportedOrientations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintOrientation?> SupportedOrientations { get; set; }
 #endif
         /// <summary>The supportedOutputBins property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -279,26 +279,26 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The supportedPagesPerSheet property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange? SupportedPagesPerSheet { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange? SupportedPagesPerSheet { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange SupportedPagesPerSheet { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange SupportedPagesPerSheet { get; set; }
 #endif
         /// <summary>The supportedPresentationDirections property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintPresentationDirection?>? SupportedPresentationDirections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintPresentationDirection?>? SupportedPresentationDirections { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintPresentationDirection?> SupportedPresentationDirections { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintPresentationDirection?> SupportedPresentationDirections { get; set; }
 #endif
         /// <summary>The supportedPrintQualities property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintQuality?>? SupportedPrintQualities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintQuality?>? SupportedPrintQualities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintQuality?> SupportedPrintQualities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintQuality?> SupportedPrintQualities { get; set; }
 #endif
         /// <summary>True if the printer supports scaling PDF pages to match the print media size; false otherwise.</summary>
         public bool? SupportsFitPdfToPage { get; set; }
@@ -311,7 +311,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public List<int?> TopMargins { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrinterCapabilities"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrinterCapabilities"/> and sets the default values.
         /// </summary>
         public PrinterCapabilities()
         {
@@ -320,12 +320,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrinterCapabilities"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrinterCapabilities"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrinterCapabilities CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrinterCapabilities CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrinterCapabilities();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrinterCapabilities();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -337,14 +337,14 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             {
                 { "bottomMargins", n => { BottomMargins = n.GetCollectionOfPrimitiveValues<int?>()?.AsList(); } },
                 { "collation", n => { Collation = n.GetBoolValue(); } },
-                { "colorModes", n => { ColorModes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintColorMode>()?.AsList(); } },
+                { "colorModes", n => { ColorModes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintColorMode>()?.AsList(); } },
                 { "contentTypes", n => { ContentTypes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "copiesPerJob", n => { CopiesPerJob = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange.CreateFromDiscriminatorValue); } },
+                { "copiesPerJob", n => { CopiesPerJob = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange.CreateFromDiscriminatorValue); } },
                 { "dpis", n => { Dpis = n.GetCollectionOfPrimitiveValues<int?>()?.AsList(); } },
-                { "duplexModes", n => { DuplexModes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintDuplexMode>()?.AsList(); } },
-                { "feedDirections", n => { FeedDirections = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrinterFeedDirection>()?.AsList(); } },
-                { "feedOrientations", n => { FeedOrientations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrinterFeedOrientation>()?.AsList(); } },
-                { "finishings", n => { Finishings = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintFinishing>()?.AsList(); } },
+                { "duplexModes", n => { DuplexModes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintDuplexMode>()?.AsList(); } },
+                { "feedDirections", n => { FeedDirections = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrinterFeedDirection>()?.AsList(); } },
+                { "feedOrientations", n => { FeedOrientations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrinterFeedOrientation>()?.AsList(); } },
+                { "finishings", n => { Finishings = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintFinishing>()?.AsList(); } },
                 { "inputBins", n => { InputBins = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "isColorPrintingSupported", n => { IsColorPrintingSupported = n.GetBoolValue(); } },
                 { "isPageRangeSupported", n => { IsPageRangeSupported = n.GetBoolValue(); } },
@@ -352,27 +352,27 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "mediaColors", n => { MediaColors = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "mediaSizes", n => { MediaSizes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "mediaTypes", n => { MediaTypes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "multipageLayouts", n => { MultipageLayouts = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintMultipageLayout>()?.AsList(); } },
+                { "multipageLayouts", n => { MultipageLayouts = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintMultipageLayout>()?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "orientations", n => { Orientations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintOrientation>()?.AsList(); } },
+                { "orientations", n => { Orientations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintOrientation>()?.AsList(); } },
                 { "outputBins", n => { OutputBins = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "pagesPerSheet", n => { PagesPerSheet = n.GetCollectionOfPrimitiveValues<int?>()?.AsList(); } },
-                { "qualities", n => { Qualities = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintQuality>()?.AsList(); } },
+                { "qualities", n => { Qualities = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintQuality>()?.AsList(); } },
                 { "rightMargins", n => { RightMargins = n.GetCollectionOfPrimitiveValues<int?>()?.AsList(); } },
-                { "scalings", n => { Scalings = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintScaling>()?.AsList(); } },
-                { "supportedColorConfigurations", n => { SupportedColorConfigurations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintColorConfiguration>()?.AsList(); } },
-                { "supportedCopiesPerJob", n => { SupportedCopiesPerJob = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange.CreateFromDiscriminatorValue); } },
+                { "scalings", n => { Scalings = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintScaling>()?.AsList(); } },
+                { "supportedColorConfigurations", n => { SupportedColorConfigurations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintColorConfiguration>()?.AsList(); } },
+                { "supportedCopiesPerJob", n => { SupportedCopiesPerJob = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange.CreateFromDiscriminatorValue); } },
                 { "supportedDocumentMimeTypes", n => { SupportedDocumentMimeTypes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "supportedDuplexConfigurations", n => { SupportedDuplexConfigurations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintDuplexConfiguration>()?.AsList(); } },
-                { "supportedFinishings", n => { SupportedFinishings = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintFinishing>()?.AsList(); } },
+                { "supportedDuplexConfigurations", n => { SupportedDuplexConfigurations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintDuplexConfiguration>()?.AsList(); } },
+                { "supportedFinishings", n => { SupportedFinishings = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintFinishing>()?.AsList(); } },
                 { "supportedMediaColors", n => { SupportedMediaColors = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "supportedMediaSizes", n => { SupportedMediaSizes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "supportedMediaTypes", n => { SupportedMediaTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintMediaType>()?.AsList(); } },
-                { "supportedOrientations", n => { SupportedOrientations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintOrientation>()?.AsList(); } },
+                { "supportedMediaTypes", n => { SupportedMediaTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintMediaType>()?.AsList(); } },
+                { "supportedOrientations", n => { SupportedOrientations = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintOrientation>()?.AsList(); } },
                 { "supportedOutputBins", n => { SupportedOutputBins = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "supportedPagesPerSheet", n => { SupportedPagesPerSheet = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange.CreateFromDiscriminatorValue); } },
-                { "supportedPresentationDirections", n => { SupportedPresentationDirections = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintPresentationDirection>()?.AsList(); } },
-                { "supportedPrintQualities", n => { SupportedPrintQualities = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintQuality>()?.AsList(); } },
+                { "supportedPagesPerSheet", n => { SupportedPagesPerSheet = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange.CreateFromDiscriminatorValue); } },
+                { "supportedPresentationDirections", n => { SupportedPresentationDirections = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintPresentationDirection>()?.AsList(); } },
+                { "supportedPrintQualities", n => { SupportedPrintQualities = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintQuality>()?.AsList(); } },
                 { "supportsFitPdfToPage", n => { SupportsFitPdfToPage = n.GetBoolValue(); } },
                 { "topMargins", n => { TopMargins = n.GetCollectionOfPrimitiveValues<int?>()?.AsList(); } },
             };
@@ -386,14 +386,14 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<int?>("bottomMargins", BottomMargins);
             writer.WriteBoolValue("collation", Collation);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintColorMode>("colorModes", ColorModes);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintColorMode>("colorModes", ColorModes);
             writer.WriteCollectionOfPrimitiveValues<string>("contentTypes", ContentTypes);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange>("copiesPerJob", CopiesPerJob);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange>("copiesPerJob", CopiesPerJob);
             writer.WriteCollectionOfPrimitiveValues<int?>("dpis", Dpis);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintDuplexMode>("duplexModes", DuplexModes);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrinterFeedDirection>("feedDirections", FeedDirections);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrinterFeedOrientation>("feedOrientations", FeedOrientations);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintFinishing>("finishings", Finishings);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintDuplexMode>("duplexModes", DuplexModes);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrinterFeedDirection>("feedDirections", FeedDirections);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrinterFeedOrientation>("feedOrientations", FeedOrientations);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintFinishing>("finishings", Finishings);
             writer.WriteCollectionOfPrimitiveValues<string>("inputBins", InputBins);
             writer.WriteBoolValue("isColorPrintingSupported", IsColorPrintingSupported);
             writer.WriteBoolValue("isPageRangeSupported", IsPageRangeSupported);
@@ -401,27 +401,27 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteCollectionOfPrimitiveValues<string>("mediaColors", MediaColors);
             writer.WriteCollectionOfPrimitiveValues<string>("mediaSizes", MediaSizes);
             writer.WriteCollectionOfPrimitiveValues<string>("mediaTypes", MediaTypes);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintMultipageLayout>("multipageLayouts", MultipageLayouts);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintMultipageLayout>("multipageLayouts", MultipageLayouts);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintOrientation>("orientations", Orientations);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintOrientation>("orientations", Orientations);
             writer.WriteCollectionOfPrimitiveValues<string>("outputBins", OutputBins);
             writer.WriteCollectionOfPrimitiveValues<int?>("pagesPerSheet", PagesPerSheet);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintQuality>("qualities", Qualities);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintQuality>("qualities", Qualities);
             writer.WriteCollectionOfPrimitiveValues<int?>("rightMargins", RightMargins);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintScaling>("scalings", Scalings);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintColorConfiguration>("supportedColorConfigurations", SupportedColorConfigurations);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange>("supportedCopiesPerJob", SupportedCopiesPerJob);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintScaling>("scalings", Scalings);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintColorConfiguration>("supportedColorConfigurations", SupportedColorConfigurations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange>("supportedCopiesPerJob", SupportedCopiesPerJob);
             writer.WriteCollectionOfPrimitiveValues<string>("supportedDocumentMimeTypes", SupportedDocumentMimeTypes);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintDuplexConfiguration>("supportedDuplexConfigurations", SupportedDuplexConfigurations);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintFinishing>("supportedFinishings", SupportedFinishings);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintDuplexConfiguration>("supportedDuplexConfigurations", SupportedDuplexConfigurations);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintFinishing>("supportedFinishings", SupportedFinishings);
             writer.WriteCollectionOfPrimitiveValues<string>("supportedMediaColors", SupportedMediaColors);
             writer.WriteCollectionOfPrimitiveValues<string>("supportedMediaSizes", SupportedMediaSizes);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintMediaType>("supportedMediaTypes", SupportedMediaTypes);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintOrientation>("supportedOrientations", SupportedOrientations);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintMediaType>("supportedMediaTypes", SupportedMediaTypes);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintOrientation>("supportedOrientations", SupportedOrientations);
             writer.WriteCollectionOfPrimitiveValues<string>("supportedOutputBins", SupportedOutputBins);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.IntegerRange>("supportedPagesPerSheet", SupportedPagesPerSheet);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintPresentationDirection>("supportedPresentationDirections", SupportedPresentationDirections);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PrintQuality>("supportedPrintQualities", SupportedPrintQualities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.IntegerRange>("supportedPagesPerSheet", SupportedPagesPerSheet);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintPresentationDirection>("supportedPresentationDirections", SupportedPresentationDirections);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PrintQuality>("supportedPrintQualities", SupportedPrintQualities);
             writer.WriteBoolValue("supportsFitPdfToPage", SupportsFitPdfToPage);
             writer.WriteCollectionOfPrimitiveValues<int?>("topMargins", TopMargins);
             writer.WriteAdditionalData(AdditionalData);

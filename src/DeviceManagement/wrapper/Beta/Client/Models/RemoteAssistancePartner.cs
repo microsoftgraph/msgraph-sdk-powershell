@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// RemoteAssistPartner resources represent the metadata and status of a given Remote Assistance partner service.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class RemoteAssistancePartner : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class RemoteAssistancePartner : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Display name of the partner.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -26,7 +26,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>When the OnboardingStatus is Onboarding, This is the date time when the onboarding request expires.</summary>
         public DateTimeOffset? OnboardingRequestExpiryDateTime { get; set; }
         /// <summary>The current TeamViewer connector status</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAssistanceOnboardingStatus? OnboardingStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAssistanceOnboardingStatus? OnboardingStatus { get; set; }
         /// <summary>URL of the partner&apos;s onboarding portal, where an administrator can configure their Remote Assistance service.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -38,12 +38,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAssistancePartner"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAssistancePartner"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAssistancePartner CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAssistancePartner CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAssistancePartner();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAssistancePartner();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,7 +56,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "lastConnectionDateTime", n => { LastConnectionDateTime = n.GetDateTimeOffsetValue(); } },
                 { "onboardingRequestExpiryDateTime", n => { OnboardingRequestExpiryDateTime = n.GetDateTimeOffsetValue(); } },
-                { "onboardingStatus", n => { OnboardingStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAssistanceOnboardingStatus>(); } },
+                { "onboardingStatus", n => { OnboardingStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAssistanceOnboardingStatus>(); } },
                 { "onboardingUrl", n => { OnboardingUrl = n.GetStringValue(); } },
             };
         }
@@ -71,7 +71,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateTimeOffsetValue("lastConnectionDateTime", LastConnectionDateTime);
             writer.WriteDateTimeOffsetValue("onboardingRequestExpiryDateTime", OnboardingRequestExpiryDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAssistanceOnboardingStatus>("onboardingStatus", OnboardingStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAssistanceOnboardingStatus>("onboardingStatus", OnboardingStatus);
             writer.WriteStringValue("onboardingUrl", OnboardingUrl);
         }
     }

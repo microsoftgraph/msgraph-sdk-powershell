@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,20 +17,20 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>A snapshot of the delegated administration role assignments configured in this policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DelegatedAdministrationRoleAssignmentSnapshot>? DelegatedAdministrationRoleAssignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DelegatedAdministrationRoleAssignmentSnapshot>? DelegatedAdministrationRoleAssignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DelegatedAdministrationRoleAssignmentSnapshot> DelegatedAdministrationRoleAssignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DelegatedAdministrationRoleAssignmentSnapshot> DelegatedAdministrationRoleAssignments { get; set; }
 #endif
         /// <summary>Indicates whether the governed tenant can terminate the relationship.</summary>
         public bool? GovernedTenantCanTerminate { get; set; }
         /// <summary>A snapshot of the multi-tenant applications to be provisioned in the governed tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MultiTenantApplicationsToProvisionSnapshot>? MultiTenantApplicationsToProvision { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.MultiTenantApplicationsToProvisionSnapshot>? MultiTenantApplicationsToProvision { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MultiTenantApplicationsToProvisionSnapshot> MultiTenantApplicationsToProvision { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.MultiTenantApplicationsToProvisionSnapshot> MultiTenantApplicationsToProvision { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -51,7 +51,7 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The version property</summary>
         public int? Version { get; private set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipPolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipPolicy"/> and sets the default values.
         /// </summary>
         public RelationshipPolicy()
         {
@@ -60,12 +60,12 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -75,9 +75,9 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "delegatedAdministrationRoleAssignments", n => { DelegatedAdministrationRoleAssignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DelegatedAdministrationRoleAssignmentSnapshot>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DelegatedAdministrationRoleAssignmentSnapshot.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "delegatedAdministrationRoleAssignments", n => { DelegatedAdministrationRoleAssignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DelegatedAdministrationRoleAssignmentSnapshot>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DelegatedAdministrationRoleAssignmentSnapshot.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "governedTenantCanTerminate", n => { GovernedTenantCanTerminate = n.GetBoolValue(); } },
-                { "multiTenantApplicationsToProvision", n => { MultiTenantApplicationsToProvision = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MultiTenantApplicationsToProvisionSnapshot>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MultiTenantApplicationsToProvisionSnapshot.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "multiTenantApplicationsToProvision", n => { MultiTenantApplicationsToProvision = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.MultiTenantApplicationsToProvisionSnapshot>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.MultiTenantApplicationsToProvisionSnapshot.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "policyId", n => { PolicyId = n.GetStringValue(); } },
                 { "version", n => { Version = n.GetIntValue(); } },
@@ -90,9 +90,9 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.DelegatedAdministrationRoleAssignmentSnapshot>("delegatedAdministrationRoleAssignments", DelegatedAdministrationRoleAssignments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.DelegatedAdministrationRoleAssignmentSnapshot>("delegatedAdministrationRoleAssignments", DelegatedAdministrationRoleAssignments);
             writer.WriteBoolValue("governedTenantCanTerminate", GovernedTenantCanTerminate);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.MultiTenantApplicationsToProvisionSnapshot>("multiTenantApplicationsToProvision", MultiTenantApplicationsToProvision);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.MultiTenantApplicationsToProvisionSnapshot>("multiTenantApplicationsToProvision", MultiTenantApplicationsToProvision);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("policyId", PolicyId);
             writer.WriteAdditionalData(AdditionalData);

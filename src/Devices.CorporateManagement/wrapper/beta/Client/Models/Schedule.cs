@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Schedule : global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Entity, IParsable
+    public partial class Schedule : global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Indicates whether copied shifts should include the activities. This property will be removed by November 20, 2027. Use isActivitiesIncludedWhenCopyingShiftsEnabled instead. activitiesIncludedWhenCopyingShiftsEnabled and isActivitiesIncludedWhenCopyingShiftsEnabled always have the same value, so setting one automatically sets the value for the other. If both are included in the request with different values, the value for isActivitiesIncludedWhenCopyingShiftsEnabled takes precedence.</summary>
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The day notes in the schedule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DayNote>? DayNotes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DayNote>? DayNotes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DayNote> DayNotes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DayNote> DayNotes { get; set; }
 #endif
         /// <summary>Indicates whether the schedule is enabled for the team. Required.</summary>
         public bool? Enabled { get; set; }
@@ -33,33 +33,33 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The offer requests for shifts in the schedule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OfferShiftRequest>? OfferShiftRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OfferShiftRequest>? OfferShiftRequests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OfferShiftRequest> OfferShiftRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OfferShiftRequest> OfferShiftRequests { get; set; }
 #endif
         /// <summary>Indicates whether offer shift requests are enabled for the schedule.</summary>
         public bool? OfferShiftRequestsEnabled { get; set; }
         /// <summary>The open shift requests in the schedule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OpenShiftChangeRequest>? OpenShiftChangeRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OpenShiftChangeRequest>? OpenShiftChangeRequests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OpenShiftChangeRequest> OpenShiftChangeRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OpenShiftChangeRequest> OpenShiftChangeRequests { get; set; }
 #endif
         /// <summary>The set of open shifts in a scheduling group in the schedule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OpenShift>? OpenShifts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OpenShift>? OpenShifts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OpenShift> OpenShifts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OpenShift> OpenShifts { get; set; }
 #endif
         /// <summary>Indicates whether open shifts are enabled for the schedule.</summary>
         public bool? OpenShiftsEnabled { get; set; }
         /// <summary>The status of the schedule provisioning. The possible values are notStarted, running, completed, failed.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OperationStatus? ProvisionStatus { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OperationStatus? ProvisionStatus { get; private set; }
         /// <summary>Additional information about why schedule provisioning failed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -71,82 +71,82 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>The logical grouping of users in the schedule (usually by role).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SchedulingGroup>? SchedulingGroups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SchedulingGroup>? SchedulingGroups { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SchedulingGroup> SchedulingGroups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SchedulingGroup> SchedulingGroups { get; set; }
 #endif
         /// <summary>The shifts in the schedule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Shift>? Shifts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Shift>? Shifts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Shift> Shifts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Shift> Shifts { get; set; }
 #endif
         /// <summary>The definitions of the roles in the schedule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ShiftsRoleDefinition>? ShiftsRoleDefinitions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ShiftsRoleDefinition>? ShiftsRoleDefinitions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ShiftsRoleDefinition> ShiftsRoleDefinitions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ShiftsRoleDefinition> ShiftsRoleDefinitions { get; set; }
 #endif
         /// <summary>Indicates the start day of the week. The possible values are: sunday, monday, tuesday, wednesday, thursday, friday, saturday.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DayOfWeekObject? StartDayOfWeek { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DayOfWeekObject? StartDayOfWeek { get; set; }
         /// <summary>The swap requests for shifts in the schedule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SwapShiftsChangeRequest>? SwapShiftsChangeRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SwapShiftsChangeRequest>? SwapShiftsChangeRequests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SwapShiftsChangeRequest> SwapShiftsChangeRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SwapShiftsChangeRequest> SwapShiftsChangeRequests { get; set; }
 #endif
         /// <summary>Indicates whether swap shifts requests are enabled for the schedule.</summary>
         public bool? SwapShiftsRequestsEnabled { get; set; }
         /// <summary>The time cards in the schedule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeCard>? TimeCards { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeCard>? TimeCards { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeCard> TimeCards { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeCard> TimeCards { get; set; }
 #endif
         /// <summary>Indicates whether time clock is enabled for the schedule.</summary>
         public bool? TimeClockEnabled { get; set; }
         /// <summary>The time clock location settings for this schedule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeClockSettings? TimeClockSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeClockSettings? TimeClockSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeClockSettings TimeClockSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeClockSettings TimeClockSettings { get; set; }
 #endif
         /// <summary>The set of reasons for a time off in the schedule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOffReason>? TimeOffReasons { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOffReason>? TimeOffReasons { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOffReason> TimeOffReasons { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOffReason> TimeOffReasons { get; set; }
 #endif
         /// <summary>The time off requests in the schedule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOffRequest>? TimeOffRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOffRequest>? TimeOffRequests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOffRequest> TimeOffRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOffRequest> TimeOffRequests { get; set; }
 #endif
         /// <summary>Indicates whether time off requests are enabled for the schedule.</summary>
         public bool? TimeOffRequestsEnabled { get; set; }
         /// <summary>The instances of times off in the schedule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOff>? TimesOff { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOff>? TimesOff { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOff> TimesOff { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOff> TimesOff { get; set; }
 #endif
         /// <summary>The time zone of the schedule team as an IANA time zone database (tz database) name; for example, America/Chicago. For the full list of valid values, see List of tz database time zones. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -167,12 +167,12 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Schedule"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Schedule"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Schedule CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Schedule CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Schedule();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Schedule();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -183,32 +183,32 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "activitiesIncludedWhenCopyingShiftsEnabled", n => { ActivitiesIncludedWhenCopyingShiftsEnabled = n.GetBoolValue(); } },
-                { "dayNotes", n => { DayNotes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DayNote>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DayNote.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "dayNotes", n => { DayNotes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DayNote>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DayNote.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "enabled", n => { Enabled = n.GetBoolValue(); } },
                 { "isActivitiesIncludedWhenCopyingShiftsEnabled", n => { IsActivitiesIncludedWhenCopyingShiftsEnabled = n.GetBoolValue(); } },
                 { "isCrossLocationShiftRequestApprovalRequired", n => { IsCrossLocationShiftRequestApprovalRequired = n.GetBoolValue(); } },
                 { "isCrossLocationShiftsEnabled", n => { IsCrossLocationShiftsEnabled = n.GetBoolValue(); } },
-                { "offerShiftRequests", n => { OfferShiftRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OfferShiftRequest>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OfferShiftRequest.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "offerShiftRequests", n => { OfferShiftRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OfferShiftRequest>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OfferShiftRequest.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "offerShiftRequestsEnabled", n => { OfferShiftRequestsEnabled = n.GetBoolValue(); } },
-                { "openShiftChangeRequests", n => { OpenShiftChangeRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OpenShiftChangeRequest>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OpenShiftChangeRequest.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "openShifts", n => { OpenShifts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OpenShift>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OpenShift.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "openShiftChangeRequests", n => { OpenShiftChangeRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OpenShiftChangeRequest>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OpenShiftChangeRequest.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "openShifts", n => { OpenShifts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OpenShift>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OpenShift.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "openShiftsEnabled", n => { OpenShiftsEnabled = n.GetBoolValue(); } },
-                { "provisionStatus", n => { ProvisionStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OperationStatus>(); } },
+                { "provisionStatus", n => { ProvisionStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OperationStatus>(); } },
                 { "provisionStatusCode", n => { ProvisionStatusCode = n.GetStringValue(); } },
-                { "schedulingGroups", n => { SchedulingGroups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SchedulingGroup>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SchedulingGroup.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "shifts", n => { Shifts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Shift>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Shift.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "shiftsRoleDefinitions", n => { ShiftsRoleDefinitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ShiftsRoleDefinition>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ShiftsRoleDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "startDayOfWeek", n => { StartDayOfWeek = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DayOfWeekObject>(); } },
-                { "swapShiftsChangeRequests", n => { SwapShiftsChangeRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SwapShiftsChangeRequest>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SwapShiftsChangeRequest.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "schedulingGroups", n => { SchedulingGroups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SchedulingGroup>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SchedulingGroup.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "shifts", n => { Shifts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Shift>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Shift.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "shiftsRoleDefinitions", n => { ShiftsRoleDefinitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ShiftsRoleDefinition>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ShiftsRoleDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "startDayOfWeek", n => { StartDayOfWeek = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DayOfWeekObject>(); } },
+                { "swapShiftsChangeRequests", n => { SwapShiftsChangeRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SwapShiftsChangeRequest>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SwapShiftsChangeRequest.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "swapShiftsRequestsEnabled", n => { SwapShiftsRequestsEnabled = n.GetBoolValue(); } },
-                { "timeCards", n => { TimeCards = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeCard>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeCard.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "timeCards", n => { TimeCards = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeCard>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeCard.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "timeClockEnabled", n => { TimeClockEnabled = n.GetBoolValue(); } },
-                { "timeClockSettings", n => { TimeClockSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeClockSettings>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeClockSettings.CreateFromDiscriminatorValue); } },
-                { "timeOffReasons", n => { TimeOffReasons = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOffReason>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOffReason.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "timeOffRequests", n => { TimeOffRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOffRequest>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOffRequest.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "timeClockSettings", n => { TimeClockSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeClockSettings>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeClockSettings.CreateFromDiscriminatorValue); } },
+                { "timeOffReasons", n => { TimeOffReasons = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOffReason>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOffReason.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "timeOffRequests", n => { TimeOffRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOffRequest>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOffRequest.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "timeOffRequestsEnabled", n => { TimeOffRequestsEnabled = n.GetBoolValue(); } },
                 { "timeZone", n => { TimeZone = n.GetStringValue(); } },
-                { "timesOff", n => { TimesOff = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOff>(global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOff.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "timesOff", n => { TimesOff = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOff>(global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOff.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "workforceIntegrationIds", n => { WorkforceIntegrationIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
@@ -221,29 +221,29 @@ namespace Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteBoolValue("activitiesIncludedWhenCopyingShiftsEnabled", ActivitiesIncludedWhenCopyingShiftsEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DayNote>("dayNotes", DayNotes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DayNote>("dayNotes", DayNotes);
             writer.WriteBoolValue("enabled", Enabled);
             writer.WriteBoolValue("isActivitiesIncludedWhenCopyingShiftsEnabled", IsActivitiesIncludedWhenCopyingShiftsEnabled);
             writer.WriteBoolValue("isCrossLocationShiftRequestApprovalRequired", IsCrossLocationShiftRequestApprovalRequired);
             writer.WriteBoolValue("isCrossLocationShiftsEnabled", IsCrossLocationShiftsEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OfferShiftRequest>("offerShiftRequests", OfferShiftRequests);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OfferShiftRequest>("offerShiftRequests", OfferShiftRequests);
             writer.WriteBoolValue("offerShiftRequestsEnabled", OfferShiftRequestsEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OpenShiftChangeRequest>("openShiftChangeRequests", OpenShiftChangeRequests);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.OpenShift>("openShifts", OpenShifts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OpenShiftChangeRequest>("openShiftChangeRequests", OpenShiftChangeRequests);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.OpenShift>("openShifts", OpenShifts);
             writer.WriteBoolValue("openShiftsEnabled", OpenShiftsEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SchedulingGroup>("schedulingGroups", SchedulingGroups);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.Shift>("shifts", Shifts);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.ShiftsRoleDefinition>("shiftsRoleDefinitions", ShiftsRoleDefinitions);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.DayOfWeekObject>("startDayOfWeek", StartDayOfWeek);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.SwapShiftsChangeRequest>("swapShiftsChangeRequests", SwapShiftsChangeRequests);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SchedulingGroup>("schedulingGroups", SchedulingGroups);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.Shift>("shifts", Shifts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.ShiftsRoleDefinition>("shiftsRoleDefinitions", ShiftsRoleDefinitions);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.DayOfWeekObject>("startDayOfWeek", StartDayOfWeek);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.SwapShiftsChangeRequest>("swapShiftsChangeRequests", SwapShiftsChangeRequests);
             writer.WriteBoolValue("swapShiftsRequestsEnabled", SwapShiftsRequestsEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeCard>("timeCards", TimeCards);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeCard>("timeCards", TimeCards);
             writer.WriteBoolValue("timeClockEnabled", TimeClockEnabled);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeClockSettings>("timeClockSettings", TimeClockSettings);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOffReason>("timeOffReasons", TimeOffReasons);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOffRequest>("timeOffRequests", TimeOffRequests);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeClockSettings>("timeClockSettings", TimeClockSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOffReason>("timeOffReasons", TimeOffReasons);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOffRequest>("timeOffRequests", TimeOffRequests);
             writer.WriteBoolValue("timeOffRequestsEnabled", TimeOffRequestsEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CorporateManagement.Client.Models.TimeOff>("timesOff", TimesOff);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CorporateManagement.Client.Models.TimeOff>("timesOff", TimesOff);
             writer.WriteStringValue("timeZone", TimeZone);
             writer.WriteCollectionOfPrimitiveValues<string>("workforceIntegrationIds", WorkforceIntegrationIds);
         }

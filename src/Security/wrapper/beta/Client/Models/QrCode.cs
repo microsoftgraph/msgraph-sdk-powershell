@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class QrCode : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class QrCode : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The date and time when the QR code was created.</summary>
@@ -19,10 +19,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The QR code image&apos;s raw data that is returned when a standard or temporary QR code is created.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.QrCodeImageDetails? Image { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.QrCodeImageDetails? Image { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.QrCodeImageDetails Image { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.QrCodeImageDetails Image { get; set; }
 #endif
         /// <summary>The date and time when the QR code was last used for a successful sign-in.</summary>
         public DateTimeOffset? LastUsedDateTime { get; set; }
@@ -31,12 +31,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.QrCode"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.QrCode"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.QrCode CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.QrCode CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.QrCode();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.QrCode();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -48,7 +48,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             {
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "expireDateTime", n => { ExpireDateTime = n.GetDateTimeOffsetValue(); } },
-                { "image", n => { Image = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.QrCodeImageDetails>(global::Microsoft.Graph.PowerShell.Security.Client.Models.QrCodeImageDetails.CreateFromDiscriminatorValue); } },
+                { "image", n => { Image = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.QrCodeImageDetails>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.QrCodeImageDetails.CreateFromDiscriminatorValue); } },
                 { "lastUsedDateTime", n => { LastUsedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
             };
@@ -63,7 +63,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDateTimeOffsetValue("expireDateTime", ExpireDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.QrCodeImageDetails>("image", Image);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.QrCodeImageDetails>("image", Image);
             writer.WriteDateTimeOffsetValue("lastUsedDateTime", LastUsedDateTime);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
         }

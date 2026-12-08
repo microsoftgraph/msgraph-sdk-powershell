@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WindowsHelloForBusinessAuthenticationMethod : global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AuthenticationMethod, IParsable
+    public partial class WindowsHelloForBusinessAuthenticationMethod : global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AuthenticationMethod, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The registered device on which this Windows Hello for Business key resides. Supports $expand. When you get a user&apos;s Windows Hello for Business registration information, this property is returned only on a single GET and when you specify ?$expand. For example, GET /users/admin@contoso.com/authentication/windowsHelloForBusinessMethods/_jpuR-TGZtk6aQCLF3BQjA2?$expand=device.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Device? Device { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Device? Device { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Device Device { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Device Device { get; set; }
 #endif
         /// <summary>The name of the device on which Windows Hello for Business is registered</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -29,9 +29,9 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>Key strength of this Windows Hello for Business key. The possible values are: normal, weak, unknown.</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AuthenticationMethodKeyStrength? KeyStrength { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AuthenticationMethodKeyStrength? KeyStrength { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsHelloForBusinessAuthenticationMethod"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsHelloForBusinessAuthenticationMethod"/> and sets the default values.
         /// </summary>
         public WindowsHelloForBusinessAuthenticationMethod() : base()
         {
@@ -40,12 +40,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsHelloForBusinessAuthenticationMethod"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsHelloForBusinessAuthenticationMethod"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsHelloForBusinessAuthenticationMethod CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsHelloForBusinessAuthenticationMethod CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.WindowsHelloForBusinessAuthenticationMethod();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.WindowsHelloForBusinessAuthenticationMethod();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -55,9 +55,9 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "device", n => { Device = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Device>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Device.CreateFromDiscriminatorValue); } },
+                { "device", n => { Device = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Device>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Device.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "keyStrength", n => { KeyStrength = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AuthenticationMethodKeyStrength>(); } },
+                { "keyStrength", n => { KeyStrength = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AuthenticationMethodKeyStrength>(); } },
             };
         }
         /// <summary>
@@ -68,9 +68,9 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.Device>("device", Device);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.Device>("device", Device);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AuthenticationMethodKeyStrength>("keyStrength", KeyStrength);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AuthenticationMethodKeyStrength>("keyStrength", KeyStrength);
         }
     }
 }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,7 +25,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string DeviceErrorName { get; set; }
 #endif
         /// <summary>The deviceImportStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityImportStatus? DeviceImportStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityImportStatus? DeviceImportStatus { get; set; }
         /// <summary>Device Registration ID for successfully added device reported by Device Directory Service(DDS).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -43,7 +43,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityState"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityState"/> and sets the default values.
         /// </summary>
         public ImportedWindowsAutopilotDeviceIdentityState()
         {
@@ -52,12 +52,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityState"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityState"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityState CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityState CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityState();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityState();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             {
                 { "deviceErrorCode", n => { DeviceErrorCode = n.GetIntValue(); } },
                 { "deviceErrorName", n => { DeviceErrorName = n.GetStringValue(); } },
-                { "deviceImportStatus", n => { DeviceImportStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityImportStatus>(); } },
+                { "deviceImportStatus", n => { DeviceImportStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityImportStatus>(); } },
                 { "deviceRegistrationId", n => { DeviceRegistrationId = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
@@ -83,7 +83,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteIntValue("deviceErrorCode", DeviceErrorCode);
             writer.WriteStringValue("deviceErrorName", DeviceErrorName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityImportStatus>("deviceImportStatus", DeviceImportStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedWindowsAutopilotDeviceIdentityImportStatus>("deviceImportStatus", DeviceImportStatus);
             writer.WriteStringValue("deviceRegistrationId", DeviceRegistrationId);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);

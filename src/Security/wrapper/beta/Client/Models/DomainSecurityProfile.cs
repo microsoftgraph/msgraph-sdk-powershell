@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DomainSecurityProfile : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class DomainSecurityProfile : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The activityGroupNames property</summary>
@@ -43,10 +43,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The domainCategories property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.ReputationCategory>? DomainCategories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ReputationCategory>? DomainCategories { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.ReputationCategory> DomainCategories { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ReputationCategory> DomainCategories { get; set; }
 #endif
         /// <summary>The domainRegisteredDateTime property</summary>
         public DateTimeOffset? DomainRegisteredDateTime { get; set; }
@@ -65,10 +65,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The registrant property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.DomainRegistrant? Registrant { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DomainRegistrant? Registrant { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.DomainRegistrant Registrant { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DomainRegistrant Registrant { get; set; }
 #endif
         /// <summary>The riskScore property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -89,20 +89,20 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The vendorInformation property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.DomainSecurityProfile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DomainSecurityProfile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.DomainSecurityProfile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DomainSecurityProfile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.DomainSecurityProfile();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DomainSecurityProfile();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -117,15 +117,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "azureTenantId", n => { AzureTenantId = n.GetStringValue(); } },
                 { "countHits", n => { CountHits = n.GetIntValue(); } },
                 { "countInOrg", n => { CountInOrg = n.GetIntValue(); } },
-                { "domainCategories", n => { DomainCategories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.ReputationCategory>(global::Microsoft.Graph.PowerShell.Security.Client.Models.ReputationCategory.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "domainCategories", n => { DomainCategories = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ReputationCategory>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ReputationCategory.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "domainRegisteredDateTime", n => { DomainRegisteredDateTime = n.GetDateTimeOffsetValue(); } },
                 { "firstSeenDateTime", n => { FirstSeenDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastSeenDateTime", n => { LastSeenDateTime = n.GetDateTimeOffsetValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "registrant", n => { Registrant = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.DomainRegistrant>(global::Microsoft.Graph.PowerShell.Security.Client.Models.DomainRegistrant.CreateFromDiscriminatorValue); } },
+                { "registrant", n => { Registrant = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DomainRegistrant>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DomainRegistrant.CreateFromDiscriminatorValue); } },
                 { "riskScore", n => { RiskScore = n.GetStringValue(); } },
                 { "tags", n => { Tags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
+                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -141,15 +141,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteStringValue("azureTenantId", AzureTenantId);
             writer.WriteIntValue("countHits", CountHits);
             writer.WriteIntValue("countInOrg", CountInOrg);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.ReputationCategory>("domainCategories", DomainCategories);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ReputationCategory>("domainCategories", DomainCategories);
             writer.WriteDateTimeOffsetValue("domainRegisteredDateTime", DomainRegisteredDateTime);
             writer.WriteDateTimeOffsetValue("firstSeenDateTime", FirstSeenDateTime);
             writer.WriteDateTimeOffsetValue("lastSeenDateTime", LastSeenDateTime);
             writer.WriteStringValue("name", Name);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.DomainRegistrant>("registrant", Registrant);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.DomainRegistrant>("registrant", Registrant);
             writer.WriteStringValue("riskScore", RiskScore);
             writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
         }
     }
 }

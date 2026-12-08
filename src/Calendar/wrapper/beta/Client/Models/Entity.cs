@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -31,7 +31,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Entity"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Entity"/> and sets the default values.
         /// </summary>
         public Entity()
         {
@@ -40,40 +40,40 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Entity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Entity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Entity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Entity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.attachment" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Attachment(),
-                "#microsoft.graph.baseMapFeature" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.BaseMapFeature(),
-                "#microsoft.graph.building" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Building(),
-                "#microsoft.graph.buildingMap" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.BuildingMap(),
-                "#microsoft.graph.calendar" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Calendar(),
-                "#microsoft.graph.calendarGroup" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.CalendarGroup(),
-                "#microsoft.graph.calendarPermission" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.CalendarPermission(),
-                "#microsoft.graph.desk" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Desk(),
-                "#microsoft.graph.event" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Event(),
-                "#microsoft.graph.extension" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Extension(),
-                "#microsoft.graph.fixtureMap" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.FixtureMap(),
-                "#microsoft.graph.floor" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Floor(),
-                "#microsoft.graph.footprintMap" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.FootprintMap(),
-                "#microsoft.graph.levelMap" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.LevelMap(),
-                "#microsoft.graph.multiValueLegacyExtendedProperty" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.MultiValueLegacyExtendedProperty(),
-                "#microsoft.graph.outlookItem" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.OutlookItem(),
-                "#microsoft.graph.place" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Place(),
-                "#microsoft.graph.placeOperation" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceOperation(),
-                "#microsoft.graph.room" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Room(),
-                "#microsoft.graph.roomList" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.RoomList(),
-                "#microsoft.graph.section" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Section(),
-                "#microsoft.graph.sectionMap" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.SectionMap(),
-                "#microsoft.graph.singleValueLegacyExtendedProperty" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.SingleValueLegacyExtendedProperty(),
-                "#microsoft.graph.unitMap" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.UnitMap(),
-                "#microsoft.graph.workspace" => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Workspace(),
-                _ => new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Entity(),
+                "#microsoft.graph.attachment" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Attachment(),
+                "#microsoft.graph.baseMapFeature" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.BaseMapFeature(),
+                "#microsoft.graph.building" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Building(),
+                "#microsoft.graph.buildingMap" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.BuildingMap(),
+                "#microsoft.graph.calendar" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Calendar(),
+                "#microsoft.graph.calendarGroup" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.CalendarGroup(),
+                "#microsoft.graph.calendarPermission" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.CalendarPermission(),
+                "#microsoft.graph.desk" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Desk(),
+                "#microsoft.graph.event" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Event(),
+                "#microsoft.graph.extension" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Extension(),
+                "#microsoft.graph.fixtureMap" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.FixtureMap(),
+                "#microsoft.graph.floor" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Floor(),
+                "#microsoft.graph.footprintMap" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.FootprintMap(),
+                "#microsoft.graph.levelMap" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.LevelMap(),
+                "#microsoft.graph.multiValueLegacyExtendedProperty" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.MultiValueLegacyExtendedProperty(),
+                "#microsoft.graph.outlookItem" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.OutlookItem(),
+                "#microsoft.graph.place" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Place(),
+                "#microsoft.graph.placeOperation" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceOperation(),
+                "#microsoft.graph.room" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Room(),
+                "#microsoft.graph.roomList" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.RoomList(),
+                "#microsoft.graph.section" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Section(),
+                "#microsoft.graph.sectionMap" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.SectionMap(),
+                "#microsoft.graph.singleValueLegacyExtendedProperty" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.SingleValueLegacyExtendedProperty(),
+                "#microsoft.graph.unitMap" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.UnitMap(),
+                "#microsoft.graph.workspace" => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Workspace(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Entity(),
             };
         }
         /// <summary>

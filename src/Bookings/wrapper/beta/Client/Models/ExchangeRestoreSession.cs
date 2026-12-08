@@ -5,39 +5,39 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ExchangeRestoreSession : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.RestoreSessionBase, IParsable
+    public partial class ExchangeRestoreSession : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.RestoreSessionBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The granularMailboxRestoreArtifacts property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.GranularMailboxRestoreArtifact>? GranularMailboxRestoreArtifacts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.GranularMailboxRestoreArtifact>? GranularMailboxRestoreArtifacts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.GranularMailboxRestoreArtifact> GranularMailboxRestoreArtifacts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.GranularMailboxRestoreArtifact> GranularMailboxRestoreArtifacts { get; set; }
 #endif
         /// <summary>A collection of restore points and destination details that can be used to restore Exchange mailboxes.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifact>? MailboxRestoreArtifacts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxRestoreArtifact>? MailboxRestoreArtifacts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifact> MailboxRestoreArtifacts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxRestoreArtifact> MailboxRestoreArtifacts { get; set; }
 #endif
         /// <summary>A collection of user mailboxes and destination details that can be used to restore Exchange mailboxes.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifactsBulkAdditionRequest>? MailboxRestoreArtifactsBulkAdditionRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxRestoreArtifactsBulkAdditionRequest>? MailboxRestoreArtifactsBulkAdditionRequests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifactsBulkAdditionRequest> MailboxRestoreArtifactsBulkAdditionRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxRestoreArtifactsBulkAdditionRequest> MailboxRestoreArtifactsBulkAdditionRequests { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ExchangeRestoreSession"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ExchangeRestoreSession"/> and sets the default values.
         /// </summary>
         public ExchangeRestoreSession() : base()
         {
@@ -46,12 +46,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ExchangeRestoreSession"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ExchangeRestoreSession"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ExchangeRestoreSession CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ExchangeRestoreSession CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ExchangeRestoreSession();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ExchangeRestoreSession();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -61,9 +61,9 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "granularMailboxRestoreArtifacts", n => { GranularMailboxRestoreArtifacts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.GranularMailboxRestoreArtifact>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.GranularMailboxRestoreArtifact.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "mailboxRestoreArtifacts", n => { MailboxRestoreArtifacts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifact>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifact.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "mailboxRestoreArtifactsBulkAdditionRequests", n => { MailboxRestoreArtifactsBulkAdditionRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifactsBulkAdditionRequest>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifactsBulkAdditionRequest.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "granularMailboxRestoreArtifacts", n => { GranularMailboxRestoreArtifacts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.GranularMailboxRestoreArtifact>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.GranularMailboxRestoreArtifact.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mailboxRestoreArtifacts", n => { MailboxRestoreArtifacts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxRestoreArtifact>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxRestoreArtifact.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mailboxRestoreArtifactsBulkAdditionRequests", n => { MailboxRestoreArtifactsBulkAdditionRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxRestoreArtifactsBulkAdditionRequest>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxRestoreArtifactsBulkAdditionRequest.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -74,9 +74,9 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.GranularMailboxRestoreArtifact>("granularMailboxRestoreArtifacts", GranularMailboxRestoreArtifacts);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifact>("mailboxRestoreArtifacts", MailboxRestoreArtifacts);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.MailboxRestoreArtifactsBulkAdditionRequest>("mailboxRestoreArtifactsBulkAdditionRequests", MailboxRestoreArtifactsBulkAdditionRequests);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.GranularMailboxRestoreArtifact>("granularMailboxRestoreArtifacts", GranularMailboxRestoreArtifacts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxRestoreArtifact>("mailboxRestoreArtifacts", MailboxRestoreArtifacts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.MailboxRestoreArtifactsBulkAdditionRequest>("mailboxRestoreArtifactsBulkAdditionRequests", MailboxRestoreArtifactsBulkAdditionRequests);
         }
     }
 }

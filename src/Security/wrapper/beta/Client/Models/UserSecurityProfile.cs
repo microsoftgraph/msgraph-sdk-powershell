@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class UserSecurityProfile : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class UserSecurityProfile : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The accounts property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserAccount>? Accounts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserAccount>? Accounts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserAccount> Accounts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserAccount> Accounts { get; set; }
 #endif
         /// <summary>The azureSubscriptionId property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -75,20 +75,20 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>The vendorInformation property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation? VendorInformation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation VendorInformation { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSecurityProfile"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSecurityProfile"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSecurityProfile CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSecurityProfile CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.UserSecurityProfile();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserSecurityProfile();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -98,7 +98,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "accounts", n => { Accounts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserAccount>(global::Microsoft.Graph.PowerShell.Security.Client.Models.UserAccount.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "accounts", n => { Accounts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserAccount>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserAccount.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "azureSubscriptionId", n => { AzureSubscriptionId = n.GetStringValue(); } },
                 { "azureTenantId", n => { AzureTenantId = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
@@ -107,7 +107,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "riskScore", n => { RiskScore = n.GetStringValue(); } },
                 { "tags", n => { Tags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
-                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
+                { "vendorInformation", n => { VendorInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -118,7 +118,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.UserAccount>("accounts", Accounts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.UserAccount>("accounts", Accounts);
             writer.WriteStringValue("azureSubscriptionId", AzureSubscriptionId);
             writer.WriteStringValue("azureTenantId", AzureTenantId);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
@@ -127,7 +127,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteStringValue("riskScore", RiskScore);
             writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
             writer.WriteStringValue("userPrincipalName", UserPrincipalName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityVendorInformation>("vendorInformation", VendorInformation);
         }
     }
 }

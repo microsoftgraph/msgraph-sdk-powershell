@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -41,7 +41,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         public string RemediationId { get; set; }
 #endif
         /// <summary>Indicates whether the user is blocked or unblocked from making PSTN calls in Microsoft Teams. The possible values are: blocked, unblocked, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnUserBlockMode? UserBlockMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnUserBlockMode? UserBlockMode { get; set; }
         /// <summary>Display name of the user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         public string UserTelephoneNumber { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnBlockedUsersLogRow"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnBlockedUsersLogRow"/> and sets the default values.
         /// </summary>
         public PstnBlockedUsersLogRow()
         {
@@ -84,12 +84,12 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnBlockedUsersLogRow"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnBlockedUsersLogRow"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnBlockedUsersLogRow CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnBlockedUsersLogRow CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnBlockedUsersLogRow();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnBlockedUsersLogRow();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -103,7 +103,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
                 { "blockReason", n => { BlockReason = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "remediationId", n => { RemediationId = n.GetStringValue(); } },
-                { "userBlockMode", n => { UserBlockMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnUserBlockMode>(); } },
+                { "userBlockMode", n => { UserBlockMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnUserBlockMode>(); } },
                 { "userDisplayName", n => { UserDisplayName = n.GetStringValue(); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
@@ -121,7 +121,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
             writer.WriteStringValue("blockReason", BlockReason);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("remediationId", RemediationId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnUserBlockMode>("userBlockMode", UserBlockMode);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnUserBlockMode>("userBlockMode", UserBlockMode);
             writer.WriteStringValue("userDisplayName", UserDisplayName);
             writer.WriteStringValue("userId", UserId);
             writer.WriteStringValue("userPrincipalName", UserPrincipalName);

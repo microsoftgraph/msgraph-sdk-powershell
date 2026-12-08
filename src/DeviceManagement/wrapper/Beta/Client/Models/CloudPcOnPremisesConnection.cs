@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CloudPcOnPremisesConnection : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class CloudPcOnPremisesConnection : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The fully qualified domain name (FQDN) of the Active Directory domain you want to join. Optional.</summary>
@@ -45,7 +45,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string AlternateResourceUrl { get; set; }
 #endif
         /// <summary>Specifies the method by which a provisioned Cloud PC is joined to Microsoft Entra. The azureADJoin option indicates the absence of an on-premises Active Directory (AD) in the current tenant which results in the Cloud PC device only joining to Microsoft Entra. The hybridAzureADJoin option indicates the presence of an on-premises AD in the current tenant and that the Cloud PC joins both the on-premises AD and Microsoft Entra. The selected option also determines the types of users who can be assigned and can sign into a Cloud PC. The azureADJoin option allows both cloud-only and hybrid users to be assigned and sign in, whereas hybridAzureADJoin is restricted to hybrid users only. The default value is hybridAzureADJoin. The possible values are: hybridAzureADJoin, azureADJoin, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionType? ConnectionType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionType? ConnectionType { get; set; }
         /// <summary>The display name for the Azure network connection.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -57,37 +57,37 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The Active Directory credential that Windows 365 uses to join Cloud PCs to the on-premises domain. Set @odata.type to #microsoft.graph.cloudPcPlainTextDomainJoinCredential to supply the username and password directly, or to #microsoft.graph.cloudPcKeyVaultDomainJoinCredential to retrieve the password from a customer-owned Azure Key Vault. Takes precedence over the deprecated adDomainPassword property when both are supplied.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcDomainJoinCredential? DomainJoinCredential { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcDomainJoinCredential? DomainJoinCredential { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcDomainJoinCredential DomainJoinCredential { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcDomainJoinCredential DomainJoinCredential { get; set; }
 #endif
         /// <summary>Indicates whether regular health checks on the network or domain configuration are paused or active. false if the regular health checks on the network or domain configuration are currently active. true if the checks are paused. If you perform a create or update operation on a onPremisesNetworkConnection resource, this value is set to false for four weeks. If you retry a health check on network or domain configuration, this value is set to false for two weeks. If the onPremisesNetworkConnection resource is attached in a provisioningPolicy or used by a Cloud PC in the past four weeks, healthCheckPaused is set to false. Read-only. Default is false.</summary>
         public bool? HealthCheckPaused { get; set; }
         /// <summary>The healthCheckStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatus? HealthCheckStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatus? HealthCheckStatus { get; set; }
         /// <summary>Indicates the results of health checks performed on the on-premises connection. Returned only on $select. For an example that shows how to get the inUse property, see Example 2: Get the selected properties of an Azure network connection, including healthCheckStatusDetails. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetail? HealthCheckStatusDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetail? HealthCheckStatusDetail { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetail HealthCheckStatusDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetail HealthCheckStatusDetail { get; set; }
 #endif
         /// <summary>Indicates the health checks for the connection and their respective results. Returned only on $select. For an example that shows how to get the inUse property, see Example 2: Get the selected properties of an Azure network connection, including healthCheckStatusDetails. Read-only. The healthCheckStatusDetails property is deprecated and stopped returning data on January 31, 2024. Going forward, use the healthCheckStatusDetail property.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetails? HealthCheckStatusDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetails? HealthCheckStatusDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetails HealthCheckStatusDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetails HealthCheckStatusDetails { get; set; }
 #endif
         /// <summary>When true, the Azure network connection is in use. When false, the connection isn&apos;t in use. You can&apos;t delete a connection that’s in use. Returned only on $select. For an example that shows how to get the inUse property, see Example 2: Get the selected properties of an Azure network connection, including healthCheckStatusDetails. Read-only.</summary>
         public bool? InUse { get; set; }
         /// <summary>Indicates whether a Cloud PC is using this on-premises network connection. true if at least one Cloud PC is using it. Otherwise, false. Read-only. Default is false.</summary>
         public bool? InUseByCloudPc { get; set; }
         /// <summary>The managedBy property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcManagementService? ManagedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcManagementService? ManagedBy { get; set; }
         /// <summary>The organizational unit (OU) in which the computer account is created. If left null, the OU configured as the default (a well-known computer object container) in your Active Directory domain (OU) is used. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -123,10 +123,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Contains detailed information about the private IP addresses associated with the subnet. Returned only on $select. For an example that shows how to retrieve specific properties using $select, see Example 2: Get the selected properties of an Azure network connection, including healthCheckStatusDetails. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionSubnetIpDetail? SubnetPrivateIpDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionSubnetIpDetail? SubnetPrivateIpDetail { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionSubnetIpDetail SubnetPrivateIpDetail { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionSubnetIpDetail SubnetPrivateIpDetail { get; set; }
 #endif
         /// <summary>The ID of the target Azure subscription associated with your tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -145,7 +145,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string SubscriptionName { get; set; }
 #endif
         /// <summary>Specifies the method by which a provisioned Cloud PC is joined to Microsoft Entra. The azureADJoin option indicates the absence of an on-premises Active Directory (AD) in the current tenant, which results in the Cloud PC device only joining to Microsoft Entra. The hybridAzureADJoin option indicates the presence of an on-premises AD in the current tenant and that the Cloud PC joins both the on-premises AD and Microsoft Entra. The selected option also determines the types of users who can be assigned and can sign into a Cloud PC. The azureADJoin option allows both cloud-only and hybrid users to be assigned and sign in, whereas hybridAzureADJoin is restricted to hybrid users only. The default value is hybridAzureADJoin. The possible values are: hybridAzureADJoin, azureADJoin, unknownFutureValue. The type property is deprecated and stopped returning data on January 31, 2024. Going forward, use the connectionType property.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionType? Type { get; set; }
         /// <summary>The ID of the target virtual network. Required format: /subscriptions/{subscription-id}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualNetworks/{virtualNetworkName}.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -165,12 +165,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnection"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnection"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnection CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnection CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnection();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnection();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -184,24 +184,24 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "adDomainPassword", n => { AdDomainPassword = n.GetStringValue(); } },
                 { "adDomainUsername", n => { AdDomainUsername = n.GetStringValue(); } },
                 { "alternateResourceUrl", n => { AlternateResourceUrl = n.GetStringValue(); } },
-                { "connectionType", n => { ConnectionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionType>(); } },
+                { "connectionType", n => { ConnectionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionType>(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "domainJoinCredential", n => { DomainJoinCredential = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcDomainJoinCredential>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcDomainJoinCredential.CreateFromDiscriminatorValue); } },
+                { "domainJoinCredential", n => { DomainJoinCredential = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcDomainJoinCredential>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcDomainJoinCredential.CreateFromDiscriminatorValue); } },
                 { "healthCheckPaused", n => { HealthCheckPaused = n.GetBoolValue(); } },
-                { "healthCheckStatus", n => { HealthCheckStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatus>(); } },
-                { "healthCheckStatusDetail", n => { HealthCheckStatusDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetail>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetail.CreateFromDiscriminatorValue); } },
-                { "healthCheckStatusDetails", n => { HealthCheckStatusDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetails>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetails.CreateFromDiscriminatorValue); } },
+                { "healthCheckStatus", n => { HealthCheckStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatus>(); } },
+                { "healthCheckStatusDetail", n => { HealthCheckStatusDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetail>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetail.CreateFromDiscriminatorValue); } },
+                { "healthCheckStatusDetails", n => { HealthCheckStatusDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetails>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetails.CreateFromDiscriminatorValue); } },
                 { "inUse", n => { InUse = n.GetBoolValue(); } },
                 { "inUseByCloudPc", n => { InUseByCloudPc = n.GetBoolValue(); } },
-                { "managedBy", n => { ManagedBy = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcManagementService>(); } },
+                { "managedBy", n => { ManagedBy = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcManagementService>(); } },
                 { "organizationalUnit", n => { OrganizationalUnit = n.GetStringValue(); } },
                 { "resourceGroupId", n => { ResourceGroupId = n.GetStringValue(); } },
                 { "scopeIds", n => { ScopeIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "subnetId", n => { SubnetId = n.GetStringValue(); } },
-                { "subnetPrivateIpDetail", n => { SubnetPrivateIpDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionSubnetIpDetail>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionSubnetIpDetail.CreateFromDiscriminatorValue); } },
+                { "subnetPrivateIpDetail", n => { SubnetPrivateIpDetail = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionSubnetIpDetail>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionSubnetIpDetail.CreateFromDiscriminatorValue); } },
                 { "subscriptionId", n => { SubscriptionId = n.GetStringValue(); } },
                 { "subscriptionName", n => { SubscriptionName = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionType>(); } },
                 { "virtualNetworkId", n => { VirtualNetworkId = n.GetStringValue(); } },
                 { "virtualNetworkLocation", n => { VirtualNetworkLocation = n.GetStringValue(); } },
             };
@@ -218,24 +218,24 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("adDomainPassword", AdDomainPassword);
             writer.WriteStringValue("adDomainUsername", AdDomainUsername);
             writer.WriteStringValue("alternateResourceUrl", AlternateResourceUrl);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionType>("connectionType", ConnectionType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionType>("connectionType", ConnectionType);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcDomainJoinCredential>("domainJoinCredential", DomainJoinCredential);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcDomainJoinCredential>("domainJoinCredential", DomainJoinCredential);
             writer.WriteBoolValue("healthCheckPaused", HealthCheckPaused);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatus>("healthCheckStatus", HealthCheckStatus);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetail>("healthCheckStatusDetail", HealthCheckStatusDetail);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetails>("healthCheckStatusDetails", HealthCheckStatusDetails);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatus>("healthCheckStatus", HealthCheckStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetail>("healthCheckStatusDetail", HealthCheckStatusDetail);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionStatusDetails>("healthCheckStatusDetails", HealthCheckStatusDetails);
             writer.WriteBoolValue("inUse", InUse);
             writer.WriteBoolValue("inUseByCloudPc", InUseByCloudPc);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcManagementService>("managedBy", ManagedBy);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcManagementService>("managedBy", ManagedBy);
             writer.WriteStringValue("organizationalUnit", OrganizationalUnit);
             writer.WriteStringValue("resourceGroupId", ResourceGroupId);
             writer.WriteCollectionOfPrimitiveValues<string>("scopeIds", ScopeIds);
             writer.WriteStringValue("subnetId", SubnetId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionSubnetIpDetail>("subnetPrivateIpDetail", SubnetPrivateIpDetail);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionSubnetIpDetail>("subnetPrivateIpDetail", SubnetPrivateIpDetail);
             writer.WriteStringValue("subscriptionId", SubscriptionId);
             writer.WriteStringValue("subscriptionName", SubscriptionName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudPcOnPremisesConnectionType>("type", Type);
             writer.WriteStringValue("virtualNetworkId", VirtualNetworkId);
             writer.WriteStringValue("virtualNetworkLocation", VirtualNetworkLocation);
         }

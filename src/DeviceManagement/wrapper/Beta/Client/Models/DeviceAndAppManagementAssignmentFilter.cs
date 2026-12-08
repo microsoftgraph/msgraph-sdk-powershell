@@ -5,16 +5,16 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// A class containing the properties used for Assignment Filter.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DeviceAndAppManagementAssignmentFilter : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class DeviceAndAppManagementAssignmentFilter : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Supported filter management types whether its devices or apps.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterManagementType? AssignmentFilterManagementType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterManagementType? AssignmentFilterManagementType { get; set; }
         /// <summary>The creation time of the assignment filter. The value cannot be modified and is automatically populated during new assignment filter process. The timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 would look like this: &apos;2014-01-01T00:00:00Z&apos;.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>Optional description of the Assignment Filter.</summary>
@@ -34,19 +34,19 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>Represents the mode used by the service to evaluate an assignment filter.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterEvaluationMode? EvaluationMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterEvaluationMode? EvaluationMode { get; set; }
         /// <summary>Last modified time of the Assignment Filter. The timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 would look like this: &apos;2014-01-01T00:00:00Z&apos;</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Indicates associated assignments for a specific filter.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PayloadByFilter>? Payloads { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PayloadByFilter>? Payloads { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PayloadByFilter> Payloads { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PayloadByFilter> Payloads { get; set; }
 #endif
         /// <summary>Supported platform types.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DevicePlatformType? Platform { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DevicePlatformType? Platform { get; set; }
         /// <summary>Indicates role scope tags assigned for the assignment filter.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -66,12 +66,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceAndAppManagementAssignmentFilter"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceAndAppManagementAssignmentFilter"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceAndAppManagementAssignmentFilter CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceAndAppManagementAssignmentFilter CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceAndAppManagementAssignmentFilter();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceAndAppManagementAssignmentFilter();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -81,14 +81,14 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignmentFilterManagementType", n => { AssignmentFilterManagementType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterManagementType>(); } },
+                { "assignmentFilterManagementType", n => { AssignmentFilterManagementType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterManagementType>(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "evaluationMode", n => { EvaluationMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterEvaluationMode>(); } },
+                { "evaluationMode", n => { EvaluationMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterEvaluationMode>(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "payloads", n => { Payloads = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PayloadByFilter>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PayloadByFilter.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "platform", n => { Platform = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DevicePlatformType>(); } },
+                { "payloads", n => { Payloads = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PayloadByFilter>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PayloadByFilter.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "platform", n => { Platform = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DevicePlatformType>(); } },
                 { "roleScopeTags", n => { RoleScopeTags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "rule", n => { Rule = n.GetStringValue(); } },
             };
@@ -101,14 +101,14 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterManagementType>("assignmentFilterManagementType", AssignmentFilterManagementType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterManagementType>("assignmentFilterManagementType", AssignmentFilterManagementType);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterEvaluationMode>("evaluationMode", EvaluationMode);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterEvaluationMode>("evaluationMode", EvaluationMode);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PayloadByFilter>("payloads", Payloads);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DevicePlatformType>("platform", Platform);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PayloadByFilter>("payloads", Payloads);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DevicePlatformType>("platform", Platform);
             writer.WriteCollectionOfPrimitiveValues<string>("roleScopeTags", RoleScopeTags);
             writer.WriteStringValue("rule", Rule);
         }

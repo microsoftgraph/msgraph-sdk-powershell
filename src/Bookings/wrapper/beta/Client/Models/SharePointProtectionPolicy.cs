@@ -5,55 +5,55 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SharePointProtectionPolicy : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.ProtectionPolicyBase, IParsable
+    public partial class SharePointProtectionPolicy : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.ProtectionPolicyBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The site exclusion units associated with the SharePoint protection policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteExclusionUnit>? SiteExclusionUnits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteExclusionUnit>? SiteExclusionUnits { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteExclusionUnit> SiteExclusionUnits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteExclusionUnit> SiteExclusionUnits { get; set; }
 #endif
         /// <summary>The list of bulk addition jobs for site exclusion units associated with the SharePoint protection policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteExclusionUnitsBulkAdditionJob>? SiteExclusionUnitsBulkAdditionJobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteExclusionUnitsBulkAdditionJob>? SiteExclusionUnitsBulkAdditionJobs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteExclusionUnitsBulkAdditionJob> SiteExclusionUnitsBulkAdditionJobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteExclusionUnitsBulkAdditionJob> SiteExclusionUnitsBulkAdditionJobs { get; set; }
 #endif
         /// <summary>The rules associated with the SharePoint Protection policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionRule>? SiteInclusionRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionRule>? SiteInclusionRules { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionRule> SiteInclusionRules { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionRule> SiteInclusionRules { get; set; }
 #endif
         /// <summary>The protection units (sites) that are protected under the site protection policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionUnit>? SiteProtectionUnits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionUnit>? SiteProtectionUnits { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionUnit> SiteProtectionUnits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionUnit> SiteProtectionUnits { get; set; }
 #endif
         /// <summary>The siteProtectionUnitsBulkAdditionJobs property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionUnitsBulkAdditionJob>? SiteProtectionUnitsBulkAdditionJobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionUnitsBulkAdditionJob>? SiteProtectionUnitsBulkAdditionJobs { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionUnitsBulkAdditionJob> SiteProtectionUnitsBulkAdditionJobs { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionUnitsBulkAdditionJob> SiteProtectionUnitsBulkAdditionJobs { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointProtectionPolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointProtectionPolicy"/> and sets the default values.
         /// </summary>
         public SharePointProtectionPolicy() : base()
         {
@@ -62,12 +62,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointProtectionPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointProtectionPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointProtectionPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointProtectionPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointProtectionPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointProtectionPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -77,11 +77,11 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "siteExclusionUnits", n => { SiteExclusionUnits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteExclusionUnit>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteExclusionUnit.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "siteExclusionUnitsBulkAdditionJobs", n => { SiteExclusionUnitsBulkAdditionJobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteExclusionUnitsBulkAdditionJob>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteExclusionUnitsBulkAdditionJob.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "siteInclusionRules", n => { SiteInclusionRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionRule>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionRule.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "siteProtectionUnits", n => { SiteProtectionUnits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionUnit>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionUnit.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "siteProtectionUnitsBulkAdditionJobs", n => { SiteProtectionUnitsBulkAdditionJobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionUnitsBulkAdditionJob>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionUnitsBulkAdditionJob.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "siteExclusionUnits", n => { SiteExclusionUnits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteExclusionUnit>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteExclusionUnit.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "siteExclusionUnitsBulkAdditionJobs", n => { SiteExclusionUnitsBulkAdditionJobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteExclusionUnitsBulkAdditionJob>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteExclusionUnitsBulkAdditionJob.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "siteInclusionRules", n => { SiteInclusionRules = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionRule>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionRule.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "siteProtectionUnits", n => { SiteProtectionUnits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionUnit>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionUnit.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "siteProtectionUnitsBulkAdditionJobs", n => { SiteProtectionUnitsBulkAdditionJobs = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionUnitsBulkAdditionJob>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionUnitsBulkAdditionJob.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -92,11 +92,11 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteExclusionUnit>("siteExclusionUnits", SiteExclusionUnits);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteExclusionUnitsBulkAdditionJob>("siteExclusionUnitsBulkAdditionJobs", SiteExclusionUnitsBulkAdditionJobs);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionRule>("siteInclusionRules", SiteInclusionRules);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionUnit>("siteProtectionUnits", SiteProtectionUnits);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SiteProtectionUnitsBulkAdditionJob>("siteProtectionUnitsBulkAdditionJobs", SiteProtectionUnitsBulkAdditionJobs);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteExclusionUnit>("siteExclusionUnits", SiteExclusionUnits);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteExclusionUnitsBulkAdditionJob>("siteExclusionUnitsBulkAdditionJobs", SiteExclusionUnitsBulkAdditionJobs);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionRule>("siteInclusionRules", SiteInclusionRules);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionUnit>("siteProtectionUnits", SiteProtectionUnits);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SiteProtectionUnitsBulkAdditionJob>("siteProtectionUnitsBulkAdditionJobs", SiteProtectionUnitsBulkAdditionJobs);
         }
     }
 }

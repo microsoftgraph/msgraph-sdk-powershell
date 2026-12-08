@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -19,10 +19,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The apiExpressions property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.StringKeyStringValuePair>? ApiExpressions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.StringKeyStringValuePair>? ApiExpressions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.StringKeyStringValuePair> ApiExpressions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.StringKeyStringValuePair> ApiExpressions { get; set; }
 #endif
         /// <summary>true if value of this attribute should be treated as case-sensitive. This setting affects how the synchronization engine detects changes for the attribute.</summary>
         public bool? CaseExact { get; set; }
@@ -39,15 +39,15 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Metadata for the given object.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AttributeDefinitionMetadataEntry>? Metadata { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AttributeDefinitionMetadataEntry>? Metadata { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AttributeDefinitionMetadataEntry> Metadata { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AttributeDefinitionMetadataEntry> Metadata { get; set; }
 #endif
         /// <summary>true if an attribute can have multiple values. Default is false.</summary>
         public bool? Multivalued { get; set; }
         /// <summary>The mutability property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Mutability? Mutability { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Mutability? Mutability { get; set; }
         /// <summary>Name of the attribute. Must be unique within the object definition. Not nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -67,17 +67,17 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>For attributes with reference type, lists referenced objects (for example, the manager attribute would list User as the referenced object).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ReferencedObject>? ReferencedObjects { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ReferencedObject>? ReferencedObjects { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ReferencedObject> ReferencedObjects { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ReferencedObject> ReferencedObjects { get; set; }
 #endif
         /// <summary>true if attribute is required. Object can not be created if any of the required attributes are missing. If during synchronization, the required attribute has no value, the default value will be used. If default the value was not set, synchronization will record an error.</summary>
         public bool? Required { get; set; }
         /// <summary>The type property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AttributeType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AttributeType? Type { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AttributeDefinition"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AttributeDefinition"/> and sets the default values.
         /// </summary>
         public AttributeDefinition()
         {
@@ -86,12 +86,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AttributeDefinition"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AttributeDefinition"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AttributeDefinition CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AttributeDefinition CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AttributeDefinition();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AttributeDefinition();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -102,18 +102,18 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "anchor", n => { Anchor = n.GetBoolValue(); } },
-                { "apiExpressions", n => { ApiExpressions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.StringKeyStringValuePair>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.StringKeyStringValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "apiExpressions", n => { ApiExpressions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.StringKeyStringValuePair>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.StringKeyStringValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "caseExact", n => { CaseExact = n.GetBoolValue(); } },
                 { "defaultValue", n => { DefaultValue = n.GetStringValue(); } },
                 { "flowNullValues", n => { FlowNullValues = n.GetBoolValue(); } },
-                { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AttributeDefinitionMetadataEntry>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AttributeDefinitionMetadataEntry.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AttributeDefinitionMetadataEntry>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AttributeDefinitionMetadataEntry.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "multivalued", n => { Multivalued = n.GetBoolValue(); } },
-                { "mutability", n => { Mutability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Mutability>(); } },
+                { "mutability", n => { Mutability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Mutability>(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "referencedObjects", n => { ReferencedObjects = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ReferencedObject>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ReferencedObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "referencedObjects", n => { ReferencedObjects = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ReferencedObject>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ReferencedObject.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "required", n => { Required = n.GetBoolValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AttributeType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AttributeType>(); } },
             };
         }
         /// <summary>
@@ -124,18 +124,18 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("anchor", Anchor);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.StringKeyStringValuePair>("apiExpressions", ApiExpressions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.StringKeyStringValuePair>("apiExpressions", ApiExpressions);
             writer.WriteBoolValue("caseExact", CaseExact);
             writer.WriteStringValue("defaultValue", DefaultValue);
             writer.WriteBoolValue("flowNullValues", FlowNullValues);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AttributeDefinitionMetadataEntry>("metadata", Metadata);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AttributeDefinitionMetadataEntry>("metadata", Metadata);
             writer.WriteBoolValue("multivalued", Multivalued);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Mutability>("mutability", Mutability);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Mutability>("mutability", Mutability);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ReferencedObject>("referencedObjects", ReferencedObjects);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ReferencedObject>("referencedObjects", ReferencedObjects);
             writer.WriteBoolValue("required", Required);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AttributeType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AttributeType>("type", Type);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

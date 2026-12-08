@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class RestorePoint : global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.Entity, IParsable
+    public partial class RestorePoint : global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Expiration date time of the restore point.</summary>
@@ -19,22 +19,22 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>The site, drive, or mailbox unit protected under a protection policy. Supports $expand and $filter on protectionUnit/policyId using the eq operator.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase? ProtectionUnit { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitBase? ProtectionUnit { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase ProtectionUnit { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitBase ProtectionUnit { get; set; }
 #endif
         /// <summary>The type of the restore point. The possible values are: none, fastRestore, unknownFutureValue, includeNewerItems. Use the Prefer: include-unknown-enum-members request header to get the following value in this evolvable enum: includeNewerItems.</summary>
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePointTags? Tags { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RestorePointTags? Tags { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePoint"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RestorePoint"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePoint CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RestorePoint CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePoint();
+            return new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RestorePoint();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -46,8 +46,8 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             {
                 { "expirationDateTime", n => { ExpirationDateTime = n.GetDateTimeOffsetValue(); } },
                 { "protectionDateTime", n => { ProtectionDateTime = n.GetDateTimeOffsetValue(); } },
-                { "protectionUnit", n => { ProtectionUnit = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase>(global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase.CreateFromDiscriminatorValue); } },
-                { "tags", n => { Tags = n.GetEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePointTags>(); } },
+                { "protectionUnit", n => { ProtectionUnit = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitBase>(global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitBase.CreateFromDiscriminatorValue); } },
+                { "tags", n => { Tags = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RestorePointTags>(); } },
             };
         }
         /// <summary>
@@ -60,8 +60,8 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("expirationDateTime", ExpirationDateTime);
             writer.WriteDateTimeOffsetValue("protectionDateTime", ProtectionDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase>("protectionUnit", ProtectionUnit);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.RestorePointTags>("tags", Tags);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitBase>("protectionUnit", ProtectionUnit);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.RestorePointTags>("tags", Tags);
         }
     }
 }

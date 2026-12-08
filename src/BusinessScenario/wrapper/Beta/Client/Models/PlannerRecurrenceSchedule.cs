@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BusinessScenario.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -27,15 +27,15 @@ namespace Microsoft.Graph.PowerShell.BusinessScenario.Client.Models
         /// <summary>The pattern for recurrence. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.RecurrencePattern? Pattern { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.RecurrencePattern? Pattern { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.RecurrencePattern Pattern { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.RecurrencePattern Pattern { get; set; }
 #endif
         /// <summary>The start date for the recurrence pattern. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Required.</summary>
         public DateTimeOffset? PatternStartDateTime { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerRecurrenceSchedule"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerRecurrenceSchedule"/> and sets the default values.
         /// </summary>
         public PlannerRecurrenceSchedule()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.BusinessScenario.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerRecurrenceSchedule"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerRecurrenceSchedule"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerRecurrenceSchedule CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerRecurrenceSchedule CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.PlannerRecurrenceSchedule();
+            return new global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.PlannerRecurrenceSchedule();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.PowerShell.BusinessScenario.Client.Models
             {
                 { "nextOccurrenceDateTime", n => { NextOccurrenceDateTime = n.GetDateTimeOffsetValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "pattern", n => { Pattern = n.GetObjectValue<global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.RecurrencePattern>(global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.RecurrencePattern.CreateFromDiscriminatorValue); } },
+                { "pattern", n => { Pattern = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.RecurrencePattern>(global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.RecurrencePattern.CreateFromDiscriminatorValue); } },
                 { "patternStartDateTime", n => { PatternStartDateTime = n.GetDateTimeOffsetValue(); } },
             };
         }
@@ -74,7 +74,7 @@ namespace Microsoft.Graph.PowerShell.BusinessScenario.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDateTimeOffsetValue("nextOccurrenceDateTime", NextOccurrenceDateTime);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.BusinessScenario.Client.Models.RecurrencePattern>("pattern", Pattern);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.BusinessScenario.Client.Models.RecurrencePattern>("pattern", Pattern);
             writer.WriteDateTimeOffsetValue("patternStartDateTime", PatternStartDateTime);
             writer.WriteAdditionalData(AdditionalData);
         }

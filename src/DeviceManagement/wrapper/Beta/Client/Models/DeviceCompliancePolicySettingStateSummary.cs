@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Device Compilance Policy Setting State summary across the account.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DeviceCompliancePolicySettingStateSummary : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class DeviceCompliancePolicySettingStateSummary : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Number of compliant devices</summary>
         public int? CompliantDeviceCount { get; set; }
@@ -20,10 +20,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The deviceComplianceSettingStates property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceSettingState>? DeviceComplianceSettingStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceSettingState>? DeviceComplianceSettingStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceSettingState> DeviceComplianceSettingStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceSettingState> DeviceComplianceSettingStates { get; set; }
 #endif
         /// <summary>Number of error devices</summary>
         public int? ErrorDeviceCount { get; set; }
@@ -32,7 +32,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Number of not applicable devices</summary>
         public int? NotApplicableDeviceCount { get; set; }
         /// <summary>Supported platform types for policies.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PolicyPlatformType? PlatformType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PolicyPlatformType? PlatformType { get; set; }
         /// <summary>Number of remediated devices</summary>
         public int? RemediatedDeviceCount { get; set; }
         /// <summary>The setting class name and property name.</summary>
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceCompliancePolicySettingStateSummary"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceCompliancePolicySettingStateSummary"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceCompliancePolicySettingStateSummary CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceCompliancePolicySettingStateSummary CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceCompliancePolicySettingStateSummary();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceCompliancePolicySettingStateSummary();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,11 +73,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             {
                 { "compliantDeviceCount", n => { CompliantDeviceCount = n.GetIntValue(); } },
                 { "conflictDeviceCount", n => { ConflictDeviceCount = n.GetIntValue(); } },
-                { "deviceComplianceSettingStates", n => { DeviceComplianceSettingStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceSettingState>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceSettingState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceComplianceSettingStates", n => { DeviceComplianceSettingStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceSettingState>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceSettingState.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "errorDeviceCount", n => { ErrorDeviceCount = n.GetIntValue(); } },
                 { "nonCompliantDeviceCount", n => { NonCompliantDeviceCount = n.GetIntValue(); } },
                 { "notApplicableDeviceCount", n => { NotApplicableDeviceCount = n.GetIntValue(); } },
-                { "platformType", n => { PlatformType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PolicyPlatformType>(); } },
+                { "platformType", n => { PlatformType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PolicyPlatformType>(); } },
                 { "remediatedDeviceCount", n => { RemediatedDeviceCount = n.GetIntValue(); } },
                 { "setting", n => { Setting = n.GetStringValue(); } },
                 { "settingName", n => { SettingName = n.GetStringValue(); } },
@@ -94,11 +94,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             base.Serialize(writer);
             writer.WriteIntValue("compliantDeviceCount", CompliantDeviceCount);
             writer.WriteIntValue("conflictDeviceCount", ConflictDeviceCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceComplianceSettingState>("deviceComplianceSettingStates", DeviceComplianceSettingStates);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceComplianceSettingState>("deviceComplianceSettingStates", DeviceComplianceSettingStates);
             writer.WriteIntValue("errorDeviceCount", ErrorDeviceCount);
             writer.WriteIntValue("nonCompliantDeviceCount", NonCompliantDeviceCount);
             writer.WriteIntValue("notApplicableDeviceCount", NotApplicableDeviceCount);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PolicyPlatformType>("platformType", PlatformType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PolicyPlatformType>("platformType", PlatformType);
             writer.WriteIntValue("remediatedDeviceCount", RemediatedDeviceCount);
             writer.WriteStringValue("setting", Setting);
             writer.WriteStringValue("settingName", SettingName);

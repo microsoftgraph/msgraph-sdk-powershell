@@ -6,11 +6,11 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ApplicationTemplate : global::Microsoft.Graph.PowerShell.Applications.Client.Models.Entity, IParsable
+    public partial class ApplicationTemplate : global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The list of categories for the application. To get the full list of supported values, use the applicationTemplate: categories function. Supports $filter (contains).</summary>
@@ -24,10 +24,10 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>The URIs required for the single sign-on configuration of a preintegrated application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ConfigurationUri>? ConfigurationUris { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ConfigurationUri>? ConfigurationUris { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ConfigurationUri> ConfigurationUris { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ConfigurationUri> ConfigurationUris { get; set; }
 #endif
         /// <summary>Deprecation date for this application. If specified, the application will be removed from the Microsoft Entra application gallery on this date.</summary>
         public Date? DeprecationDate { get; set; }
@@ -66,10 +66,10 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>The informationalUrls property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.InformationalUrls? InformationalUrls { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.InformationalUrls? InformationalUrls { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.InformationalUrls InformationalUrls { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.InformationalUrls InformationalUrls { get; set; }
 #endif
         /// <summary>Indicates whether the application is integrated with Entra ID (for example, through single sign-on or user provisioning).</summary>
         public bool? IsEntraIntegrated { get; set; }
@@ -94,26 +94,26 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>General business and operational information about the application provider. Returned only when $select is used.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactors? RiskFactors { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactors? RiskFactors { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactors RiskFactors { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactors RiskFactors { get; set; }
 #endif
         /// <summary>Represents the Microsoft-generated numerical risk score assessment for the application. Supported $orderby on total (for example, $orderBy=riskScore/total desc). Returned only when $select is used.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskScore? RiskScore { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskScore? RiskScore { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskScore RiskScore { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskScore RiskScore { get; set; }
 #endif
         /// <summary>The supportedClaimConfiguration property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.SupportedClaimConfiguration? SupportedClaimConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SupportedClaimConfiguration? SupportedClaimConfiguration { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.SupportedClaimConfiguration SupportedClaimConfiguration { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SupportedClaimConfiguration SupportedClaimConfiguration { get; set; }
 #endif
         /// <summary>The list of provisioning modes supported by this application. The only valid value is sync.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -134,12 +134,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationTemplate"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationTemplate"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationTemplate CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationTemplate();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationTemplate();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -150,20 +150,20 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "categories", n => { Categories = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "configurationUris", n => { ConfigurationUris = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ConfigurationUri>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.ConfigurationUri.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "configurationUris", n => { ConfigurationUris = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ConfigurationUri>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ConfigurationUri.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "deprecationDate", n => { DeprecationDate = n.GetDateValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "endpoints", n => { Endpoints = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "homePageUrl", n => { HomePageUrl = n.GetStringValue(); } },
-                { "informationalUrls", n => { InformationalUrls = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.InformationalUrls>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.InformationalUrls.CreateFromDiscriminatorValue); } },
+                { "informationalUrls", n => { InformationalUrls = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.InformationalUrls>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.InformationalUrls.CreateFromDiscriminatorValue); } },
                 { "isEntraIntegrated", n => { IsEntraIntegrated = n.GetBoolValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "logoUrl", n => { LogoUrl = n.GetStringValue(); } },
                 { "publisher", n => { Publisher = n.GetStringValue(); } },
-                { "riskFactors", n => { RiskFactors = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactors>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactors.CreateFromDiscriminatorValue); } },
-                { "riskScore", n => { RiskScore = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskScore>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskScore.CreateFromDiscriminatorValue); } },
-                { "supportedClaimConfiguration", n => { SupportedClaimConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SupportedClaimConfiguration>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.SupportedClaimConfiguration.CreateFromDiscriminatorValue); } },
+                { "riskFactors", n => { RiskFactors = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactors>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactors.CreateFromDiscriminatorValue); } },
+                { "riskScore", n => { RiskScore = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskScore>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskScore.CreateFromDiscriminatorValue); } },
+                { "supportedClaimConfiguration", n => { SupportedClaimConfiguration = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SupportedClaimConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SupportedClaimConfiguration.CreateFromDiscriminatorValue); } },
                 { "supportedProvisioningTypes", n => { SupportedProvisioningTypes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "supportedSingleSignOnModes", n => { SupportedSingleSignOnModes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
@@ -177,20 +177,20 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteCollectionOfPrimitiveValues<string>("categories", Categories);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ConfigurationUri>("configurationUris", ConfigurationUris);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ConfigurationUri>("configurationUris", ConfigurationUris);
             writer.WriteDateValue("deprecationDate", DeprecationDate);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteCollectionOfPrimitiveValues<string>("endpoints", Endpoints);
             writer.WriteStringValue("homePageUrl", HomePageUrl);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.InformationalUrls>("informationalUrls", InformationalUrls);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.InformationalUrls>("informationalUrls", InformationalUrls);
             writer.WriteBoolValue("isEntraIntegrated", IsEntraIntegrated);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("logoUrl", LogoUrl);
             writer.WriteStringValue("publisher", Publisher);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactors>("riskFactors", RiskFactors);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskScore>("riskScore", RiskScore);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SupportedClaimConfiguration>("supportedClaimConfiguration", SupportedClaimConfiguration);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactors>("riskFactors", RiskFactors);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskScore>("riskScore", RiskScore);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SupportedClaimConfiguration>("supportedClaimConfiguration", SupportedClaimConfiguration);
             writer.WriteCollectionOfPrimitiveValues<string>("supportedProvisioningTypes", SupportedProvisioningTypes);
             writer.WriteCollectionOfPrimitiveValues<string>("supportedSingleSignOnModes", SupportedSingleSignOnModes);
         }

@@ -5,36 +5,36 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Call : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Entity, IParsable
+    public partial class Call : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The list of active modalities. The possible values are: unknown, audio, video, videoBasedScreenSharing, data. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Modality?>? ActiveModalities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Modality?>? ActiveModalities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Modality?> ActiveModalities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Modality?> ActiveModalities { get; set; }
 #endif
         /// <summary>The participant that answered the call. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo? AnsweredBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo? AnsweredBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo AnsweredBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo AnsweredBy { get; set; }
 #endif
         /// <summary>The audioRoutingGroups property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.AudioRoutingGroup>? AudioRoutingGroups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.AudioRoutingGroup>? AudioRoutingGroups { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.AudioRoutingGroup> AudioRoutingGroups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.AudioRoutingGroup> AudioRoutingGroups { get; set; }
 #endif
         /// <summary>The callback URL on which callbacks will be delivered. Must be https.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -55,76 +55,76 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>Contains the optional features for the call.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallOptions? CallOptions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallOptions? CallOptions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallOptions CallOptions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallOptions CallOptions { get; set; }
 #endif
         /// <summary>The routing information on how the call was retargeted. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRoute>? CallRoutes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRoute>? CallRoutes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRoute> CallRoutes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRoute> CallRoutes { get; set; }
 #endif
         /// <summary>The chat information. Required information for meeting scenarios.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ChatInfo? ChatInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ChatInfo? ChatInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ChatInfo ChatInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ChatInfo ChatInfo { get; set; }
 #endif
         /// <summary>The contentSharingSessions property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ContentSharingSession>? ContentSharingSessions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ContentSharingSession>? ContentSharingSessions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ContentSharingSession> ContentSharingSessions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ContentSharingSession> ContentSharingSessions { get; set; }
 #endif
         /// <summary>The direction of the call. The possible values are incoming or outgoing. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallDirection? Direction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallDirection? Direction { get; set; }
         /// <summary>The context associated with an incoming call. Read-only. Server generated.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IncomingContext? IncomingContext { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IncomingContext? IncomingContext { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IncomingContext IncomingContext { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IncomingContext IncomingContext { get; set; }
 #endif
         /// <summary>The media configuration. Required information for creating peer to peer calls or joining meetings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaConfig? MediaConfig { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaConfig? MediaConfig { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaConfig MediaConfig { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaConfig MediaConfig { get; set; }
 #endif
         /// <summary>Read-only. The call media state.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallMediaState? MediaState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallMediaState? MediaState { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallMediaState MediaState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallMediaState MediaState { get; set; }
 #endif
         /// <summary>Contains the capabilities of a meeting. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingCapability? MeetingCapability { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingCapability? MeetingCapability { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingCapability MeetingCapability { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingCapability MeetingCapability { get; set; }
 #endif
         /// <summary>The meeting information. Required information for meeting scenarios.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingInfo? MeetingInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingInfo? MeetingInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingInfo MeetingInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingInfo MeetingInfo { get; set; }
 #endif
         /// <summary>The myParticipantId property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -137,55 +137,55 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>The operations property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommsOperation>? Operations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommsOperation>? Operations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommsOperation> Operations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommsOperation> Operations { get; set; }
 #endif
         /// <summary>The participants property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Participant>? Participants { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Participant>? Participants { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Participant> Participants { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Participant> Participants { get; set; }
 #endif
         /// <summary>The list of requested modalities. The possible values are: unknown, audio, video, videoBasedScreenSharing, data.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Modality?>? RequestedModalities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Modality?>? RequestedModalities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Modality?> RequestedModalities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Modality?> RequestedModalities { get; set; }
 #endif
         /// <summary>The result information. For example, the result can hold termination reason. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ResultInfo? ResultInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ResultInfo? ResultInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ResultInfo ResultInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ResultInfo ResultInfo { get; set; }
 #endif
         /// <summary>Ringing timeout in seconds for outgoing peer to peer calls. The max value for this attribute is 115 seconds.</summary>
         public int? RingingTimeoutInSeconds { get; set; }
         /// <summary>This property is applicable for peer to peer calls only. The possible values are: none, noMissedCall, disableForwardingExceptPhone, disableForwarding, preferSkypeForBusiness, unknownFutureValue.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RoutingPolicy?>? RoutingPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RoutingPolicy?>? RoutingPolicies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RoutingPolicy?> RoutingPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RoutingPolicy?> RoutingPolicies { get; set; }
 #endif
         /// <summary>The originator of the call.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo? Source { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo? Source { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo Source { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo Source { get; set; }
 #endif
         /// <summary>The call state. The possible values are: incoming, establishing, ringing, established, hold, transferring, transferAccepted, redirecting, terminating, terminated. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallState? State { get; set; }
         /// <summary>The subject of the conversation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -197,10 +197,10 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>The targets of the call. Required information for creating peer to peer call.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.InvitationParticipantInfo>? Targets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.InvitationParticipantInfo>? Targets { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.InvitationParticipantInfo> Targets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.InvitationParticipantInfo> Targets { get; set; }
 #endif
         /// <summary>Read-only. tenantId in Microsoft Entra ID.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -221,28 +221,28 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>The toneInfo property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ToneInfo? ToneInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ToneInfo? ToneInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ToneInfo ToneInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ToneInfo ToneInfo { get; set; }
 #endif
         /// <summary>The transcription information for the call. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallTranscriptionInfo? Transcription { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallTranscriptionInfo? Transcription { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallTranscriptionInfo Transcription { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallTranscriptionInfo Transcription { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Call"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Call"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Call CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Call CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Call();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Call();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -252,36 +252,36 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "activeModalities", n => { ActiveModalities = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Modality>()?.AsList(); } },
-                { "answeredBy", n => { AnsweredBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo.CreateFromDiscriminatorValue); } },
-                { "audioRoutingGroups", n => { AudioRoutingGroups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.AudioRoutingGroup>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.AudioRoutingGroup.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "activeModalities", n => { ActiveModalities = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Modality>()?.AsList(); } },
+                { "answeredBy", n => { AnsweredBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo.CreateFromDiscriminatorValue); } },
+                { "audioRoutingGroups", n => { AudioRoutingGroups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.AudioRoutingGroup>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.AudioRoutingGroup.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "callChainId", n => { CallChainId = n.GetStringValue(); } },
-                { "callOptions", n => { CallOptions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallOptions>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallOptions.CreateFromDiscriminatorValue); } },
-                { "callRoutes", n => { CallRoutes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRoute>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRoute.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "callOptions", n => { CallOptions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallOptions>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallOptions.CreateFromDiscriminatorValue); } },
+                { "callRoutes", n => { CallRoutes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRoute>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRoute.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "callbackUri", n => { CallbackUri = n.GetStringValue(); } },
-                { "chatInfo", n => { ChatInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ChatInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ChatInfo.CreateFromDiscriminatorValue); } },
-                { "contentSharingSessions", n => { ContentSharingSessions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ContentSharingSession>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ContentSharingSession.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "direction", n => { Direction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallDirection>(); } },
-                { "incomingContext", n => { IncomingContext = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IncomingContext>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IncomingContext.CreateFromDiscriminatorValue); } },
-                { "mediaConfig", n => { MediaConfig = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaConfig>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaConfig.CreateFromDiscriminatorValue); } },
-                { "mediaState", n => { MediaState = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallMediaState>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallMediaState.CreateFromDiscriminatorValue); } },
-                { "meetingCapability", n => { MeetingCapability = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingCapability>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingCapability.CreateFromDiscriminatorValue); } },
-                { "meetingInfo", n => { MeetingInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingInfo.CreateFromDiscriminatorValue); } },
+                { "chatInfo", n => { ChatInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ChatInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ChatInfo.CreateFromDiscriminatorValue); } },
+                { "contentSharingSessions", n => { ContentSharingSessions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ContentSharingSession>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ContentSharingSession.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "direction", n => { Direction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallDirection>(); } },
+                { "incomingContext", n => { IncomingContext = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IncomingContext>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IncomingContext.CreateFromDiscriminatorValue); } },
+                { "mediaConfig", n => { MediaConfig = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaConfig>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaConfig.CreateFromDiscriminatorValue); } },
+                { "mediaState", n => { MediaState = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallMediaState>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallMediaState.CreateFromDiscriminatorValue); } },
+                { "meetingCapability", n => { MeetingCapability = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingCapability>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingCapability.CreateFromDiscriminatorValue); } },
+                { "meetingInfo", n => { MeetingInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingInfo.CreateFromDiscriminatorValue); } },
                 { "myParticipantId", n => { MyParticipantId = n.GetStringValue(); } },
-                { "operations", n => { Operations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommsOperation>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommsOperation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "participants", n => { Participants = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Participant>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Participant.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "requestedModalities", n => { RequestedModalities = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Modality>()?.AsList(); } },
-                { "resultInfo", n => { ResultInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ResultInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ResultInfo.CreateFromDiscriminatorValue); } },
+                { "operations", n => { Operations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommsOperation>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommsOperation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "participants", n => { Participants = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Participant>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Participant.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "requestedModalities", n => { RequestedModalities = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Modality>()?.AsList(); } },
+                { "resultInfo", n => { ResultInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ResultInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ResultInfo.CreateFromDiscriminatorValue); } },
                 { "ringingTimeoutInSeconds", n => { RingingTimeoutInSeconds = n.GetIntValue(); } },
-                { "routingPolicies", n => { RoutingPolicies = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RoutingPolicy>()?.AsList(); } },
-                { "source", n => { Source = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo.CreateFromDiscriminatorValue); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallState>(); } },
+                { "routingPolicies", n => { RoutingPolicies = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RoutingPolicy>()?.AsList(); } },
+                { "source", n => { Source = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo.CreateFromDiscriminatorValue); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallState>(); } },
                 { "subject", n => { Subject = n.GetStringValue(); } },
-                { "targets", n => { Targets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.InvitationParticipantInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.InvitationParticipantInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "targets", n => { Targets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.InvitationParticipantInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.InvitationParticipantInfo.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
                 { "terminationReason", n => { TerminationReason = n.GetStringValue(); } },
-                { "toneInfo", n => { ToneInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ToneInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ToneInfo.CreateFromDiscriminatorValue); } },
-                { "transcription", n => { Transcription = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallTranscriptionInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallTranscriptionInfo.CreateFromDiscriminatorValue); } },
+                { "toneInfo", n => { ToneInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ToneInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ToneInfo.CreateFromDiscriminatorValue); } },
+                { "transcription", n => { Transcription = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallTranscriptionInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallTranscriptionInfo.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -292,36 +292,36 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Modality>("activeModalities", ActiveModalities);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo>("answeredBy", AnsweredBy);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.AudioRoutingGroup>("audioRoutingGroups", AudioRoutingGroups);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Modality>("activeModalities", ActiveModalities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo>("answeredBy", AnsweredBy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.AudioRoutingGroup>("audioRoutingGroups", AudioRoutingGroups);
             writer.WriteStringValue("callbackUri", CallbackUri);
             writer.WriteStringValue("callChainId", CallChainId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallOptions>("callOptions", CallOptions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRoute>("callRoutes", CallRoutes);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ChatInfo>("chatInfo", ChatInfo);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ContentSharingSession>("contentSharingSessions", ContentSharingSessions);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallDirection>("direction", Direction);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.IncomingContext>("incomingContext", IncomingContext);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaConfig>("mediaConfig", MediaConfig);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallMediaState>("mediaState", MediaState);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingCapability>("meetingCapability", MeetingCapability);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MeetingInfo>("meetingInfo", MeetingInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallOptions>("callOptions", CallOptions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRoute>("callRoutes", CallRoutes);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ChatInfo>("chatInfo", ChatInfo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ContentSharingSession>("contentSharingSessions", ContentSharingSessions);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallDirection>("direction", Direction);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.IncomingContext>("incomingContext", IncomingContext);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaConfig>("mediaConfig", MediaConfig);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallMediaState>("mediaState", MediaState);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingCapability>("meetingCapability", MeetingCapability);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MeetingInfo>("meetingInfo", MeetingInfo);
             writer.WriteStringValue("myParticipantId", MyParticipantId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommsOperation>("operations", Operations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Participant>("participants", Participants);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Modality>("requestedModalities", RequestedModalities);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ResultInfo>("resultInfo", ResultInfo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommsOperation>("operations", Operations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Participant>("participants", Participants);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Modality>("requestedModalities", RequestedModalities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ResultInfo>("resultInfo", ResultInfo);
             writer.WriteIntValue("ringingTimeoutInSeconds", RingingTimeoutInSeconds);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RoutingPolicy>("routingPolicies", RoutingPolicies);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ParticipantInfo>("source", Source);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallState>("state", State);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RoutingPolicy>("routingPolicies", RoutingPolicies);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ParticipantInfo>("source", Source);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallState>("state", State);
             writer.WriteStringValue("subject", Subject);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.InvitationParticipantInfo>("targets", Targets);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.InvitationParticipantInfo>("targets", Targets);
             writer.WriteStringValue("tenantId", TenantId);
             writer.WriteStringValue("terminationReason", TerminationReason);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ToneInfo>("toneInfo", ToneInfo);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallTranscriptionInfo>("transcription", Transcription);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ToneInfo>("toneInfo", ToneInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallTranscriptionInfo>("transcription", Transcription);
         }
     }
 }

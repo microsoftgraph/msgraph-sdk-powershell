@@ -5,15 +5,15 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class GovernanceRelationship : global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.Entity, IParsable
+    public partial class GovernanceRelationship : global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The createdType property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipCreationType? CreatedType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipCreationType? CreatedType { get; set; }
         /// <summary>The date and time when the relationship was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2026 is 2026-01-01T00:00:00Z. Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.</summary>
         public DateTimeOffset? CreationDateTime { get; set; }
         /// <summary>The Microsoft Entra tenant ID of the governed tenant. Supports $filter (eq, ne) and $orderBy.</summary>
@@ -51,22 +51,22 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         /// <summary>The policySnapshot property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipPolicy? PolicySnapshot { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipPolicy? PolicySnapshot { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipPolicy PolicySnapshot { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipPolicy PolicySnapshot { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.GovernanceRelationship"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.GovernanceRelationship"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.GovernanceRelationship CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.GovernanceRelationship CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.GovernanceRelationship();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.GovernanceRelationship();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,14 +76,14 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "createdType", n => { CreatedType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipCreationType>(); } },
+                { "createdType", n => { CreatedType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipCreationType>(); } },
                 { "creationDateTime", n => { CreationDateTime = n.GetDateTimeOffsetValue(); } },
                 { "governedTenantId", n => { GovernedTenantId = n.GetStringValue(); } },
                 { "governedTenantName", n => { GovernedTenantName = n.GetStringValue(); } },
                 { "governingTenantId", n => { GoverningTenantId = n.GetStringValue(); } },
                 { "governingTenantName", n => { GoverningTenantName = n.GetStringValue(); } },
-                { "policySnapshot", n => { PolicySnapshot = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipPolicy>(global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipPolicy.CreateFromDiscriminatorValue); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipStatus>(); } },
+                { "policySnapshot", n => { PolicySnapshot = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipPolicy>(global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipPolicy.CreateFromDiscriminatorValue); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipStatus>(); } },
             };
         }
         /// <summary>
@@ -94,14 +94,14 @@ namespace Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipCreationType>("createdType", CreatedType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipCreationType>("createdType", CreatedType);
             writer.WriteDateTimeOffsetValue("creationDateTime", CreationDateTime);
             writer.WriteStringValue("governedTenantId", GovernedTenantId);
             writer.WriteStringValue("governedTenantName", GovernedTenantName);
             writer.WriteStringValue("governingTenantId", GoverningTenantId);
             writer.WriteStringValue("governingTenantName", GoverningTenantName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipPolicy>("policySnapshot", PolicySnapshot);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.DirectoryManagement.Client.Models.RelationshipStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipPolicy>("policySnapshot", PolicySnapshot);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.DirectoryManagement.Client.Models.RelationshipStatus>("status", Status);
         }
     }
 }

@@ -5,15 +5,15 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ScheduleChangeRequest : global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ChangeTrackedEntity, IParsable
+    public partial class ScheduleChangeRequest : global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ChangeTrackedEntity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Indicates who the request is assigned to. The possible values are: sender, recipient, manager, system, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ScheduleChangeRequestActor? AssignedTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ScheduleChangeRequestActor? AssignedTo { get; set; }
         /// <summary>The date and time when the manager approved or declined the scheduleChangeRequest. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? ManagerActionDateTime { get; private set; }
         /// <summary>The message sent by the manager regarding the scheduleChangeRequest. Optional.</summary>
@@ -51,9 +51,9 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         public string SenderUserId { get; private set; }
 #endif
         /// <summary>The state of the scheduleChangeRequest. The possible values are: pending, approved, declined, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ScheduleChangeState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ScheduleChangeState? State { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ScheduleChangeRequest"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ScheduleChangeRequest"/> and sets the default values.
         /// </summary>
         public ScheduleChangeRequest() : base()
         {
@@ -62,19 +62,19 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ScheduleChangeRequest"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ScheduleChangeRequest"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ScheduleChangeRequest CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ScheduleChangeRequest CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.offerShiftRequest" => new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.OfferShiftRequest(),
-                "#microsoft.graph.openShiftChangeRequest" => new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.OpenShiftChangeRequest(),
-                "#microsoft.graph.swapShiftsChangeRequest" => new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.SwapShiftsChangeRequest(),
-                "#microsoft.graph.timeOffRequest" => new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.TimeOffRequest(),
-                _ => new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ScheduleChangeRequest(),
+                "#microsoft.graph.offerShiftRequest" => new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.OfferShiftRequest(),
+                "#microsoft.graph.openShiftChangeRequest" => new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.OpenShiftChangeRequest(),
+                "#microsoft.graph.swapShiftsChangeRequest" => new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.SwapShiftsChangeRequest(),
+                "#microsoft.graph.timeOffRequest" => new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.TimeOffRequest(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ScheduleChangeRequest(),
             };
         }
         /// <summary>
@@ -85,14 +85,14 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignedTo", n => { AssignedTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ScheduleChangeRequestActor>(); } },
+                { "assignedTo", n => { AssignedTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ScheduleChangeRequestActor>(); } },
                 { "managerActionDateTime", n => { ManagerActionDateTime = n.GetDateTimeOffsetValue(); } },
                 { "managerActionMessage", n => { ManagerActionMessage = n.GetStringValue(); } },
                 { "managerUserId", n => { ManagerUserId = n.GetStringValue(); } },
                 { "senderDateTime", n => { SenderDateTime = n.GetDateTimeOffsetValue(); } },
                 { "senderMessage", n => { SenderMessage = n.GetStringValue(); } },
                 { "senderUserId", n => { SenderUserId = n.GetStringValue(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ScheduleChangeState>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ScheduleChangeState>(); } },
             };
         }
         /// <summary>
@@ -103,10 +103,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ScheduleChangeRequestActor>("assignedTo", AssignedTo);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ScheduleChangeRequestActor>("assignedTo", AssignedTo);
             writer.WriteStringValue("managerActionMessage", ManagerActionMessage);
             writer.WriteStringValue("senderMessage", SenderMessage);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.ScheduleChangeState>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.ScheduleChangeState>("state", State);
         }
     }
 }

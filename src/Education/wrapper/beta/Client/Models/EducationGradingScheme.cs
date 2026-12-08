@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EducationGradingScheme : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class EducationGradingScheme : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The name of the grading scheme.</summary>
@@ -23,22 +23,22 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>The grades that make up the scheme.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingSchemeGrade>? Grades { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingSchemeGrade>? Grades { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingSchemeGrade> Grades { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingSchemeGrade> Grades { get; set; }
 #endif
         /// <summary>The display setting for the UI. Indicates whether teachers can grade with points in addition to letter grades.</summary>
         public bool? HidePointsDuringGrading { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingScheme"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingScheme"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingScheme CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingScheme CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingScheme();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingScheme();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -49,7 +49,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "grades", n => { Grades = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingSchemeGrade>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingSchemeGrade.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "grades", n => { Grades = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingSchemeGrade>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingSchemeGrade.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "hidePointsDuringGrading", n => { HidePointsDuringGrading = n.GetBoolValue(); } },
             };
         }
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationGradingSchemeGrade>("grades", Grades);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationGradingSchemeGrade>("grades", Grades);
             writer.WriteBoolValue("hidePointsDuringGrading", HidePointsDuringGrading);
         }
     }

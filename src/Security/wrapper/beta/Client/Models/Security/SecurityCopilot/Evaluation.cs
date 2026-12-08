@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Evaluation : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class Evaluation : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Evaluation completion time.</summary>
@@ -25,24 +25,24 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         /// <summary>Evaluation results collection.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationResult? Result { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationResult? Result { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationResult Result { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationResult Result { get; set; }
 #endif
         /// <summary>Evaluation Run start time.</summary>
         public DateTimeOffset? RunStartDateTime { get; set; }
         /// <summary>The state property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationState? State { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Evaluation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Evaluation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Evaluation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Evaluation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.Evaluation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.Evaluation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -57,9 +57,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
                 { "executionCount", n => { ExecutionCount = n.GetLongValue(); } },
                 { "isCancelled", n => { IsCancelled = n.GetBoolValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "result", n => { Result = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationResult>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationResult.CreateFromDiscriminatorValue); } },
+                { "result", n => { Result = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationResult>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationResult.CreateFromDiscriminatorValue); } },
                 { "runStartDateTime", n => { RunStartDateTime = n.GetDateTimeOffsetValue(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationState>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationState>(); } },
             };
         }
         /// <summary>
@@ -75,9 +75,9 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
             writer.WriteLongValue("executionCount", ExecutionCount);
             writer.WriteBoolValue("isCancelled", IsCancelled);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationResult>("result", Result);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationResult>("result", Result);
             writer.WriteDateTimeOffsetValue("runStartDateTime", RunStartDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationState>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationState>("state", State);
         }
     }
 }

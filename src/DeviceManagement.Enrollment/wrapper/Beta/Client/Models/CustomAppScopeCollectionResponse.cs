@@ -5,30 +5,30 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CustomAppScopeCollectionResponse : global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.BaseCollectionPaginationCountResponse, IParsable
+    public partial class CustomAppScopeCollectionResponse : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.BaseCollectionPaginationCountResponse, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The value property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.CustomAppScope>? Value { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.CustomAppScope>? Value { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.CustomAppScope> Value { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.CustomAppScope> Value { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.CustomAppScopeCollectionResponse"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.CustomAppScopeCollectionResponse"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.CustomAppScopeCollectionResponse CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.CustomAppScopeCollectionResponse CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.CustomAppScopeCollectionResponse();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.CustomAppScopeCollectionResponse();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -38,7 +38,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "value", n => { Value = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.CustomAppScope>(global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.CustomAppScope.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "value", n => { Value = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.CustomAppScope>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.CustomAppScope.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -49,7 +49,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.CustomAppScope>("value", Value);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.CustomAppScope>("value", Value);
         }
     }
 }

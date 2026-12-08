@@ -5,23 +5,23 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class InboundFlow : global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataActivity, IParsable
+    public partial class InboundFlow : global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataActivity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The dataConnector property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataConnector? DataConnector { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataConnector? DataConnector { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataConnector DataConnector { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataConnector DataConnector { get; set; }
 #endif
         /// <summary>The dataDomain property</summary>
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.InboundDomain? DataDomain { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.InboundDomain? DataDomain { get; set; }
         /// <summary>The start of the time window when the flow is allowed to run. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? EffectiveDateTime { get; set; }
         /// <summary>The end of the time window when the flow is allowed to run. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
@@ -29,13 +29,13 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         /// <summary>The year property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.YearTimePeriodDefinition? Year { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.YearTimePeriodDefinition? Year { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.YearTimePeriodDefinition Year { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.YearTimePeriodDefinition Year { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.InboundFlow"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.InboundFlow"/> and sets the default values.
         /// </summary>
         public InboundFlow() : base()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.InboundFlow"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.InboundFlow"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.InboundFlow CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.InboundFlow CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.InboundFlow();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.InboundFlow();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,11 +59,11 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "dataConnector", n => { DataConnector = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataConnector>(global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataConnector.CreateFromDiscriminatorValue); } },
-                { "dataDomain", n => { DataDomain = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.InboundDomain>(); } },
+                { "dataConnector", n => { DataConnector = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataConnector>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataConnector.CreateFromDiscriminatorValue); } },
+                { "dataDomain", n => { DataDomain = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.InboundDomain>(); } },
                 { "effectiveDateTime", n => { EffectiveDateTime = n.GetDateTimeOffsetValue(); } },
                 { "expirationDateTime", n => { ExpirationDateTime = n.GetDateTimeOffsetValue(); } },
-                { "year", n => { Year = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.YearTimePeriodDefinition>(global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.YearTimePeriodDefinition.CreateFromDiscriminatorValue); } },
+                { "year", n => { Year = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.YearTimePeriodDefinition>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.YearTimePeriodDefinition.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -74,11 +74,11 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataConnector>("dataConnector", DataConnector);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.InboundDomain>("dataDomain", DataDomain);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataConnector>("dataConnector", DataConnector);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.InboundDomain>("dataDomain", DataDomain);
             writer.WriteDateTimeOffsetValue("effectiveDateTime", EffectiveDateTime);
             writer.WriteDateTimeOffsetValue("expirationDateTime", ExpirationDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.YearTimePeriodDefinition>("year", Year);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.YearTimePeriodDefinition>("year", Year);
         }
     }
 }

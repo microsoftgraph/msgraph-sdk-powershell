@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class OnPremisesAgentGroup : global::Microsoft.Graph.PowerShell.Applications.Client.Models.Entity, IParsable
+    public partial class OnPremisesAgentGroup : global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>List of onPremisesAgent that are assigned to an onPremisesAgentGroup. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.OnPremisesAgent>? Agents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.OnPremisesAgent>? Agents { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.OnPremisesAgent> Agents { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.OnPremisesAgent> Agents { get; set; }
 #endif
         /// <summary>Display name of the onPremisesAgentGroup.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -33,22 +33,22 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>List of publishedResource that are assigned to an onPremisesAgentGroup. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.PublishedResource>? PublishedResources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PublishedResource>? PublishedResources { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.PublishedResource> PublishedResources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PublishedResource> PublishedResources { get; set; }
 #endif
         /// <summary>The publishingType property</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.OnPremisesPublishingType? PublishingType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.OnPremisesPublishingType? PublishingType { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.OnPremisesAgentGroup"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.OnPremisesAgentGroup"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Applications.Client.Models.OnPremisesAgentGroup CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.OnPremisesAgentGroup CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.OnPremisesAgentGroup();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.OnPremisesAgentGroup();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -58,11 +58,11 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "agents", n => { Agents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.OnPremisesAgent>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.OnPremisesAgent.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "agents", n => { Agents = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.OnPremisesAgent>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.OnPremisesAgent.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "isDefault", n => { IsDefault = n.GetBoolValue(); } },
-                { "publishedResources", n => { PublishedResources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.PublishedResource>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.PublishedResource.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "publishingType", n => { PublishingType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.OnPremisesPublishingType>(); } },
+                { "publishedResources", n => { PublishedResources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PublishedResource>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PublishedResource.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "publishingType", n => { PublishingType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.OnPremisesPublishingType>(); } },
             };
         }
         /// <summary>
@@ -73,11 +73,11 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.OnPremisesAgent>("agents", Agents);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.OnPremisesAgent>("agents", Agents);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteBoolValue("isDefault", IsDefault);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.PublishedResource>("publishedResources", PublishedResources);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.OnPremisesPublishingType>("publishingType", PublishingType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PublishedResource>("publishedResources", PublishedResources);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.OnPremisesPublishingType>("publishingType", PublishingType);
         }
     }
 }

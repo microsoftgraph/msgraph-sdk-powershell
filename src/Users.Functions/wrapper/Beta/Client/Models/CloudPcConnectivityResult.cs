@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>A list of failed health check items. If the status property is available, this property is empty.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.CloudPcHealthCheckItem>? FailedHealthCheckItems { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.CloudPcHealthCheckItem>? FailedHealthCheckItems { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.CloudPcHealthCheckItem> FailedHealthCheckItems { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.CloudPcHealthCheckItem> FailedHealthCheckItems { get; set; }
 #endif
         /// <summary>The last modified time for connectivity status of the Cloud PC. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 would look like this: 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -33,11 +33,11 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.CloudPcConnectivityStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.CloudPcConnectivityStatus? Status { get; set; }
         /// <summary>Datetime when the status was updated. This property is deprecated and will no longer be supported effective August 31, 2024. Use lastModifiedDateTime instead. Read-Only.</summary>
         public DateTimeOffset? UpdatedDateTime { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.CloudPcConnectivityResult"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.CloudPcConnectivityResult"/> and sets the default values.
         /// </summary>
         public CloudPcConnectivityResult()
         {
@@ -46,12 +46,12 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.CloudPcConnectivityResult"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.CloudPcConnectivityResult"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.CloudPcConnectivityResult CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.CloudPcConnectivityResult CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.CloudPcConnectivityResult();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.CloudPcConnectivityResult();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -61,10 +61,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "failedHealthCheckItems", n => { FailedHealthCheckItems = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.CloudPcHealthCheckItem>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.CloudPcHealthCheckItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "failedHealthCheckItems", n => { FailedHealthCheckItems = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.CloudPcHealthCheckItem>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.CloudPcHealthCheckItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.CloudPcConnectivityStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.CloudPcConnectivityStatus>(); } },
                 { "updatedDateTime", n => { UpdatedDateTime = n.GetDateTimeOffsetValue(); } },
             };
         }
@@ -75,10 +75,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.CloudPcHealthCheckItem>("failedHealthCheckItems", FailedHealthCheckItems);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.CloudPcHealthCheckItem>("failedHealthCheckItems", FailedHealthCheckItems);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.CloudPcConnectivityStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.CloudPcConnectivityStatus>("status", Status);
             writer.WriteDateTimeOffsetValue("updatedDateTime", UpdatedDateTime);
             writer.WriteAdditionalData(AdditionalData);
         }

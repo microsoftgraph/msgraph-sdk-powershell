@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,7 +17,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>Confidence score for this specific detection, expressed as a value between 0.0 and 1.0.</summary>
         public double? Confidence { get; set; }
         /// <summary>The modality property</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ContentModality? Modality { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ContentModality? Modality { get; set; }
         /// <summary>Name of the detection model used (for example, DeepfakeDetector-v2, VoiceAuthenticator-v1).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -45,13 +45,13 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>The segment property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaSegment? Segment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaSegment? Segment { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaSegment Segment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaSegment Segment { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.SyntheticMediaDetectionDetail"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.SyntheticMediaDetectionDetail"/> and sets the default values.
         /// </summary>
         public SyntheticMediaDetectionDetail()
         {
@@ -60,12 +60,12 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.SyntheticMediaDetectionDetail"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.SyntheticMediaDetectionDetail"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.SyntheticMediaDetectionDetail CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.SyntheticMediaDetectionDetail CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.SyntheticMediaDetectionDetail();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.SyntheticMediaDetectionDetail();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,11 +76,11 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "confidence", n => { Confidence = n.GetDoubleValue(); } },
-                { "modality", n => { Modality = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ContentModality>(); } },
+                { "modality", n => { Modality = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ContentModality>(); } },
                 { "modelName", n => { ModelName = n.GetStringValue(); } },
                 { "modelTasks", n => { ModelTasks = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "segment", n => { Segment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaSegment>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaSegment.CreateFromDiscriminatorValue); } },
+                { "segment", n => { Segment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaSegment>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaSegment.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -91,11 +91,11 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDoubleValue("confidence", Confidence);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ContentModality>("modality", Modality);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ContentModality>("modality", Modality);
             writer.WriteStringValue("modelName", ModelName);
             writer.WriteCollectionOfPrimitiveValues<string>("modelTasks", ModelTasks);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MediaSegment>("segment", Segment);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MediaSegment>("segment", Segment);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

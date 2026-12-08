@@ -5,68 +5,68 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Session : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Entity, IParsable
+    public partial class Session : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Endpoint that answered the session.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Endpoint? Callee { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Endpoint? Callee { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Endpoint Callee { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Endpoint Callee { get; set; }
 #endif
         /// <summary>Endpoint that initiated the session.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Endpoint? Caller { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Endpoint? Caller { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Endpoint Caller { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Endpoint Caller { get; set; }
 #endif
         /// <summary>UTC time when the last user left the session. The DateTimeOffset type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z</summary>
         public DateTimeOffset? EndDateTime { get; set; }
         /// <summary>Failure information associated with the session if the session failed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.FailureInfo? FailureInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.FailureInfo? FailureInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.FailureInfo FailureInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.FailureInfo FailureInfo { get; set; }
 #endif
         /// <summary>Specifies whether the session is a test.</summary>
         public bool? IsTest { get; set; }
         /// <summary>List of modalities present in the session. The possible values are: unknown, audio, video, videoBasedScreenSharing, data, screenSharing, unknownFutureValue.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Modality?>? Modalities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Modality?>? Modalities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Modality?> Modalities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Modality?> Modalities { get; set; }
 #endif
         /// <summary>The list of segments involved in the session. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Segment>? Segments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Segment>? Segments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Segment> Segments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Segment> Segments { get; set; }
 #endif
         /// <summary>UTC time when the first user joined the session. The DateTimeOffset type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z</summary>
         public DateTimeOffset? StartDateTime { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Session"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Session"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Session CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Session CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Session();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Session();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,13 +76,13 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "callee", n => { Callee = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Endpoint>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Endpoint.CreateFromDiscriminatorValue); } },
-                { "caller", n => { Caller = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Endpoint>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Endpoint.CreateFromDiscriminatorValue); } },
+                { "callee", n => { Callee = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Endpoint>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Endpoint.CreateFromDiscriminatorValue); } },
+                { "caller", n => { Caller = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Endpoint>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Endpoint.CreateFromDiscriminatorValue); } },
                 { "endDateTime", n => { EndDateTime = n.GetDateTimeOffsetValue(); } },
-                { "failureInfo", n => { FailureInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.FailureInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.FailureInfo.CreateFromDiscriminatorValue); } },
+                { "failureInfo", n => { FailureInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.FailureInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.FailureInfo.CreateFromDiscriminatorValue); } },
                 { "isTest", n => { IsTest = n.GetBoolValue(); } },
-                { "modalities", n => { Modalities = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Modality>()?.AsList(); } },
-                { "segments", n => { Segments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Segment>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Segment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "modalities", n => { Modalities = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Modality>()?.AsList(); } },
+                { "segments", n => { Segments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Segment>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Segment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
             };
         }
@@ -94,13 +94,13 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Endpoint>("callee", Callee);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Endpoint>("caller", Caller);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Endpoint>("callee", Callee);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Endpoint>("caller", Caller);
             writer.WriteDateTimeOffsetValue("endDateTime", EndDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.FailureInfo>("failureInfo", FailureInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.FailureInfo>("failureInfo", FailureInfo);
             writer.WriteBoolValue("isTest", IsTest);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Modality>("modalities", Modalities);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.Segment>("segments", Segments);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Modality>("modalities", Modalities);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.Segment>("segments", Segments);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
         }
     }

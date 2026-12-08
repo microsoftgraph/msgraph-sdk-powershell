@@ -19,8 +19,9 @@ Writing to src/<Module>/wrapper/<ApiVersion>/:
 Both generators consume the SAME OpenAPI document, so the wrappers always match the client
 they compile against.
 
-The module is named Microsoft.Graph.Wrapper.<Module> so it imports side by side with an
-installed official Microsoft.Graph.<Module> without collision.
+Stable modules are named Microsoft.Graph.Wrapper.<Module>; beta modules are named
+Microsoft.Graph.Wrapper.Beta.<Module> and export MgBeta-prefixed commands. Their client
+and wrapper CLR identities are distinct, so both profiles can coexist in one process.
 
 The manifest exports EVERY cmdlet, including the internal *_Get/*_List and *_RouteN workers:
 public dispatchers forward to the workers by name via InvokeCommand.InvokeScript, so a
@@ -121,6 +122,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+$ApiVersion = $ApiVersion.ToLowerInvariant()
 if ($GenerateOnly -and $Pack) { throw '-GenerateOnly cannot be combined with -Pack.' }
 
 $repoRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
@@ -176,11 +178,6 @@ if (-not $Module -or $Module.Count -eq 0) {
             Sort-Object)
     if ($Module.Count -eq 0) { throw "No configured modules found for '$ApiVersion' under $specDir." }
     Write-Host "No -Module supplied; building all $($Module.Count) configured module(s) for $ApiVersion." -ForegroundColor DarkGray
-}
-
-if (-not (Get-Command kiota -ErrorAction SilentlyContinue)) {
-    Write-Error "kiota CLI not found on PATH. Install: dotnet tool install --global Microsoft.OpenApi.Kiota"
-    exit 1
 }
 
 function New-ProjectFromTemplate {
@@ -275,8 +272,9 @@ function Build-Module {
             else { $result.FailedAt = 'spec'; $result.Error = "no OpenAPI doc at $spec"; return $result }
         }
 
-        $moduleName = "Microsoft.Graph.Wrapper.$Name"
-        $clientNs = "Microsoft.Graph.PowerShell.$Name.Client"
+        $profileSegment = if ($ApiVersion -eq 'beta') { 'Beta.' } else { '' }
+        $moduleName = "Microsoft.Graph.Wrapper.$profileSegment$Name"
+        $clientNs = "Microsoft.Graph.PowerShell.$profileSegment$Name.Client"
         # src/<Module>/wrapper/<ApiVersion>/ - NOT src/<Module>/<ApiVersion>/wrapper/.
         # AutoRest is configured with clear-output-folder: true and an output folder of
         # src/<Module>/<ApiVersion> (historical src/readme.graph.md:41-42), so
@@ -291,6 +289,9 @@ function Build-Module {
         New-Item -ItemType Directory -Force -Path $srcDir | Out-Null
 
         if (-not $SkipKiota -or -not (Test-Path (Join-Path $clientDir 'ApiClient.cs'))) {
+            if (-not (Get-Command kiota -ErrorAction SilentlyContinue)) {
+                throw 'kiota CLI not found on PATH. Install: dotnet tool install --global Microsoft.OpenApi.Kiota'
+            }
             # Run kiota with a hard timeout: it can hang silently on some specs (v1.0 Sites sat
             # idle for 35+ minutes with zero CPU), and a hung child must fail this module, not
             # stall the whole fan-out. Successful runs take seconds, so 5 minutes is generous.
@@ -325,6 +326,9 @@ function Build-Module {
                 $result.Error = (Get-Content -Path $kiotaErrLog -Tail 3 -ErrorAction SilentlyContinue) -join ' | '
                 return $result
             }
+        }
+        elseif ((Get-Content (Join-Path $clientDir 'kiota-lock.json') -Raw | ConvertFrom-Json).clientNamespaceName -cne $clientNs) {
+            throw "Existing client namespace does not match $clientNs. Regenerate without -SkipKiota."
         }
 
         $wrapperOut = if ($NoCollisionData) {

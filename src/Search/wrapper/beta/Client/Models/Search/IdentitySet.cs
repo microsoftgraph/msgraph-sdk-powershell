@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,18 +17,18 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
         /// <summary>The application property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity? Application { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity? Application { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity Application { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity Application { get; set; }
 #endif
         /// <summary>The device property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity? Device { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity? Device { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity Device { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity Device { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,13 +41,13 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
         /// <summary>The user property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity? User { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity? User { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity User { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity User { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.IdentitySet"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.IdentitySet"/> and sets the default values.
         /// </summary>
         public IdentitySet()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.IdentitySet"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.IdentitySet"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.IdentitySet CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.IdentitySet CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.IdentitySet();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.IdentitySet();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -71,10 +71,10 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "application", n => { Application = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity>(global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity.CreateFromDiscriminatorValue); } },
-                { "device", n => { Device = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity>(global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity.CreateFromDiscriminatorValue); } },
+                { "application", n => { Application = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity.CreateFromDiscriminatorValue); } },
+                { "device", n => { Device = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "user", n => { User = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity>(global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity.CreateFromDiscriminatorValue); } },
+                { "user", n => { User = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -84,10 +84,10 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity>("application", Application);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity>("device", Device);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity>("application", Application);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity>("device", Device);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Identity>("user", User);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Identity>("user", User);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

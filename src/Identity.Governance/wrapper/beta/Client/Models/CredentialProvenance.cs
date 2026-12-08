@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,29 +17,29 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Identifies the actor that established the provenance. This property is computed by the service.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceAssertedBy? AssertedBy { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceAssertedBy? AssertedBy { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceAssertedBy AssertedBy { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceAssertedBy AssertedBy { get; private set; }
 #endif
         /// <summary>The assertions that support the credential&apos;s provenance classification.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceAssertion>? Assertions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceAssertion>? Assertions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceAssertion> Assertions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceAssertion> Assertions { get; set; }
 #endif
         /// <summary>The current integrity status of the credential&apos;s chain of trust.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceChainStatus? ChainStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceChainStatus? ChainStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceChainStatus ChainStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceChainStatus ChainStatus { get; set; }
 #endif
         /// <summary>The classification property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceClassification? Classification { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceClassification? Classification { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -49,7 +49,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CredentialProvenance"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CredentialProvenance"/> and sets the default values.
         /// </summary>
         public CredentialProvenance()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CredentialProvenance"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CredentialProvenance"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CredentialProvenance CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CredentialProvenance CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CredentialProvenance();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CredentialProvenance();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,10 +73,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "assertedBy", n => { AssertedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceAssertedBy>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceAssertedBy.CreateFromDiscriminatorValue); } },
-                { "assertions", n => { Assertions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceAssertion>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceAssertion.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "chainStatus", n => { ChainStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceChainStatus>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceChainStatus.CreateFromDiscriminatorValue); } },
-                { "classification", n => { Classification = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceClassification>(); } },
+                { "assertedBy", n => { AssertedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceAssertedBy>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceAssertedBy.CreateFromDiscriminatorValue); } },
+                { "assertions", n => { Assertions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceAssertion>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceAssertion.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "chainStatus", n => { ChainStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceChainStatus>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceChainStatus.CreateFromDiscriminatorValue); } },
+                { "classification", n => { Classification = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceClassification>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
         }
@@ -87,9 +87,9 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceAssertion>("assertions", Assertions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceChainStatus>("chainStatus", ChainStatus);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProvenanceClassification>("classification", Classification);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceAssertion>("assertions", Assertions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceChainStatus>("chainStatus", ChainStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProvenanceClassification>("classification", Classification);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);
         }

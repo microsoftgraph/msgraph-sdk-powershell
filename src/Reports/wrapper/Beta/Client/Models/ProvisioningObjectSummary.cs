@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ProvisioningObjectSummary : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class ProvisioningObjectSummary : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Indicates the activity name or the operation name (for example, Create user, Add member to group). For a list of activities logged, refer to Microsoft Entra activity list. This is deprecated. Please use provisioningAction instead. Supports $filter (eq, contains).</summary>
@@ -43,10 +43,10 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Details of who initiated this provisioning. Supports $filter (eq, contains).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.Initiator? InitiatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Initiator? InitiatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.Initiator InitiatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Initiator InitiatedBy { get; set; }
 #endif
         /// <summary>The unique ID for the whole provisioning job. Supports $filter (eq, contains).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -59,76 +59,76 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Details of each property that was modified in this provisioning action on this object.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ModifiedProperty>? ModifiedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ModifiedProperty>? ModifiedProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ModifiedProperty> ModifiedProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ModifiedProperty> ModifiedProperties { get; set; }
 #endif
         /// <summary>Indicates the activity name or the operation name. The possible values are: create, update, delete, stageddelete, disable, other and unknownFutureValue. For a list of activities logged, refer to Microsoft Entra activity list. Supports $filter (eq, contains).</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningAction? ProvisioningAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningAction? ProvisioningAction { get; set; }
         /// <summary>Details of provisioning status. Supports $filter (eq, contains) for status.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningStatusInfo? ProvisioningStatusInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningStatusInfo? ProvisioningStatusInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningStatusInfo ProvisioningStatusInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningStatusInfo ProvisioningStatusInfo { get; set; }
 #endif
         /// <summary>Details of each step in provisioning.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningStep>? ProvisioningSteps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningStep>? ProvisioningSteps { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningStep> ProvisioningSteps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningStep> ProvisioningSteps { get; set; }
 #endif
         /// <summary>Represents the service principal used for provisioning. Supports $filter (eq) for id and name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningServicePrincipal? ServicePrincipal { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningServicePrincipal? ServicePrincipal { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningServicePrincipal ServicePrincipal { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningServicePrincipal ServicePrincipal { get; set; }
 #endif
         /// <summary>Details of source object being provisioned. Supports $filter (eq, contains) for identityType, id, and displayName.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisionedIdentity? SourceIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisionedIdentity? SourceIdentity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisionedIdentity SourceIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisionedIdentity SourceIdentity { get; set; }
 #endif
         /// <summary>Details of source system of the object being provisioned. Supports $filter (eq, contains) for displayName.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningSystem? SourceSystem { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningSystem? SourceSystem { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningSystem SourceSystem { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningSystem SourceSystem { get; set; }
 #endif
         /// <summary>Details of provisioning status. This is deprecated. Please use provisioningStatusInfo instead. Supports $filter (eq, contains) for status.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.StatusBase? StatusInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.StatusBase? StatusInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.StatusBase StatusInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.StatusBase StatusInfo { get; set; }
 #endif
         /// <summary>Details of target object being provisioned. Supports $filter (eq, contains) for identityType, id, and displayName.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisionedIdentity? TargetIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisionedIdentity? TargetIdentity { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisionedIdentity TargetIdentity { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisionedIdentity TargetIdentity { get; set; }
 #endif
         /// <summary>Details of target system of the object being provisioned. Supports $filter (eq, contains) for displayName.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningSystem? TargetSystem { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningSystem? TargetSystem { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningSystem TargetSystem { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningSystem TargetSystem { get; set; }
 #endif
         /// <summary>Unique Microsoft Entra tenant ID. Supports $filter (eq, contains).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -141,12 +141,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningObjectSummary"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningObjectSummary CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningObjectSummary();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -161,18 +161,18 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 { "changeId", n => { ChangeId = n.GetStringValue(); } },
                 { "cycleId", n => { CycleId = n.GetStringValue(); } },
                 { "durationInMilliseconds", n => { DurationInMilliseconds = n.GetIntValue(); } },
-                { "initiatedBy", n => { InitiatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.Initiator>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.Initiator.CreateFromDiscriminatorValue); } },
+                { "initiatedBy", n => { InitiatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Initiator>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Initiator.CreateFromDiscriminatorValue); } },
                 { "jobId", n => { JobId = n.GetStringValue(); } },
-                { "modifiedProperties", n => { ModifiedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ModifiedProperty>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ModifiedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "provisioningAction", n => { ProvisioningAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningAction>(); } },
-                { "provisioningStatusInfo", n => { ProvisioningStatusInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningStatusInfo>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningStatusInfo.CreateFromDiscriminatorValue); } },
-                { "provisioningSteps", n => { ProvisioningSteps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningStep>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningStep.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "servicePrincipal", n => { ServicePrincipal = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningServicePrincipal>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningServicePrincipal.CreateFromDiscriminatorValue); } },
-                { "sourceIdentity", n => { SourceIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisionedIdentity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisionedIdentity.CreateFromDiscriminatorValue); } },
-                { "sourceSystem", n => { SourceSystem = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningSystem>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningSystem.CreateFromDiscriminatorValue); } },
-                { "statusInfo", n => { StatusInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.StatusBase>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.StatusBase.CreateFromDiscriminatorValue); } },
-                { "targetIdentity", n => { TargetIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisionedIdentity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisionedIdentity.CreateFromDiscriminatorValue); } },
-                { "targetSystem", n => { TargetSystem = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningSystem>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningSystem.CreateFromDiscriminatorValue); } },
+                { "modifiedProperties", n => { ModifiedProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ModifiedProperty>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ModifiedProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "provisioningAction", n => { ProvisioningAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningAction>(); } },
+                { "provisioningStatusInfo", n => { ProvisioningStatusInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningStatusInfo>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningStatusInfo.CreateFromDiscriminatorValue); } },
+                { "provisioningSteps", n => { ProvisioningSteps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningStep>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningStep.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "servicePrincipal", n => { ServicePrincipal = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningServicePrincipal>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningServicePrincipal.CreateFromDiscriminatorValue); } },
+                { "sourceIdentity", n => { SourceIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisionedIdentity>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisionedIdentity.CreateFromDiscriminatorValue); } },
+                { "sourceSystem", n => { SourceSystem = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningSystem>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningSystem.CreateFromDiscriminatorValue); } },
+                { "statusInfo", n => { StatusInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.StatusBase>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.StatusBase.CreateFromDiscriminatorValue); } },
+                { "targetIdentity", n => { TargetIdentity = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisionedIdentity>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisionedIdentity.CreateFromDiscriminatorValue); } },
+                { "targetSystem", n => { TargetSystem = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningSystem>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningSystem.CreateFromDiscriminatorValue); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
             };
         }
@@ -189,18 +189,18 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             writer.WriteStringValue("changeId", ChangeId);
             writer.WriteStringValue("cycleId", CycleId);
             writer.WriteIntValue("durationInMilliseconds", DurationInMilliseconds);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.Initiator>("initiatedBy", InitiatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Initiator>("initiatedBy", InitiatedBy);
             writer.WriteStringValue("jobId", JobId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ModifiedProperty>("modifiedProperties", ModifiedProperties);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningAction>("provisioningAction", ProvisioningAction);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningStatusInfo>("provisioningStatusInfo", ProvisioningStatusInfo);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningStep>("provisioningSteps", ProvisioningSteps);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningServicePrincipal>("servicePrincipal", ServicePrincipal);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisionedIdentity>("sourceIdentity", SourceIdentity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningSystem>("sourceSystem", SourceSystem);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.StatusBase>("statusInfo", StatusInfo);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisionedIdentity>("targetIdentity", TargetIdentity);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningSystem>("targetSystem", TargetSystem);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ModifiedProperty>("modifiedProperties", ModifiedProperties);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningAction>("provisioningAction", ProvisioningAction);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningStatusInfo>("provisioningStatusInfo", ProvisioningStatusInfo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningStep>("provisioningSteps", ProvisioningSteps);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningServicePrincipal>("servicePrincipal", ServicePrincipal);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisionedIdentity>("sourceIdentity", SourceIdentity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningSystem>("sourceSystem", SourceSystem);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.StatusBase>("statusInfo", StatusInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisionedIdentity>("targetIdentity", TargetIdentity);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningSystem>("targetSystem", TargetSystem);
             writer.WriteStringValue("tenantId", TenantId);
         }
     }

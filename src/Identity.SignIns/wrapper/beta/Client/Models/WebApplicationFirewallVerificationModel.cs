@@ -5,38 +5,38 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WebApplicationFirewallVerificationModel : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class WebApplicationFirewallVerificationModel : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Reference to a provider resource associated with this verification model. Represents a WAF provider that can be used to verify or manage the host.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallProvider? Provider { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallProvider? Provider { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallProvider Provider { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallProvider Provider { get; set; }
 #endif
         /// <summary>The providerType property</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallProviderType? ProviderType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallProviderType? ProviderType { get; set; }
         /// <summary>An object describing the outcome of the verification operation, including status, errors or warnings</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationResult? VerificationResult { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationResult? VerificationResult { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationResult VerificationResult { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationResult VerificationResult { get; set; }
 #endif
         /// <summary>Details of DNS configuration</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallVerifiedDetails? VerifiedDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallVerifiedDetails? VerifiedDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallVerifiedDetails VerifiedDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallVerifiedDetails VerifiedDetails { get; set; }
 #endif
         /// <summary>The host (domain or subdomain) that was verified as part of this verification operation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,12 +49,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationModel"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationModel"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationModel CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationModel CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationModel();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationModel();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -64,10 +64,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "provider", n => { Provider = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallProvider>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallProvider.CreateFromDiscriminatorValue); } },
-                { "providerType", n => { ProviderType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallProviderType>(); } },
-                { "verificationResult", n => { VerificationResult = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationResult>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationResult.CreateFromDiscriminatorValue); } },
-                { "verifiedDetails", n => { VerifiedDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallVerifiedDetails>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallVerifiedDetails.CreateFromDiscriminatorValue); } },
+                { "provider", n => { Provider = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallProvider>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallProvider.CreateFromDiscriminatorValue); } },
+                { "providerType", n => { ProviderType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallProviderType>(); } },
+                { "verificationResult", n => { VerificationResult = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationResult>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationResult.CreateFromDiscriminatorValue); } },
+                { "verifiedDetails", n => { VerifiedDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallVerifiedDetails>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallVerifiedDetails.CreateFromDiscriminatorValue); } },
                 { "verifiedHost", n => { VerifiedHost = n.GetStringValue(); } },
             };
         }
@@ -79,10 +79,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallProvider>("provider", Provider);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallProviderType>("providerType", ProviderType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationResult>("verificationResult", VerificationResult);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.WebApplicationFirewallVerifiedDetails>("verifiedDetails", VerifiedDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallProvider>("provider", Provider);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallProviderType>("providerType", ProviderType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallVerificationResult>("verificationResult", VerificationResult);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.WebApplicationFirewallVerifiedDetails>("verifiedDetails", VerifiedDetails);
             writer.WriteStringValue("verifiedHost", VerifiedHost);
         }
     }

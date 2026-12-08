@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ConfigurationMonitoringResult : global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.Entity, IParsable
+    public partial class ConfigurationMonitoringResult : global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Number of drifts observed during a monitor run. Supports $filter (eq, ne, ge, le) and $orderby.</summary>
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         /// <summary>All the error details that prevent the monitor from running successfully. The error details are a contained entity. Requires $select to retrieve.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ErrorDetail>? ErrorDetails { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ErrorDetail>? ErrorDetails { get; private set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ErrorDetail> ErrorDetails { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ErrorDetail> ErrorDetails { get; private set; }
 #endif
         /// <summary>Globally unique identifier (GUID) of the monitor. System-generated. Supports $filter (eq, ne).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -35,7 +35,7 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         /// <summary>Date and time at which the monitor run initiated. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Supports $filter (eq, ne, ge, le) and $orderby.</summary>
         public DateTimeOffset? RunInitiationDateTime { get; private set; }
         /// <summary>The runStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.MonitorRunStatus? RunStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.MonitorRunStatus? RunStatus { get; set; }
         /// <summary>Globally unique identifier (GUID) of the tenant for which the monitor runs. Fetched automatically by the system. Supports $filter (eq, ne).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -47,12 +47,12 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationMonitoringResult"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationMonitoringResult"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationMonitoringResult CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationMonitoringResult CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationMonitoringResult();
+            return new global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationMonitoringResult();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,11 +63,11 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "driftsCount", n => { DriftsCount = n.GetIntValue(); } },
-                { "errorDetails", n => { ErrorDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ErrorDetail>(global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ErrorDetail.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "errorDetails", n => { ErrorDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ErrorDetail>(global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ErrorDetail.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "monitorId", n => { MonitorId = n.GetStringValue(); } },
                 { "runCompletionDateTime", n => { RunCompletionDateTime = n.GetDateTimeOffsetValue(); } },
                 { "runInitiationDateTime", n => { RunInitiationDateTime = n.GetDateTimeOffsetValue(); } },
-                { "runStatus", n => { RunStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.MonitorRunStatus>(); } },
+                { "runStatus", n => { RunStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.MonitorRunStatus>(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
             };
         }
@@ -79,7 +79,7 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.MonitorRunStatus>("runStatus", RunStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.MonitorRunStatus>("runStatus", RunStatus);
         }
     }
 }

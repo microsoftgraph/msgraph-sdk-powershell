@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -27,10 +27,10 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>The collection of key-value pairs that define parameters that the consuming service can use or call. You must specify this property when performing a POST or a PATCH operation on the addIns collection. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.KeyValue>? Properties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.KeyValue>? Properties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.KeyValue> Properties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.KeyValue> Properties { get; set; }
 #endif
         /// <summary>The unique name for the functionality exposed by the app.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,7 +41,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         public string Type { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.AddIn"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.AddIn"/> and sets the default values.
         /// </summary>
         public AddIn()
         {
@@ -50,12 +50,12 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.AddIn"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.AddIn"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Groups.Client.Models.AddIn CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.AddIn CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Groups.Client.Models.AddIn();
+            return new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.AddIn();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,7 +67,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
             {
                 { "id", n => { Id = n.GetGuidValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "properties", n => { Properties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.KeyValue>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.KeyValue.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "properties", n => { Properties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.KeyValue>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.KeyValue.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "type", n => { Type = n.GetStringValue(); } },
             };
         }
@@ -80,7 +80,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteGuidValue("id", Id);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.KeyValue>("properties", Properties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.KeyValue>("properties", Properties);
             writer.WriteStringValue("type", Type);
             writer.WriteAdditionalData(AdditionalData);
         }

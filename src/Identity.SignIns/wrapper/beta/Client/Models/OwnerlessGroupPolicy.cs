@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class OwnerlessGroupPolicy : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class OwnerlessGroupPolicy : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The emailInfo property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.EmailDetails? EmailInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.EmailDetails? EmailInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.EmailDetails EmailInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.EmailDetails EmailInfo { get; set; }
 #endif
         /// <summary>The collection of IDs for groups to which the policy is enabled. If empty, the policy is enabled for all groups in the tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -45,20 +45,20 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The targetOwners property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TargetOwners? TargetOwners { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TargetOwners? TargetOwners { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TargetOwners TargetOwners { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TargetOwners TargetOwners { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.OwnerlessGroupPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.OwnerlessGroupPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.OwnerlessGroupPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.OwnerlessGroupPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.OwnerlessGroupPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.OwnerlessGroupPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -68,13 +68,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "emailInfo", n => { EmailInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.EmailDetails>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.EmailDetails.CreateFromDiscriminatorValue); } },
+                { "emailInfo", n => { EmailInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.EmailDetails>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.EmailDetails.CreateFromDiscriminatorValue); } },
                 { "enabledGroupIds", n => { EnabledGroupIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
                 { "maxMembersToNotify", n => { MaxMembersToNotify = n.GetLongValue(); } },
                 { "notificationDurationInWeeks", n => { NotificationDurationInWeeks = n.GetLongValue(); } },
                 { "policyWebUrl", n => { PolicyWebUrl = n.GetStringValue(); } },
-                { "targetOwners", n => { TargetOwners = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TargetOwners>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TargetOwners.CreateFromDiscriminatorValue); } },
+                { "targetOwners", n => { TargetOwners = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TargetOwners>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TargetOwners.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -85,13 +85,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.EmailDetails>("emailInfo", EmailInfo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.EmailDetails>("emailInfo", EmailInfo);
             writer.WriteCollectionOfPrimitiveValues<string>("enabledGroupIds", EnabledGroupIds);
             writer.WriteBoolValue("isEnabled", IsEnabled);
             writer.WriteLongValue("maxMembersToNotify", MaxMembersToNotify);
             writer.WriteLongValue("notificationDurationInWeeks", NotificationDurationInWeeks);
             writer.WriteStringValue("policyWebUrl", PolicyWebUrl);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.TargetOwners>("targetOwners", TargetOwners);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.TargetOwners>("targetOwners", TargetOwners);
         }
     }
 }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,34 +17,34 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Represents an audit activity type which includes the associated service and category for a specific activity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditActivityType>? AuditActivityTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditActivityType>? AuditActivityTypes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditActivityType> AuditActivityTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditActivityType> AuditActivityTypes { get; set; }
 #endif
         /// <summary>Represents a custom security attribute audit log.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.CustomSecurityAttributeAudit>? CustomSecurityAttributeAudits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CustomSecurityAttributeAudit>? CustomSecurityAttributeAudits { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.CustomSecurityAttributeAudit> CustomSecurityAttributeAudits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CustomSecurityAttributeAudit> CustomSecurityAttributeAudits { get; set; }
 #endif
         /// <summary>The directoryAudits property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DirectoryAudit>? DirectoryAudits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DirectoryAudit>? DirectoryAudits { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DirectoryAudit> DirectoryAudits { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DirectoryAudit> DirectoryAudits { get; set; }
 #endif
         /// <summary>The directoryProvisioning property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary>? DirectoryProvisioning { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningObjectSummary>? DirectoryProvisioning { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary> DirectoryProvisioning { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningObjectSummary> DirectoryProvisioning { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -57,53 +57,53 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Represents an action performed by the Microsoft Entra provisioning service and its associated properties.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary>? Provisioning { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningObjectSummary>? Provisioning { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary> Provisioning { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningObjectSummary> Provisioning { get; set; }
 #endif
         /// <summary>The resourcePolicy property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent>? ResourcePolicy { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ResourcePolicyEvaluationEvent>? ResourcePolicy { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent> ResourcePolicy { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ResourcePolicyEvaluationEvent> ResourcePolicy { get; set; }
 #endif
         /// <summary>Represents the number of sign-in events for a specific application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsAppActivity>? SignInEventsAppSummary { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsAppActivity>? SignInEventsAppSummary { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsAppActivity> SignInEventsAppSummary { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsAppActivity> SignInEventsAppSummary { get; set; }
 #endif
         /// <summary>Represents the total number of sign-in events for a specific day.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsActivity>? SignInEventsSummary { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsActivity>? SignInEventsSummary { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsActivity> SignInEventsSummary { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsActivity> SignInEventsSummary { get; set; }
 #endif
         /// <summary>Represents Microsoft Entra sign-in events. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignIn>? SignIns { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignIn>? SignIns { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignIn> SignIns { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignIn> SignIns { get; set; }
 #endif
         /// <summary>Represents sign up events in Microsoft Entra External ID. Read-only. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SelfServiceSignUp>? SignUps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SelfServiceSignUp>? SignUps { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SelfServiceSignUp> SignUps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SelfServiceSignUp> SignUps { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditLogRoot"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditLogRoot"/> and sets the default values.
         /// </summary>
         public AuditLogRoot()
         {
@@ -112,12 +112,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditLogRoot"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditLogRoot"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditLogRoot CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditLogRoot CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditLogRoot();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditLogRoot();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -127,17 +127,17 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "auditActivityTypes", n => { AuditActivityTypes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditActivityType>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditActivityType.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "customSecurityAttributeAudits", n => { CustomSecurityAttributeAudits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.CustomSecurityAttributeAudit>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.CustomSecurityAttributeAudit.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "directoryAudits", n => { DirectoryAudits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DirectoryAudit>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.DirectoryAudit.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "directoryProvisioning", n => { DirectoryProvisioning = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "auditActivityTypes", n => { AuditActivityTypes = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditActivityType>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditActivityType.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "customSecurityAttributeAudits", n => { CustomSecurityAttributeAudits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CustomSecurityAttributeAudit>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CustomSecurityAttributeAudit.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "directoryAudits", n => { DirectoryAudits = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DirectoryAudit>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DirectoryAudit.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "directoryProvisioning", n => { DirectoryProvisioning = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningObjectSummary>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningObjectSummary.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "provisioning", n => { Provisioning = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "resourcePolicy", n => { ResourcePolicy = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "signInEventsAppSummary", n => { SignInEventsAppSummary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsAppActivity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsAppActivity.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "signInEventsSummary", n => { SignInEventsSummary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsActivity>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsActivity.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "signIns", n => { SignIns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignIn>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignIn.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "signUps", n => { SignUps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SelfServiceSignUp>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.SelfServiceSignUp.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "provisioning", n => { Provisioning = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningObjectSummary>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningObjectSummary.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "resourcePolicy", n => { ResourcePolicy = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ResourcePolicyEvaluationEvent>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ResourcePolicyEvaluationEvent.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "signInEventsAppSummary", n => { SignInEventsAppSummary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsAppActivity>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsAppActivity.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "signInEventsSummary", n => { SignInEventsSummary = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsActivity>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsActivity.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "signIns", n => { SignIns = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignIn>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignIn.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "signUps", n => { SignUps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SelfServiceSignUp>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SelfServiceSignUp.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -147,17 +147,17 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.AuditActivityType>("auditActivityTypes", AuditActivityTypes);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.CustomSecurityAttributeAudit>("customSecurityAttributeAudits", CustomSecurityAttributeAudits);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DirectoryAudit>("directoryAudits", DirectoryAudits);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary>("directoryProvisioning", DirectoryProvisioning);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.AuditActivityType>("auditActivityTypes", AuditActivityTypes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.CustomSecurityAttributeAudit>("customSecurityAttributeAudits", CustomSecurityAttributeAudits);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DirectoryAudit>("directoryAudits", DirectoryAudits);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningObjectSummary>("directoryProvisioning", DirectoryProvisioning);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ProvisioningObjectSummary>("provisioning", Provisioning);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent>("resourcePolicy", ResourcePolicy);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsAppActivity>("signInEventsAppSummary", SignInEventsAppSummary);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInEventsActivity>("signInEventsSummary", SignInEventsSummary);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignIn>("signIns", SignIns);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SelfServiceSignUp>("signUps", SignUps);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ProvisioningObjectSummary>("provisioning", Provisioning);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ResourcePolicyEvaluationEvent>("resourcePolicy", ResourcePolicy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsAppActivity>("signInEventsAppSummary", SignInEventsAppSummary);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInEventsActivity>("signInEventsSummary", SignInEventsSummary);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignIn>("signIns", SignIns);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SelfServiceSignUp>("signUps", SignUps);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

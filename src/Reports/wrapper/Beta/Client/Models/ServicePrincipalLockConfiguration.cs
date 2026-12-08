@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -21,7 +21,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Locks the keyCredentials and passwordCredentials properties for modification where credential usage type is Verify. This locks OAuth service principals.</summary>
         public bool? CredentialsWithUsageVerify { get; set; }
         /// <summary>The enforcementScope property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipalLockScope? EnforcementScope { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipalLockScope? EnforcementScope { get; set; }
         /// <summary>Enables or disables service principal lock configuration. To allow the sensitive properties to be updated, update this property to false to disable the lock on the service principal.</summary>
         public bool? IsEnabled { get; set; }
         /// <summary>The OdataType property</summary>
@@ -35,7 +35,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Locks the tokenEncryptionKeyId property for modification on the service principal.</summary>
         public bool? TokenEncryptionKeyId { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipalLockConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipalLockConfiguration"/> and sets the default values.
         /// </summary>
         public ServicePrincipalLockConfiguration()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipalLockConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipalLockConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipalLockConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipalLockConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipalLockConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipalLockConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 { "allProperties", n => { AllProperties = n.GetBoolValue(); } },
                 { "credentialsWithUsageSign", n => { CredentialsWithUsageSign = n.GetBoolValue(); } },
                 { "credentialsWithUsageVerify", n => { CredentialsWithUsageVerify = n.GetBoolValue(); } },
-                { "enforcementScope", n => { EnforcementScope = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipalLockScope>(); } },
+                { "enforcementScope", n => { EnforcementScope = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipalLockScope>(); } },
                 { "isEnabled", n => { IsEnabled = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "tokenEncryptionKeyId", n => { TokenEncryptionKeyId = n.GetBoolValue(); } },
@@ -78,7 +78,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             writer.WriteBoolValue("allProperties", AllProperties);
             writer.WriteBoolValue("credentialsWithUsageSign", CredentialsWithUsageSign);
             writer.WriteBoolValue("credentialsWithUsageVerify", CredentialsWithUsageVerify);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ServicePrincipalLockScope>("enforcementScope", EnforcementScope);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ServicePrincipalLockScope>("enforcementScope", EnforcementScope);
             writer.WriteBoolValue("isEnabled", IsEnabled);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteBoolValue("tokenEncryptionKeyId", TokenEncryptionKeyId);

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Command : global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Entity, IParsable
+    public partial class Command : global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The appServiceName property</summary>
@@ -39,10 +39,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>The payload property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PayloadRequest? Payload { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PayloadRequest? Payload { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PayloadRequest Payload { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PayloadRequest Payload { get; set; }
 #endif
         /// <summary>The permissionTicket property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -63,10 +63,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>The responsepayload property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PayloadResponse? Responsepayload { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PayloadResponse? Responsepayload { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PayloadResponse Responsepayload { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PayloadResponse Responsepayload { get; set; }
 #endif
         /// <summary>The status property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -87,12 +87,12 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Command"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Command"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Command CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Command CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.Command();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.Command();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -105,10 +105,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
                 { "appServiceName", n => { AppServiceName = n.GetStringValue(); } },
                 { "error", n => { Error = n.GetStringValue(); } },
                 { "packageFamilyName", n => { PackageFamilyName = n.GetStringValue(); } },
-                { "payload", n => { Payload = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PayloadRequest>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PayloadRequest.CreateFromDiscriminatorValue); } },
+                { "payload", n => { Payload = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PayloadRequest>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PayloadRequest.CreateFromDiscriminatorValue); } },
                 { "permissionTicket", n => { PermissionTicket = n.GetStringValue(); } },
                 { "postBackUri", n => { PostBackUri = n.GetStringValue(); } },
-                { "responsepayload", n => { Responsepayload = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PayloadResponse>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PayloadResponse.CreateFromDiscriminatorValue); } },
+                { "responsepayload", n => { Responsepayload = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PayloadResponse>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PayloadResponse.CreateFromDiscriminatorValue); } },
                 { "status", n => { Status = n.GetStringValue(); } },
                 { "type", n => { Type = n.GetStringValue(); } },
             };
@@ -124,10 +124,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
             writer.WriteStringValue("appServiceName", AppServiceName);
             writer.WriteStringValue("error", Error);
             writer.WriteStringValue("packageFamilyName", PackageFamilyName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PayloadRequest>("payload", Payload);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PayloadRequest>("payload", Payload);
             writer.WriteStringValue("permissionTicket", PermissionTicket);
             writer.WriteStringValue("postBackUri", PostBackUri);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.PayloadResponse>("responsepayload", Responsepayload);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.PayloadResponse>("responsepayload", Responsepayload);
             writer.WriteStringValue("status", Status);
             writer.WriteStringValue("type", Type);
         }

@@ -5,23 +5,23 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models
 {
     /// <summary>
     /// A conversation for Teams QA online meeting.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class OnlineMeetingEngagementConversation : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversation, IParsable
+    public partial class OnlineMeetingEngagementConversation : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversation, IParsable
     {
         /// <summary>Represents the moderation state of an Engage conversation message.</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationModerationState? ModerationState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationModerationState? ModerationState { get; set; }
         /// <summary>The onlineMeeting property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeeting? OnlineMeeting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeeting? OnlineMeeting { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeeting OnlineMeeting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeeting OnlineMeeting { get; set; }
 #endif
         /// <summary>The unique identifier of the online meeting associated with this conversation. The online meeting ID links the conversation to a specific meeting instance.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -34,15 +34,15 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>The organizer property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet? Organizer { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet? Organizer { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet Organizer { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet Organizer { get; set; }
 #endif
         /// <summary>The number of upvotes the conversation received.</summary>
         public int? UpvoteCount { get; private set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeetingEngagementConversation"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeetingEngagementConversation"/> and sets the default values.
         /// </summary>
         public OnlineMeetingEngagementConversation() : base()
         {
@@ -51,12 +51,12 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeetingEngagementConversation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeetingEngagementConversation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeetingEngagementConversation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeetingEngagementConversation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeetingEngagementConversation();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeetingEngagementConversation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -66,10 +66,10 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "moderationState", n => { ModerationState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationModerationState>(); } },
-                { "onlineMeeting", n => { OnlineMeeting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeeting>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeeting.CreateFromDiscriminatorValue); } },
+                { "moderationState", n => { ModerationState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationModerationState>(); } },
+                { "onlineMeeting", n => { OnlineMeeting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeeting>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeeting.CreateFromDiscriminatorValue); } },
                 { "onlineMeetingId", n => { OnlineMeetingId = n.GetStringValue(); } },
-                { "organizer", n => { Organizer = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet.CreateFromDiscriminatorValue); } },
+                { "organizer", n => { Organizer = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet.CreateFromDiscriminatorValue); } },
                 { "upvoteCount", n => { UpvoteCount = n.GetIntValue(); } },
             };
         }
@@ -81,10 +81,10 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementConversationModerationState>("moderationState", ModerationState);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OnlineMeeting>("onlineMeeting", OnlineMeeting);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementConversationModerationState>("moderationState", ModerationState);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OnlineMeeting>("onlineMeeting", OnlineMeeting);
             writer.WriteStringValue("onlineMeetingId", OnlineMeetingId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.EngagementIdentitySet>("organizer", Organizer);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.EngagementIdentitySet>("organizer", Organizer);
         }
     }
 }

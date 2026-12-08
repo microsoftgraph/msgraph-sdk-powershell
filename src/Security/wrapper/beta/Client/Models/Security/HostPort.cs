@@ -5,30 +5,30 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class HostPort : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class HostPort : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The hostPortBanners retrieved from scanning the port.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortBanner>? Banners { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortBanner>? Banners { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortBanner> Banners { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortBanner> Banners { get; set; }
 #endif
         /// <summary>The first date and time when Microsoft Defender Threat Intelligence observed the hostPort. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014, is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? FirstSeenDateTime { get; set; }
         /// <summary>The host property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host? Host { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host? Host { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host Host { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host Host { get; set; }
 #endif
         /// <summary>The last date and time when Microsoft Defender Threat Intelligence scanned the hostPort. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014, is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? LastScanDateTime { get; set; }
@@ -37,36 +37,36 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>The most recent sslCertificate used to communicate on the port.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SslCertificate? MostRecentSslCertificate { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SslCertificate? MostRecentSslCertificate { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SslCertificate MostRecentSslCertificate { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SslCertificate MostRecentSslCertificate { get; set; }
 #endif
         /// <summary>The numerical identifier of the port which is standardized across the internet.</summary>
         public int? Port { get; set; }
         /// <summary>The general protocol used to scan the port. The possible values are: tcp, udp, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortProtocol? Protocol { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortProtocol? Protocol { get; set; }
         /// <summary>The hostPortComponents retrieved from scanning the port.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortComponent>? Services { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortComponent>? Services { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortComponent> Services { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortComponent> Services { get; set; }
 #endif
         /// <summary>The status of the port. The possible values are: open, filtered, closed, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortStatus? Status { get; set; }
         /// <summary>The total amount of times that Microsoft Defender Threat Intelligence has observed the hostPort in all its scans.</summary>
         public int? TimesObserved { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPort"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPort"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPort CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPort CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPort();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPort();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -76,16 +76,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "banners", n => { Banners = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortBanner>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortBanner.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "banners", n => { Banners = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortBanner>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortBanner.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "firstSeenDateTime", n => { FirstSeenDateTime = n.GetDateTimeOffsetValue(); } },
-                { "host", n => { Host = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host.CreateFromDiscriminatorValue); } },
+                { "host", n => { Host = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host.CreateFromDiscriminatorValue); } },
                 { "lastScanDateTime", n => { LastScanDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastSeenDateTime", n => { LastSeenDateTime = n.GetDateTimeOffsetValue(); } },
-                { "mostRecentSslCertificate", n => { MostRecentSslCertificate = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SslCertificate>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SslCertificate.CreateFromDiscriminatorValue); } },
+                { "mostRecentSslCertificate", n => { MostRecentSslCertificate = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SslCertificate>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SslCertificate.CreateFromDiscriminatorValue); } },
                 { "port", n => { Port = n.GetIntValue(); } },
-                { "protocol", n => { Protocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortProtocol>(); } },
-                { "services", n => { Services = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortComponent>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortComponent.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortStatus>(); } },
+                { "protocol", n => { Protocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortProtocol>(); } },
+                { "services", n => { Services = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortComponent>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortComponent.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortStatus>(); } },
                 { "timesObserved", n => { TimesObserved = n.GetIntValue(); } },
             };
         }
@@ -97,16 +97,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortBanner>("banners", Banners);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortBanner>("banners", Banners);
             writer.WriteDateTimeOffsetValue("firstSeenDateTime", FirstSeenDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host>("host", Host);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host>("host", Host);
             writer.WriteDateTimeOffsetValue("lastScanDateTime", LastScanDateTime);
             writer.WriteDateTimeOffsetValue("lastSeenDateTime", LastSeenDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SslCertificate>("mostRecentSslCertificate", MostRecentSslCertificate);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SslCertificate>("mostRecentSslCertificate", MostRecentSslCertificate);
             writer.WriteIntValue("port", Port);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortProtocol>("protocol", Protocol);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortComponent>("services", Services);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostPortStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortProtocol>("protocol", Protocol);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortComponent>("services", Services);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostPortStatus>("status", Status);
             writer.WriteIntValue("timesObserved", TimesObserved);
         }
     }

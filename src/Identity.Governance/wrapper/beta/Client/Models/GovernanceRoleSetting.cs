@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class GovernanceRoleSetting : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class GovernanceRoleSetting : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The rule settings that are evaluated when an administrator tries to add an eligible role assignment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting>? AdminEligibleSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting>? AdminEligibleSettings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting> AdminEligibleSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting> AdminEligibleSettings { get; set; }
 #endif
         /// <summary>The rule settings that are evaluated when an administrator tries to add a direct member role assignment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting>? AdminMemberSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting>? AdminMemberSettings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting> AdminMemberSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting> AdminMemberSettings { get; set; }
 #endif
         /// <summary>Read-only. Indicate if the roleSetting is a default roleSetting</summary>
         public bool? IsDefault { get; set; }
@@ -43,10 +43,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Read-only. The associated resource for this role setting.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceResource? Resource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceResource? Resource { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceResource Resource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceResource Resource { get; set; }
 #endif
         /// <summary>Required. The id of the resource that the role setting is associated with.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -59,10 +59,10 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Read-only. The role definition that is enforced with this role setting.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleDefinition? RoleDefinition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleDefinition? RoleDefinition { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleDefinition RoleDefinition { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleDefinition RoleDefinition { get; set; }
 #endif
         /// <summary>Required. The id of the role definition that the role setting is associated with.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -75,28 +75,28 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The rule settings that are evaluated when a user tries to add an eligible role assignment. The setting is not supported for now.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting>? UserEligibleSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting>? UserEligibleSettings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting> UserEligibleSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting> UserEligibleSettings { get; set; }
 #endif
         /// <summary>The rule settings that are evaluated when a user tries to activate his role assignment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting>? UserMemberSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting>? UserMemberSettings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting> UserMemberSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting> UserMemberSettings { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleSetting"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleSetting"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleSetting CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleSetting CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleSetting();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleSetting();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -106,17 +106,17 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "adminEligibleSettings", n => { AdminEligibleSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "adminMemberSettings", n => { AdminMemberSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "adminEligibleSettings", n => { AdminEligibleSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "adminMemberSettings", n => { AdminMemberSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isDefault", n => { IsDefault = n.GetBoolValue(); } },
                 { "lastUpdatedBy", n => { LastUpdatedBy = n.GetStringValue(); } },
                 { "lastUpdatedDateTime", n => { LastUpdatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "resource", n => { Resource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceResource>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceResource.CreateFromDiscriminatorValue); } },
+                { "resource", n => { Resource = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceResource>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceResource.CreateFromDiscriminatorValue); } },
                 { "resourceId", n => { ResourceId = n.GetStringValue(); } },
-                { "roleDefinition", n => { RoleDefinition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleDefinition>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleDefinition.CreateFromDiscriminatorValue); } },
+                { "roleDefinition", n => { RoleDefinition = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleDefinition>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleDefinition.CreateFromDiscriminatorValue); } },
                 { "roleDefinitionId", n => { RoleDefinitionId = n.GetStringValue(); } },
-                { "userEligibleSettings", n => { UserEligibleSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "userMemberSettings", n => { UserMemberSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userEligibleSettings", n => { UserEligibleSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userMemberSettings", n => { UserMemberSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -127,17 +127,17 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting>("adminEligibleSettings", AdminEligibleSettings);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting>("adminMemberSettings", AdminMemberSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting>("adminEligibleSettings", AdminEligibleSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting>("adminMemberSettings", AdminMemberSettings);
             writer.WriteBoolValue("isDefault", IsDefault);
             writer.WriteStringValue("lastUpdatedBy", LastUpdatedBy);
             writer.WriteDateTimeOffsetValue("lastUpdatedDateTime", LastUpdatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceResource>("resource", Resource);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceResource>("resource", Resource);
             writer.WriteStringValue("resourceId", ResourceId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRoleDefinition>("roleDefinition", RoleDefinition);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRoleDefinition>("roleDefinition", RoleDefinition);
             writer.WriteStringValue("roleDefinitionId", RoleDefinitionId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting>("userEligibleSettings", UserEligibleSettings);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.GovernanceRuleSetting>("userMemberSettings", UserMemberSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting>("userEligibleSettings", UserEligibleSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.GovernanceRuleSetting>("userMemberSettings", UserMemberSettings);
         }
     }
 }

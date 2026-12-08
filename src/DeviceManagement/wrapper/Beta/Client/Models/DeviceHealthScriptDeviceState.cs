@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Contains properties for device run state of the device health script.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class DeviceHealthScriptDeviceState : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class DeviceHealthScriptDeviceState : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>A list of the assignment filter ids used for health script applicability evaluation</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -22,7 +22,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public List<string> AssignmentFilterIds { get; set; }
 #endif
         /// <summary>Indicates the type of execution status of the device management script.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RunState? DetectionState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RunState? DetectionState { get; set; }
         /// <summary>The next timestamp of when the device health script is expected to execute</summary>
         public DateTimeOffset? ExpectedStateUpdateDateTime { get; set; }
         /// <summary>The last timestamp of when the device health script executed</summary>
@@ -32,10 +32,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>The managed device on which the device health script executed</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDevice? ManagedDevice { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDevice? ManagedDevice { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDevice ManagedDevice { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDevice ManagedDevice { get; set; }
 #endif
         /// <summary>Error from the detection script after remediation</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -78,16 +78,16 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string RemediationScriptError { get; set; }
 #endif
         /// <summary>Indicates the type of execution status of the device management script.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemediationState? RemediationState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemediationState? RemediationState { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceHealthScriptDeviceState"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceHealthScriptDeviceState"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceHealthScriptDeviceState CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceHealthScriptDeviceState CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceHealthScriptDeviceState();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceHealthScriptDeviceState();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -98,17 +98,17 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "assignmentFilterIds", n => { AssignmentFilterIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "detectionState", n => { DetectionState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RunState>(); } },
+                { "detectionState", n => { DetectionState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RunState>(); } },
                 { "expectedStateUpdateDateTime", n => { ExpectedStateUpdateDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastStateUpdateDateTime", n => { LastStateUpdateDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastSyncDateTime", n => { LastSyncDateTime = n.GetDateTimeOffsetValue(); } },
-                { "managedDevice", n => { ManagedDevice = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDevice>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDevice.CreateFromDiscriminatorValue); } },
+                { "managedDevice", n => { ManagedDevice = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDevice>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDevice.CreateFromDiscriminatorValue); } },
                 { "postRemediationDetectionScriptError", n => { PostRemediationDetectionScriptError = n.GetStringValue(); } },
                 { "postRemediationDetectionScriptOutput", n => { PostRemediationDetectionScriptOutput = n.GetStringValue(); } },
                 { "preRemediationDetectionScriptError", n => { PreRemediationDetectionScriptError = n.GetStringValue(); } },
                 { "preRemediationDetectionScriptOutput", n => { PreRemediationDetectionScriptOutput = n.GetStringValue(); } },
                 { "remediationScriptError", n => { RemediationScriptError = n.GetStringValue(); } },
-                { "remediationState", n => { RemediationState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemediationState>(); } },
+                { "remediationState", n => { RemediationState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemediationState>(); } },
             };
         }
         /// <summary>
@@ -120,17 +120,17 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteCollectionOfPrimitiveValues<string>("assignmentFilterIds", AssignmentFilterIds);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RunState>("detectionState", DetectionState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RunState>("detectionState", DetectionState);
             writer.WriteDateTimeOffsetValue("expectedStateUpdateDateTime", ExpectedStateUpdateDateTime);
             writer.WriteDateTimeOffsetValue("lastStateUpdateDateTime", LastStateUpdateDateTime);
             writer.WriteDateTimeOffsetValue("lastSyncDateTime", LastSyncDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDevice>("managedDevice", ManagedDevice);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDevice>("managedDevice", ManagedDevice);
             writer.WriteStringValue("postRemediationDetectionScriptError", PostRemediationDetectionScriptError);
             writer.WriteStringValue("postRemediationDetectionScriptOutput", PostRemediationDetectionScriptOutput);
             writer.WriteStringValue("preRemediationDetectionScriptError", PreRemediationDetectionScriptError);
             writer.WriteStringValue("preRemediationDetectionScriptOutput", PreRemediationDetectionScriptOutput);
             writer.WriteStringValue("remediationScriptError", RemediationScriptError);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemediationState>("remediationState", RemediationState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemediationState>("remediationState", RemediationState);
         }
     }
 }

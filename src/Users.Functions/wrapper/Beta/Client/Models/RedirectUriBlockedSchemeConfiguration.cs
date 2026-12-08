@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>Applications or service principals that are exempt from this restriction.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppManagementPolicyActorExemptions? ExcludeActors { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppManagementPolicyActorExemptions? ExcludeActors { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppManagementPolicyActorExemptions ExcludeActors { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppManagementPolicyActorExemptions ExcludeActors { get; set; }
 #endif
         /// <summary>Collection of URI patterns that are exempt from the blocked scheme restrictions. Patterns must follow specific validation rules for standard URI formats or URN formats.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -51,33 +51,33 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>Platform-specific blocked scheme configuration for public client applications (native/mobile apps).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration? PublicClient { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration? PublicClient { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration PublicClient { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration PublicClient { get; set; }
 #endif
         /// <summary>Date and time when this restriction starts applying to newly created applications. Applications created before this date are not affected.</summary>
         public DateTimeOffset? RestrictForAppsCreatedAfterDateTime { get; set; }
         /// <summary>Platform-specific blocked scheme configuration for single-page applications (SPAs).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration? Spa { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration? Spa { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration Spa { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration Spa { get; set; }
 #endif
         /// <summary>The state property</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppManagementRestrictionState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppManagementRestrictionState? State { get; set; }
         /// <summary>Platform-specific blocked scheme configuration for web applications.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration? Web { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration? Web { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration Web { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration Web { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriBlockedSchemeConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriBlockedSchemeConfiguration"/> and sets the default values.
         /// </summary>
         public RedirectUriBlockedSchemeConfiguration()
         {
@@ -86,12 +86,12 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriBlockedSchemeConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriBlockedSchemeConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriBlockedSchemeConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriBlockedSchemeConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriBlockedSchemeConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriBlockedSchemeConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -102,15 +102,15 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "blockedSchemes", n => { BlockedSchemes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "excludeActors", n => { ExcludeActors = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppManagementPolicyActorExemptions>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppManagementPolicyActorExemptions.CreateFromDiscriminatorValue); } },
+                { "excludeActors", n => { ExcludeActors = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppManagementPolicyActorExemptions>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppManagementPolicyActorExemptions.CreateFromDiscriminatorValue); } },
                 { "exemptFormats", n => { ExemptFormats = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "isStateSetByMicrosoft", n => { IsStateSetByMicrosoft = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "publicClient", n => { PublicClient = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration.CreateFromDiscriminatorValue); } },
+                { "publicClient", n => { PublicClient = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration.CreateFromDiscriminatorValue); } },
                 { "restrictForAppsCreatedAfterDateTime", n => { RestrictForAppsCreatedAfterDateTime = n.GetDateTimeOffsetValue(); } },
-                { "spa", n => { Spa = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration.CreateFromDiscriminatorValue); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppManagementRestrictionState>(); } },
-                { "web", n => { Web = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration>(global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration.CreateFromDiscriminatorValue); } },
+                { "spa", n => { Spa = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration.CreateFromDiscriminatorValue); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppManagementRestrictionState>(); } },
+                { "web", n => { Web = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -121,14 +121,14 @@ namespace Microsoft.Graph.PowerShell.Users.Functions.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("blockedSchemes", BlockedSchemes);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppManagementPolicyActorExemptions>("excludeActors", ExcludeActors);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppManagementPolicyActorExemptions>("excludeActors", ExcludeActors);
             writer.WriteCollectionOfPrimitiveValues<string>("exemptFormats", ExemptFormats);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration>("publicClient", PublicClient);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration>("publicClient", PublicClient);
             writer.WriteDateTimeOffsetValue("restrictForAppsCreatedAfterDateTime", RestrictForAppsCreatedAfterDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration>("spa", Spa);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.AppManagementRestrictionState>("state", State);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration>("web", Web);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration>("spa", Spa);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.AppManagementRestrictionState>("state", State);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Functions.Client.Models.RedirectUriPlatformBlockedSchemeConfiguration>("web", Web);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

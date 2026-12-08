@@ -5,32 +5,32 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Artifact : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class Artifact : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Artifact"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Artifact"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Artifact CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Artifact CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.security.host" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Host(),
-                "#microsoft.graph.security.hostComponent" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostComponent(),
-                "#microsoft.graph.security.hostCookie" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostCookie(),
-                "#microsoft.graph.security.hostSslCertificate" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostSslCertificate(),
-                "#microsoft.graph.security.hostTracker" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.HostTracker(),
-                "#microsoft.graph.security.passiveDnsRecord" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.PassiveDnsRecord(),
-                "#microsoft.graph.security.sslCertificate" => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SslCertificate(),
-                _ => new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Artifact(),
+                "#microsoft.graph.security.host" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Host(),
+                "#microsoft.graph.security.hostComponent" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostComponent(),
+                "#microsoft.graph.security.hostCookie" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostCookie(),
+                "#microsoft.graph.security.hostSslCertificate" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostSslCertificate(),
+                "#microsoft.graph.security.hostTracker" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.HostTracker(),
+                "#microsoft.graph.security.passiveDnsRecord" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.PassiveDnsRecord(),
+                "#microsoft.graph.security.sslCertificate" => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SslCertificate(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Artifact(),
             };
         }
         /// <summary>

@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WorkbookDocumentTaskChange : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Entity, IParsable
+    public partial class WorkbookDocumentTaskChange : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The user identity the task is assigned to. Only present when the type property is assign. Nullable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookEmailIdentity? Assignee { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookEmailIdentity? Assignee { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookEmailIdentity Assignee { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookEmailIdentity Assignee { get; set; }
 #endif
         /// <summary>The changedBy property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookEmailIdentity? ChangedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookEmailIdentity? ChangedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookEmailIdentity ChangedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookEmailIdentity ChangedBy { get; set; }
 #endif
         /// <summary>The identifier of the associated comment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -73,12 +73,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookDocumentTaskChange"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookDocumentTaskChange"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookDocumentTaskChange CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookDocumentTaskChange CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookDocumentTaskChange();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookDocumentTaskChange();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -88,8 +88,8 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignee", n => { Assignee = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookEmailIdentity>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookEmailIdentity.CreateFromDiscriminatorValue); } },
-                { "changedBy", n => { ChangedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookEmailIdentity>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookEmailIdentity.CreateFromDiscriminatorValue); } },
+                { "assignee", n => { Assignee = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookEmailIdentity>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookEmailIdentity.CreateFromDiscriminatorValue); } },
+                { "changedBy", n => { ChangedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookEmailIdentity>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookEmailIdentity.CreateFromDiscriminatorValue); } },
                 { "commentId", n => { CommentId = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "dueDateTime", n => { DueDateTime = n.GetDateTimeOffsetValue(); } },
@@ -109,8 +109,8 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookEmailIdentity>("assignee", Assignee);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WorkbookEmailIdentity>("changedBy", ChangedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookEmailIdentity>("assignee", Assignee);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WorkbookEmailIdentity>("changedBy", ChangedBy);
             writer.WriteStringValue("commentId", CommentId);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDateTimeOffsetValue("dueDateTime", DueDateTime);

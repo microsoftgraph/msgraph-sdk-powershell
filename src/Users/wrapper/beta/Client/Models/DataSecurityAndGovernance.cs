@@ -5,34 +5,34 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DataSecurityAndGovernance : global::Microsoft.Graph.PowerShell.Users.Client.Models.Entity, IParsable
+    public partial class DataSecurityAndGovernance : global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The sensitivityLabels property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.SensitivityLabel>? SensitivityLabels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SensitivityLabel>? SensitivityLabels { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.SensitivityLabel> SensitivityLabels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SensitivityLabel> SensitivityLabels { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.DataSecurityAndGovernance"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DataSecurityAndGovernance"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Client.Models.DataSecurityAndGovernance CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DataSecurityAndGovernance CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.userDataSecurityAndGovernance" => new global::Microsoft.Graph.PowerShell.Users.Client.Models.UserDataSecurityAndGovernance(),
-                _ => new global::Microsoft.Graph.PowerShell.Users.Client.Models.DataSecurityAndGovernance(),
+                "#microsoft.graph.userDataSecurityAndGovernance" => new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.UserDataSecurityAndGovernance(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.DataSecurityAndGovernance(),
             };
         }
         /// <summary>
@@ -43,7 +43,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "sensitivityLabels", n => { SensitivityLabels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.SensitivityLabel>(global::Microsoft.Graph.PowerShell.Users.Client.Models.SensitivityLabel.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sensitivityLabels", n => { SensitivityLabels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SensitivityLabel>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SensitivityLabel.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -54,7 +54,7 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.SensitivityLabel>("sensitivityLabels", SensitivityLabels);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.SensitivityLabel>("sensitivityLabels", SensitivityLabels);
         }
     }
 }

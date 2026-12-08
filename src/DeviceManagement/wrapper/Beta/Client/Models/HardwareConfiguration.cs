@@ -5,21 +5,21 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// BIOS configuration and other settings provides customers the ability to configure hardware/bios settings on the enrolled Windows 10/11 Entra ID joined devices by uploading a configuration file generated with their OEM tool (e.g. Dell Command tool). A BIOS configuration policy can be assigned to multiple devices, allowing admins to remotely control a device&apos;s hardware properties (e.g. enable Secure Boot) from the Intune Portal. Supported for Dell only at this time.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class HardwareConfiguration : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class HardwareConfiguration : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>A list of the Entra user group ids that hardware configuration will be applied to. Only security groups and Office 365 Groups are supported. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationAssignment>? Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationAssignment>? Assignments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationAssignment> Assignments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationAssignment> Assignments { get; set; }
 #endif
         /// <summary>The file content contains custom hardware settings that will be applied to the assigned devices&apos; BIOS. Max allowed file size is 5KB. Represented as bytes. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -42,10 +42,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>List of run states for the hardware configuration across all devices. Read-Only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationDeviceState>? DeviceRunStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationDeviceState>? DeviceRunStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationDeviceState> DeviceRunStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationDeviceState> DeviceRunStates { get; set; }
 #endif
         /// <summary>The name of the hardware BIOS configuration profile. It serves as user-friendly name to identify hardware BIOS configuration profiles. Max length is 150 characters. Required. Read-Only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -64,7 +64,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string FileName { get; set; }
 #endif
         /// <summary>Indicates the supported oems of hardware configuration</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationFormat? HardwareConfigurationFormat { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationFormat? HardwareConfigurationFormat { get; set; }
         /// <summary>The date and time  of when the BIOS configuration profile was last modified. The value cannot be modified and is automatically populated when the device is enrolled. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 would look like this: &apos;2014-01-01T00:00:00Z&apos;. Returned by default. Read-Only. Read-Only. This property is read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
         /// <summary>When TRUE, indicates whether the policy-assigned devices&apos; passwords are disabled. When FALSE, indicates they are enabled. Default is FALSE. Required.</summary>
@@ -80,30 +80,30 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>A summary of the results from an attempt to configure hardware settings. Read-Only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationRunSummary? RunSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationRunSummary? RunSummary { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationRunSummary RunSummary { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationRunSummary RunSummary { get; set; }
 #endif
         /// <summary>List of run states for the hardware configuration across all users. Read-Only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationUserState>? UserRunStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationUserState>? UserRunStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationUserState> UserRunStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationUserState> UserRunStates { get; set; }
 #endif
         /// <summary>The version of the hardware configuration (E.g. 1, 2, 3 ...). This is incremented after a change to the BIOS configuration profile&apos;s settings file name (FileName property), settings file content (ConfigurationFileContent property), or the PerDevicePasswordDisabled property. Read-Only.</summary>
         public int? Version { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -113,19 +113,19 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationAssignment>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignments", n => { Assignments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationAssignment>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationAssignment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "configurationFileContent", n => { ConfigurationFileContent = n.GetByteArrayValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "deviceRunStates", n => { DeviceRunStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationDeviceState>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationDeviceState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceRunStates", n => { DeviceRunStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationDeviceState>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationDeviceState.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "fileName", n => { FileName = n.GetStringValue(); } },
-                { "hardwareConfigurationFormat", n => { HardwareConfigurationFormat = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationFormat>(); } },
+                { "hardwareConfigurationFormat", n => { HardwareConfigurationFormat = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationFormat>(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "perDevicePasswordDisabled", n => { PerDevicePasswordDisabled = n.GetBoolValue(); } },
                 { "roleScopeTagIds", n => { RoleScopeTagIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "runSummary", n => { RunSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationRunSummary>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationRunSummary.CreateFromDiscriminatorValue); } },
-                { "userRunStates", n => { UserRunStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationUserState>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationUserState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "runSummary", n => { RunSummary = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationRunSummary>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationRunSummary.CreateFromDiscriminatorValue); } },
+                { "userRunStates", n => { UserRunStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationUserState>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationUserState.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "version", n => { Version = n.GetIntValue(); } },
             };
         }
@@ -137,17 +137,17 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationAssignment>("assignments", Assignments);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationAssignment>("assignments", Assignments);
             writer.WriteByteArrayValue("configurationFileContent", ConfigurationFileContent);
             writer.WriteStringValue("description", Description);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationDeviceState>("deviceRunStates", DeviceRunStates);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationDeviceState>("deviceRunStates", DeviceRunStates);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("fileName", FileName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationFormat>("hardwareConfigurationFormat", HardwareConfigurationFormat);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationFormat>("hardwareConfigurationFormat", HardwareConfigurationFormat);
             writer.WriteBoolValue("perDevicePasswordDisabled", PerDevicePasswordDisabled);
             writer.WriteCollectionOfPrimitiveValues<string>("roleScopeTagIds", RoleScopeTagIds);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationRunSummary>("runSummary", RunSummary);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.HardwareConfigurationUserState>("userRunStates", UserRunStates);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationRunSummary>("runSummary", RunSummary);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.HardwareConfigurationUserState>("userRunStates", UserRunStates);
             writer.WriteIntValue("version", Version);
         }
     }

@@ -136,19 +136,19 @@ public sealed class CloudCommunicationsDirectiveMigrationTests
                 })
                 {
                     var naming = Naming.Resolve(new OperationInfo(new HttpMethod(method), latest + child), config, apiVersion: profile);
-                    Assert.Equal("Mg" + scope + "OnlineMeeting" + noun, naming.Noun);
+                    Assert.Equal(ProfileNames.For("Mg", profile) + scope + "OnlineMeeting" + noun, naming.Noun);
                     Assert.Contains(files.Values, source => source.Contains($"[GraphRoute(\"{method}\", \"{latest + child}\")]", StringComparison.Ordinal));
                 }
-                var records = files["GetMg" + scope + "OnlineMeetingLatestAttendanceReportAttendanceRecord.g.cs"];
+                var records = files[ProfileNames.For("GetMg", profile) + scope + "OnlineMeetingLatestAttendanceReportAttendanceRecord.g.cs"];
                 Assert.Contains("DefaultParameterSetName = \"List\"", records, StringComparison.Ordinal);
                 Assert.DoesNotContain("public string Route", records, StringComparison.Ordinal);
-                var plural = files["GetMg" + scope + "OnlineMeetingAttendanceReport.g.cs"];
+                var plural = files[ProfileNames.For("GetMg", profile) + scope + "OnlineMeetingAttendanceReport.g.cs"];
                 Assert.Contains("DefaultParameterSetName = \"List\"", plural, StringComparison.Ordinal);
                 Assert.DoesNotContain("LatestAttendanceReport", plural, StringComparison.Ordinal);
-                var binary = files["GetMg" + scope + "OnlineMeetingLiveEventRecording.g.cs"];
+                var binary = files[ProfileNames.For("GetMg", profile) + scope + "OnlineMeetingLiveEventRecording.g.cs"];
                 Assert.Contains("OutFile", binary, StringComparison.Ordinal);
                 Assert.Contains("[OutputType(typeof(byte[]))]", binary, StringComparison.Ordinal);
-                var json = files["GetMg" + scope + "OnlineMeetingRecording.g.cs"];
+                var json = files[ProfileNames.For("GetMg", profile) + scope + "OnlineMeetingRecording.g.cs"];
                 Assert.Contains("DefaultParameterSetName = \"List\"", json, StringComparison.Ordinal);
                 Assert.DoesNotContain("OutFile", json, StringComparison.Ordinal);
                 Assert.Contains(files.Values, source => source.Contains($"[GraphRoute(\"GET\", \"{parent}/recordings/{{callRecording-id}}/content\")]", StringComparison.Ordinal));
@@ -369,14 +369,14 @@ public sealed class CloudCommunicationsDirectiveMigrationTests
             await new PowerShellWrapperGenerationService(document, config, NullLogger.Instance, apiVersion: profile)
                 .GenerateAsync(CancellationToken.None);
             var files = Directory.GetFiles(output, "*.g.cs").Select(Path.GetFileName).ToArray();
-            Assert.Contains("InvokeMgCreateOrGetCommunicationOnlineMeeting.g.cs", files);
-            Assert.Contains("NewMgUserOnlineMeeting.g.cs", files);
+            Assert.Contains(ProfileNames.For("InvokeMgCreateOrGetCommunicationOnlineMeeting.g.cs", profile), files);
+            Assert.Contains(ProfileNames.For("NewMgUserOnlineMeeting.g.cs", profile), files);
             Assert.DoesNotContain(files, file => file!.Contains("UserOnlineMeetingCreateOrGet", StringComparison.Ordinal));
             Assert.DoesNotContain(files, file => file!.Contains("GetAllRecordings", StringComparison.Ordinal));
             Assert.DoesNotContain(files, file => file!.Contains("GetAllTranscripts", StringComparison.Ordinal));
-            Assert.DoesNotContain("InvokeMgCommunicationOnlineMeetingCreateOrGet.g.cs", files);
-            Assert.Equal(profile == "beta", files.Contains("InvokeMgMuteAllCommunicationCallParticipant.g.cs"));
-            Assert.DoesNotContain("InvokeMgCommunicationCallParticipantMuteAll.g.cs", files);
+            Assert.DoesNotContain(ProfileNames.For("InvokeMgCommunicationOnlineMeetingCreateOrGet.g.cs", profile), files);
+            Assert.Equal(profile == "beta", files.Contains(ProfileNames.For("InvokeMgMuteAllCommunicationCallParticipant.g.cs", profile)));
+            Assert.DoesNotContain(ProfileNames.For("InvokeMgCommunicationCallParticipantMuteAll.g.cs", profile), files);
 
             var sources = string.Join("\n", Directory.GetFiles(output, "*.g.cs").Select(File.ReadAllText));
             foreach (var (method, path, _) in LegacySuppressions)
@@ -384,8 +384,8 @@ public sealed class CloudCommunicationsDirectiveMigrationTests
             Assert.Contains("[GraphRoute(\"GET\", \"/communications/callRecords/{callRecord-id}\")]", sources, StringComparison.Ordinal);
             Assert.Contains("[GraphRoute(\"POST\", \"/communications/calls\")]", sources, StringComparison.Ordinal);
 
-            var source = File.ReadAllText(Path.Combine(output, "InvokeMgCreateOrGetCommunicationOnlineMeeting.g.cs"));
-            Assert.Contains("[Cmdlet(VerbsLifecycle.Invoke, \"MgCreateOrGetCommunicationOnlineMeeting\"", source, StringComparison.Ordinal);
+            var source = File.ReadAllText(Path.Combine(output, ProfileNames.For("InvokeMgCreateOrGetCommunicationOnlineMeeting.g.cs", profile)));
+            Assert.Contains(ProfileNames.For("[Cmdlet(VerbsLifecycle.Invoke, \"MgCreateOrGetCommunicationOnlineMeeting\"", profile), source, StringComparison.Ordinal);
             Assert.Contains("Communications.OnlineMeetings.CreateOrGet.PostAsync(", source, StringComparison.Ordinal);
         }
         finally
@@ -399,7 +399,7 @@ public sealed class CloudCommunicationsDirectiveMigrationTests
         var naming = Naming.Resolve(new OperationInfo(HttpMethod.Post, path, Kind: OperationKind.Action), config, apiVersion: profile);
         Assert.False(CmdletConfigurator.IsSuppressed(HttpMethod.Post, path, config, apiVersion: profile));
         Assert.Equal("Invoke", naming.VerbName);
-        Assert.Equal("Mg" + noun, naming.Noun);
+        Assert.Equal(ProfileNames.For("Mg" + noun, profile), naming.Noun);
     }
 
     private static void AssertOperation(OpenApiDocument document, HttpMethod method, string path, string operationId)

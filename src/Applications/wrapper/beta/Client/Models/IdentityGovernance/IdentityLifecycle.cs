@@ -5,44 +5,44 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class IdentityLifecycle : global::Microsoft.Graph.PowerShell.Applications.Client.Models.Entity, IParsable
+    public partial class IdentityLifecycle : global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The collection of compliance issues that describe why the identity is currently non-compliant with its governing policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.ComplianceIssue>? ComplianceIssues { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.ComplianceIssue>? ComplianceIssues { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.ComplianceIssue> ComplianceIssues { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.ComplianceIssue> ComplianceIssues { get; set; }
 #endif
         /// <summary>The highest-priority lifecycle policy that currently governs the identity. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.LifecyclePolicy? EffectiveGoverningPolicy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.LifecyclePolicy? EffectiveGoverningPolicy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.LifecyclePolicy EffectiveGoverningPolicy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.LifecyclePolicy EffectiveGoverningPolicy { get; set; }
 #endif
         /// <summary>The date and time when the identity was last attested. This value can be null if the identity hasn&apos;t yet been attested.</summary>
         public DateTimeOffset? LastAttestationDateTime { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.IdentityLifecycle"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.IdentityLifecycle"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.IdentityLifecycle CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.IdentityLifecycle CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.identityGovernance.userIdentityLifecycle" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.UserIdentityLifecycle(),
-                _ => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.IdentityLifecycle(),
+                "#microsoft.graph.identityGovernance.userIdentityLifecycle" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.UserIdentityLifecycle(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.IdentityLifecycle(),
             };
         }
         /// <summary>
@@ -53,8 +53,8 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernan
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "complianceIssues", n => { ComplianceIssues = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.ComplianceIssue>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.ComplianceIssue.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "effectiveGoverningPolicy", n => { EffectiveGoverningPolicy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.LifecyclePolicy>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.LifecyclePolicy.CreateFromDiscriminatorValue); } },
+                { "complianceIssues", n => { ComplianceIssues = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.ComplianceIssue>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.ComplianceIssue.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "effectiveGoverningPolicy", n => { EffectiveGoverningPolicy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.LifecyclePolicy>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.LifecyclePolicy.CreateFromDiscriminatorValue); } },
                 { "lastAttestationDateTime", n => { LastAttestationDateTime = n.GetDateTimeOffsetValue(); } },
             };
         }
@@ -66,8 +66,8 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernan
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.ComplianceIssue>("complianceIssues", ComplianceIssues);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.IdentityGovernance.LifecyclePolicy>("effectiveGoverningPolicy", EffectiveGoverningPolicy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.ComplianceIssue>("complianceIssues", ComplianceIssues);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.IdentityGovernance.LifecyclePolicy>("effectiveGoverningPolicy", EffectiveGoverningPolicy);
             writer.WriteDateTimeOffsetValue("lastAttestationDateTime", LastAttestationDateTime);
         }
     }

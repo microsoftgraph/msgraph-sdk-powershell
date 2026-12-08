@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement
 {
     /// <summary>
     /// The setup pull request opened for a repository connection. Read-only.
@@ -24,7 +24,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentMana
         public string OdataType { get; set; }
 #endif
         /// <summary>State of a setup pull request.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryPullRequestState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryPullRequestState? State { get; set; }
         /// <summary>Pull request URL.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -34,7 +34,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentMana
         public string Url { get; private set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest"/> and sets the default values.
         /// </summary>
         public RepositoryPullRequest()
         {
@@ -43,12 +43,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentMana
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryPullRequest();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentMana
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryPullRequestState>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryPullRequestState>(); } },
                 { "url", n => { Url = n.GetStringValue(); } },
             };
         }
@@ -71,7 +71,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentMana
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ContentManagement.RepositoryPullRequestState>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ContentManagement.RepositoryPullRequestState>("state", State);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models
 {
     /// <summary>
     /// The EnrollmentTimeDeviceMembershipTarget entity represents the targets that devices will become members of when enrolled with the associated profile. The only device membership targets supported at this time is static security groups.
@@ -32,9 +32,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         public string TargetId { get; set; }
 #endif
         /// <summary>Represents the type of the targets that devices will become members of when enrolled with the associated profile. Possible values are staticSecurityGroup.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetType? TargetType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetType? TargetType { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTarget"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTarget"/> and sets the default values.
         /// </summary>
         public EnrollmentTimeDeviceMembershipTarget()
         {
@@ -43,12 +43,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTarget"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTarget"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTarget CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTarget CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTarget();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTarget();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -60,7 +60,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "targetId", n => { TargetId = n.GetStringValue(); } },
-                { "targetType", n => { TargetType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetType>(); } },
+                { "targetType", n => { TargetType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetType>(); } },
             };
         }
         /// <summary>
@@ -72,7 +72,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("targetId", TargetId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetType>("targetType", TargetType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Enrollment.Client.Models.EnrollmentTimeDeviceMembershipTargetType>("targetType", TargetType);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

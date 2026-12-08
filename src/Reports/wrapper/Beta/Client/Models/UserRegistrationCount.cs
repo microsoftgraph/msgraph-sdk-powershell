@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,9 +25,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Provides the registration count for your tenant.</summary>
         public long? RegistrationCount { get; set; }
         /// <summary>The registrationStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.RegistrationStatusType? RegistrationStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.RegistrationStatusType? RegistrationStatus { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationCount"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationCount"/> and sets the default values.
         /// </summary>
         public UserRegistrationCount()
         {
@@ -36,12 +36,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationCount"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationCount"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationCount CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationCount CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationCount();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationCount();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -53,7 +53,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "registrationCount", n => { RegistrationCount = n.GetLongValue(); } },
-                { "registrationStatus", n => { RegistrationStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.RegistrationStatusType>(); } },
+                { "registrationStatus", n => { RegistrationStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.RegistrationStatusType>(); } },
             };
         }
         /// <summary>
@@ -65,7 +65,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteLongValue("registrationCount", RegistrationCount);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.RegistrationStatusType>("registrationStatus", RegistrationStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.RegistrationStatusType>("registrationStatus", RegistrationStatus);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

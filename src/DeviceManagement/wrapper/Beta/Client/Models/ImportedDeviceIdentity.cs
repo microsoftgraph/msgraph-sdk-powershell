@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// The importedDeviceIdentity resource represents a unique hardware identity of a device that has been pre-staged for pre-enrollment configuration.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class ImportedDeviceIdentity : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class ImportedDeviceIdentity : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Created Date Time of the device</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -24,7 +24,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string Description { get; set; }
 #endif
         /// <summary>The enrollmentState property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EnrollmentState? EnrollmentState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EnrollmentState? EnrollmentState { get; set; }
         /// <summary>Imported Device Identifier</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -34,22 +34,22 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string ImportedDeviceIdentifier { get; set; }
 #endif
         /// <summary>The importedDeviceIdentityType property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedDeviceIdentityType? ImportedDeviceIdentityType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedDeviceIdentityType? ImportedDeviceIdentityType { get; set; }
         /// <summary>Last Contacted Date Time of the device</summary>
         public DateTimeOffset? LastContactedDateTime { get; set; }
         /// <summary>Last Modified DateTime of the description</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Supported platform types for policies.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Platform? Platform { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Platform? Platform { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedDeviceIdentity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedDeviceIdentity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedDeviceIdentity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedDeviceIdentity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedDeviceIdentity();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedDeviceIdentity();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -61,12 +61,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             {
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "enrollmentState", n => { EnrollmentState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EnrollmentState>(); } },
+                { "enrollmentState", n => { EnrollmentState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EnrollmentState>(); } },
                 { "importedDeviceIdentifier", n => { ImportedDeviceIdentifier = n.GetStringValue(); } },
-                { "importedDeviceIdentityType", n => { ImportedDeviceIdentityType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedDeviceIdentityType>(); } },
+                { "importedDeviceIdentityType", n => { ImportedDeviceIdentityType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedDeviceIdentityType>(); } },
                 { "lastContactedDateTime", n => { LastContactedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "platform", n => { Platform = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Platform>(); } },
+                { "platform", n => { Platform = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Platform>(); } },
             };
         }
         /// <summary>
@@ -79,12 +79,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.EnrollmentState>("enrollmentState", EnrollmentState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.EnrollmentState>("enrollmentState", EnrollmentState);
             writer.WriteStringValue("importedDeviceIdentifier", ImportedDeviceIdentifier);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ImportedDeviceIdentityType>("importedDeviceIdentityType", ImportedDeviceIdentityType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ImportedDeviceIdentityType>("importedDeviceIdentityType", ImportedDeviceIdentityType);
             writer.WriteDateTimeOffsetValue("lastContactedDateTime", LastContactedDateTime);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Platform>("platform", Platform);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Platform>("platform", Platform);
         }
     }
 }

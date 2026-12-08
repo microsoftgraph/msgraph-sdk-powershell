@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,18 +17,18 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>The defaultCommunicationSpeaker property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral? DefaultCommunicationSpeaker { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral? DefaultCommunicationSpeaker { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral DefaultCommunicationSpeaker { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral DefaultCommunicationSpeaker { get; set; }
 #endif
         /// <summary>The defaultSpeaker property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral? DefaultSpeaker { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral? DefaultSpeaker { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral DefaultSpeaker { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral DefaultSpeaker { get; set; }
 #endif
         /// <summary>True if the communication speaker is optional. Used to compute the health state if the communication speaker is not optional.</summary>
         public bool? IsCommunicationSpeakerOptional { get; set; }
@@ -45,13 +45,13 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>The speakers property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral>? Speakers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral>? Speakers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral> Speakers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral> Speakers { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSpeakerConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSpeakerConfiguration"/> and sets the default values.
         /// </summary>
         public TeamworkSpeakerConfiguration()
         {
@@ -60,12 +60,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSpeakerConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSpeakerConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSpeakerConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSpeakerConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSpeakerConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSpeakerConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -75,12 +75,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "defaultCommunicationSpeaker", n => { DefaultCommunicationSpeaker = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral.CreateFromDiscriminatorValue); } },
-                { "defaultSpeaker", n => { DefaultSpeaker = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral.CreateFromDiscriminatorValue); } },
+                { "defaultCommunicationSpeaker", n => { DefaultCommunicationSpeaker = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral.CreateFromDiscriminatorValue); } },
+                { "defaultSpeaker", n => { DefaultSpeaker = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral.CreateFromDiscriminatorValue); } },
                 { "isCommunicationSpeakerOptional", n => { IsCommunicationSpeakerOptional = n.GetBoolValue(); } },
                 { "isSpeakerOptional", n => { IsSpeakerOptional = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "speakers", n => { Speakers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "speakers", n => { Speakers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -90,12 +90,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral>("defaultCommunicationSpeaker", DefaultCommunicationSpeaker);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral>("defaultSpeaker", DefaultSpeaker);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral>("defaultCommunicationSpeaker", DefaultCommunicationSpeaker);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral>("defaultSpeaker", DefaultSpeaker);
             writer.WriteBoolValue("isCommunicationSpeakerOptional", IsCommunicationSpeakerOptional);
             writer.WriteBoolValue("isSpeakerOptional", IsSpeakerOptional);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheral>("speakers", Speakers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheral>("speakers", Speakers);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

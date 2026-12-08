@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ConfigurationMonitor : global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.Entity, IParsable
+    public partial class ConfigurationMonitor : global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The baseline property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationBaseline? Baseline { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationBaseline? Baseline { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationBaseline Baseline { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationBaseline Baseline { get; set; }
 #endif
         /// <summary>The createdBy property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet CreatedBy { get; set; }
 #endif
         /// <summary>The date and time when the monitor was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Supports $filter (eq, ne, ge, le) and $orderby.</summary>
         public DateTimeOffset? CreatedDateTime { get; private set; }
@@ -57,27 +57,27 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         /// <summary>The lastModifiedBy property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>The date and time when the monitor was last modified. If no modifications are made to the monitor, it&apos;s the same as createdDateTime. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Supports $filter (eq, ne, ge, le) and $orderby.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
         /// <summary>The mode property</summary>
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.MonitorMode? Mode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.MonitorMode? Mode { get; set; }
         /// <summary>Frequency at which a monitorOnly monitor runs. The default frequency is six hours. Regardless of when you create or update a monitorOnly monitor, it gets triggered within the next 6 hours. Currently, monitors are picked up at fixed times: 6 AM, 12 PM, 6 PM, and 12 AM (all in GMT). For example, if you create a monitor at 9 AM, it gets triggered around 12 PM. If you update a monitor at 4 PM, it gets triggered around 6 PM. This schedule doesn&apos;t apply to applyOnce monitors.</summary>
         public int? MonitorRunFrequencyInHours { get; private set; }
         /// <summary>Key-value pairs that contain parameter values which might be used in the baseline. Requires $select to retrieve.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType? Parameters { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType? Parameters { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType Parameters { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType Parameters { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.MonitorStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.MonitorStatus? Status { get; set; }
         /// <summary>Globally unique identifier (GUID) of the tenant for which the monitor runs. Fetched automatically by the system. Supports $filter (eq, ne).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -89,12 +89,12 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationMonitor"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationMonitor"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationMonitor CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationMonitor CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationMonitor();
+            return new global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationMonitor();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -104,18 +104,18 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "baseline", n => { Baseline = n.GetObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationBaseline>(global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationBaseline.CreateFromDiscriminatorValue); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "baseline", n => { Baseline = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationBaseline>(global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationBaseline.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "inactivationReason", n => { InactivationReason = n.GetStringValue(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "mode", n => { Mode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.MonitorMode>(); } },
+                { "mode", n => { Mode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.MonitorMode>(); } },
                 { "monitorRunFrequencyInHours", n => { MonitorRunFrequencyInHours = n.GetIntValue(); } },
-                { "parameters", n => { Parameters = n.GetObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType>(global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType.CreateFromDiscriminatorValue); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.MonitorStatus>(); } },
+                { "parameters", n => { Parameters = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType>(global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType.CreateFromDiscriminatorValue); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.MonitorStatus>(); } },
                 { "tenantId", n => { TenantId = n.GetStringValue(); } },
             };
         }
@@ -127,14 +127,14 @@ namespace Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.ConfigurationBaseline>("baseline", Baseline);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.ConfigurationBaseline>("baseline", Baseline);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.MonitorMode>("mode", Mode);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.OpenComplexDictionaryType>("parameters", Parameters);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.ConfigurationManagement.Client.Models.MonitorStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.MonitorMode>("mode", Mode);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.OpenComplexDictionaryType>("parameters", Parameters);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.ConfigurationManagement.Client.Models.MonitorStatus>("status", Status);
         }
     }
 }

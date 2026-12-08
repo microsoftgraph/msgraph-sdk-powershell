@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models
 {
     /// <summary>
     /// Set of allowed and not allowed actions for a resource.
@@ -40,7 +40,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.ResourceAction"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.ResourceAction"/> and sets the default values.
         /// </summary>
         public ResourceAction()
         {
@@ -49,12 +49,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.ResourceAction"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.ResourceAction"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.ResourceAction CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.ResourceAction CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Functions.Client.Models.ResourceAction();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Functions.Client.Models.ResourceAction();
         }
         /// <summary>
         /// The deserialization information for the current model

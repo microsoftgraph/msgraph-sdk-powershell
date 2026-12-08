@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class DirectoryObject : global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.Entity, IParsable
+    public partial class DirectoryObject : global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Date and time when this object was deleted. Always null when the object hasn&apos;t been deleted.</summary>
@@ -17,16 +17,16 @@ namespace Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.DirectoryObject"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.DirectoryObject"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.DirectoryObject CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.DirectoryObject CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.administrativeUnit" => new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.AdministrativeUnit(),
-                _ => new global::Microsoft.Graph.PowerShell.Devices.ServiceAnnouncement.Client.Models.DirectoryObject(),
+                "#microsoft.graph.administrativeUnit" => new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.AdministrativeUnit(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Devices.ServiceAnnouncement.Client.Models.DirectoryObject(),
             };
         }
         /// <summary>

@@ -5,21 +5,21 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     /// <summary>
     /// The security baseline compliance state of a setting for a device
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class SecurityBaselineSettingState : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class SecurityBaselineSettingState : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     {
         /// <summary>The policies that contribute to this setting instance</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecurityBaselineContributingPolicy>? ContributingPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecurityBaselineContributingPolicy>? ContributingPolicies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecurityBaselineContributingPolicy> ContributingPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecurityBaselineContributingPolicy> ContributingPolicies { get; set; }
 #endif
         /// <summary>The error code if the setting is in error state</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -64,22 +64,22 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The policies that contribute to this setting instance</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SettingSource>? SourcePolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SettingSource>? SourcePolicies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SettingSource> SourcePolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SettingSource> SourcePolicies { get; set; }
 #endif
         /// <summary>Security Baseline Compliance State</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecurityBaselineComplianceState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecurityBaselineComplianceState? State { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecurityBaselineSettingState"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecurityBaselineSettingState"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecurityBaselineSettingState CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecurityBaselineSettingState CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecurityBaselineSettingState();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecurityBaselineSettingState();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -89,14 +89,14 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "contributingPolicies", n => { ContributingPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecurityBaselineContributingPolicy>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecurityBaselineContributingPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "contributingPolicies", n => { ContributingPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecurityBaselineContributingPolicy>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecurityBaselineContributingPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "errorCode", n => { ErrorCode = n.GetStringValue(); } },
                 { "settingCategoryId", n => { SettingCategoryId = n.GetStringValue(); } },
                 { "settingCategoryName", n => { SettingCategoryName = n.GetStringValue(); } },
                 { "settingId", n => { SettingId = n.GetStringValue(); } },
                 { "settingName", n => { SettingName = n.GetStringValue(); } },
-                { "sourcePolicies", n => { SourcePolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SettingSource>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SettingSource.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecurityBaselineComplianceState>(); } },
+                { "sourcePolicies", n => { SourcePolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SettingSource>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SettingSource.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecurityBaselineComplianceState>(); } },
             };
         }
         /// <summary>
@@ -107,14 +107,14 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecurityBaselineContributingPolicy>("contributingPolicies", ContributingPolicies);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecurityBaselineContributingPolicy>("contributingPolicies", ContributingPolicies);
             writer.WriteStringValue("errorCode", ErrorCode);
             writer.WriteStringValue("settingCategoryId", SettingCategoryId);
             writer.WriteStringValue("settingCategoryName", SettingCategoryName);
             writer.WriteStringValue("settingId", SettingId);
             writer.WriteStringValue("settingName", SettingName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SettingSource>("sourcePolicies", SourcePolicies);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SecurityBaselineComplianceState>("state", State);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SettingSource>("sourcePolicies", SourcePolicies);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SecurityBaselineComplianceState>("state", State);
         }
     }
 }

@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Violation of restricted apps configuration profile per device per user
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class RestrictedAppsViolation : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class RestrictedAppsViolation : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Device configuration profile unique identifier, must be Guid</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -46,17 +46,17 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string ManagedDeviceId { get; set; }
 #endif
         /// <summary>Supported platform types for policies.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PolicyPlatformType? PlatformType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PolicyPlatformType? PlatformType { get; set; }
         /// <summary>List of violated restricted apps</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceReportedApp>? RestrictedApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceReportedApp>? RestrictedApps { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceReportedApp> RestrictedApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceReportedApp> RestrictedApps { get; set; }
 #endif
         /// <summary>Restricted apps state</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RestrictedAppsState? RestrictedAppsState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RestrictedAppsState? RestrictedAppsState { get; set; }
         /// <summary>User unique identifier, must be Guid</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -76,12 +76,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RestrictedAppsViolation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RestrictedAppsViolation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RestrictedAppsViolation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RestrictedAppsViolation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RestrictedAppsViolation();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RestrictedAppsViolation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -95,9 +95,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "deviceConfigurationName", n => { DeviceConfigurationName = n.GetStringValue(); } },
                 { "deviceName", n => { DeviceName = n.GetStringValue(); } },
                 { "managedDeviceId", n => { ManagedDeviceId = n.GetStringValue(); } },
-                { "platformType", n => { PlatformType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PolicyPlatformType>(); } },
-                { "restrictedApps", n => { RestrictedApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceReportedApp>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceReportedApp.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "restrictedAppsState", n => { RestrictedAppsState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RestrictedAppsState>(); } },
+                { "platformType", n => { PlatformType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PolicyPlatformType>(); } },
+                { "restrictedApps", n => { RestrictedApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceReportedApp>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceReportedApp.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "restrictedAppsState", n => { RestrictedAppsState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RestrictedAppsState>(); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
                 { "userName", n => { UserName = n.GetStringValue(); } },
             };
@@ -114,9 +114,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("deviceConfigurationName", DeviceConfigurationName);
             writer.WriteStringValue("deviceName", DeviceName);
             writer.WriteStringValue("managedDeviceId", ManagedDeviceId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.PolicyPlatformType>("platformType", PlatformType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceReportedApp>("restrictedApps", RestrictedApps);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RestrictedAppsState>("restrictedAppsState", RestrictedAppsState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.PolicyPlatformType>("platformType", PlatformType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceReportedApp>("restrictedApps", RestrictedApps);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RestrictedAppsState>("restrictedAppsState", RestrictedAppsState);
             writer.WriteStringValue("userId", UserId);
             writer.WriteStringValue("userName", UserName);
         }

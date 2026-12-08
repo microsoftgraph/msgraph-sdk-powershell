@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Partners.Billing
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Operation : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class Operation : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The start time of the operation. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
@@ -17,16 +17,16 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing
         /// <summary>The time of the last action of the operation. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? LastActionDateTime { get; set; }
         /// <summary>The status of the operation. The possible values are: notStarted, running, completed, failed, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.LongRunningOperationStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.LongRunningOperationStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing.Operation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Partners.Billing.Operation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing.Operation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Partners.Billing.Operation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing.Operation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Partners.Billing.Operation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -38,7 +38,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing
             {
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastActionDateTime", n => { LastActionDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.LongRunningOperationStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.LongRunningOperationStatus>(); } },
             };
         }
         /// <summary>
@@ -51,7 +51,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models.Partners.Billing
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDateTimeOffsetValue("lastActionDateTime", LastActionDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.LongRunningOperationStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.LongRunningOperationStatus>("status", Status);
         }
     }
 }

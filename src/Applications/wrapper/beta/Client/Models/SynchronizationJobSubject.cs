@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>Principals that you would like to provision.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationLinkedObjects? Links { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationLinkedObjects? Links { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationLinkedObjects Links { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationLinkedObjects Links { get; set; }
 #endif
         /// <summary>The identifier of an object to which a synchronizationJob is to be applied. Can be one of the following: An onPremisesDistinguishedName for synchronization from Active Directory to Azure AD.The user ID for synchronization from Microsoft Entra ID to a third-party.The Worker ID of the Workday worker for synchronization from Workday to either Active Directory or Azure AD.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationJobSubject"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationJobSubject"/> and sets the default values.
         /// </summary>
         public SynchronizationJobSubject()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationJobSubject"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationJobSubject"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationJobSubject CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationJobSubject CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationJobSubject();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationJobSubject();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -71,7 +71,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "links", n => { Links = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationLinkedObjects>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationLinkedObjects.CreateFromDiscriminatorValue); } },
+                { "links", n => { Links = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationLinkedObjects>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationLinkedObjects.CreateFromDiscriminatorValue); } },
                 { "objectId", n => { ObjectId = n.GetStringValue(); } },
                 { "objectTypeName", n => { ObjectTypeName = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
@@ -84,7 +84,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SynchronizationLinkedObjects>("links", Links);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SynchronizationLinkedObjects>("links", Links);
             writer.WriteStringValue("objectId", ObjectId);
             writer.WriteStringValue("objectTypeName", ObjectTypeName);
             writer.WriteStringValue("@odata.type", OdataType);

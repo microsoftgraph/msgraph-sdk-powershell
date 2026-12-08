@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Detonation data associated with the URL.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationDetails? DetonationDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationDetails? DetonationDetails { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationDetails DetonationDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationDetails DetonationDetails { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string TenantAllowBlockListDetailInfo { get; set; }
 #endif
         /// <summary>The type of threat associated with the URL. The possible values are: unknown, spam, malware, phishing, none, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatType? ThreatType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatType? ThreatType { get; set; }
         /// <summary>The URL that is found in the email. This is full URL string, including query parameters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -57,7 +57,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string Url { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailUrl"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailUrl"/> and sets the default values.
         /// </summary>
         public AnalyzedEmailUrl()
         {
@@ -66,12 +66,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailUrl"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailUrl"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailUrl CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailUrl CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AnalyzedEmailUrl();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AnalyzedEmailUrl();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -82,10 +82,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "detectionMethod", n => { DetectionMethod = n.GetStringValue(); } },
-                { "detonationDetails", n => { DetonationDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationDetails>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationDetails.CreateFromDiscriminatorValue); } },
+                { "detonationDetails", n => { DetonationDetails = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationDetails>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationDetails.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "tenantAllowBlockListDetailInfo", n => { TenantAllowBlockListDetailInfo = n.GetStringValue(); } },
-                { "threatType", n => { ThreatType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatType>(); } },
+                { "threatType", n => { ThreatType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatType>(); } },
                 { "url", n => { Url = n.GetStringValue(); } },
             };
         }
@@ -97,10 +97,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("detectionMethod", DetectionMethod);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.DetonationDetails>("detonationDetails", DetonationDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.DetonationDetails>("detonationDetails", DetonationDetails);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("tenantAllowBlockListDetailInfo", TenantAllowBlockListDetailInfo);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ThreatType>("threatType", ThreatType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ThreatType>("threatType", ThreatType);
             writer.WriteStringValue("url", Url);
             writer.WriteAdditionalData(AdditionalData);
         }

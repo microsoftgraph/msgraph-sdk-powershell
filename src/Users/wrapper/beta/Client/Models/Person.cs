@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Person : global::Microsoft.Graph.PowerShell.Users.Client.Models.Entity, IParsable
+    public partial class Person : global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The person&apos;s birthday.</summary>
@@ -47,10 +47,10 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>The person&apos;s email addresses.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.RankedEmailAddress>? EmailAddresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.RankedEmailAddress>? EmailAddresses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.RankedEmailAddress> EmailAddresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.RankedEmailAddress> EmailAddresses { get; set; }
 #endif
         /// <summary>The person&apos;s given name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -97,18 +97,18 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>The person&apos;s phone numbers.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Phone>? Phones { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Phone>? Phones { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Phone> Phones { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Phone> Phones { get; set; }
 #endif
         /// <summary>The person&apos;s addresses.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Location>? PostalAddresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Location>? PostalAddresses { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Location> PostalAddresses { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Location> PostalAddresses { get; set; }
 #endif
         /// <summary>The person&apos;s profession.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -121,10 +121,10 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>The sources the user data comes from, for example Directory or Outlook Contacts.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.PersonDataSource>? Sources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PersonDataSource>? Sources { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.PersonDataSource> Sources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PersonDataSource> Sources { get; set; }
 #endif
         /// <summary>The person&apos;s surname.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -153,10 +153,10 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>The person&apos;s websites.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Website>? Websites { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Website>? Websites { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Users.Client.Models.Website> Websites { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Website> Websites { get; set; }
 #endif
         /// <summary>The phonetic Japanese name of the person&apos;s company.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -169,12 +169,12 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Client.Models.Person"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Person"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Users.Client.Models.Person CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Person CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Client.Models.Person();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Person();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -188,21 +188,21 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
                 { "companyName", n => { CompanyName = n.GetStringValue(); } },
                 { "department", n => { Department = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "emailAddresses", n => { EmailAddresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.RankedEmailAddress>(global::Microsoft.Graph.PowerShell.Users.Client.Models.RankedEmailAddress.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "emailAddresses", n => { EmailAddresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.RankedEmailAddress>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.RankedEmailAddress.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "givenName", n => { GivenName = n.GetStringValue(); } },
                 { "isFavorite", n => { IsFavorite = n.GetBoolValue(); } },
                 { "mailboxType", n => { MailboxType = n.GetStringValue(); } },
                 { "officeLocation", n => { OfficeLocation = n.GetStringValue(); } },
                 { "personNotes", n => { PersonNotes = n.GetStringValue(); } },
                 { "personType", n => { PersonType = n.GetStringValue(); } },
-                { "phones", n => { Phones = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Phone>(global::Microsoft.Graph.PowerShell.Users.Client.Models.Phone.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "postalAddresses", n => { PostalAddresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Users.Client.Models.Location.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "phones", n => { Phones = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Phone>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Phone.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "postalAddresses", n => { PostalAddresses = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Location>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Location.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "profession", n => { Profession = n.GetStringValue(); } },
-                { "sources", n => { Sources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.PersonDataSource>(global::Microsoft.Graph.PowerShell.Users.Client.Models.PersonDataSource.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sources", n => { Sources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PersonDataSource>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PersonDataSource.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "surname", n => { Surname = n.GetStringValue(); } },
                 { "title", n => { Title = n.GetStringValue(); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
-                { "websites", n => { Websites = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Website>(global::Microsoft.Graph.PowerShell.Users.Client.Models.Website.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "websites", n => { Websites = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Website>(global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Website.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "yomiCompany", n => { YomiCompany = n.GetStringValue(); } },
             };
         }
@@ -218,21 +218,21 @@ namespace Microsoft.Graph.PowerShell.Users.Client.Models
             writer.WriteStringValue("companyName", CompanyName);
             writer.WriteStringValue("department", Department);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.RankedEmailAddress>("emailAddresses", EmailAddresses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.RankedEmailAddress>("emailAddresses", EmailAddresses);
             writer.WriteStringValue("givenName", GivenName);
             writer.WriteBoolValue("isFavorite", IsFavorite);
             writer.WriteStringValue("mailboxType", MailboxType);
             writer.WriteStringValue("officeLocation", OfficeLocation);
             writer.WriteStringValue("personNotes", PersonNotes);
             writer.WriteStringValue("personType", PersonType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Phone>("phones", Phones);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Location>("postalAddresses", PostalAddresses);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Phone>("phones", Phones);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Location>("postalAddresses", PostalAddresses);
             writer.WriteStringValue("profession", Profession);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.PersonDataSource>("sources", Sources);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.PersonDataSource>("sources", Sources);
             writer.WriteStringValue("surname", Surname);
             writer.WriteStringValue("title", Title);
             writer.WriteStringValue("userPrincipalName", UserPrincipalName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Users.Client.Models.Website>("websites", Websites);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Users.Client.Models.Website>("websites", Websites);
             writer.WriteStringValue("yomiCompany", YomiCompany);
         }
     }

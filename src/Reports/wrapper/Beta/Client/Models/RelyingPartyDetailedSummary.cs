@@ -5,24 +5,24 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class RelyingPartyDetailedSummary : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class RelyingPartyDetailedSummary : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Number of failed sign in on Active Directory Federation Service in the period specified.</summary>
         public long? FailedSignInCount { get; set; }
         /// <summary>The migrationStatus property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.MigrationStatus? MigrationStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MigrationStatus? MigrationStatus { get; set; }
         /// <summary>Specifies all the validations check done on applications configuration details to evaluate if the application is ready to be moved to Microsoft Entra ID.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.KeyValuePair>? MigrationValidationDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.KeyValuePair>? MigrationValidationDetails { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.KeyValuePair> MigrationValidationDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.KeyValuePair> MigrationValidationDetails { get; set; }
 #endif
         /// <summary>This identifier is used to identify the relying party to this Federation Service. It&apos;s used when issuing claims to the relying party.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -67,12 +67,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.RelyingPartyDetailedSummary"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.RelyingPartyDetailedSummary"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.RelyingPartyDetailedSummary CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.RelyingPartyDetailedSummary CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.RelyingPartyDetailedSummary();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.RelyingPartyDetailedSummary();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -83,8 +83,8 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "failedSignInCount", n => { FailedSignInCount = n.GetLongValue(); } },
-                { "migrationStatus", n => { MigrationStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MigrationStatus>(); } },
-                { "migrationValidationDetails", n => { MigrationValidationDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "migrationStatus", n => { MigrationStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MigrationStatus>(); } },
+                { "migrationValidationDetails", n => { MigrationValidationDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.KeyValuePair>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.KeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "relyingPartyId", n => { RelyingPartyId = n.GetStringValue(); } },
                 { "relyingPartyName", n => { RelyingPartyName = n.GetStringValue(); } },
                 { "replyUrls", n => { ReplyUrls = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -104,8 +104,8 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteLongValue("failedSignInCount", FailedSignInCount);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.MigrationStatus>("migrationStatus", MigrationStatus);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.KeyValuePair>("migrationValidationDetails", MigrationValidationDetails);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.MigrationStatus>("migrationStatus", MigrationStatus);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.KeyValuePair>("migrationValidationDetails", MigrationValidationDetails);
             writer.WriteStringValue("relyingPartyId", RelyingPartyId);
             writer.WriteStringValue("relyingPartyName", RelyingPartyName);
             writer.WriteCollectionOfPrimitiveValues<string>("replyUrls", ReplyUrls);

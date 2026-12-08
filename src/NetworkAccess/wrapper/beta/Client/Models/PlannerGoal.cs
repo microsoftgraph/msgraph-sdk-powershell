@@ -6,11 +6,11 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PlannerGoal : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PlannerDelta, IParsable
+    public partial class PlannerGoal : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PlannerDelta, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Required. The display name of the goal.</summary>
@@ -26,10 +26,10 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>Nullable. The notes associated with the goal.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ItemBody? Notes { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ItemBody? Notes { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ItemBody Notes { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ItemBody Notes { get; set; }
 #endif
         /// <summary>Required. The ID of the plan that contains the goal.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -44,24 +44,24 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>Nullable. The date on which the goal is scheduled to start.</summary>
         public Date? StartDate { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PlannerGoalStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PlannerGoalStatus? Status { get; set; }
         /// <summary>Read-only. Nullable. The tasks associated with the goal. This relationship doesn&apos;t support direct retrieval or $expand. To identify the goals associated with a task, read the goalIds property of the plannerTask resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PlannerTask>? Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PlannerTask>? Tasks { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PlannerTask> Tasks { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PlannerTask> Tasks { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PlannerGoal"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PlannerGoal"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PlannerGoal CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PlannerGoal CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PlannerGoal();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PlannerGoal();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,12 +73,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "finishDate", n => { FinishDate = n.GetDateValue(); } },
-                { "notes", n => { Notes = n.GetObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
+                { "notes", n => { Notes = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ItemBody>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ItemBody.CreateFromDiscriminatorValue); } },
                 { "planId", n => { PlanId = n.GetStringValue(); } },
                 { "priority", n => { Priority = n.GetIntValue(); } },
                 { "startDate", n => { StartDate = n.GetDateValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PlannerGoalStatus>(); } },
-                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PlannerTask>(global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PlannerTask.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PlannerGoalStatus>(); } },
+                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PlannerTask>(global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PlannerTask.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -91,12 +91,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteDateValue("finishDate", FinishDate);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.ItemBody>("notes", Notes);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.ItemBody>("notes", Notes);
             writer.WriteStringValue("planId", PlanId);
             writer.WriteIntValue("priority", Priority);
             writer.WriteDateValue("startDate", StartDate);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PlannerGoalStatus>("status", Status);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.PlannerTask>("tasks", Tasks);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PlannerGoalStatus>("status", Status);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.PlannerTask>("tasks", Tasks);
         }
     }
 }

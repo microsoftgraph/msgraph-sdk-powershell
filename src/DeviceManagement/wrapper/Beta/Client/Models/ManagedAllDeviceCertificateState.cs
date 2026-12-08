@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ManagedAllDeviceCertificateState : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class ManagedAllDeviceCertificateState : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Certificate expiry date</summary>
@@ -35,7 +35,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Key Usage</summary>
         public int? CertificateKeyUsages { get; set; }
         /// <summary>Certificate Revocation Status.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CertificateRevocationStatus? CertificateRevokeStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CertificateRevocationStatus? CertificateRevokeStatus { get; set; }
         /// <summary>The time the revoke status was last changed</summary>
         public DateTimeOffset? CertificateRevokeStatusLastChangeDateTime { get; set; }
         /// <summary>Serial number</summary>
@@ -81,12 +81,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedAllDeviceCertificateState"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedAllDeviceCertificateState"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedAllDeviceCertificateState CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedAllDeviceCertificateState CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedAllDeviceCertificateState();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedAllDeviceCertificateState();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -101,7 +101,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "certificateIssuanceDateTime", n => { CertificateIssuanceDateTime = n.GetDateTimeOffsetValue(); } },
                 { "certificateIssuerName", n => { CertificateIssuerName = n.GetStringValue(); } },
                 { "certificateKeyUsages", n => { CertificateKeyUsages = n.GetIntValue(); } },
-                { "certificateRevokeStatus", n => { CertificateRevokeStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CertificateRevocationStatus>(); } },
+                { "certificateRevokeStatus", n => { CertificateRevokeStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CertificateRevocationStatus>(); } },
                 { "certificateRevokeStatusLastChangeDateTime", n => { CertificateRevokeStatusLastChangeDateTime = n.GetDateTimeOffsetValue(); } },
                 { "certificateSerialNumber", n => { CertificateSerialNumber = n.GetStringValue(); } },
                 { "certificateSubjectName", n => { CertificateSubjectName = n.GetStringValue(); } },
@@ -123,7 +123,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteDateTimeOffsetValue("certificateIssuanceDateTime", CertificateIssuanceDateTime);
             writer.WriteStringValue("certificateIssuerName", CertificateIssuerName);
             writer.WriteIntValue("certificateKeyUsages", CertificateKeyUsages);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CertificateRevocationStatus>("certificateRevokeStatus", CertificateRevokeStatus);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CertificateRevocationStatus>("certificateRevokeStatus", CertificateRevokeStatus);
             writer.WriteDateTimeOffsetValue("certificateRevokeStatusLastChangeDateTime", CertificateRevokeStatusLastChangeDateTime);
             writer.WriteStringValue("certificateSerialNumber", CertificateSerialNumber);
             writer.WriteStringValue("certificateSubjectName", CertificateSubjectName);

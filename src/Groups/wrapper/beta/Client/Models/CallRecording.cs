@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CallRecording : global::Microsoft.Graph.PowerShell.Groups.Client.Models.Entity, IParsable
+    public partial class CallRecording : global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The unique identifier for the call that is related to this recording. Read-only.</summary>
@@ -51,10 +51,10 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>The identity information of the organizer of the onlineMeeting related to this recording. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet? MeetingOrganizer { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet? MeetingOrganizer { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet MeetingOrganizer { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet MeetingOrganizer { get; set; }
 #endif
         /// <summary>The URL that can be used to access the content of the recording. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -67,12 +67,12 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.CallRecording"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CallRecording"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Groups.Client.Models.CallRecording CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CallRecording CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Groups.Client.Models.CallRecording();
+            return new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.CallRecording();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -88,7 +88,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "endDateTime", n => { EndDateTime = n.GetDateTimeOffsetValue(); } },
                 { "meetingId", n => { MeetingId = n.GetStringValue(); } },
-                { "meetingOrganizer", n => { MeetingOrganizer = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "meetingOrganizer", n => { MeetingOrganizer = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "recordingContentUrl", n => { RecordingContentUrl = n.GetStringValue(); } },
             };
         }
@@ -106,7 +106,7 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDateTimeOffsetValue("endDateTime", EndDateTime);
             writer.WriteStringValue("meetingId", MeetingId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.IdentitySet>("meetingOrganizer", MeetingOrganizer);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.IdentitySet>("meetingOrganizer", MeetingOrganizer);
             writer.WriteStringValue("recordingContentUrl", RecordingContentUrl);
         }
     }

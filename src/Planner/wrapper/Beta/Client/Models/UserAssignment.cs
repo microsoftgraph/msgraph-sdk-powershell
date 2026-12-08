@@ -5,48 +5,48 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Planner.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Planner.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class UserAssignment : global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerDelta, IParsable
+    public partial class UserAssignment : global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerDelta, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Identity of the user (or application) that made the assignment. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Planner.Client.Models.IdentitySet? AssignedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.IdentitySet? AssignedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Planner.Client.Models.IdentitySet AssignedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.IdentitySet AssignedBy { get; set; }
 #endif
         /// <summary>Date and time the assignment was made. Read-only.</summary>
         public DateTimeOffset? AssignedDateTime { get; set; }
         /// <summary>Server-computed, read-only capability flags indicating which optional features are enabled for the entity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Planner.Client.Models.UserAssignmentCapability? Capabilities { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.UserAssignmentCapability? Capabilities { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Planner.Client.Models.UserAssignmentCapability Capabilities { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.UserAssignmentCapability Capabilities { get; private set; }
 #endif
         /// <summary>The user property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Planner.Client.Models.Identity? User { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Identity? User { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Planner.Client.Models.Identity User { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Identity User { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Planner.Client.Models.UserAssignment"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.UserAssignment"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Planner.Client.Models.UserAssignment CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.UserAssignment CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Planner.Client.Models.UserAssignment();
+            return new global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.UserAssignment();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -56,10 +56,10 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignedBy", n => { AssignedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Planner.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Planner.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "assignedBy", n => { AssignedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "assignedDateTime", n => { AssignedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "capabilities", n => { Capabilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Planner.Client.Models.UserAssignmentCapability>(global::Microsoft.Graph.PowerShell.Planner.Client.Models.UserAssignmentCapability.CreateFromDiscriminatorValue); } },
-                { "user", n => { User = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Planner.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Planner.Client.Models.Identity.CreateFromDiscriminatorValue); } },
+                { "capabilities", n => { Capabilities = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.UserAssignmentCapability>(global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.UserAssignmentCapability.CreateFromDiscriminatorValue); } },
+                { "user", n => { User = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Identity.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -70,9 +70,9 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Planner.Client.Models.IdentitySet>("assignedBy", AssignedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.IdentitySet>("assignedBy", AssignedBy);
             writer.WriteDateTimeOffsetValue("assignedDateTime", AssignedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Planner.Client.Models.Identity>("user", User);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Identity>("user", User);
         }
     }
 }

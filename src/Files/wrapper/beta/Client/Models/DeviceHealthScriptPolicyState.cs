@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Files.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Files.Client.Models
 {
     /// <summary>
     /// Contains properties for policy run state of the device health script.
@@ -24,7 +24,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public List<string> AssignmentFilterIds { get; set; }
 #endif
         /// <summary>Indicates the type of execution status of the device management script.</summary>
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.RunState? DetectionState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.RunState? DetectionState { get; set; }
         /// <summary>The Intune device Id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -128,7 +128,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public string RemediationScriptError { get; set; }
 #endif
         /// <summary>Indicates the type of execution status of the device management script.</summary>
-        public global::Microsoft.Graph.PowerShell.Files.Client.Models.RemediationState? RemediationState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.RemediationState? RemediationState { get; set; }
         /// <summary>Name of the user whom ran the device health script</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -138,7 +138,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         public string UserName { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.DeviceHealthScriptPolicyState"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DeviceHealthScriptPolicyState"/> and sets the default values.
         /// </summary>
         public DeviceHealthScriptPolicyState()
         {
@@ -147,12 +147,12 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Files.Client.Models.DeviceHealthScriptPolicyState"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DeviceHealthScriptPolicyState"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Files.Client.Models.DeviceHealthScriptPolicyState CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DeviceHealthScriptPolicyState CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Files.Client.Models.DeviceHealthScriptPolicyState();
+            return new global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.DeviceHealthScriptPolicyState();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -163,7 +163,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "assignmentFilterIds", n => { AssignmentFilterIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "detectionState", n => { DetectionState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.RunState>(); } },
+                { "detectionState", n => { DetectionState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.RunState>(); } },
                 { "deviceId", n => { DeviceId = n.GetStringValue(); } },
                 { "deviceName", n => { DeviceName = n.GetStringValue(); } },
                 { "expectedStateUpdateDateTime", n => { ExpectedStateUpdateDateTime = n.GetDateTimeOffsetValue(); } },
@@ -179,7 +179,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
                 { "preRemediationDetectionScriptError", n => { PreRemediationDetectionScriptError = n.GetStringValue(); } },
                 { "preRemediationDetectionScriptOutput", n => { PreRemediationDetectionScriptOutput = n.GetStringValue(); } },
                 { "remediationScriptError", n => { RemediationScriptError = n.GetStringValue(); } },
-                { "remediationState", n => { RemediationState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.RemediationState>(); } },
+                { "remediationState", n => { RemediationState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.RemediationState>(); } },
                 { "userName", n => { UserName = n.GetStringValue(); } },
             };
         }
@@ -191,7 +191,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("assignmentFilterIds", AssignmentFilterIds);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.RunState>("detectionState", DetectionState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.RunState>("detectionState", DetectionState);
             writer.WriteStringValue("deviceId", DeviceId);
             writer.WriteStringValue("deviceName", DeviceName);
             writer.WriteDateTimeOffsetValue("expectedStateUpdateDateTime", ExpectedStateUpdateDateTime);
@@ -207,7 +207,7 @@ namespace Microsoft.Graph.PowerShell.Files.Client.Models
             writer.WriteStringValue("preRemediationDetectionScriptError", PreRemediationDetectionScriptError);
             writer.WriteStringValue("preRemediationDetectionScriptOutput", PreRemediationDetectionScriptOutput);
             writer.WriteStringValue("remediationScriptError", RemediationScriptError);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Files.Client.Models.RemediationState>("remediationState", RemediationState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Files.Client.Models.RemediationState>("remediationState", RemediationState);
             writer.WriteStringValue("userName", UserName);
             writer.WriteAdditionalData(AdditionalData);
         }

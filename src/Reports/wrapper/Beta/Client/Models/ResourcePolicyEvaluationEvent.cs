@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ResourcePolicyEvaluationEvent : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class ResourcePolicyEvaluationEvent : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The apiVersion property</summary>
@@ -75,14 +75,14 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string OperationId { get; set; }
 #endif
         /// <summary>The policyDecision property</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyDecision? PolicyDecision { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ResourcePolicyDecision? PolicyDecision { get; set; }
         /// <summary>The policyDetails property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.PolicyEvaluationDetail>? PolicyDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PolicyEvaluationDetail>? PolicyDetails { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.PolicyEvaluationDetail> PolicyDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PolicyEvaluationDetail> PolicyDetails { get; set; }
 #endif
         /// <summary>The requestId property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -155,12 +155,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ResourcePolicyEvaluationEvent"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ResourcePolicyEvaluationEvent CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyEvaluationEvent();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ResourcePolicyEvaluationEvent();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -183,8 +183,8 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 { "evaluatedPoliciesCount", n => { EvaluatedPoliciesCount = n.GetIntValue(); } },
                 { "location", n => { Location = n.GetStringValue(); } },
                 { "operationId", n => { OperationId = n.GetStringValue(); } },
-                { "policyDecision", n => { PolicyDecision = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyDecision>(); } },
-                { "policyDetails", n => { PolicyDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.PolicyEvaluationDetail>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.PolicyEvaluationDetail.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "policyDecision", n => { PolicyDecision = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ResourcePolicyDecision>(); } },
+                { "policyDetails", n => { PolicyDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PolicyEvaluationDetail>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PolicyEvaluationDetail.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "requestId", n => { RequestId = n.GetStringValue(); } },
                 { "requestMethod", n => { RequestMethod = n.GetStringValue(); } },
                 { "requestUri", n => { RequestUri = n.GetStringValue(); } },
@@ -218,8 +218,8 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             writer.WriteIntValue("evaluatedPoliciesCount", EvaluatedPoliciesCount);
             writer.WriteStringValue("location", Location);
             writer.WriteStringValue("operationId", OperationId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.ResourcePolicyDecision>("policyDecision", PolicyDecision);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.PolicyEvaluationDetail>("policyDetails", PolicyDetails);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.ResourcePolicyDecision>("policyDecision", PolicyDecision);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.PolicyEvaluationDetail>("policyDetails", PolicyDetails);
             writer.WriteStringValue("requestId", RequestId);
             writer.WriteStringValue("requestMethod", RequestMethod);
             writer.WriteStringValue("requestUri", RequestUri);

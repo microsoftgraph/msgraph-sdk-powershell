@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class MailboxProtectionUnit : global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.ProtectionUnitBase, IParsable
+    public partial class MailboxProtectionUnit : global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.ProtectionUnitBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The ID of the directory object.</summary>
@@ -37,9 +37,9 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         public string Email { get; private set; }
 #endif
         /// <summary>The type of mailbox which is assigned to the user with id: directoryObjectId.The possible values are: unknown, user, shared, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxType? MailboxType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxType? MailboxType { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnit"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnit"/> and sets the default values.
         /// </summary>
         public MailboxProtectionUnit() : base()
         {
@@ -48,12 +48,12 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnit"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnit"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnit CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnit CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxProtectionUnit();
+            return new global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxProtectionUnit();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -66,7 +66,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
                 { "directoryObjectId", n => { DirectoryObjectId = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "email", n => { Email = n.GetStringValue(); } },
-                { "mailboxType", n => { MailboxType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxType>(); } },
+                { "mailboxType", n => { MailboxType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxType>(); } },
             };
         }
         /// <summary>
@@ -78,7 +78,7 @@ namespace Microsoft.Graph.PowerShell.BackupRestore.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("directoryObjectId", DirectoryObjectId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.BackupRestore.Client.Models.MailboxType>("mailboxType", MailboxType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.BackupRestore.Client.Models.MailboxType>("mailboxType", MailboxType);
         }
     }
 }

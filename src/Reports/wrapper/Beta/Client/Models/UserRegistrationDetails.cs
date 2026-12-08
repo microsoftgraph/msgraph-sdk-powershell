@@ -5,15 +5,15 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class UserRegistrationDetails : global::Microsoft.Graph.PowerShell.Reports.Client.Models.Entity, IParsable
+    public partial class UserRegistrationDetails : global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The method the user or admin selected as default for performing multifactor authentication for the user. The possible values are: none, mobilePhone, alternateMobilePhone, officePhone, microsoftAuthenticatorPush, softwareOneTimePasscode, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.DefaultMfaMethodType? DefaultMfaMethod { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DefaultMfaMethodType? DefaultMfaMethod { get; set; }
         /// <summary>Indicates whether the user has an admin role in the tenant. This value can be used to check the authentication methods that privileged accounts are registered for and capable of.</summary>
         public bool? IsAdmin { get; set; }
         /// <summary>Indicates whether the user has registered a strong authentication method for multifactor authentication. The method must be allowed by the authentication methods policy. Supports $filter (eq).</summary>
@@ -57,7 +57,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string UserDisplayName { get; set; }
 #endif
         /// <summary>The method the user selected as the default second-factor for performing multifactor authentication. The possible values are: push, oath, voiceMobile, voiceAlternateMobile, voiceOffice, sms, none, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserDefaultAuthenticationMethod? UserPreferredMethodForSecondaryAuthentication { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserDefaultAuthenticationMethod? UserPreferredMethodForSecondaryAuthentication { get; set; }
         /// <summary>The user principal name, such as AdeleV@contoso.com. Supports $filter (eq, startsWith) and $orderby.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -67,16 +67,16 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         public string UserPrincipalName { get; set; }
 #endif
         /// <summary>Identifies whether the user is a member or guest in the tenant. The possible values are: member, guest, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInUserType? UserType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInUserType? UserType { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationDetails"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationDetails"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationDetails CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationDetails CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationDetails();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationDetails();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -86,7 +86,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "defaultMfaMethod", n => { DefaultMfaMethod = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DefaultMfaMethodType>(); } },
+                { "defaultMfaMethod", n => { DefaultMfaMethod = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DefaultMfaMethodType>(); } },
                 { "isAdmin", n => { IsAdmin = n.GetBoolValue(); } },
                 { "isMfaCapable", n => { IsMfaCapable = n.GetBoolValue(); } },
                 { "isMfaRegistered", n => { IsMfaRegistered = n.GetBoolValue(); } },
@@ -99,9 +99,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
                 { "methodsRegistered", n => { MethodsRegistered = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "systemPreferredAuthenticationMethods", n => { SystemPreferredAuthenticationMethods = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "userDisplayName", n => { UserDisplayName = n.GetStringValue(); } },
-                { "userPreferredMethodForSecondaryAuthentication", n => { UserPreferredMethodForSecondaryAuthentication = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserDefaultAuthenticationMethod>(); } },
+                { "userPreferredMethodForSecondaryAuthentication", n => { UserPreferredMethodForSecondaryAuthentication = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserDefaultAuthenticationMethod>(); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
-                { "userType", n => { UserType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInUserType>(); } },
+                { "userType", n => { UserType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInUserType>(); } },
             };
         }
         /// <summary>
@@ -112,7 +112,7 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.DefaultMfaMethodType>("defaultMfaMethod", DefaultMfaMethod);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.DefaultMfaMethodType>("defaultMfaMethod", DefaultMfaMethod);
             writer.WriteBoolValue("isAdmin", IsAdmin);
             writer.WriteBoolValue("isMfaCapable", IsMfaCapable);
             writer.WriteBoolValue("isMfaRegistered", IsMfaRegistered);
@@ -125,9 +125,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             writer.WriteCollectionOfPrimitiveValues<string>("methodsRegistered", MethodsRegistered);
             writer.WriteCollectionOfPrimitiveValues<string>("systemPreferredAuthenticationMethods", SystemPreferredAuthenticationMethods);
             writer.WriteStringValue("userDisplayName", UserDisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserDefaultAuthenticationMethod>("userPreferredMethodForSecondaryAuthentication", UserPreferredMethodForSecondaryAuthentication);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserDefaultAuthenticationMethod>("userPreferredMethodForSecondaryAuthentication", UserPreferredMethodForSecondaryAuthentication);
             writer.WriteStringValue("userPrincipalName", UserPrincipalName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.SignInUserType>("userType", UserType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.SignInUserType>("userType", UserType);
         }
     }
 }

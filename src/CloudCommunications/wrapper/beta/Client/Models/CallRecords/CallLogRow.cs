@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         /// <summary>The administrativeUnitInfos property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo>? AdministrativeUnitInfos { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo>? AdministrativeUnitInfos { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo> AdministrativeUnitInfos { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo> AdministrativeUnitInfos { get; set; }
 #endif
         /// <summary>The id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -71,7 +71,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         public string UserPrincipalName { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.CallLogRow"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.CallLogRow"/> and sets the default values.
         /// </summary>
         public CallLogRow()
         {
@@ -80,18 +80,18 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.CallLogRow"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.CallLogRow"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.CallLogRow CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.CallLogRow CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.callRecords.directRoutingLogRow" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.DirectRoutingLogRow(),
-                "#microsoft.graph.callRecords.pstnCallLogRow" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.PstnCallLogRow(),
-                "#microsoft.graph.callRecords.smsLogRow" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.SmsLogRow(),
-                _ => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.CallLogRow(),
+                "#microsoft.graph.callRecords.directRoutingLogRow" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.DirectRoutingLogRow(),
+                "#microsoft.graph.callRecords.pstnCallLogRow" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.PstnCallLogRow(),
+                "#microsoft.graph.callRecords.smsLogRow" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.SmsLogRow(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.CallLogRow(),
             };
         }
         /// <summary>
@@ -102,7 +102,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "administrativeUnitInfos", n => { AdministrativeUnitInfos = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "administrativeUnitInfos", n => { AdministrativeUnitInfos = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "otherPartyCountryCode", n => { OtherPartyCountryCode = n.GetStringValue(); } },
@@ -118,7 +118,7 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecor
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo>("administrativeUnitInfos", AdministrativeUnitInfos);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CallRecords.AdministrativeUnitInfo>("administrativeUnitInfos", AdministrativeUnitInfos);
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("otherPartyCountryCode", OtherPartyCountryCode);

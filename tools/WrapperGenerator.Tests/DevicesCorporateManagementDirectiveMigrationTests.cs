@@ -55,8 +55,8 @@ public sealed class DevicesCorporateManagementDirectiveMigrationTests
         {
             var naming = Naming.Resolve(new(new HttpMethod(method), path, Kind: kind), config, apiVersion: profile);
             Assert.Equal(verb, naming.VerbName);
-            Assert.Equal("Mg" + noun, naming.Noun);
-            Assert.Equal(verb + "Mg" + noun + "Command", naming.ClassName);
+            Assert.Equal(ProfileNames.For("Mg", profile) + noun, naming.Noun);
+            Assert.Equal(verb + ProfileNames.For("Mg", profile) + noun + "Command", naming.ClassName);
         }
 
         if (profile == "beta")
@@ -91,7 +91,7 @@ public sealed class DevicesCorporateManagementDirectiveMigrationTests
         {
             var naming = Naming.Resolve(new(method, path, Kind: kind), config, apiVersion: profile);
             Assert.Equal(verb, naming.VerbName);
-            Assert.Equal("Mg" + noun, naming.Noun);
+            Assert.Equal(ProfileNames.For("Mg", profile) + noun, naming.Noun);
         }
     }
 
@@ -270,7 +270,7 @@ public sealed class DevicesCorporateManagementDirectiveMigrationTests
                 Assert.Contains("if (result is not null)", worker);
                 Assert.Contains("AddRequestHeaders(requestConfiguration.Headers)", worker);
             }
-            var relationship = files["GetMgDeviceAppManagementMobileAppRelationship.g.cs"];
+            var relationship = files[ProfileNames.For("GetMgDeviceAppManagementMobileAppRelationship.g.cs", profile)];
             Assert.Contains("DefaultParameterSetName = \"List\"", relationship);
             Assert.DoesNotContain("public string Route", relationship);
             if (profile == "v1.0")
@@ -279,31 +279,31 @@ public sealed class DevicesCorporateManagementDirectiveMigrationTests
                 Assert.DoesNotContain(files.Keys, file => file.Contains("DirectRelationship", StringComparison.Ordinal));
                 return;
             }
-            var category = files["GetMgDeviceAppManagementManagedEBookCategory.g.cs"];
+            var category = files[ProfileNames.For("GetMgDeviceAppManagementManagedEBookCategory.g.cs", profile)];
             Assert.Contains("DefaultParameterSetName = \"RootList\"", category);
             Assert.Contains("public string ManagedEBookId", category);
             foreach (var set in new[] { "RootList", "RootGet", "EBookList", "EBookGet" })
                 Assert.Contains("ParameterSetName = \"" + set + "\"", category);
             Assert.DoesNotContain("public string Route", category);
             Assert.Contains("DefaultParameterSetName = \"RootScalar\"",
-                files["GetMgDeviceAppManagementManagedEBookCategoryCount.g.cs"]);
+                files[ProfileNames.For("GetMgDeviceAppManagementManagedEBookCategoryCount.g.cs", profile)]);
             Assert.Equal(6, files.Keys.Count(file => file.Contains("_Route", StringComparison.Ordinal)));
             foreach (var path in document.Paths)
             foreach (var method in path.Value.Operations!.Keys)
                 Assert.Contains(files.Values, text => text.Contains($"[GraphRoute(\"{method}\", \"{path.Key}\"",
                     StringComparison.Ordinal));
 
-            var direct = files["GetMgDeviceAppManagementMobileAppDirectRelationship.g.cs"];
+            var direct = files[ProfileNames.For("GetMgDeviceAppManagementMobileAppDirectRelationship.g.cs", profile)];
             Assert.Contains("DefaultParameterSetName = \"List\"", direct);
             Assert.Contains("public string MobileAppId", direct);
             foreach (var verb in new[] { "New", "Remove" })
             {
-                var mutation = files[verb + "MgDeviceAppManagementMobileAppDirectRelationship.g.cs"];
+                var mutation = files[verb + ProfileNames.For("MgDeviceAppManagementMobileAppDirectRelationship.g.cs", profile)];
                 Assert.Contains("SupportsShouldProcess = true", mutation);
                 Assert.DoesNotContain("InvokeCommand.InvokeScript", mutation);
             }
-            Assert.Contains("UpdateMgDeviceAppManagementMultipleMobileAppRelationship.g.cs", files.Keys);
-            Assert.Contains("UpdateMgDeviceAppManagementMobileAppRelationship.g.cs", files.Keys);
+            Assert.Contains(ProfileNames.For("UpdateMgDeviceAppManagementMultipleMobileAppRelationship.g.cs", profile), files.Keys);
+            Assert.Contains(ProfileNames.For("UpdateMgDeviceAppManagementMobileAppRelationship.g.cs", profile), files.Keys);
         }
         finally
         {

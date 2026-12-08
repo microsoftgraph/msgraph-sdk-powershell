@@ -5,39 +5,39 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AppManagementApplicationConfiguration : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementConfiguration, IParsable
+    public partial class AppManagementApplicationConfiguration : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementConfiguration, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Property to restrict creation or update of apps based on their target signInAudience types.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AudiencesConfiguration? Audiences { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AudiencesConfiguration? Audiences { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AudiencesConfiguration Audiences { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AudiencesConfiguration Audiences { get; set; }
 #endif
         /// <summary>Configuration object for restrictions on identifierUris property for an application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentifierUriConfiguration? IdentifierUris { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentifierUriConfiguration? IdentifierUris { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentifierUriConfiguration IdentifierUris { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentifierUriConfiguration IdentifierUris { get; set; }
 #endif
         /// <summary>Configuration object for redirect URI validation rules and restrictions for an application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RedirectUriConfiguration? RedirectUris { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RedirectUriConfiguration? RedirectUris { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RedirectUriConfiguration RedirectUris { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RedirectUriConfiguration RedirectUris { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration"/> and sets the default values.
         /// </summary>
         public AppManagementApplicationConfiguration() : base()
         {
@@ -46,12 +46,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AppManagementApplicationConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -61,9 +61,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "audiences", n => { Audiences = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AudiencesConfiguration>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AudiencesConfiguration.CreateFromDiscriminatorValue); } },
-                { "identifierUris", n => { IdentifierUris = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentifierUriConfiguration>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentifierUriConfiguration.CreateFromDiscriminatorValue); } },
-                { "redirectUris", n => { RedirectUris = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RedirectUriConfiguration>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RedirectUriConfiguration.CreateFromDiscriminatorValue); } },
+                { "audiences", n => { Audiences = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AudiencesConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AudiencesConfiguration.CreateFromDiscriminatorValue); } },
+                { "identifierUris", n => { IdentifierUris = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentifierUriConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentifierUriConfiguration.CreateFromDiscriminatorValue); } },
+                { "redirectUris", n => { RedirectUris = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RedirectUriConfiguration>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RedirectUriConfiguration.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -74,9 +74,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AudiencesConfiguration>("audiences", Audiences);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.IdentifierUriConfiguration>("identifierUris", IdentifierUris);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.RedirectUriConfiguration>("redirectUris", RedirectUris);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AudiencesConfiguration>("audiences", Audiences);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.IdentifierUriConfiguration>("identifierUris", IdentifierUris);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.RedirectUriConfiguration>("redirectUris", RedirectUris);
         }
     }
 }

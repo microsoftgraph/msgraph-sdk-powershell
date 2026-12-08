@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SchemaExtension : global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.Entity, IParsable
+    public partial class SchemaExtension : global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Description for the schema extension.</summary>
@@ -31,10 +31,10 @@ namespace Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models
         /// <summary>The collection of property names and types that make up the schema extension definition.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.ExtensionSchemaProperty>? Properties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.ExtensionSchemaProperty>? Properties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.ExtensionSchemaProperty> Properties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.ExtensionSchemaProperty> Properties { get; set; }
 #endif
         /// <summary>The lifecycle state of the schema extension. Possible states are InDevelopment, Available, and Deprecated. Automatically set to InDevelopment on creation. For more information about the possible state transitions and behaviors, see Schema extensions lifecycle. Supports $filter (eq).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -55,12 +55,12 @@ namespace Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.SchemaExtension"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.SchemaExtension"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.SchemaExtension CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.SchemaExtension CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.SchemaExtension();
+            return new global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.SchemaExtension();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -72,7 +72,7 @@ namespace Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models
             {
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "owner", n => { Owner = n.GetStringValue(); } },
-                { "properties", n => { Properties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.ExtensionSchemaProperty>(global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.ExtensionSchemaProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "properties", n => { Properties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.ExtensionSchemaProperty>(global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.ExtensionSchemaProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "status", n => { Status = n.GetStringValue(); } },
                 { "targetTypes", n => { TargetTypes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
@@ -87,7 +87,7 @@ namespace Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("owner", Owner);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.SchemaExtensions.Client.Models.ExtensionSchemaProperty>("properties", Properties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.SchemaExtensions.Client.Models.ExtensionSchemaProperty>("properties", Properties);
             writer.WriteStringValue("status", Status);
             writer.WriteCollectionOfPrimitiveValues<string>("targetTypes", TargetTypes);
         }

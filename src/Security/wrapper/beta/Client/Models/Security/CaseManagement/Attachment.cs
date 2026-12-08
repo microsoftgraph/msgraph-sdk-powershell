@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Attachment : global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.CaseManagementEntity, IParsable
+    public partial class Attachment : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.CaseManagementEntity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The binary content stream for the attachment. Use the Upload content and Download content methods to access it.</summary>
@@ -49,15 +49,15 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         /// <summary>The origin reference for the attachment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.AttachmentOrigin? Origin { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.AttachmentOrigin? Origin { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.AttachmentOrigin Origin { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.AttachmentOrigin Origin { get; set; }
 #endif
         /// <summary>The scanResult property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.AttachmentScanResult? ScanResult { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.AttachmentScanResult? ScanResult { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.Attachment"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.Attachment"/> and sets the default values.
         /// </summary>
         public Attachment() : base()
         {
@@ -66,12 +66,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.Attachment"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.Attachment"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.Attachment CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.Attachment CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.Attachment();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.Attachment();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -86,8 +86,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "fileExtension", n => { FileExtension = n.GetStringValue(); } },
                 { "fileSize", n => { FileSize = n.GetLongValue(); } },
-                { "origin", n => { Origin = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.AttachmentOrigin>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.AttachmentOrigin.CreateFromDiscriminatorValue); } },
-                { "scanResult", n => { ScanResult = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.AttachmentScanResult>(); } },
+                { "origin", n => { Origin = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.AttachmentOrigin>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.AttachmentOrigin.CreateFromDiscriminatorValue); } },
+                { "scanResult", n => { ScanResult = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.AttachmentScanResult>(); } },
             };
         }
         /// <summary>
@@ -103,8 +103,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagem
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("fileExtension", FileExtension);
             writer.WriteLongValue("fileSize", FileSize);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.AttachmentOrigin>("origin", Origin);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseManagement.AttachmentScanResult>("scanResult", ScanResult);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.AttachmentOrigin>("origin", Origin);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseManagement.AttachmentScanResult>("scanResult", ScanResult);
         }
     }
 }

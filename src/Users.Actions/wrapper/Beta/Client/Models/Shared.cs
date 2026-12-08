@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>The identity of the owner of the shared item. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentitySet? Owner { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentitySet? Owner { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentitySet Owner { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentitySet Owner { get; set; }
 #endif
         /// <summary>Indicates the scope of how the item is shared. The possible values are: anonymous, organization, or users. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,15 +41,15 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>The identity of the user who shared the item. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentitySet? SharedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentitySet? SharedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentitySet SharedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentitySet SharedBy { get; set; }
 #endif
         /// <summary>The UTC date and time when the item was shared. Read-only.</summary>
         public DateTimeOffset? SharedDateTime { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Shared"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Shared"/> and sets the default values.
         /// </summary>
         public Shared()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Shared"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Shared"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Shared CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Shared CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.Shared();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.Shared();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -74,9 +74,9 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "owner", n => { Owner = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "owner", n => { Owner = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "scope", n => { Scope = n.GetStringValue(); } },
-                { "sharedBy", n => { SharedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "sharedBy", n => { SharedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "sharedDateTime", n => { SharedDateTime = n.GetDateTimeOffsetValue(); } },
             };
         }
@@ -88,9 +88,9 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentitySet>("owner", Owner);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentitySet>("owner", Owner);
             writer.WriteStringValue("scope", Scope);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.IdentitySet>("sharedBy", SharedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.IdentitySet>("sharedBy", SharedBy);
             writer.WriteDateTimeOffsetValue("sharedDateTime", SharedDateTime);
             writer.WriteAdditionalData(AdditionalData);
         }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     /// <summary>
     /// This type represents the set of working hours in a single day of the week.
@@ -16,7 +16,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The day property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DayOfWeekObject? Day { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DayOfWeekObject? Day { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -28,13 +28,13 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>A list of start/end times during a day.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkTimeSlot>? TimeSlots { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkTimeSlot>? TimeSlots { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkTimeSlot> TimeSlots { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkTimeSlot> TimeSlots { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkHours"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkHours"/> and sets the default values.
         /// </summary>
         public BookingWorkHours()
         {
@@ -43,12 +43,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkHours"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkHours"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkHours CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkHours CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkHours();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkHours();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -58,9 +58,9 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "day", n => { Day = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DayOfWeekObject>(); } },
+                { "day", n => { Day = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DayOfWeekObject>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "timeSlots", n => { TimeSlots = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkTimeSlot>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkTimeSlot.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "timeSlots", n => { TimeSlots = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkTimeSlot>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkTimeSlot.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -70,9 +70,9 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.DayOfWeekObject>("day", Day);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.DayOfWeekObject>("day", Day);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingWorkTimeSlot>("timeSlots", TimeSlots);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingWorkTimeSlot>("timeSlots", TimeSlots);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

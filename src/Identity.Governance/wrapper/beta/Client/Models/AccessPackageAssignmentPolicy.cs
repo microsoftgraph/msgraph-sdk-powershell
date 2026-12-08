@@ -5,28 +5,28 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AccessPackageAssignmentPolicy : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.Entity, IParsable
+    public partial class AccessPackageAssignmentPolicy : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The access package with this policy. Read-only. Nullable. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackage? AccessPackage { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackage? AccessPackage { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackage AccessPackage { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackage AccessPackage { get; set; }
 #endif
         /// <summary>The accessPackageCatalog property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageCatalog? AccessPackageCatalog { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageCatalog? AccessPackageCatalog { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageCatalog AccessPackageCatalog { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageCatalog AccessPackageCatalog { get; set; }
 #endif
         /// <summary>Identifier of the access package.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,18 +39,18 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Represents the settings for email notifications for requests to an access package.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageNotificationSettings? AccessPackageNotificationSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageNotificationSettings? AccessPackageNotificationSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageNotificationSettings AccessPackageNotificationSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageNotificationSettings AccessPackageNotificationSettings { get; set; }
 #endif
         /// <summary>Who must review, and how often, the assignments to the access package from this policy. This property is null if reviews aren&apos;t required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AssignmentReviewSettings? AccessReviewSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AssignmentReviewSettings? AccessReviewSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AssignmentReviewSettings AccessReviewSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AssignmentReviewSettings AccessReviewSettings { get; set; }
 #endif
         /// <summary>Indicates whether a user can extend the access package assignment duration after approval.</summary>
         public bool? CanExtend { get; set; }
@@ -67,18 +67,18 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>The collection of stages when to execute one or more custom access package workflow extensions. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionHandler>? CustomExtensionHandlers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionHandler>? CustomExtensionHandlers { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionHandler> CustomExtensionHandlers { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionHandler> CustomExtensionHandlers { get; set; }
 #endif
         /// <summary>The collection of stages when to execute one or more custom access package workflow extensions. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionStageSetting>? CustomExtensionStageSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionStageSetting>? CustomExtensionStageSettings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionStageSetting> CustomExtensionStageSettings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionStageSetting> CustomExtensionStageSettings { get; set; }
 #endif
         /// <summary>The description of the policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -113,44 +113,44 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>Questions that are posed to the  requestor.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageQuestion>? Questions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageQuestion>? Questions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageQuestion> Questions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageQuestion> Questions { get; set; }
 #endif
         /// <summary>Who must approve requests for access package in this policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApprovalSettings? RequestApprovalSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApprovalSettings? RequestApprovalSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApprovalSettings RequestApprovalSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApprovalSettings RequestApprovalSettings { get; set; }
 #endif
         /// <summary>Who can request this access package from this policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestorSettings? RequestorSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestorSettings? RequestorSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestorSettings RequestorSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestorSettings RequestorSettings { get; set; }
 #endif
         /// <summary>Settings for verifiable credentials set up through the Microsoft Entra Verified I D service. These settings represent the verifiable credentials that a requestor of an access package in this policy can present to be assigned the access package.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.VerifiableCredentialSettings? VerifiableCredentialSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.VerifiableCredentialSettings? VerifiableCredentialSettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.VerifiableCredentialSettings VerifiableCredentialSettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.VerifiableCredentialSettings VerifiableCredentialSettings { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageAssignmentPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageAssignmentPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageAssignmentPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageAssignmentPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageAssignmentPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageAssignmentPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -160,26 +160,26 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "accessPackage", n => { AccessPackage = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackage>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackage.CreateFromDiscriminatorValue); } },
-                { "accessPackageCatalog", n => { AccessPackageCatalog = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageCatalog>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageCatalog.CreateFromDiscriminatorValue); } },
+                { "accessPackage", n => { AccessPackage = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackage>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackage.CreateFromDiscriminatorValue); } },
+                { "accessPackageCatalog", n => { AccessPackageCatalog = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageCatalog>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageCatalog.CreateFromDiscriminatorValue); } },
                 { "accessPackageId", n => { AccessPackageId = n.GetStringValue(); } },
-                { "accessPackageNotificationSettings", n => { AccessPackageNotificationSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageNotificationSettings>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageNotificationSettings.CreateFromDiscriminatorValue); } },
-                { "accessReviewSettings", n => { AccessReviewSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AssignmentReviewSettings>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AssignmentReviewSettings.CreateFromDiscriminatorValue); } },
+                { "accessPackageNotificationSettings", n => { AccessPackageNotificationSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageNotificationSettings>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageNotificationSettings.CreateFromDiscriminatorValue); } },
+                { "accessReviewSettings", n => { AccessReviewSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AssignmentReviewSettings>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AssignmentReviewSettings.CreateFromDiscriminatorValue); } },
                 { "canExtend", n => { CanExtend = n.GetBoolValue(); } },
                 { "createdBy", n => { CreatedBy = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "customExtensionHandlers", n => { CustomExtensionHandlers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionHandler>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionHandler.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "customExtensionStageSettings", n => { CustomExtensionStageSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionStageSetting>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionStageSetting.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "customExtensionHandlers", n => { CustomExtensionHandlers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionHandler>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionHandler.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "customExtensionStageSettings", n => { CustomExtensionStageSettings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionStageSetting>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionStageSetting.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "durationInDays", n => { DurationInDays = n.GetIntValue(); } },
                 { "expirationDateTime", n => { ExpirationDateTime = n.GetDateTimeOffsetValue(); } },
                 { "modifiedBy", n => { ModifiedBy = n.GetStringValue(); } },
                 { "modifiedDateTime", n => { ModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "questions", n => { Questions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageQuestion>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageQuestion.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "requestApprovalSettings", n => { RequestApprovalSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApprovalSettings>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApprovalSettings.CreateFromDiscriminatorValue); } },
-                { "requestorSettings", n => { RequestorSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestorSettings>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestorSettings.CreateFromDiscriminatorValue); } },
-                { "verifiableCredentialSettings", n => { VerifiableCredentialSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.VerifiableCredentialSettings>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.VerifiableCredentialSettings.CreateFromDiscriminatorValue); } },
+                { "questions", n => { Questions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageQuestion>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageQuestion.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "requestApprovalSettings", n => { RequestApprovalSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApprovalSettings>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApprovalSettings.CreateFromDiscriminatorValue); } },
+                { "requestorSettings", n => { RequestorSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestorSettings>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestorSettings.CreateFromDiscriminatorValue); } },
+                { "verifiableCredentialSettings", n => { VerifiableCredentialSettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.VerifiableCredentialSettings>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.VerifiableCredentialSettings.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -190,26 +190,26 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackage>("accessPackage", AccessPackage);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageCatalog>("accessPackageCatalog", AccessPackageCatalog);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackage>("accessPackage", AccessPackage);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageCatalog>("accessPackageCatalog", AccessPackageCatalog);
             writer.WriteStringValue("accessPackageId", AccessPackageId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageNotificationSettings>("accessPackageNotificationSettings", AccessPackageNotificationSettings);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AssignmentReviewSettings>("accessReviewSettings", AccessReviewSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageNotificationSettings>("accessPackageNotificationSettings", AccessPackageNotificationSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AssignmentReviewSettings>("accessReviewSettings", AccessReviewSettings);
             writer.WriteBoolValue("canExtend", CanExtend);
             writer.WriteStringValue("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionHandler>("customExtensionHandlers", CustomExtensionHandlers);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.CustomExtensionStageSetting>("customExtensionStageSettings", CustomExtensionStageSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionHandler>("customExtensionHandlers", CustomExtensionHandlers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.CustomExtensionStageSetting>("customExtensionStageSettings", CustomExtensionStageSettings);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteIntValue("durationInDays", DurationInDays);
             writer.WriteDateTimeOffsetValue("expirationDateTime", ExpirationDateTime);
             writer.WriteStringValue("modifiedBy", ModifiedBy);
             writer.WriteDateTimeOffsetValue("modifiedDateTime", ModifiedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.AccessPackageQuestion>("questions", Questions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ApprovalSettings>("requestApprovalSettings", RequestApprovalSettings);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.RequestorSettings>("requestorSettings", RequestorSettings);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.VerifiableCredentialSettings>("verifiableCredentialSettings", VerifiableCredentialSettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.AccessPackageQuestion>("questions", Questions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ApprovalSettings>("requestApprovalSettings", RequestApprovalSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.RequestorSettings>("requestorSettings", RequestorSettings);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.VerifiableCredentialSettings>("verifiableCredentialSettings", VerifiableCredentialSettings);
         }
     }
 }

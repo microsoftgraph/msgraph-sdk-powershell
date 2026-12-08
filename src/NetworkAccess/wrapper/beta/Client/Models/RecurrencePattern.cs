@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -19,15 +19,15 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>A collection of the days of the week on which the event occurs. The possible values are: sunday, monday, tuesday, wednesday, thursday, friday, saturday. If type is relativeMonthly or relativeYearly, and daysOfWeek specifies more than one day, the event falls on the first day that satisfies the pattern.  Required if type is weekly, relativeMonthly, or relativeYearly.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DayOfWeekObject?>? DaysOfWeek { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DayOfWeekObject?>? DaysOfWeek { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DayOfWeekObject?> DaysOfWeek { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DayOfWeekObject?> DaysOfWeek { get; set; }
 #endif
         /// <summary>The first day of the week. The possible values are: sunday, monday, tuesday, wednesday, thursday, friday, saturday. Default is sunday. Required if type is weekly.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DayOfWeekObject? FirstDayOfWeek { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DayOfWeekObject? FirstDayOfWeek { get; set; }
         /// <summary>Specifies on which instance of the allowed days specified in daysOfWeek the event occurs, counted from the first instance in the month. The possible values are: first, second, third, fourth, last. Default is first. Optional and used if type is relativeMonthly or relativeYearly.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WeekIndex? Index { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WeekIndex? Index { get; set; }
         /// <summary>The number of units between occurrences, where units can be in days, weeks, months, or years, depending on the type. Required.</summary>
         public int? Interval { get; set; }
         /// <summary>The month in which the event occurs.  This is a number from 1 to 12.</summary>
@@ -41,9 +41,9 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The recurrence pattern type: daily, weekly, absoluteMonthly, relativeMonthly, absoluteYearly, relativeYearly. Required. For more information, see values of type property.</summary>
-        public global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.RecurrencePatternType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.RecurrencePatternType? Type { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.RecurrencePattern"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.RecurrencePattern"/> and sets the default values.
         /// </summary>
         public RecurrencePattern()
         {
@@ -52,12 +52,12 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.RecurrencePattern"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.RecurrencePattern"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.RecurrencePattern CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.RecurrencePattern CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.RecurrencePattern();
+            return new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.RecurrencePattern();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -68,13 +68,13 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "dayOfMonth", n => { DayOfMonth = n.GetIntValue(); } },
-                { "daysOfWeek", n => { DaysOfWeek = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DayOfWeekObject>()?.AsList(); } },
-                { "firstDayOfWeek", n => { FirstDayOfWeek = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DayOfWeekObject>(); } },
-                { "index", n => { Index = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WeekIndex>(); } },
+                { "daysOfWeek", n => { DaysOfWeek = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DayOfWeekObject>()?.AsList(); } },
+                { "firstDayOfWeek", n => { FirstDayOfWeek = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DayOfWeekObject>(); } },
+                { "index", n => { Index = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WeekIndex>(); } },
                 { "interval", n => { Interval = n.GetIntValue(); } },
                 { "month", n => { Month = n.GetIntValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.RecurrencePatternType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.RecurrencePatternType>(); } },
             };
         }
         /// <summary>
@@ -85,13 +85,13 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteIntValue("dayOfMonth", DayOfMonth);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DayOfWeekObject>("daysOfWeek", DaysOfWeek);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.DayOfWeekObject>("firstDayOfWeek", FirstDayOfWeek);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.WeekIndex>("index", Index);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DayOfWeekObject>("daysOfWeek", DaysOfWeek);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.DayOfWeekObject>("firstDayOfWeek", FirstDayOfWeek);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.WeekIndex>("index", Index);
             writer.WriteIntValue("interval", Interval);
             writer.WriteIntValue("month", Month);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.RecurrencePatternType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.RecurrencePatternType>("type", Type);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

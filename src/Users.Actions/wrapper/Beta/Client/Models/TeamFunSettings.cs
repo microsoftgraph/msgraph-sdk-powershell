@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -21,7 +21,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>If set to true, enables users to include stickers and memes.</summary>
         public bool? AllowStickersAndMemes { get; set; }
         /// <summary>Giphy content rating. The possible values are: moderate, strict.</summary>
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.GiphyRatingType? GiphyContentRating { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.GiphyRatingType? GiphyContentRating { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -31,7 +31,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamFunSettings"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamFunSettings"/> and sets the default values.
         /// </summary>
         public TeamFunSettings()
         {
@@ -40,12 +40,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamFunSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamFunSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamFunSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamFunSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.TeamFunSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.TeamFunSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -58,7 +58,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
                 { "allowCustomMemes", n => { AllowCustomMemes = n.GetBoolValue(); } },
                 { "allowGiphy", n => { AllowGiphy = n.GetBoolValue(); } },
                 { "allowStickersAndMemes", n => { AllowStickersAndMemes = n.GetBoolValue(); } },
-                { "giphyContentRating", n => { GiphyContentRating = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.GiphyRatingType>(); } },
+                { "giphyContentRating", n => { GiphyContentRating = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.GiphyRatingType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
         }
@@ -72,7 +72,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
             writer.WriteBoolValue("allowCustomMemes", AllowCustomMemes);
             writer.WriteBoolValue("allowGiphy", AllowGiphy);
             writer.WriteBoolValue("allowStickersAndMemes", AllowStickersAndMemes);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.GiphyRatingType>("giphyContentRating", GiphyContentRating);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.GiphyRatingType>("giphyContentRating", GiphyContentRating);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);
         }

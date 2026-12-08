@@ -6,7 +6,7 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -18,10 +18,10 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>The certificate property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorCertificateInfo? Certificate { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorCertificateInfo? Certificate { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorCertificateInfo Certificate { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorCertificateInfo Certificate { get; set; }
 #endif
         /// <summary>Specifies the domain or hostname evaluated during the security assessment.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -78,7 +78,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>Specifies the date of the last publicly reported data breach or security incident related to the application, if known.</summary>
         public Date? LastBreachDate { get; set; }
         /// <summary>The latestValidSSL property</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.SslVersion? LatestValidSSL { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SslVersion? LatestValidSSL { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -88,11 +88,11 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The passwordPolicy property</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.PasswordPolicy? PasswordPolicy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PasswordPolicy? PasswordPolicy { get; set; }
         /// <summary>The restEncryptionType property</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.RestEncryptionType? RestEncryptionType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.RestEncryptionType? RestEncryptionType { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorSecurityInfo"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorSecurityInfo"/> and sets the default values.
         /// </summary>
         public ApplicationRiskFactorSecurityInfo()
         {
@@ -101,12 +101,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorSecurityInfo"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorSecurityInfo"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorSecurityInfo CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorSecurityInfo CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorSecurityInfo();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorSecurityInfo();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -116,7 +116,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "certificate", n => { Certificate = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorCertificateInfo>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorCertificateInfo.CreateFromDiscriminatorValue); } },
+                { "certificate", n => { Certificate = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorCertificateInfo>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorCertificateInfo.CreateFromDiscriminatorValue); } },
                 { "domainToCheck", n => { DomainToCheck = n.GetStringValue(); } },
                 { "hasAdminAuditTrail", n => { HasAdminAuditTrail = n.GetBoolValue(); } },
                 { "hasAnonymousUsage", n => { HasAnonymousUsage = n.GetBoolValue(); } },
@@ -138,10 +138,10 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
                 { "isDrownVulnerable", n => { IsDrownVulnerable = n.GetBoolValue(); } },
                 { "isHeartbleedProof", n => { IsHeartbleedProof = n.GetBoolValue(); } },
                 { "lastBreachDate", n => { LastBreachDate = n.GetDateValue(); } },
-                { "latestValidSSL", n => { LatestValidSSL = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SslVersion>(); } },
+                { "latestValidSSL", n => { LatestValidSSL = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SslVersion>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "passwordPolicy", n => { PasswordPolicy = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.PasswordPolicy>(); } },
-                { "restEncryptionType", n => { RestEncryptionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.RestEncryptionType>(); } },
+                { "passwordPolicy", n => { PasswordPolicy = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PasswordPolicy>(); } },
+                { "restEncryptionType", n => { RestEncryptionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.RestEncryptionType>(); } },
             };
         }
         /// <summary>
@@ -151,7 +151,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorCertificateInfo>("certificate", Certificate);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorCertificateInfo>("certificate", Certificate);
             writer.WriteStringValue("domainToCheck", DomainToCheck);
             writer.WriteBoolValue("hasAdminAuditTrail", HasAdminAuditTrail);
             writer.WriteBoolValue("hasAnonymousUsage", HasAnonymousUsage);
@@ -173,10 +173,10 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             writer.WriteBoolValue("isDrownVulnerable", IsDrownVulnerable);
             writer.WriteBoolValue("isHeartbleedProof", IsHeartbleedProof);
             writer.WriteDateValue("lastBreachDate", LastBreachDate);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.SslVersion>("latestValidSSL", LatestValidSSL);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.SslVersion>("latestValidSSL", LatestValidSSL);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.PasswordPolicy>("passwordPolicy", PasswordPolicy);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.RestEncryptionType>("restEncryptionType", RestEncryptionType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.PasswordPolicy>("passwordPolicy", PasswordPolicy);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.RestEncryptionType>("restEncryptionType", RestEncryptionType);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

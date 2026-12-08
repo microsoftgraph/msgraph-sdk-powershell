@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -31,11 +31,11 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         public string OdataType { get; set; }
 #endif
         /// <summary>The previewState property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.SkillPreviewState? PreviewState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.SkillPreviewState? PreviewState { get; set; }
         /// <summary>The type property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationResultType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationResultType? Type { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationResult"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationResult"/> and sets the default values.
         /// </summary>
         public EvaluationResult()
         {
@@ -44,12 +44,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationResult"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationResult"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationResult CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationResult CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationResult();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationResult();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -61,8 +61,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
             {
                 { "content", n => { Content = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "previewState", n => { PreviewState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.SkillPreviewState>(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationResultType>(); } },
+                { "previewState", n => { PreviewState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.SkillPreviewState>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationResultType>(); } },
             };
         }
         /// <summary>
@@ -74,8 +74,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCop
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("content", Content);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.SkillPreviewState>("previewState", PreviewState);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.SecurityCopilot.EvaluationResultType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.SkillPreviewState>("previewState", PreviewState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.SecurityCopilot.EvaluationResultType>("type", Type);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

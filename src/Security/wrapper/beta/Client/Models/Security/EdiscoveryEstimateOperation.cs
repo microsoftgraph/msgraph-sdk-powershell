@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EdiscoveryEstimateOperation : global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.CaseOperation, IParsable
+    public partial class EdiscoveryEstimateOperation : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.CaseOperation, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The estimated count of items for the search that matched the content query.</summary>
@@ -21,23 +21,23 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Contains the properties for report file metadata, including downloadUrl, fileName, and size.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ReportFileMetadata>? ReportFileMetadata { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ReportFileMetadata>? ReportFileMetadata { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ReportFileMetadata> ReportFileMetadata { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ReportFileMetadata> ReportFileMetadata { get; set; }
 #endif
         /// <summary>eDiscovery search.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoverySearch? Search { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoverySearch? Search { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoverySearch Search { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoverySearch Search { get; set; }
 #endif
         /// <summary>The number of mailboxes that had search hits.</summary>
         public int? SiteCount { get; set; }
         /// <summary>The options to generate statistics. The possible values are: includeRefiners, includeQueryStats, includeUnindexedStats, advancedIndexing, locationsWithoutHits, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.StatisticsOptions? StatisticsOptions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.StatisticsOptions? StatisticsOptions { get; set; }
         /// <summary>The estimated count of unindexed items for the collection.</summary>
         public long? UnindexedItemCount { get; set; }
         /// <summary>The estimated size of unindexed items for the collection.</summary>
@@ -45,12 +45,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryEstimateOperation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryEstimateOperation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryEstimateOperation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryEstimateOperation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoveryEstimateOperation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoveryEstimateOperation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,10 +63,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "indexedItemCount", n => { IndexedItemCount = n.GetLongValue(); } },
                 { "indexedItemsSize", n => { IndexedItemsSize = n.GetLongValue(); } },
                 { "mailboxCount", n => { MailboxCount = n.GetIntValue(); } },
-                { "reportFileMetadata", n => { ReportFileMetadata = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ReportFileMetadata>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ReportFileMetadata.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "search", n => { Search = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoverySearch>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoverySearch.CreateFromDiscriminatorValue); } },
+                { "reportFileMetadata", n => { ReportFileMetadata = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ReportFileMetadata>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ReportFileMetadata.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "search", n => { Search = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoverySearch>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoverySearch.CreateFromDiscriminatorValue); } },
                 { "siteCount", n => { SiteCount = n.GetIntValue(); } },
-                { "statisticsOptions", n => { StatisticsOptions = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.StatisticsOptions>(); } },
+                { "statisticsOptions", n => { StatisticsOptions = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.StatisticsOptions>(); } },
                 { "unindexedItemCount", n => { UnindexedItemCount = n.GetLongValue(); } },
                 { "unindexedItemsSize", n => { UnindexedItemsSize = n.GetLongValue(); } },
             };
@@ -82,10 +82,10 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteLongValue("indexedItemCount", IndexedItemCount);
             writer.WriteLongValue("indexedItemsSize", IndexedItemsSize);
             writer.WriteIntValue("mailboxCount", MailboxCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.ReportFileMetadata>("reportFileMetadata", ReportFileMetadata);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EdiscoverySearch>("search", Search);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.ReportFileMetadata>("reportFileMetadata", ReportFileMetadata);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EdiscoverySearch>("search", Search);
             writer.WriteIntValue("siteCount", SiteCount);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.StatisticsOptions>("statisticsOptions", StatisticsOptions);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.StatisticsOptions>("statisticsOptions", StatisticsOptions);
             writer.WriteLongValue("unindexedItemCount", UnindexedItemCount);
             writer.WriteLongValue("unindexedItemsSize", UnindexedItemsSize);
         }

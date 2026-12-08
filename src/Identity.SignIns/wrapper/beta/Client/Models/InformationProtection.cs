@@ -5,70 +5,70 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class InformationProtection : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class InformationProtection : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The bitlocker property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Bitlocker? Bitlocker { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Bitlocker? Bitlocker { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Bitlocker Bitlocker { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Bitlocker Bitlocker { get; set; }
 #endif
         /// <summary>The dataLossPreventionPolicies property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DataLossPreventionPolicy>? DataLossPreventionPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DataLossPreventionPolicy>? DataLossPreventionPolicies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DataLossPreventionPolicy> DataLossPreventionPolicies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DataLossPreventionPolicy> DataLossPreventionPolicies { get; set; }
 #endif
         /// <summary>The policy property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InformationProtectionPolicy? Policy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InformationProtectionPolicy? Policy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InformationProtectionPolicy Policy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InformationProtectionPolicy Policy { get; set; }
 #endif
         /// <summary>The sensitivityLabels property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SensitivityLabel>? SensitivityLabels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SensitivityLabel>? SensitivityLabels { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SensitivityLabel> SensitivityLabels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SensitivityLabel> SensitivityLabels { get; set; }
 #endif
         /// <summary>The sensitivityPolicySettings property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SensitivityPolicySettings? SensitivityPolicySettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SensitivityPolicySettings? SensitivityPolicySettings { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SensitivityPolicySettings SensitivityPolicySettings { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SensitivityPolicySettings SensitivityPolicySettings { get; set; }
 #endif
         /// <summary>The threatAssessmentRequests property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ThreatAssessmentRequest>? ThreatAssessmentRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ThreatAssessmentRequest>? ThreatAssessmentRequests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ThreatAssessmentRequest> ThreatAssessmentRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ThreatAssessmentRequest> ThreatAssessmentRequests { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InformationProtection"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InformationProtection"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InformationProtection CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InformationProtection CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InformationProtection();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InformationProtection();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -78,12 +78,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "bitlocker", n => { Bitlocker = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Bitlocker>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Bitlocker.CreateFromDiscriminatorValue); } },
-                { "dataLossPreventionPolicies", n => { DataLossPreventionPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DataLossPreventionPolicy>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DataLossPreventionPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "policy", n => { Policy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InformationProtectionPolicy>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InformationProtectionPolicy.CreateFromDiscriminatorValue); } },
-                { "sensitivityLabels", n => { SensitivityLabels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SensitivityLabel>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SensitivityLabel.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "sensitivityPolicySettings", n => { SensitivityPolicySettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SensitivityPolicySettings>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SensitivityPolicySettings.CreateFromDiscriminatorValue); } },
-                { "threatAssessmentRequests", n => { ThreatAssessmentRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ThreatAssessmentRequest>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ThreatAssessmentRequest.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "bitlocker", n => { Bitlocker = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Bitlocker>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Bitlocker.CreateFromDiscriminatorValue); } },
+                { "dataLossPreventionPolicies", n => { DataLossPreventionPolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DataLossPreventionPolicy>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DataLossPreventionPolicy.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "policy", n => { Policy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InformationProtectionPolicy>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InformationProtectionPolicy.CreateFromDiscriminatorValue); } },
+                { "sensitivityLabels", n => { SensitivityLabels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SensitivityLabel>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SensitivityLabel.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sensitivityPolicySettings", n => { SensitivityPolicySettings = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SensitivityPolicySettings>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SensitivityPolicySettings.CreateFromDiscriminatorValue); } },
+                { "threatAssessmentRequests", n => { ThreatAssessmentRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ThreatAssessmentRequest>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ThreatAssessmentRequest.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -94,12 +94,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Bitlocker>("bitlocker", Bitlocker);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DataLossPreventionPolicy>("dataLossPreventionPolicies", DataLossPreventionPolicies);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.InformationProtectionPolicy>("policy", Policy);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SensitivityLabel>("sensitivityLabels", SensitivityLabels);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.SensitivityPolicySettings>("sensitivityPolicySettings", SensitivityPolicySettings);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ThreatAssessmentRequest>("threatAssessmentRequests", ThreatAssessmentRequests);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Bitlocker>("bitlocker", Bitlocker);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DataLossPreventionPolicy>("dataLossPreventionPolicies", DataLossPreventionPolicies);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.InformationProtectionPolicy>("policy", Policy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SensitivityLabel>("sensitivityLabels", SensitivityLabels);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.SensitivityPolicySettings>("sensitivityPolicySettings", SensitivityPolicySettings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ThreatAssessmentRequest>("threatAssessmentRequests", ThreatAssessmentRequests);
         }
     }
 }

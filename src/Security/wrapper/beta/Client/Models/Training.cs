@@ -5,22 +5,22 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Training : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class Training : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The training availability status. The possible values are: unknown, notAvailable, available, archive, delete, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingAvailabilityStatus? AvailabilityStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingAvailabilityStatus? AvailabilityStatus { get; set; }
         /// <summary>The identity of the user who created the training.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity CreatedBy { get; set; }
 #endif
         /// <summary>The date and time when the training was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -55,23 +55,23 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>Details about the language used in the training.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingLanguageDetail>? LanguageDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingLanguageDetail>? LanguageDetails { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingLanguageDetail> LanguageDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingLanguageDetail> LanguageDetails { get; set; }
 #endif
         /// <summary>The identity of the user who last modified the training.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity LastModifiedBy { get; set; }
 #endif
         /// <summary>The date and time when the training was last modified. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>The source of the training content. The possible values are: unknown, global, tenant, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationContentSource? Source { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationContentSource? Source { get; set; }
         /// <summary>The supported locales for content for the associated training.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -89,16 +89,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public List<string> Tags { get; set; }
 #endif
         /// <summary>The type of training. The possible values are: unknown, phishing, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingType? Type { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingType? Type { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Training"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Training"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Training CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Training CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Training();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Training();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -108,21 +108,21 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "availabilityStatus", n => { AvailabilityStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingAvailabilityStatus>(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
+                { "availabilityStatus", n => { AvailabilityStatus = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingAvailabilityStatus>(); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "customUrl", n => { CustomUrl = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "durationInMinutes", n => { DurationInMinutes = n.GetIntValue(); } },
                 { "hasEvaluation", n => { HasEvaluation = n.GetBoolValue(); } },
-                { "languageDetails", n => { LanguageDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingLanguageDetail>(global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingLanguageDetail.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
+                { "languageDetails", n => { LanguageDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingLanguageDetail>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingLanguageDetail.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "source", n => { Source = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationContentSource>(); } },
+                { "source", n => { Source = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationContentSource>(); } },
                 { "supportedLocales", n => { SupportedLocales = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "tags", n => { Tags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingType>(); } },
+                { "type", n => { Type = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingType>(); } },
             };
         }
         /// <summary>
@@ -133,21 +133,21 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingAvailabilityStatus>("availabilityStatus", AvailabilityStatus);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>("createdBy", CreatedBy);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingAvailabilityStatus>("availabilityStatus", AvailabilityStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("customUrl", CustomUrl);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteIntValue("durationInMinutes", DurationInMinutes);
             writer.WriteBoolValue("hasEvaluation", HasEvaluation);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingLanguageDetail>("languageDetails", LanguageDetails);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.EmailIdentity>("lastModifiedBy", LastModifiedBy);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingLanguageDetail>("languageDetails", LanguageDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.EmailIdentity>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SimulationContentSource>("source", Source);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SimulationContentSource>("source", Source);
             writer.WriteCollectionOfPrimitiveValues<string>("supportedLocales", SupportedLocales);
             writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.TrainingType>("type", Type);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TrainingType>("type", Type);
         }
     }
 }

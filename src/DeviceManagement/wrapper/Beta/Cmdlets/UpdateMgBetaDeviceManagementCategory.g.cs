@@ -1,0 +1,72 @@
+#nullable enable
+
+using System;
+using System.Linq;
+using System.Management.Automation;
+using System.Net.Http;
+using Microsoft.Graph.Wrapper.Runtime;
+using Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client;
+using Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models;
+using Microsoft.Kiota.Abstractions.Authentication;
+using Microsoft.Kiota.Http.HttpClientLibrary;
+
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement
+{
+    [GraphRoute("PATCH", "/deviceManagement/categories/{deviceManagementSettingCategory-id}")]
+    [Cmdlet(VerbsData.Update, "MgBetaDeviceManagementCategory", SupportsShouldProcess = true, ConfirmImpact = ConfirmImpact.Medium)]
+    [OutputType(typeof(Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagementSettingCategory))]
+    public class UpdateMgBetaDeviceManagementCategoryCommand : GraphClientCmdlet
+    {
+        [Parameter(Mandatory = true, Position = 0)]
+        public string DeviceManagementSettingCategoryId { get; set; } = string.Empty;
+
+        [Parameter(Mandatory = false)]
+        public string? DisplayName { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public bool? HasRequiredSetting { get; set; }
+
+
+
+
+
+
+
+        protected override void ProcessRecord()
+        {
+            if (!ShouldProcess(DeviceManagementSettingCategoryId, "Update"))
+                return;
+
+            var body = new Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagementSettingCategory();
+
+    if (this.IsParameterBound(nameof(DisplayName)))
+        body.DisplayName = DisplayName;
+
+    if (this.IsParameterBound(nameof(HasRequiredSetting)))
+        body.HasRequiredSetting = HasRequiredSetting;
+
+
+
+        var requestAdapter = GetRequestAdapter("beta");
+        var client = new ApiClient(requestAdapter);
+
+            Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceManagementSettingCategory? result;
+            try
+            {
+                result = client.DeviceManagement.Categories[DeviceManagementSettingCategoryId].PatchAsync(body, requestConfiguration =>
+                {
+
+                        AddRequestHeaders(requestConfiguration.Headers);
+                }).GetAwaiter().GetResult();
+            }
+            catch (Exception ex) when (ex is not PipelineStoppedException && ex is not OperationCanceledException)
+            {
+                ThrowGraphRequestFailed(ex, DeviceManagementSettingCategoryId);
+                return;
+            }
+
+            if (result is not null)
+                WriteObject(result);
+        }
+    }
+}

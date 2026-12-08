@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     /// <summary>
     /// Object representing a link to troubleshooting information, the link could be to the Azure Portal or a Microsoft doc.
@@ -40,7 +40,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         public string Text { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.DeviceManagementTroubleshootingErrorResource"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.DeviceManagementTroubleshootingErrorResource"/> and sets the default values.
         /// </summary>
         public DeviceManagementTroubleshootingErrorResource()
         {
@@ -49,12 +49,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.DeviceManagementTroubleshootingErrorResource"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.DeviceManagementTroubleshootingErrorResource"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Education.Client.Models.DeviceManagementTroubleshootingErrorResource CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.DeviceManagementTroubleshootingErrorResource CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.DeviceManagementTroubleshootingErrorResource();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.DeviceManagementTroubleshootingErrorResource();
         }
         /// <summary>
         /// The deserialization information for the current model

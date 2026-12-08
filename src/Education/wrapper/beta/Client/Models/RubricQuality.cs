@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,18 +17,18 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>The collection of criteria for this rubric quality.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.RubricCriterion>? Criteria { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RubricCriterion>? Criteria { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Education.Client.Models.RubricCriterion> Criteria { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RubricCriterion> Criteria { get; set; }
 #endif
         /// <summary>The description of this rubric quality.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationItemBody? Description { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationItemBody? Description { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationItemBody Description { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationItemBody Description { get; set; }
 #endif
         /// <summary>The name of this rubric quality.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -57,7 +57,7 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>If present, a numerical weight for this quality.  Weights must add up to 100.</summary>
         public float? Weight { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.RubricQuality"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RubricQuality"/> and sets the default values.
         /// </summary>
         public RubricQuality()
         {
@@ -66,12 +66,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.RubricQuality"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RubricQuality"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Education.Client.Models.RubricQuality CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RubricQuality CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.RubricQuality();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RubricQuality();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -81,8 +81,8 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "criteria", n => { Criteria = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.RubricCriterion>(global::Microsoft.Graph.PowerShell.Education.Client.Models.RubricCriterion.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "description", n => { Description = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationItemBody>(global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationItemBody.CreateFromDiscriminatorValue); } },
+                { "criteria", n => { Criteria = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RubricCriterion>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RubricCriterion.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "description", n => { Description = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationItemBody>(global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationItemBody.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "qualityId", n => { QualityId = n.GetStringValue(); } },
@@ -96,8 +96,8 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Education.Client.Models.RubricCriterion>("criteria", Criteria);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationItemBody>("description", Description);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.RubricCriterion>("criteria", Criteria);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationItemBody>("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("qualityId", QualityId);

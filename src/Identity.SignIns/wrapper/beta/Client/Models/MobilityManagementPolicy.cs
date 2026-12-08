@@ -5,15 +5,15 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class MobilityManagementPolicy : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class MobilityManagementPolicy : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Indicates the user scope of the mobility management policy. The possible values are: none, all, selected.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PolicyScope? AppliesTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PolicyScope? AppliesTo { get; set; }
         /// <summary>Compliance URL of the mobility management application.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -49,10 +49,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Microsoft Entra groups under the scope of the mobility management application if appliesTo is selected</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Group>? IncludedGroups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Group>? IncludedGroups { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Group> IncludedGroups { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Group> IncludedGroups { get; set; }
 #endif
         /// <summary>Whether policy is valid. Invalid policies may not be updated and should be deleted.</summary>
         public bool? IsValid { get; set; }
@@ -67,17 +67,17 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MobilityManagementPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MobilityManagementPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MobilityManagementPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MobilityManagementPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.mobileAppManagementPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MobileAppManagementPolicy(),
-                "#microsoft.graph.mobileDeviceManagementPolicy" => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MobileDeviceManagementPolicy(),
-                _ => new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.MobilityManagementPolicy(),
+                "#microsoft.graph.mobileAppManagementPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MobileAppManagementPolicy(),
+                "#microsoft.graph.mobileDeviceManagementPolicy" => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MobileDeviceManagementPolicy(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.MobilityManagementPolicy(),
             };
         }
         /// <summary>
@@ -88,12 +88,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "appliesTo", n => { AppliesTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PolicyScope>(); } },
+                { "appliesTo", n => { AppliesTo = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PolicyScope>(); } },
                 { "complianceUrl", n => { ComplianceUrl = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "discoveryUrl", n => { DiscoveryUrl = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "includedGroups", n => { IncludedGroups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Group>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Group.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "includedGroups", n => { IncludedGroups = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Group>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Group.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "isValid", n => { IsValid = n.GetBoolValue(); } },
                 { "termsOfUseUrl", n => { TermsOfUseUrl = n.GetStringValue(); } },
             };
@@ -106,12 +106,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PolicyScope>("appliesTo", AppliesTo);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PolicyScope>("appliesTo", AppliesTo);
             writer.WriteStringValue("complianceUrl", ComplianceUrl);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("discoveryUrl", DiscoveryUrl);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Group>("includedGroups", IncludedGroups);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Group>("includedGroups", IncludedGroups);
             writer.WriteBoolValue("isValid", IsValid);
             writer.WriteStringValue("termsOfUseUrl", TermsOfUseUrl);
         }

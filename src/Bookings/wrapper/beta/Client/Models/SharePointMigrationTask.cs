@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SharePointMigrationTask : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Entity, IParsable
+    public partial class SharePointMigrationTask : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The error property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError? Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError? Error { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError Error { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError Error { get; set; }
 #endif
         /// <summary>Date and time when the sharePointMigrationTask ended, if available. The task might complete successfully or fail, but it ends at that time. Read-only. Only on OneDrive and SharePoint. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? FinishedDateTime { get; set; }
@@ -27,24 +27,24 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>The parameters property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointMigrationTaskParameters? Parameters { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointMigrationTaskParameters? Parameters { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointMigrationTaskParameters Parameters { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointMigrationTaskParameters Parameters { get; set; }
 #endif
         /// <summary>Date and time when the sharePointMigrationTask started, if available. Read-only. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? StartedDateTime { get; set; }
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointMigrationTaskStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointMigrationTaskStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointMigrationTask"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointMigrationTask"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointMigrationTask CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointMigrationTask CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointMigrationTask();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointMigrationTask();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -54,12 +54,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
+                { "error", n => { Error = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError.CreateFromDiscriminatorValue); } },
                 { "finishedDateTime", n => { FinishedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastUpdatedDateTime", n => { LastUpdatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "parameters", n => { Parameters = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointMigrationTaskParameters>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointMigrationTaskParameters.CreateFromDiscriminatorValue); } },
+                { "parameters", n => { Parameters = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointMigrationTaskParameters>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointMigrationTaskParameters.CreateFromDiscriminatorValue); } },
                 { "startedDateTime", n => { StartedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointMigrationTaskStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointMigrationTaskStatus>(); } },
             };
         }
         /// <summary>
@@ -70,12 +70,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PublicError>("error", Error);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PublicError>("error", Error);
             writer.WriteDateTimeOffsetValue("finishedDateTime", FinishedDateTime);
             writer.WriteDateTimeOffsetValue("lastUpdatedDateTime", LastUpdatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointMigrationTaskParameters>("parameters", Parameters);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointMigrationTaskParameters>("parameters", Parameters);
             writer.WriteDateTimeOffsetValue("startedDateTime", StartedDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.SharePointMigrationTaskStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.SharePointMigrationTaskStatus>("status", Status);
         }
     }
 }

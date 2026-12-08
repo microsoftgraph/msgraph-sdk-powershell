@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Room : global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Place, IParsable
+    public partial class Room : global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Place, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The name of the audio device that is available in the room.</summary>
@@ -21,7 +21,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         public string AudioDeviceName { get; set; }
 #endif
         /// <summary>Specifies how the room can be booked. The possible values are:unknown - Unspecified booking behavior. We don&apos;t recommend that you use this value.standard - Available for general booking.reserved - Reserved for specific users or purposes.</summary>
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.BookingType? BookingType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.BookingType? BookingType { get; set; }
         /// <summary>The name or identifier of the building where the room is located.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -69,7 +69,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         public string Nickname { get; set; }
 #endif
         /// <summary>The teamsEnabledState property</summary>
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceFeatureEnablement? TeamsEnabledState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceFeatureEnablement? TeamsEnabledState { get; set; }
         /// <summary>The name of the video device that is available in the room.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -79,7 +79,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         public string VideoDeviceName { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Room"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Room"/> and sets the default values.
         /// </summary>
         public Room() : base()
         {
@@ -88,12 +88,12 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Room"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Room"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Room CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Room CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.Room();
+            return new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.Room();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -104,7 +104,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "audioDeviceName", n => { AudioDeviceName = n.GetStringValue(); } },
-                { "bookingType", n => { BookingType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.BookingType>(); } },
+                { "bookingType", n => { BookingType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.BookingType>(); } },
                 { "building", n => { Building = n.GetStringValue(); } },
                 { "capacity", n => { Capacity = n.GetIntValue(); } },
                 { "displayDeviceName", n => { DisplayDeviceName = n.GetStringValue(); } },
@@ -113,7 +113,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
                 { "floorNumber", n => { FloorNumber = n.GetIntValue(); } },
                 { "isTeamsEnabled", n => { IsTeamsEnabled = n.GetBoolValue(); } },
                 { "nickname", n => { Nickname = n.GetStringValue(); } },
-                { "teamsEnabledState", n => { TeamsEnabledState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceFeatureEnablement>(); } },
+                { "teamsEnabledState", n => { TeamsEnabledState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceFeatureEnablement>(); } },
                 { "videoDeviceName", n => { VideoDeviceName = n.GetStringValue(); } },
             };
         }
@@ -126,7 +126,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("audioDeviceName", AudioDeviceName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.BookingType>("bookingType", BookingType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.BookingType>("bookingType", BookingType);
             writer.WriteStringValue("building", Building);
             writer.WriteIntValue("capacity", Capacity);
             writer.WriteStringValue("displayDeviceName", DisplayDeviceName);
@@ -135,7 +135,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
             writer.WriteIntValue("floorNumber", FloorNumber);
             writer.WriteBoolValue("isTeamsEnabled", IsTeamsEnabled);
             writer.WriteStringValue("nickname", Nickname);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.PlaceFeatureEnablement>("teamsEnabledState", TeamsEnabledState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.PlaceFeatureEnablement>("teamsEnabledState", TeamsEnabledState);
             writer.WriteStringValue("videoDeviceName", VideoDeviceName);
         }
     }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         /// <summary>The RefUserMatchTarget for matching a user from the source with a Microsoft Entra user object.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.UserMatchTargetReferenceValue? MatchTarget { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.UserMatchTargetReferenceValue? MatchTarget { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.UserMatchTargetReferenceValue MatchTarget { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.UserMatchTargetReferenceValue MatchTarget { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -35,21 +35,21 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         /// <summary>The roleGroup property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.RoleGroup? RoleGroup { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.RoleGroup? RoleGroup { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.RoleGroup RoleGroup { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.RoleGroup RoleGroup { get; set; }
 #endif
         /// <summary>The sourceIdentifier property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IdentifierTypeReferenceValue? SourceIdentifier { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IdentifierTypeReferenceValue? SourceIdentifier { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IdentifierTypeReferenceValue SourceIdentifier { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IdentifierTypeReferenceValue SourceIdentifier { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.UserMatchingSetting"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.UserMatchingSetting"/> and sets the default values.
         /// </summary>
         public UserMatchingSetting()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.UserMatchingSetting"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.UserMatchingSetting"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.UserMatchingSetting CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.UserMatchingSetting CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.UserMatchingSetting();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.UserMatchingSetting();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,11 +73,11 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "matchTarget", n => { MatchTarget = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.UserMatchTargetReferenceValue>(global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.UserMatchTargetReferenceValue.CreateFromDiscriminatorValue); } },
+                { "matchTarget", n => { MatchTarget = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.UserMatchTargetReferenceValue>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.UserMatchTargetReferenceValue.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "priorityOrder", n => { PriorityOrder = n.GetIntValue(); } },
-                { "roleGroup", n => { RoleGroup = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.RoleGroup>(global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.RoleGroup.CreateFromDiscriminatorValue); } },
-                { "sourceIdentifier", n => { SourceIdentifier = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IdentifierTypeReferenceValue>(global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IdentifierTypeReferenceValue.CreateFromDiscriminatorValue); } },
+                { "roleGroup", n => { RoleGroup = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.RoleGroup>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.RoleGroup.CreateFromDiscriminatorValue); } },
+                { "sourceIdentifier", n => { SourceIdentifier = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IdentifierTypeReferenceValue>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IdentifierTypeReferenceValue.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -87,11 +87,11 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.UserMatchTargetReferenceValue>("matchTarget", MatchTarget);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.UserMatchTargetReferenceValue>("matchTarget", MatchTarget);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteIntValue("priorityOrder", PriorityOrder);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.RoleGroup>("roleGroup", RoleGroup);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IdentifierTypeReferenceValue>("sourceIdentifier", SourceIdentifier);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.RoleGroup>("roleGroup", RoleGroup);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IdentifierTypeReferenceValue>("sourceIdentifier", SourceIdentifier);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

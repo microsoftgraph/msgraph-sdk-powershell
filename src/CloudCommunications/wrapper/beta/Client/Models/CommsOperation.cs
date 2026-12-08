@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CommsOperation : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.Entity, IParsable
+    public partial class CommsOperation : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Unique Client Context string. Max limit is 256 chars.</summary>
@@ -23,42 +23,42 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
         /// <summary>The result information. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ResultInfo? ResultInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ResultInfo? ResultInfo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ResultInfo ResultInfo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ResultInfo ResultInfo { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OperationStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OperationStatus? Status { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommsOperation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommsOperation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommsOperation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommsOperation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.addLargeGalleryViewOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.AddLargeGalleryViewOperation(),
-                "#microsoft.graph.cancelMediaProcessingOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CancelMediaProcessingOperation(),
-                "#microsoft.graph.inviteParticipantsOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.InviteParticipantsOperation(),
-                "#microsoft.graph.muteParticipantOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MuteParticipantOperation(),
-                "#microsoft.graph.muteParticipantsOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.MuteParticipantsOperation(),
-                "#microsoft.graph.playPromptOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.PlayPromptOperation(),
-                "#microsoft.graph.recordOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.RecordOperation(),
-                "#microsoft.graph.sendDtmfTonesOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.SendDtmfTonesOperation(),
-                "#microsoft.graph.startHoldMusicOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.StartHoldMusicOperation(),
-                "#microsoft.graph.startRecordingOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.StartRecordingOperation(),
-                "#microsoft.graph.startTranscriptionOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.StartTranscriptionOperation(),
-                "#microsoft.graph.stopHoldMusicOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.StopHoldMusicOperation(),
-                "#microsoft.graph.stopRecordingOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.StopRecordingOperation(),
-                "#microsoft.graph.stopTranscriptionOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.StopTranscriptionOperation(),
-                "#microsoft.graph.subscribeToToneOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.SubscribeToToneOperation(),
-                "#microsoft.graph.unmuteParticipantOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.UnmuteParticipantOperation(),
-                "#microsoft.graph.updateRecordingStatusOperation" => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.UpdateRecordingStatusOperation(),
-                _ => new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.CommsOperation(),
+                "#microsoft.graph.addLargeGalleryViewOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.AddLargeGalleryViewOperation(),
+                "#microsoft.graph.cancelMediaProcessingOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CancelMediaProcessingOperation(),
+                "#microsoft.graph.inviteParticipantsOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.InviteParticipantsOperation(),
+                "#microsoft.graph.muteParticipantOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MuteParticipantOperation(),
+                "#microsoft.graph.muteParticipantsOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.MuteParticipantsOperation(),
+                "#microsoft.graph.playPromptOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.PlayPromptOperation(),
+                "#microsoft.graph.recordOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.RecordOperation(),
+                "#microsoft.graph.sendDtmfTonesOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.SendDtmfTonesOperation(),
+                "#microsoft.graph.startHoldMusicOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.StartHoldMusicOperation(),
+                "#microsoft.graph.startRecordingOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.StartRecordingOperation(),
+                "#microsoft.graph.startTranscriptionOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.StartTranscriptionOperation(),
+                "#microsoft.graph.stopHoldMusicOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.StopHoldMusicOperation(),
+                "#microsoft.graph.stopRecordingOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.StopRecordingOperation(),
+                "#microsoft.graph.stopTranscriptionOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.StopTranscriptionOperation(),
+                "#microsoft.graph.subscribeToToneOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.SubscribeToToneOperation(),
+                "#microsoft.graph.unmuteParticipantOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.UnmuteParticipantOperation(),
+                "#microsoft.graph.updateRecordingStatusOperation" => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.UpdateRecordingStatusOperation(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.CommsOperation(),
             };
         }
         /// <summary>
@@ -70,8 +70,8 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "clientContext", n => { ClientContext = n.GetStringValue(); } },
-                { "resultInfo", n => { ResultInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ResultInfo>(global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ResultInfo.CreateFromDiscriminatorValue); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OperationStatus>(); } },
+                { "resultInfo", n => { ResultInfo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ResultInfo>(global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ResultInfo.CreateFromDiscriminatorValue); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OperationStatus>(); } },
             };
         }
         /// <summary>
@@ -83,8 +83,8 @@ namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("clientContext", ClientContext);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.ResultInfo>("resultInfo", ResultInfo);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Models.OperationStatus>("status", Status);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.ResultInfo>("resultInfo", ResultInfo);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Models.OperationStatus>("status", Status);
         }
     }
 }

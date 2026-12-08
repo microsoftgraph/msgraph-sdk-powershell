@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Admin consent information.
@@ -24,11 +24,11 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Admin consent state.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AdminConsentState? ShareAPNSData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AdminConsentState? ShareAPNSData { get; set; }
         /// <summary>Admin consent state.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AdminConsentState? ShareUserExperienceAnalyticsData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AdminConsentState? ShareUserExperienceAnalyticsData { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AdminConsent"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AdminConsent"/> and sets the default values.
         /// </summary>
         public AdminConsent()
         {
@@ -37,12 +37,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AdminConsent"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AdminConsent"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AdminConsent CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AdminConsent CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AdminConsent();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AdminConsent();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -53,8 +53,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "shareAPNSData", n => { ShareAPNSData = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AdminConsentState>(); } },
-                { "shareUserExperienceAnalyticsData", n => { ShareUserExperienceAnalyticsData = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AdminConsentState>(); } },
+                { "shareAPNSData", n => { ShareAPNSData = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AdminConsentState>(); } },
+                { "shareUserExperienceAnalyticsData", n => { ShareUserExperienceAnalyticsData = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AdminConsentState>(); } },
             };
         }
         /// <summary>
@@ -65,8 +65,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AdminConsentState>("shareAPNSData", ShareAPNSData);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AdminConsentState>("shareUserExperienceAnalyticsData", ShareUserExperienceAnalyticsData);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AdminConsentState>("shareAPNSData", ShareAPNSData);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AdminConsentState>("shareUserExperienceAnalyticsData", ShareUserExperienceAnalyticsData);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

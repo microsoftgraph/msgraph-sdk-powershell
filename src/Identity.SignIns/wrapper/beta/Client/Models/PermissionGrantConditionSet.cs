@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PermissionGrantConditionSet : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.Entity, IParsable
+    public partial class PermissionGrantConditionSet : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Set to true to only match on client applications that are Microsoft 365 certified. Set to false to match on any other client app. Default is false.</summary>
@@ -57,7 +57,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public List<string> Permissions { get; set; }
 #endif
         /// <summary>The permission type of the permission being granted. Possible values: application for application permissions (e.g. app roles), or delegated for delegated permissions. The value delegatedUserConsentable indicates delegated permissions which have not been configured by the API publisher to require admin consent—this value may be used in built-in permission grant policies, but cannot be used in custom permission grant policies. Required.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionType? PermissionType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionType? PermissionType { get; set; }
         /// <summary>The appId of the resource application (e.g. the API) for which a permission is being granted, or any to match with any resource application or API. Default is any.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -69,20 +69,20 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The scopeSensitivityLabels property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ScopeSensitivityLabels? ScopeSensitivityLabels { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ScopeSensitivityLabels? ScopeSensitivityLabels { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ScopeSensitivityLabels ScopeSensitivityLabels { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ScopeSensitivityLabels ScopeSensitivityLabels { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantConditionSet"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantConditionSet"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantConditionSet CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantConditionSet CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionGrantConditionSet();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionGrantConditionSet();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -98,10 +98,10 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
                 { "clientApplicationTenantIds", n => { ClientApplicationTenantIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "clientApplicationsFromVerifiedPublisherOnly", n => { ClientApplicationsFromVerifiedPublisherOnly = n.GetBoolValue(); } },
                 { "permissionClassification", n => { PermissionClassification = n.GetStringValue(); } },
-                { "permissionType", n => { PermissionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionType>(); } },
+                { "permissionType", n => { PermissionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionType>(); } },
                 { "permissions", n => { Permissions = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "resourceApplication", n => { ResourceApplication = n.GetStringValue(); } },
-                { "scopeSensitivityLabels", n => { ScopeSensitivityLabels = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ScopeSensitivityLabels>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ScopeSensitivityLabels.CreateFromDiscriminatorValue); } },
+                { "scopeSensitivityLabels", n => { ScopeSensitivityLabels = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ScopeSensitivityLabels>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ScopeSensitivityLabels.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -119,9 +119,9 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             writer.WriteCollectionOfPrimitiveValues<string>("clientApplicationTenantIds", ClientApplicationTenantIds);
             writer.WriteStringValue("permissionClassification", PermissionClassification);
             writer.WriteCollectionOfPrimitiveValues<string>("permissions", Permissions);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PermissionType>("permissionType", PermissionType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PermissionType>("permissionType", PermissionType);
             writer.WriteStringValue("resourceApplication", ResourceApplication);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.ScopeSensitivityLabels>("scopeSensitivityLabels", ScopeSensitivityLabels);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.ScopeSensitivityLabels>("scopeSensitivityLabels", ScopeSensitivityLabels);
         }
     }
 }

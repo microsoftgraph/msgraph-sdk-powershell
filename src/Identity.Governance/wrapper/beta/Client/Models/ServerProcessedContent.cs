@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,42 +17,42 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>A key-value map where keys are string identifiers and values are component ids. SharePoint servers might decide to use this hint to preload the script for corresponding components for performance boost.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>? ComponentDependencies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>? ComponentDependencies { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair> ComponentDependencies { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair> ComponentDependencies { get; set; }
 #endif
         /// <summary>A key-value map where keys are string identifier and values are object of custom key-value pair.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyValuePair>? CustomMetadata { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyValuePair>? CustomMetadata { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyValuePair> CustomMetadata { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyValuePair> CustomMetadata { get; set; }
 #endif
         /// <summary>A key-value map where keys are string identifiers and values are rich text with HTML format. SharePoint servers treat the values as HTML content and run services like safety checks, search index and link fixup on them.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>? HtmlStrings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>? HtmlStrings { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair> HtmlStrings { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair> HtmlStrings { get; set; }
 #endif
         /// <summary>A key-value map where keys are string identifiers and values are image sources. SharePoint servers treat the values as image sources and run services like search index and link fixup on them.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>? ImageSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>? ImageSources { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair> ImageSources { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair> ImageSources { get; set; }
 #endif
         /// <summary>A key-value map where keys are string identifiers and values are links. SharePoint servers treat the values as links and run services like link fixup on them.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>? Links { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>? Links { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair> Links { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair> Links { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -65,13 +65,13 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>A key-value map where keys are string identifiers and values are strings that should be search indexed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>? SearchablePlainTexts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>? SearchablePlainTexts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair> SearchablePlainTexts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair> SearchablePlainTexts { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ServerProcessedContent"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ServerProcessedContent"/> and sets the default values.
         /// </summary>
         public ServerProcessedContent()
         {
@@ -80,12 +80,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ServerProcessedContent"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ServerProcessedContent"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ServerProcessedContent CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ServerProcessedContent CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ServerProcessedContent();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ServerProcessedContent();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -95,13 +95,13 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "componentDependencies", n => { ComponentDependencies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "customMetadata", n => { CustomMetadata = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyValuePair>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "htmlStrings", n => { HtmlStrings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "imageSources", n => { ImageSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "links", n => { Links = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "componentDependencies", n => { ComponentDependencies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "customMetadata", n => { CustomMetadata = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyValuePair>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyValuePair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "htmlStrings", n => { HtmlStrings = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "imageSources", n => { ImageSources = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "links", n => { Links = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "searchablePlainTexts", n => { SearchablePlainTexts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "searchablePlainTexts", n => { SearchablePlainTexts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -111,13 +111,13 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>("componentDependencies", ComponentDependencies);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyValuePair>("customMetadata", CustomMetadata);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>("htmlStrings", HtmlStrings);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>("imageSources", ImageSources);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>("links", Links);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>("componentDependencies", ComponentDependencies);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyValuePair>("customMetadata", CustomMetadata);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>("htmlStrings", HtmlStrings);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>("imageSources", ImageSources);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>("links", Links);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.MetaDataKeyStringPair>("searchablePlainTexts", SearchablePlainTexts);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.MetaDataKeyStringPair>("searchablePlainTexts", SearchablePlainTexts);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

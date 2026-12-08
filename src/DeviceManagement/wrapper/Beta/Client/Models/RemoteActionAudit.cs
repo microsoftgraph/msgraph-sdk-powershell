@@ -5,18 +5,18 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Report of remote actions initiated on the devices belonging to a certain tenant.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class RemoteActionAudit : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class RemoteActionAudit : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Remote actions Intune supports.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAction? Action { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAction? Action { get; set; }
         /// <summary>The actionState property</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ActionState? ActionState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ActionState? ActionState { get; set; }
         /// <summary>BulkAction ID</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -26,7 +26,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string BulkDeviceActionId { get; set; }
 #endif
         /// <summary>Enum type used for DeviceActionCategory</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceActionCategory? DeviceActionCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceActionCategory? DeviceActionCategory { get; set; }
         /// <summary>Intune device name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -80,12 +80,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteActionAudit"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteActionAudit"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteActionAudit CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteActionAudit CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteActionAudit();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteActionAudit();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -95,10 +95,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "action", n => { Action = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAction>(); } },
-                { "actionState", n => { ActionState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ActionState>(); } },
+                { "action", n => { Action = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAction>(); } },
+                { "actionState", n => { ActionState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ActionState>(); } },
                 { "bulkDeviceActionId", n => { BulkDeviceActionId = n.GetStringValue(); } },
-                { "deviceActionCategory", n => { DeviceActionCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceActionCategory>(); } },
+                { "deviceActionCategory", n => { DeviceActionCategory = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceActionCategory>(); } },
                 { "deviceDisplayName", n => { DeviceDisplayName = n.GetStringValue(); } },
                 { "deviceIMEI", n => { DeviceIMEI = n.GetStringValue(); } },
                 { "deviceOwnerUserPrincipalName", n => { DeviceOwnerUserPrincipalName = n.GetStringValue(); } },
@@ -116,10 +116,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.RemoteAction>("action", Action);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ActionState>("actionState", ActionState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.RemoteAction>("action", Action);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ActionState>("actionState", ActionState);
             writer.WriteStringValue("bulkDeviceActionId", BulkDeviceActionId);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DeviceActionCategory>("deviceActionCategory", DeviceActionCategory);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DeviceActionCategory>("deviceActionCategory", DeviceActionCategory);
             writer.WriteStringValue("deviceDisplayName", DeviceDisplayName);
             writer.WriteStringValue("deviceIMEI", DeviceIMEI);
             writer.WriteStringValue("deviceOwnerUserPrincipalName", DeviceOwnerUserPrincipalName);

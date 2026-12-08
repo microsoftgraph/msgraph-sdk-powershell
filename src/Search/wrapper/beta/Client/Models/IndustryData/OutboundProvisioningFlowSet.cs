@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class OutboundProvisioningFlowSet : global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity, IParsable
+    public partial class OutboundProvisioningFlowSet : global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The date and time when the flowSet was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
@@ -25,30 +25,30 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         /// <summary>The collection of provisioning filters applicable to all the flows under the given flowSet.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.Filter? Filter { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.Filter? Filter { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.Filter Filter { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.Filter Filter { get; set; }
 #endif
         /// <summary>The date and time when the flowSet was most recently changed. The timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; private set; }
         /// <summary>A flow that provisions relevant records of a given entity type in the Microsoft 365 tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.ProvisioningFlow>? ProvisioningFlows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.ProvisioningFlow>? ProvisioningFlows { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.ProvisioningFlow> ProvisioningFlows { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.ProvisioningFlow> ProvisioningFlows { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.OutboundProvisioningFlowSet"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.OutboundProvisioningFlowSet"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.OutboundProvisioningFlowSet CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.OutboundProvisioningFlowSet CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.OutboundProvisioningFlowSet();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.OutboundProvisioningFlowSet();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -60,9 +60,9 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
             {
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "filter", n => { Filter = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.Filter>(global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.Filter.CreateFromDiscriminatorValue); } },
+                { "filter", n => { Filter = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.Filter>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.Filter.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "provisioningFlows", n => { ProvisioningFlows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.ProvisioningFlow>(global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.ProvisioningFlow.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "provisioningFlows", n => { ProvisioningFlows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.ProvisioningFlow>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.ProvisioningFlow.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -74,8 +74,8 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.Filter>("filter", Filter);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.ProvisioningFlow>("provisioningFlows", ProvisioningFlows);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.Filter>("filter", Filter);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.ProvisioningFlow>("provisioningFlows", ProvisioningFlows);
         }
     }
 }

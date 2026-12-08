@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,14 +15,14 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The dataRetention property</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.DataRetentionLevel? DataRetention { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DataRetentionLevel? DataRetention { get; set; }
         /// <summary>The gdpr property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfoGdpr? Gdpr { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfoGdpr? Gdpr { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfoGdpr Gdpr { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfoGdpr Gdpr { get; set; }
 #endif
         /// <summary>Indicates whether customers maintain ownership and control of their data processed or stored by the application.</summary>
         public bool? HasDataOwnership { get; set; }
@@ -37,7 +37,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfo"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfo"/> and sets the default values.
         /// </summary>
         public ApplicationRiskFactorLegalInfo()
         {
@@ -46,12 +46,12 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfo"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfo"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfo CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfo CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfo();
+            return new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfo();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -61,8 +61,8 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "dataRetention", n => { DataRetention = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.DataRetentionLevel>(); } },
-                { "gdpr", n => { Gdpr = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfoGdpr>(global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfoGdpr.CreateFromDiscriminatorValue); } },
+                { "dataRetention", n => { DataRetention = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DataRetentionLevel>(); } },
+                { "gdpr", n => { Gdpr = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfoGdpr>(global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfoGdpr.CreateFromDiscriminatorValue); } },
                 { "hasDataOwnership", n => { HasDataOwnership = n.GetBoolValue(); } },
                 { "hasDmca", n => { HasDmca = n.GetBoolValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
@@ -75,8 +75,8 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.DataRetentionLevel>("dataRetention", DataRetention);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ApplicationRiskFactorLegalInfoGdpr>("gdpr", Gdpr);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.DataRetentionLevel>("dataRetention", DataRetention);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ApplicationRiskFactorLegalInfoGdpr>("gdpr", Gdpr);
             writer.WriteBoolValue("hasDataOwnership", HasDataOwnership);
             writer.WriteBoolValue("hasDmca", HasDmca);
             writer.WriteStringValue("@odata.type", OdataType);

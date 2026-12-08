@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     /// <summary>
     /// Security baseline state for a device.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class SecurityBaselineState : global::Microsoft.Graph.PowerShell.Teams.Client.Models.Entity, IParsable
+    public partial class SecurityBaselineState : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Entity, IParsable
     {
         /// <summary>The display name of the security baseline</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -32,13 +32,13 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>The security baseline state for different settings for a device</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SecurityBaselineSettingState>? SettingStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SecurityBaselineSettingState>? SettingStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SecurityBaselineSettingState> SettingStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SecurityBaselineSettingState> SettingStates { get; set; }
 #endif
         /// <summary>Security Baseline Compliance State</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.SecurityBaselineComplianceState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SecurityBaselineComplianceState? State { get; set; }
         /// <summary>User Principal Name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -50,12 +50,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.SecurityBaselineState"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SecurityBaselineState"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.SecurityBaselineState CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SecurityBaselineState CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.SecurityBaselineState();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SecurityBaselineState();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,8 +67,8 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
                 { "securityBaselineTemplateId", n => { SecurityBaselineTemplateId = n.GetStringValue(); } },
-                { "settingStates", n => { SettingStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SecurityBaselineSettingState>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.SecurityBaselineSettingState.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SecurityBaselineComplianceState>(); } },
+                { "settingStates", n => { SettingStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SecurityBaselineSettingState>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SecurityBaselineSettingState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SecurityBaselineComplianceState>(); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
             };
         }
@@ -82,8 +82,8 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
             writer.WriteStringValue("securityBaselineTemplateId", SecurityBaselineTemplateId);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SecurityBaselineSettingState>("settingStates", SettingStates);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.SecurityBaselineComplianceState>("state", State);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SecurityBaselineSettingState>("settingStates", SettingStates);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.SecurityBaselineComplianceState>("state", State);
             writer.WriteStringValue("userPrincipalName", UserPrincipalName);
         }
     }

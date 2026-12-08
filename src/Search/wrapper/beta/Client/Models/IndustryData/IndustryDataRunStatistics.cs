@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,20 +15,20 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         /// <summary>The collection of statistics for each activity included in this run.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataActivityStatistics>? ActivityStatistics { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataActivityStatistics>? ActivityStatistics { get; private set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataActivityStatistics> ActivityStatistics { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataActivityStatistics> ActivityStatistics { get; private set; }
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The aggregate statistics for all inbound flows.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.AggregatedInboundStatistics? InboundTotals { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.AggregatedInboundStatistics? InboundTotals { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.AggregatedInboundStatistics InboundTotals { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.AggregatedInboundStatistics InboundTotals { get; private set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -47,9 +47,9 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         public string RunId { get; private set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataRunStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataRunStatus? Status { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataRunStatistics"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataRunStatistics"/> and sets the default values.
         /// </summary>
         public IndustryDataRunStatistics()
         {
@@ -58,12 +58,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataRunStatistics"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataRunStatistics"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataRunStatistics CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataRunStatistics CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataRunStatistics();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataRunStatistics();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,11 +73,11 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "activityStatistics", n => { ActivityStatistics = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataActivityStatistics>(global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataActivityStatistics.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "inboundTotals", n => { InboundTotals = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.AggregatedInboundStatistics>(global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.AggregatedInboundStatistics.CreateFromDiscriminatorValue); } },
+                { "activityStatistics", n => { ActivityStatistics = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataActivityStatistics>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataActivityStatistics.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "inboundTotals", n => { InboundTotals = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.AggregatedInboundStatistics>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.AggregatedInboundStatistics.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "runId", n => { RunId = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataRunStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataRunStatus>(); } },
             };
         }
         /// <summary>
@@ -88,7 +88,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.IndustryDataRunStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.IndustryDataRunStatus>("status", Status);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

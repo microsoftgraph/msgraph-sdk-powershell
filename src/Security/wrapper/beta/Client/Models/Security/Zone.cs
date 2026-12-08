@@ -5,29 +5,29 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     /// <summary>
     /// A security zone grouping cloud environments under a common posture boundary.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class Zone : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class Zone : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     {
         /// <summary>Environment count summaries by type. Read-only. Supports $filter (eq) on the kind property. For example, $filter=aggregations/any(a: a/kind eq &apos;azureSubscription&apos;).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AggregatedEnvironment>? Aggregations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AggregatedEnvironment>? Aggregations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AggregatedEnvironment> Aggregations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AggregatedEnvironment> Aggregations { get; set; }
 #endif
         /// <summary>Creation metadata, including user and timestamp. Supports $orderby (dateTime property only). Supports $filter (ge, le, gt, lt) on the dateTime property. For example, $filter=created/dateTime ge 2023-01-01T00:00:00Z.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditInfo? Created { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditInfo? Created { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditInfo Created { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditInfo Created { get; set; }
 #endif
         /// <summary>Optional description of the zone. Up to 255 characters. Supports $filter (eq, contains). For example, $filter=contains(description, &apos;production&apos;).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -48,28 +48,28 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>Collection of attached environments. Supports $expand.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EnvironmentObject>? Environments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EnvironmentObject>? Environments { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EnvironmentObject> Environments { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EnvironmentObject> Environments { get; set; }
 #endif
         /// <summary>Last modification metadata, including user and timestamp. Supports $orderby (dateTime property only). Supports $filter (ge, le, gt, lt) on the dateTime property. For example, $orderby=modified/dateTime desc.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditInfo? Modified { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditInfo? Modified { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditInfo Modified { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditInfo Modified { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Zone"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Zone"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Zone CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Zone CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.Zone();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.Zone();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -79,12 +79,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "aggregations", n => { Aggregations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AggregatedEnvironment>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AggregatedEnvironment.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "created", n => { Created = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditInfo.CreateFromDiscriminatorValue); } },
+                { "aggregations", n => { Aggregations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AggregatedEnvironment>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AggregatedEnvironment.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "created", n => { Created = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditInfo.CreateFromDiscriminatorValue); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "environments", n => { Environments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EnvironmentObject>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EnvironmentObject.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "modified", n => { Modified = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditInfo>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditInfo.CreateFromDiscriminatorValue); } },
+                { "environments", n => { Environments = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EnvironmentObject>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EnvironmentObject.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "modified", n => { Modified = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditInfo>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditInfo.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -95,12 +95,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AggregatedEnvironment>("aggregations", Aggregations);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditInfo>("created", Created);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AggregatedEnvironment>("aggregations", Aggregations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditInfo>("created", Created);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.EnvironmentObject>("environments", Environments);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditInfo>("modified", Modified);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.EnvironmentObject>("environments", Environments);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditInfo>("modified", Modified);
         }
     }
 }

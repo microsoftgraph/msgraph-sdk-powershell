@@ -5,23 +5,23 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TargetedChatMessage : global::Microsoft.Graph.PowerShell.Security.Client.Models.ChatMessage, IParsable
+    public partial class TargetedChatMessage : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ChatMessage, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The intended recipient of the targeted message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Identity? Recipient { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Identity? Recipient { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Identity Recipient { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Identity Recipient { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.TargetedChatMessage"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TargetedChatMessage"/> and sets the default values.
         /// </summary>
         public TargetedChatMessage() : base()
         {
@@ -30,12 +30,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.TargetedChatMessage"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TargetedChatMessage"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.TargetedChatMessage CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TargetedChatMessage CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.TargetedChatMessage();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.TargetedChatMessage();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -45,7 +45,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "recipient", n => { Recipient = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Identity.CreateFromDiscriminatorValue); } },
+                { "recipient", n => { Recipient = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Identity>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Identity.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -56,7 +56,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Identity>("recipient", Recipient);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Identity>("recipient", Recipient);
         }
     }
 }

@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -63,7 +63,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string DestinationUrl { get; set; }
 #endif
         /// <summary>Network connection direction. The possible values are: unknown, inbound, outbound.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ConnectionDirection? Direction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ConnectionDirection? Direction { get; set; }
         /// <summary>Date when the destination domain was registered. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z</summary>
         public DateTimeOffset? DomainRegisteredDateTime { get; set; }
         /// <summary>The local DNS name resolution as it appears in the host&apos;s local DNS cache (for example, in case the &apos;hosts&apos; file was tampered with).</summary>
@@ -115,7 +115,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>Network protocol. The possible values are: unknown, ip, icmp, igmp, ggp, ipv4, tcp, pup, udp, idp, ipv6, ipv6RoutingHeader, ipv6FragmentHeader, ipSecEncapsulatingSecurityPayload, ipSecAuthenticationHeader, icmpV6, ipv6NoNextHeader, ipv6DestinationOptions, nd, raw, ipx, spx, spxII.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityNetworkProtocol? Protocol { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityNetworkProtocol? Protocol { get; set; }
         /// <summary>Provider generated/calculated risk score of the network connection. Recommended value range of 0-1, which equates to a percentage.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -149,7 +149,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string SourcePort { get; set; }
 #endif
         /// <summary>Network connection status. The possible values are: unknown, attempted, succeeded, blocked, failed.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ConnectionStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ConnectionStatus? Status { get; set; }
         /// <summary>Parameters (suffix) of the destination URL.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -159,7 +159,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string UrlParameters { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.NetworkConnection"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NetworkConnection"/> and sets the default values.
         /// </summary>
         public NetworkConnection()
         {
@@ -168,12 +168,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.NetworkConnection"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NetworkConnection"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.NetworkConnection CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NetworkConnection CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.NetworkConnection();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.NetworkConnection();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -189,7 +189,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "destinationLocation", n => { DestinationLocation = n.GetStringValue(); } },
                 { "destinationPort", n => { DestinationPort = n.GetStringValue(); } },
                 { "destinationUrl", n => { DestinationUrl = n.GetStringValue(); } },
-                { "direction", n => { Direction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ConnectionDirection>(); } },
+                { "direction", n => { Direction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ConnectionDirection>(); } },
                 { "domainRegisteredDateTime", n => { DomainRegisteredDateTime = n.GetDateTimeOffsetValue(); } },
                 { "localDnsName", n => { LocalDnsName = n.GetStringValue(); } },
                 { "natDestinationAddress", n => { NatDestinationAddress = n.GetStringValue(); } },
@@ -197,12 +197,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "natSourceAddress", n => { NatSourceAddress = n.GetStringValue(); } },
                 { "natSourcePort", n => { NatSourcePort = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "protocol", n => { Protocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityNetworkProtocol>(); } },
+                { "protocol", n => { Protocol = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityNetworkProtocol>(); } },
                 { "riskScore", n => { RiskScore = n.GetStringValue(); } },
                 { "sourceAddress", n => { SourceAddress = n.GetStringValue(); } },
                 { "sourceLocation", n => { SourceLocation = n.GetStringValue(); } },
                 { "sourcePort", n => { SourcePort = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ConnectionStatus>(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ConnectionStatus>(); } },
                 { "urlParameters", n => { UrlParameters = n.GetStringValue(); } },
             };
         }
@@ -219,7 +219,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteStringValue("destinationLocation", DestinationLocation);
             writer.WriteStringValue("destinationPort", DestinationPort);
             writer.WriteStringValue("destinationUrl", DestinationUrl);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ConnectionDirection>("direction", Direction);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ConnectionDirection>("direction", Direction);
             writer.WriteDateTimeOffsetValue("domainRegisteredDateTime", DomainRegisteredDateTime);
             writer.WriteStringValue("localDnsName", LocalDnsName);
             writer.WriteStringValue("natDestinationAddress", NatDestinationAddress);
@@ -227,12 +227,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteStringValue("natSourceAddress", NatSourceAddress);
             writer.WriteStringValue("natSourcePort", NatSourcePort);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.SecurityNetworkProtocol>("protocol", Protocol);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.SecurityNetworkProtocol>("protocol", Protocol);
             writer.WriteStringValue("riskScore", RiskScore);
             writer.WriteStringValue("sourceAddress", SourceAddress);
             writer.WriteStringValue("sourceLocation", SourceLocation);
             writer.WriteStringValue("sourcePort", SourcePort);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ConnectionStatus>("status", Status);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ConnectionStatus>("status", Status);
             writer.WriteStringValue("urlParameters", UrlParameters);
             writer.WriteAdditionalData(AdditionalData);
         }

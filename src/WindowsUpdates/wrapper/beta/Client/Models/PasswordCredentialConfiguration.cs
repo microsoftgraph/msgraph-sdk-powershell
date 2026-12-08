@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,10 +17,10 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>Collection of custom security attribute exemptions. If an actor user or service principal has the custom security attribute defined in this section, they&apos;re exempted from the restriction.  This means that calls the user or service principal makes to create or update apps are exempt from this policy enforcement.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AppManagementPolicyActorExemptions? ExcludeActors { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AppManagementPolicyActorExemptions? ExcludeActors { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AppManagementPolicyActorExemptions ExcludeActors { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AppManagementPolicyActorExemptions ExcludeActors { get; set; }
 #endif
         /// <summary>String value that indicates the maximum lifetime for password expiration, defined as an ISO 8601 duration. For example, P4DT12H30M5S represents four days, 12 hours, 30 minutes, and five seconds. This property is required when restrictionType is set to passwordLifetime.</summary>
         public TimeSpan? MaxLifetime { get; set; }
@@ -35,11 +35,11 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>Specifies the date from which the policy restriction applies to newly created applications. For existing applications, the enforcement date can be retroactively applied.</summary>
         public DateTimeOffset? RestrictForAppsCreatedAfterDateTime { get; set; }
         /// <summary>A unique identifier key for passwordCredentialConfiguration. This value also represents the type of restriction being applied. The possible values are: passwordAddition, passwordLifetime, symmetricKeyAddition, symmetricKeyLifetime, customPasswordAddition, and unknownFutureValue. Each value of restrictionType can be used only once per policy.</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AppCredentialRestrictionType? RestrictionType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AppCredentialRestrictionType? RestrictionType { get; set; }
         /// <summary>Indicates whether the restriction is evaluated. The possible values are: enabled, disabled, audit, unknownFutureValue. If enabled, the restriction is evaluated and enforced. If disabled, the restriction isn&apos;t evaluated or enforced. If audit, the restriction is evaluated but not enforced.</summary>
-        public global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AppManagementRestrictionState? State { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AppManagementRestrictionState? State { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.PasswordCredentialConfiguration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.PasswordCredentialConfiguration"/> and sets the default values.
         /// </summary>
         public PasswordCredentialConfiguration()
         {
@@ -48,12 +48,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.PasswordCredentialConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.PasswordCredentialConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.PasswordCredentialConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.PasswordCredentialConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.PasswordCredentialConfiguration();
+            return new global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.PasswordCredentialConfiguration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,12 +63,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "excludeActors", n => { ExcludeActors = n.GetObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AppManagementPolicyActorExemptions>(global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AppManagementPolicyActorExemptions.CreateFromDiscriminatorValue); } },
+                { "excludeActors", n => { ExcludeActors = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AppManagementPolicyActorExemptions>(global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AppManagementPolicyActorExemptions.CreateFromDiscriminatorValue); } },
                 { "maxLifetime", n => { MaxLifetime = n.GetTimeSpanValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "restrictForAppsCreatedAfterDateTime", n => { RestrictForAppsCreatedAfterDateTime = n.GetDateTimeOffsetValue(); } },
-                { "restrictionType", n => { RestrictionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AppCredentialRestrictionType>(); } },
-                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AppManagementRestrictionState>(); } },
+                { "restrictionType", n => { RestrictionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AppCredentialRestrictionType>(); } },
+                { "state", n => { State = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AppManagementRestrictionState>(); } },
             };
         }
         /// <summary>
@@ -78,12 +78,12 @@ namespace Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AppManagementPolicyActorExemptions>("excludeActors", ExcludeActors);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AppManagementPolicyActorExemptions>("excludeActors", ExcludeActors);
             writer.WriteTimeSpanValue("maxLifetime", MaxLifetime);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteDateTimeOffsetValue("restrictForAppsCreatedAfterDateTime", RestrictForAppsCreatedAfterDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AppCredentialRestrictionType>("restrictionType", RestrictionType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.WindowsUpdates.Client.Models.AppManagementRestrictionState>("state", State);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AppCredentialRestrictionType>("restrictionType", RestrictionType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.WindowsUpdates.Client.Models.AppManagementRestrictionState>("state", State);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

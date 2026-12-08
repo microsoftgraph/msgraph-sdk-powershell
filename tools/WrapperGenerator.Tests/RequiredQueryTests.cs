@@ -178,24 +178,24 @@ public sealed class RequiredQueryTests
         Assert.Contains("public string? Filter ", list);
         Assert.Contains("public string[]? Property ", list);
         Assert.Contains("fetched < QueryTop", list);
-        var dispatcher = files["GetMgWidget.g.cs"];
+        var dispatcher = files[ProfileNames.For("GetMgWidget.g.cs", profile)];
         Assert.Contains("public int QueryTop ", dispatcher);
         Assert.Contains("public string QueryView ", dispatcher);
         Assert.Contains("ParameterSetName = \"List\"", dispatcher);
         Assert.Contains("ParameterSetName = \"Get\"", dispatcher);
-        var patch = files["UpdateMgWidget.g.cs"];
+        var patch = files[ProfileNames.For("UpdateMgWidget.g.cs", profile)];
         Assert.Contains("QueryParameters.TenantId = QueryTenantId;", patch);
         Assert.DoesNotContain("QueryView", patch);
         Assert.DoesNotContain(".GetAsync(", patch);
         Assert.Contains("AddRequestHeaders(requestConfiguration.Headers);", patch);
         Assert.Contains("requestConfiguration.Headers.Add(\"If-Match\", IfMatch!)", patch);
-        Assert.Contains("public string QueryView ", files["GetMgWidget_Get.g.cs"]);
+        Assert.Contains("public string QueryView ", files[ProfileNames.For("GetMgWidget_Get.g.cs", profile)]);
         var delta = Assert.Single(files, f => f.Key.Contains("Delta", StringComparison.Ordinal)).Value;
         Assert.Contains("Position = 0, ParameterSetName = \"DeltaSync\"", delta);
         Assert.Contains("QueryParameters.TenantId = QueryTenantId;", delta);
         var continuation = delta[delta.IndexOf("result = client.", delta.IndexOf("while (true)", StringComparison.Ordinal), StringComparison.Ordinal)..];
         Assert.DoesNotContain("QueryTenantId", continuation);
-        var select = files["GetMgSelectedWidget.g.cs"];
+        var select = files[ProfileNames.For("GetMgSelectedWidget.g.cs", profile)];
         Assert.Contains("public string[] QuerySelect ", select);
         Assert.Contains("QueryParameters.Select = QuerySelect;", select);
         Assert.DoesNotContain("public string[]? Property ", select);
@@ -243,11 +243,11 @@ public sealed class RequiredQueryTests
         item.Operations!.Remove(HttpMethod.Put);
         item.Operations[HttpMethod.Get].Parameters = [Query("tenantId", type: conflicting ? JsonSchemaType.Integer : JsonSchemaType.String)];
         var files = await Generate(document);
-        var patch = files["UpdateMgWidget.g.cs"];
+        var patch = files[ProfileNames.For("UpdateMgWidget.g.cs", "beta")];
         Assert.Single(System.Text.RegularExpressions.Regex.Matches(patch, "public string QueryTenantId "));
         Assert.Single(System.Text.RegularExpressions.Regex.Matches(patch, "QueryParameters.TenantId = QueryTenantId;"));
         Assert.DoesNotContain(".GetAsync(", patch);
-        Assert.Contains($"public {(conflicting ? "int" : "string")} QueryTenantId ", files["GetMgWidget.g.cs"]);
+        Assert.Contains($"public {(conflicting ? "int" : "string")} QueryTenantId ", files[ProfileNames.For("GetMgWidget.g.cs", "beta")]);
     }
 
     [Fact]
@@ -420,7 +420,7 @@ public sealed class RequiredQueryTests
         var operation = document.Paths[route].Operations![HttpMethod.Delete];
         var naming = Naming.Resolve(new OperationInfo(HttpMethod.Delete, route,
             (operation.Parameters ?? []).Where(p => p.In == ParameterLocation.Header).Select(p => p.Name!).ToArray()),
-            new GeneratorConfig(Client, ".", UseCollisionData: false));
+            new GeneratorConfig(Client, ".", UseCollisionData: false), apiVersion: "beta");
         Assert.Equal(CmdletEmitter.EmitRemove(naming, new EmitContext(Client, ApiVersion: "beta")),
             Assert.Single((await Generate(document)).Values));
     }

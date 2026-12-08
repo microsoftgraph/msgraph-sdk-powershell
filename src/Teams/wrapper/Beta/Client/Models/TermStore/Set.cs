@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Set : global::Microsoft.Graph.PowerShell.Teams.Client.Models.Entity, IParsable
+    public partial class Set : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Children terms of set in term [store].</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Term>? Children { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Term>? Children { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Term> Children { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Term> Children { get; set; }
 #endif
         /// <summary>Date and time of set creation. Read-only.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
@@ -33,52 +33,52 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore
         /// <summary>Name of the set for each languageTag.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.LocalizedName>? LocalizedNames { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.LocalizedName>? LocalizedNames { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.LocalizedName> LocalizedNames { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.LocalizedName> LocalizedNames { get; set; }
 #endif
         /// <summary>The parentGroup property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Group? ParentGroup { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Group? ParentGroup { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Group ParentGroup { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Group ParentGroup { get; set; }
 #endif
         /// <summary>Custom properties for the set.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.KeyValue>? Properties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.KeyValue>? Properties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.KeyValue> Properties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.KeyValue> Properties { get; set; }
 #endif
         /// <summary>Indicates which terms have been pinned or reused directly under the set.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Relation>? Relations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Relation>? Relations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Relation> Relations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Relation> Relations { get; set; }
 #endif
         /// <summary>All the terms under the set.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Term>? Terms { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Term>? Terms { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Term> Terms { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Term> Terms { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Set"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Set"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Set CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Set CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Set();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Set();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -88,14 +88,14 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "children", n => { Children = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Term>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Term.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "children", n => { Children = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Term>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Term.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
-                { "localizedNames", n => { LocalizedNames = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.LocalizedName>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.LocalizedName.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "parentGroup", n => { ParentGroup = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Group>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Group.CreateFromDiscriminatorValue); } },
-                { "properties", n => { Properties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.KeyValue>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.KeyValue.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "relations", n => { Relations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Relation>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Relation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "terms", n => { Terms = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Term>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Term.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "localizedNames", n => { LocalizedNames = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.LocalizedName>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.LocalizedName.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "parentGroup", n => { ParentGroup = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Group>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Group.CreateFromDiscriminatorValue); } },
+                { "properties", n => { Properties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.KeyValue>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.KeyValue.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "relations", n => { Relations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Relation>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Relation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "terms", n => { Terms = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Term>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Term.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -106,14 +106,14 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Term>("children", Children);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Term>("children", Children);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("description", Description);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.LocalizedName>("localizedNames", LocalizedNames);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Group>("parentGroup", ParentGroup);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.KeyValue>("properties", Properties);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Relation>("relations", Relations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TermStore.Term>("terms", Terms);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.LocalizedName>("localizedNames", LocalizedNames);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Group>("parentGroup", ParentGroup);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.KeyValue>("properties", Properties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Relation>("relations", Relations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TermStore.Term>("terms", Terms);
         }
     }
 }

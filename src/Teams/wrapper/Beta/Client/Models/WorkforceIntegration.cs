@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WorkforceIntegration : global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChangeTrackedEntity, IParsable
+    public partial class WorkforceIntegration : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChangeTrackedEntity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>API version for the callback URL. Start with 1.</summary>
@@ -23,21 +23,21 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public string DisplayName { get; set; }
 #endif
         /// <summary>The eligibilityFilteringEnabledEntities property</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.EligibilityFilteringEnabledEntities? EligibilityFilteringEnabledEntities { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.EligibilityFilteringEnabledEntities? EligibilityFilteringEnabledEntities { get; set; }
         /// <summary>The workforce integration encryption resource.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationEncryption? Encryption { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationEncryption? Encryption { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationEncryption Encryption { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationEncryption Encryption { get; set; }
 #endif
         /// <summary>Indicates whether this workforce integration is currently active and available.</summary>
         public bool? IsActive { get; set; }
         /// <summary>This property has replaced supports in v1.0. We recommend that you use this property instead of supports. The supports property is still supported in beta for the time being. The possible values are: none, shift, swapRequest, openshift, openShiftRequest, userShiftPreferences, offerShiftRequest, unknownFutureValue, timeCard, timeOffReason, timeOff, timeOffRequest. Use the Prefer: include-unknown-enum-members request header to get the following values in this evolvable enum: timeCard, timeOffReason, timeOff, timeOffRequest. If selecting more than one value, all values must start with the first letter in uppercase.</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationSupportedEntities? SupportedEntities { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationSupportedEntities? SupportedEntities { get; set; }
         /// <summary>The Shifts entities supported for synchronous change notifications. Shifts make a callback to the url provided on client changes on those entities added here. By default, no entities are supported for change notifications. The possible values are: none, shift, swapRequest, openshift, openShiftRequest, userShiftPreferences, offerShiftRequest, unknownFutureValue, timeCard, timeOffReason, timeOff, timeOffRequest. Use the Prefer: include-unknown-enum-members request header to get the following values in this evolvable enum: timeCard, timeOffReason, timeOff, timeOffRequest. If selecting more than one value, all values must start with the first letter in uppercase.</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationSupportedEntities? Supports { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationSupportedEntities? Supports { get; set; }
         /// <summary>Workforce Integration URL for callbacks from the Shifts service.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public string Url { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegration"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegration"/> and sets the default values.
         /// </summary>
         public WorkforceIntegration() : base()
         {
@@ -56,12 +56,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegration();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegration();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -73,11 +73,11 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             {
                 { "apiVersion", n => { ApiVersion = n.GetIntValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "eligibilityFilteringEnabledEntities", n => { EligibilityFilteringEnabledEntities = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.EligibilityFilteringEnabledEntities>(); } },
-                { "encryption", n => { Encryption = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationEncryption>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationEncryption.CreateFromDiscriminatorValue); } },
+                { "eligibilityFilteringEnabledEntities", n => { EligibilityFilteringEnabledEntities = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.EligibilityFilteringEnabledEntities>(); } },
+                { "encryption", n => { Encryption = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationEncryption>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationEncryption.CreateFromDiscriminatorValue); } },
                 { "isActive", n => { IsActive = n.GetBoolValue(); } },
-                { "supportedEntities", n => { SupportedEntities = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationSupportedEntities>(); } },
-                { "supports", n => { Supports = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationSupportedEntities>(); } },
+                { "supportedEntities", n => { SupportedEntities = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationSupportedEntities>(); } },
+                { "supports", n => { Supports = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationSupportedEntities>(); } },
                 { "url", n => { Url = n.GetStringValue(); } },
             };
         }
@@ -91,11 +91,11 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             base.Serialize(writer);
             writer.WriteIntValue("apiVersion", ApiVersion);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.EligibilityFilteringEnabledEntities>("eligibilityFilteringEnabledEntities", EligibilityFilteringEnabledEntities);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationEncryption>("encryption", Encryption);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.EligibilityFilteringEnabledEntities>("eligibilityFilteringEnabledEntities", EligibilityFilteringEnabledEntities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationEncryption>("encryption", Encryption);
             writer.WriteBoolValue("isActive", IsActive);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationSupportedEntities>("supportedEntities", SupportedEntities);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.WorkforceIntegrationSupportedEntities>("supports", Supports);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationSupportedEntities>("supportedEntities", SupportedEntities);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.WorkforceIntegrationSupportedEntities>("supports", Supports);
             writer.WriteStringValue("url", Url);
         }
     }

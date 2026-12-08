@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AuthorizationPolicy : global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.PolicyBase, IParsable
+    public partial class AuthorizationPolicy : global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.PolicyBase, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Indicates whether users can sign up for email based subscriptions.</summary>
@@ -19,7 +19,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>Indicates whether a user can join the tenant by email validation.</summary>
         public bool? AllowEmailVerifiedUsersToJoinOrganization { get; set; }
         /// <summary>Indicates who can invite guests to the organization. The possible values are: none, adminsAndGuestInviters, adminsGuestInvitersAndAllMembers, everyone. everyone is the default setting for all cloud environments except US Government. For more information, see allowInvitesFrom values.</summary>
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AllowInvitesFrom? AllowInvitesFrom { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AllowInvitesFrom? AllowInvitesFrom { get; set; }
         /// <summary>Indicates whether user consent for risky apps is allowed. Default value is false. We recommend that you keep the value set to false.</summary>
         public bool? AllowUserConsentForRiskyApps { get; set; }
         /// <summary>To disable the use of the MSOnline PowerShell module set this property to true. This also disables user-based access to the legacy service endpoint used by the MSOnline PowerShell module. This doesn&apos;t affect Microsoft Entra Connect or Microsoft Graph.</summary>
@@ -27,18 +27,18 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>The defaultUserRoleOverrides property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DefaultUserRoleOverride>? DefaultUserRoleOverrides { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DefaultUserRoleOverride>? DefaultUserRoleOverrides { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DefaultUserRoleOverride> DefaultUserRoleOverrides { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DefaultUserRoleOverride> DefaultUserRoleOverrides { get; set; }
 #endif
         /// <summary>The defaultUserRolePermissions property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DefaultUserRolePermissions? DefaultUserRolePermissions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DefaultUserRolePermissions? DefaultUserRolePermissions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DefaultUserRolePermissions DefaultUserRolePermissions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DefaultUserRolePermissions DefaultUserRolePermissions { get; set; }
 #endif
         /// <summary>List of features enabled for private preview on the tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         public List<string> PermissionGrantPolicyIdsAssignedToDefaultUserRole { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthorizationPolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthorizationPolicy"/> and sets the default values.
         /// </summary>
         public AuthorizationPolicy() : base()
         {
@@ -68,12 +68,12 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthorizationPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthorizationPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthorizationPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthorizationPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AuthorizationPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AuthorizationPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -84,13 +84,13 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "allowEmailVerifiedUsersToJoinOrganization", n => { AllowEmailVerifiedUsersToJoinOrganization = n.GetBoolValue(); } },
-                { "allowInvitesFrom", n => { AllowInvitesFrom = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AllowInvitesFrom>(); } },
+                { "allowInvitesFrom", n => { AllowInvitesFrom = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AllowInvitesFrom>(); } },
                 { "allowUserConsentForRiskyApps", n => { AllowUserConsentForRiskyApps = n.GetBoolValue(); } },
                 { "allowedToSignUpEmailBasedSubscriptions", n => { AllowedToSignUpEmailBasedSubscriptions = n.GetBoolValue(); } },
                 { "allowedToUseSSPR", n => { AllowedToUseSSPR = n.GetBoolValue(); } },
                 { "blockMsolPowerShell", n => { BlockMsolPowerShell = n.GetBoolValue(); } },
-                { "defaultUserRoleOverrides", n => { DefaultUserRoleOverrides = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DefaultUserRoleOverride>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DefaultUserRoleOverride.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "defaultUserRolePermissions", n => { DefaultUserRolePermissions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DefaultUserRolePermissions>(global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DefaultUserRolePermissions.CreateFromDiscriminatorValue); } },
+                { "defaultUserRoleOverrides", n => { DefaultUserRoleOverrides = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DefaultUserRoleOverride>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DefaultUserRoleOverride.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "defaultUserRolePermissions", n => { DefaultUserRolePermissions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DefaultUserRolePermissions>(global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DefaultUserRolePermissions.CreateFromDiscriminatorValue); } },
                 { "enabledPreviewFeatures", n => { EnabledPreviewFeatures = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "guestUserRoleId", n => { GuestUserRoleId = n.GetGuidValue(); } },
                 { "permissionGrantPolicyIdsAssignedToDefaultUserRole", n => { PermissionGrantPolicyIdsAssignedToDefaultUserRole = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -107,11 +107,11 @@ namespace Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models
             writer.WriteBoolValue("allowedToSignUpEmailBasedSubscriptions", AllowedToSignUpEmailBasedSubscriptions);
             writer.WriteBoolValue("allowedToUseSSPR", AllowedToUseSSPR);
             writer.WriteBoolValue("allowEmailVerifiedUsersToJoinOrganization", AllowEmailVerifiedUsersToJoinOrganization);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.AllowInvitesFrom>("allowInvitesFrom", AllowInvitesFrom);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.AllowInvitesFrom>("allowInvitesFrom", AllowInvitesFrom);
             writer.WriteBoolValue("allowUserConsentForRiskyApps", AllowUserConsentForRiskyApps);
             writer.WriteBoolValue("blockMsolPowerShell", BlockMsolPowerShell);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DefaultUserRoleOverride>("defaultUserRoleOverrides", DefaultUserRoleOverrides);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.SignIns.Client.Models.DefaultUserRolePermissions>("defaultUserRolePermissions", DefaultUserRolePermissions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DefaultUserRoleOverride>("defaultUserRoleOverrides", DefaultUserRoleOverrides);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.SignIns.Client.Models.DefaultUserRolePermissions>("defaultUserRolePermissions", DefaultUserRolePermissions);
             writer.WriteCollectionOfPrimitiveValues<string>("enabledPreviewFeatures", EnabledPreviewFeatures);
             writer.WriteGuidValue("guestUserRoleId", GuestUserRoleId);
             writer.WriteCollectionOfPrimitiveValues<string>("permissionGrantPolicyIdsAssignedToDefaultUserRole", PermissionGrantPolicyIdsAssignedToDefaultUserRole);

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Connector : global::Microsoft.Graph.PowerShell.Groups.Client.Models.Entity, IParsable
+    public partial class Connector : global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The external IP address as detected by the connector server. Read-only.</summary>
@@ -31,13 +31,13 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>The connectorGroup that the connector is a member of. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.ConnectorGroup>? MemberOf { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ConnectorGroup>? MemberOf { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.ConnectorGroup> MemberOf { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ConnectorGroup> MemberOf { get; set; }
 #endif
         /// <summary>The status property</summary>
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.ConnectorStatus? Status { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ConnectorStatus? Status { get; set; }
         /// <summary>The version of the connector. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -49,12 +49,12 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.Connector"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.Connector"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Groups.Client.Models.Connector CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.Connector CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Groups.Client.Models.Connector();
+            return new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.Connector();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -66,8 +66,8 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
             {
                 { "externalIp", n => { ExternalIp = n.GetStringValue(); } },
                 { "machineName", n => { MachineName = n.GetStringValue(); } },
-                { "memberOf", n => { MemberOf = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.ConnectorGroup>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.ConnectorGroup.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.ConnectorStatus>(); } },
+                { "memberOf", n => { MemberOf = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ConnectorGroup>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ConnectorGroup.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ConnectorStatus>(); } },
                 { "version", n => { Version = n.GetStringValue(); } },
             };
         }
@@ -81,8 +81,8 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models
             base.Serialize(writer);
             writer.WriteStringValue("externalIp", ExternalIp);
             writer.WriteStringValue("machineName", MachineName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.ConnectorGroup>("memberOf", MemberOf);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.ConnectorStatus>("status", Status);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ConnectorGroup>("memberOf", MemberOf);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.ConnectorStatus>("status", Status);
             writer.WriteStringValue("version", Version);
         }
     }

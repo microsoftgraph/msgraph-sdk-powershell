@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -17,26 +17,26 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>The software update available for the admin agent.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus? AdminAgentSoftwareUpdateStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus? AdminAgentSoftwareUpdateStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus AdminAgentSoftwareUpdateStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus AdminAgentSoftwareUpdateStatus { get; set; }
 #endif
         /// <summary>The software update available for the company portal.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus? CompanyPortalSoftwareUpdateStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus? CompanyPortalSoftwareUpdateStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus CompanyPortalSoftwareUpdateStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus CompanyPortalSoftwareUpdateStatus { get; set; }
 #endif
         /// <summary>The software update available for the firmware.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus? FirmwareSoftwareUpdateStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus? FirmwareSoftwareUpdateStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus FirmwareSoftwareUpdateStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus FirmwareSoftwareUpdateStatus { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -49,29 +49,29 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>The software update available for the operating system.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus? OperatingSystemSoftwareUpdateStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus? OperatingSystemSoftwareUpdateStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus OperatingSystemSoftwareUpdateStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus OperatingSystemSoftwareUpdateStatus { get; set; }
 #endif
         /// <summary>The software update available for the partner agent.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus? PartnerAgentSoftwareUpdateStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus? PartnerAgentSoftwareUpdateStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus PartnerAgentSoftwareUpdateStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus PartnerAgentSoftwareUpdateStatus { get; set; }
 #endif
         /// <summary>The software update available for the Teams client.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus? TeamsClientSoftwareUpdateStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus? TeamsClientSoftwareUpdateStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus TeamsClientSoftwareUpdateStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus TeamsClientSoftwareUpdateStatus { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateHealth"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateHealth"/> and sets the default values.
         /// </summary>
         public TeamworkSoftwareUpdateHealth()
         {
@@ -80,12 +80,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateHealth"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateHealth"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateHealth CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateHealth CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateHealth();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateHealth();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -95,13 +95,13 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "adminAgentSoftwareUpdateStatus", n => { AdminAgentSoftwareUpdateStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus.CreateFromDiscriminatorValue); } },
-                { "companyPortalSoftwareUpdateStatus", n => { CompanyPortalSoftwareUpdateStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus.CreateFromDiscriminatorValue); } },
-                { "firmwareSoftwareUpdateStatus", n => { FirmwareSoftwareUpdateStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus.CreateFromDiscriminatorValue); } },
+                { "adminAgentSoftwareUpdateStatus", n => { AdminAgentSoftwareUpdateStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus.CreateFromDiscriminatorValue); } },
+                { "companyPortalSoftwareUpdateStatus", n => { CompanyPortalSoftwareUpdateStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus.CreateFromDiscriminatorValue); } },
+                { "firmwareSoftwareUpdateStatus", n => { FirmwareSoftwareUpdateStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "operatingSystemSoftwareUpdateStatus", n => { OperatingSystemSoftwareUpdateStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus.CreateFromDiscriminatorValue); } },
-                { "partnerAgentSoftwareUpdateStatus", n => { PartnerAgentSoftwareUpdateStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus.CreateFromDiscriminatorValue); } },
-                { "teamsClientSoftwareUpdateStatus", n => { TeamsClientSoftwareUpdateStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus.CreateFromDiscriminatorValue); } },
+                { "operatingSystemSoftwareUpdateStatus", n => { OperatingSystemSoftwareUpdateStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus.CreateFromDiscriminatorValue); } },
+                { "partnerAgentSoftwareUpdateStatus", n => { PartnerAgentSoftwareUpdateStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus.CreateFromDiscriminatorValue); } },
+                { "teamsClientSoftwareUpdateStatus", n => { TeamsClientSoftwareUpdateStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -111,13 +111,13 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus>("adminAgentSoftwareUpdateStatus", AdminAgentSoftwareUpdateStatus);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus>("companyPortalSoftwareUpdateStatus", CompanyPortalSoftwareUpdateStatus);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus>("firmwareSoftwareUpdateStatus", FirmwareSoftwareUpdateStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus>("adminAgentSoftwareUpdateStatus", AdminAgentSoftwareUpdateStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus>("companyPortalSoftwareUpdateStatus", CompanyPortalSoftwareUpdateStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus>("firmwareSoftwareUpdateStatus", FirmwareSoftwareUpdateStatus);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus>("operatingSystemSoftwareUpdateStatus", OperatingSystemSoftwareUpdateStatus);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus>("partnerAgentSoftwareUpdateStatus", PartnerAgentSoftwareUpdateStatus);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateStatus>("teamsClientSoftwareUpdateStatus", TeamsClientSoftwareUpdateStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus>("operatingSystemSoftwareUpdateStatus", OperatingSystemSoftwareUpdateStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus>("partnerAgentSoftwareUpdateStatus", PartnerAgentSoftwareUpdateStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateStatus>("teamsClientSoftwareUpdateStatus", TeamsClientSoftwareUpdateStatus);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

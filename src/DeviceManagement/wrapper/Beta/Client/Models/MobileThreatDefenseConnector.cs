@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Entity which represents a connection to Mobile Threat Defense partner.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class MobileThreatDefenseConnector : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class MobileThreatDefenseConnector : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>When TRUE, indicates the Mobile Threat Defense partner may collect metadata about installed applications from Intune for iOS devices. When FALSE, indicates the Mobile Threat Defense partner may not collect metadata about installed applications from Intune for iOS devices. Default value is FALSE.</summary>
         public bool? AllowPartnerToCollectIOSApplicationMetadata { get; set; }
@@ -86,7 +86,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string PartnerMinimumSupportedWindowsVersion { get; set; }
 #endif
         /// <summary>Partner state of this tenant.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MobileThreatPartnerTenantState? PartnerState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MobileThreatPartnerTenantState? PartnerState { get; set; }
         /// <summary>When TRUE, indicates that the Mobile Threat Defense partner supports Android Mobile Application Management.</summary>
         public bool? PartnerSupportsAndroidMam { get; set; }
         /// <summary>When TRUE, indicates that the Mobile Threat Defense partner supports iOS certificate sync.</summary>
@@ -108,12 +108,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MobileThreatDefenseConnector"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MobileThreatDefenseConnector"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MobileThreatDefenseConnector CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MobileThreatDefenseConnector CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MobileThreatDefenseConnector();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MobileThreatDefenseConnector();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -144,7 +144,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
                 { "partnerMinimumSupportedIosVersion", n => { PartnerMinimumSupportedIosVersion = n.GetStringValue(); } },
                 { "partnerMinimumSupportedMacVersion", n => { PartnerMinimumSupportedMacVersion = n.GetStringValue(); } },
                 { "partnerMinimumSupportedWindowsVersion", n => { PartnerMinimumSupportedWindowsVersion = n.GetStringValue(); } },
-                { "partnerState", n => { PartnerState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MobileThreatPartnerTenantState>(); } },
+                { "partnerState", n => { PartnerState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MobileThreatPartnerTenantState>(); } },
                 { "partnerSupportsAndroidMam", n => { PartnerSupportsAndroidMam = n.GetBoolValue(); } },
                 { "partnerSupportsIosCertificateSync", n => { PartnerSupportsIosCertificateSync = n.GetBoolValue(); } },
                 { "partnerSupportsIosMam", n => { PartnerSupportsIosMam = n.GetBoolValue(); } },
@@ -185,7 +185,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             writer.WriteStringValue("partnerMinimumSupportedIosVersion", PartnerMinimumSupportedIosVersion);
             writer.WriteStringValue("partnerMinimumSupportedMacVersion", PartnerMinimumSupportedMacVersion);
             writer.WriteStringValue("partnerMinimumSupportedWindowsVersion", PartnerMinimumSupportedWindowsVersion);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.MobileThreatPartnerTenantState>("partnerState", PartnerState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.MobileThreatPartnerTenantState>("partnerState", PartnerState);
             writer.WriteBoolValue("partnerSupportsAndroidMam", PartnerSupportsAndroidMam);
             writer.WriteBoolValue("partnerSupportsIosCertificateSync", PartnerSupportsIosCertificateSync);
             writer.WriteBoolValue("partnerSupportsIosMam", PartnerSupportsIosMam);

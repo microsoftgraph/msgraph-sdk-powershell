@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
+namespace Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class BaseEntity : global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Entity, IParsable
+    public partial class BaseEntity : global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Name of the entity</summary>
@@ -23,20 +23,20 @@ namespace Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BaseEntity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BaseEntity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BaseEntity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BaseEntity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.networkaccess.filteringProfile" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.FilteringProfile(),
-                "#microsoft.graph.networkaccess.forwardingProfile" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ForwardingProfile(),
-                "#microsoft.graph.networkaccess.forwardingProfileBase" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.ForwardingProfileBase(),
-                "#microsoft.graph.networkaccess.profile" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.Profile(),
-                "#microsoft.graph.networkaccess.remoteNetwork" => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.RemoteNetwork(),
-                _ => new global::Microsoft.Graph.PowerShell.NetworkAccess.Client.Models.Networkaccess.BaseEntity(),
+                "#microsoft.graph.networkaccess.filteringProfile" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.FilteringProfile(),
+                "#microsoft.graph.networkaccess.forwardingProfile" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ForwardingProfile(),
+                "#microsoft.graph.networkaccess.forwardingProfileBase" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.ForwardingProfileBase(),
+                "#microsoft.graph.networkaccess.profile" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.Profile(),
+                "#microsoft.graph.networkaccess.remoteNetwork" => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.RemoteNetwork(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.NetworkAccess.Client.Models.Networkaccess.BaseEntity(),
             };
         }
         /// <summary>

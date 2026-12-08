@@ -128,7 +128,7 @@ public sealed class MutationRouteTests
         {
             var files = await Generate(fixture.Document, [fixture.Group], apiVersion: profile);
             Assert.Equal(3, files.Count);
-            Assert.Contains(fixture.Stem + ".g.cs", files.Keys);
+            Assert.Contains(ProfileNames.For(fixture.Stem, profile) + ".g.cs", files.Keys);
         }
         Assert.Equal(3, typeof(OperationVariant).GetConstructors().Single(c => c.IsPublic).GetParameters().Length);
         Assert.Equal(2, typeof(OperationVariantGroup).GetConstructors().Single(c => c.IsPublic).GetParameters().Length);

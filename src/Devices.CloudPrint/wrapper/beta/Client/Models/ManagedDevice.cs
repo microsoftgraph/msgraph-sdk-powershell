@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models
 {
     /// <summary>
     /// Devices that are managed or pre-enrolled through Intune. Limited support for $filter: Only properties whose descriptions mention support for $filter may be used, and combinations of those filtered properties must use &apos;and&apos;, not &apos;or&apos;.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class ManagedDevice : global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.Entity, IParsable
+    public partial class ManagedDevice : global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.Entity, IParsable
     {
         /// <summary>Whether the device is Azure Active Directory registered. This property is read-only.</summary>
         public bool? AadRegistered { get; private set; }
@@ -34,10 +34,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>Managed device mobile app configuration states for this device.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.AssignmentFilterEvaluationStatusDetails>? AssignmentFilterEvaluationStatusDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.AssignmentFilterEvaluationStatusDetails>? AssignmentFilterEvaluationStatusDetails { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.AssignmentFilterEvaluationStatusDetails> AssignmentFilterEvaluationStatusDetails { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.AssignmentFilterEvaluationStatusDetails> AssignmentFilterEvaluationStatusDetails { get; set; }
 #endif
         /// <summary>Reports if the managed device is enrolled via auto-pilot. This property is read-only.</summary>
         public bool? AutopilotEnrolled { get; private set; }
@@ -62,74 +62,74 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>Reports if the managed device has an escrowed Bootstrap Token. This is only for macOS devices. To get, include BootstrapTokenEscrowed in the select clause and query with a device id. If FALSE, no bootstrap token is escrowed. If TRUE, the device has escrowed a bootstrap token with Intune. This property is read-only.</summary>
         public bool? BootstrapTokenEscrowed { get; private set; }
         /// <summary>Chassis type.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ChassisType? ChassisType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ChassisType? ChassisType { get; set; }
         /// <summary>List of properties of the ChromeOS Device. Default is an empty list. To retrieve actual values GET call needs to be made, with device id and included in select parameter.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ChromeOSDeviceProperty>? ChromeOSDeviceInfo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ChromeOSDeviceProperty>? ChromeOSDeviceInfo { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ChromeOSDeviceProperty> ChromeOSDeviceInfo { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ChromeOSDeviceProperty> ChromeOSDeviceInfo { get; set; }
 #endif
         /// <summary>The cloudPcRemoteActionResults property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult>? CloudPcRemoteActionResults { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult>? CloudPcRemoteActionResults { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult> CloudPcRemoteActionResults { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult> CloudPcRemoteActionResults { get; set; }
 #endif
         /// <summary>The DateTime when device compliance grace period expires. This property is read-only.</summary>
         public DateTimeOffset? ComplianceGracePeriodExpirationDateTime { get; private set; }
         /// <summary>Compliance state.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ComplianceState? ComplianceState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ComplianceState? ComplianceState { get; set; }
         /// <summary>ConfigrMgr client enabled features. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientEnabledFeatures? ConfigurationManagerClientEnabledFeatures { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientEnabledFeatures? ConfigurationManagerClientEnabledFeatures { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientEnabledFeatures ConfigurationManagerClientEnabledFeatures { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientEnabledFeatures ConfigurationManagerClientEnabledFeatures { get; private set; }
 #endif
         /// <summary>Configuration manager client health state, valid only for devices managed by MDM/ConfigMgr Agent</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientHealthState? ConfigurationManagerClientHealthState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientHealthState? ConfigurationManagerClientHealthState { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientHealthState ConfigurationManagerClientHealthState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientHealthState ConfigurationManagerClientHealthState { get; set; }
 #endif
         /// <summary>Configuration manager client information, valid only for devices managed, duel-managed or tri-managed by ConfigMgr Agent</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientInformation? ConfigurationManagerClientInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientInformation? ConfigurationManagerClientInformation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientInformation ConfigurationManagerClientInformation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientInformation ConfigurationManagerClientInformation { get; set; }
 #endif
         /// <summary>All applications currently installed on the device</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DetectedApp>? DetectedApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DetectedApp>? DetectedApps { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DetectedApp> DetectedApps { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DetectedApp> DetectedApps { get; set; }
 #endif
         /// <summary>List of ComplexType deviceActionResult objects. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceActionResult>? DeviceActionResults { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceActionResult>? DeviceActionResults { get; private set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceActionResult> DeviceActionResults { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceActionResult> DeviceActionResults { get; private set; }
 #endif
         /// <summary>Device category</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceCategory? DeviceCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceCategory? DeviceCategory { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceCategory DeviceCategory { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceCategory DeviceCategory { get; set; }
 #endif
         /// <summary>Device category display name. Default is an empty string. Supports $filter operator &apos;eq&apos; and &apos;or&apos;. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -142,38 +142,38 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>Device compliance policy states for this device.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceCompliancePolicyState>? DeviceCompliancePolicyStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceCompliancePolicyState>? DeviceCompliancePolicyStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceCompliancePolicyState> DeviceCompliancePolicyStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceCompliancePolicyState> DeviceCompliancePolicyStates { get; set; }
 #endif
         /// <summary>Device configuration states for this device.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceConfigurationState>? DeviceConfigurationStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceConfigurationState>? DeviceConfigurationStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceConfigurationState> DeviceConfigurationStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceConfigurationState> DeviceConfigurationStates { get; set; }
 #endif
         /// <summary>Possible ways of adding a mobile device to management.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceEnrollmentType? DeviceEnrollmentType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceEnrollmentType? DeviceEnrollmentType { get; set; }
         /// <summary>Indicates whether the device is DFCI managed. When TRUE the device is DFCI managed. When FALSE, the device is not DFCI managed. The default value is FALSE.</summary>
         public bool? DeviceFirmwareConfigurationInterfaceManaged { get; set; }
         /// <summary>The device health attestation state. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceHealthAttestationState? DeviceHealthAttestationState { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceHealthAttestationState? DeviceHealthAttestationState { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceHealthAttestationState DeviceHealthAttestationState { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceHealthAttestationState DeviceHealthAttestationState { get; private set; }
 #endif
         /// <summary>Results of device health scripts that ran for this device. Default is empty list. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceHealthScriptPolicyState>? DeviceHealthScriptStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceHealthScriptPolicyState>? DeviceHealthScriptStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceHealthScriptPolicyState> DeviceHealthScriptStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceHealthScriptPolicyState> DeviceHealthScriptStates { get; set; }
 #endif
         /// <summary>Name of the device. Supports $filter operator &apos;eq&apos; and &apos;contains&apos;. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -184,9 +184,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         public string DeviceName { get; private set; }
 #endif
         /// <summary>Device registration status.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceRegistrationState? DeviceRegistrationState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceRegistrationState? DeviceRegistrationState { get; set; }
         /// <summary>Device type.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceType? DeviceType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceType? DeviceType { get; set; }
         /// <summary>Whether the device is Exchange ActiveSync activated. This property is read-only.</summary>
         public bool? EasActivated { get; private set; }
         /// <summary>Exchange ActivationSync activation time of the device. This property is read-only.</summary>
@@ -234,9 +234,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         public string EthernetMacAddress { get; private set; }
 #endif
         /// <summary>Device Exchange Access State.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceManagementExchangeAccessState? ExchangeAccessState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceManagementExchangeAccessState? ExchangeAccessState { get; set; }
         /// <summary>Device Exchange Access State Reason.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceManagementExchangeAccessStateReason? ExchangeAccessStateReason { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceManagementExchangeAccessStateReason? ExchangeAccessStateReason { get; set; }
         /// <summary>Last time the device contacted Exchange. This property is read-only.</summary>
         public DateTimeOffset? ExchangeLastSuccessfulSyncDateTime { get; private set; }
         /// <summary>Free Storage in Bytes. Default value is 0. Read-only. This property is read-only.</summary>
@@ -244,10 +244,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>The hardward details for the device. Includes information such as storage space, manufacturer, serial number, etc. By default most property of this type are set to null/0/false and enum defaults for associated types. To retrieve actual values GET call needs to be made, with device id and included in select parameter. Supports: $select. $Search is not supported. Read-only. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.HardwareInformation? HardwareInformation { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.HardwareInformation? HardwareInformation { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.HardwareInformation HardwareInformation { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.HardwareInformation HardwareInformation { get; private set; }
 #endif
         /// <summary>Integrated Circuit Card Identifier, it is A SIM card&apos;s unique identification number. Default is an empty string. To retrieve actual values GET call needs to be made, with device id and included in select parameter. Supports: $select. $Search is not supported. Read-only. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -278,26 +278,26 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         public string JailBroken { get; private set; }
 #endif
         /// <summary>Device enrollment join type.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.JoinType? JoinType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.JoinType? JoinType { get; set; }
         /// <summary>The date and time that the device last completed a successful sync with Intune. Supports $filter operator &apos;lt&apos; and &apos;gt&apos;. This property is read-only.</summary>
         public DateTimeOffset? LastSyncDateTime { get; private set; }
         /// <summary>List of log collection requests</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceLogCollectionResponse>? LogCollectionRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceLogCollectionResponse>? LogCollectionRequests { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceLogCollectionResponse> LogCollectionRequests { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceLogCollectionResponse> LogCollectionRequests { get; set; }
 #endif
         /// <summary>State of lost mode, indicating if lost mode is enabled or disabled</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.LostModeState? LostModeState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.LostModeState? LostModeState { get; set; }
         /// <summary>Managed device mobile app configuration states for this device.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceMobileAppConfigurationState>? ManagedDeviceMobileAppConfigurationStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceMobileAppConfigurationState>? ManagedDeviceMobileAppConfigurationStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceMobileAppConfigurationState> ManagedDeviceMobileAppConfigurationStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceMobileAppConfigurationState> ManagedDeviceMobileAppConfigurationStates { get; set; }
 #endif
         /// <summary>Automatically generated name to identify a device. Can be overwritten to a user friendly name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -308,15 +308,15 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         public string ManagedDeviceName { get; set; }
 #endif
         /// <summary>Owner type of device.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceOwnerType? ManagedDeviceOwnerType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceOwnerType? ManagedDeviceOwnerType { get; set; }
         /// <summary>Management agent type.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagementAgentType? ManagementAgent { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagementAgentType? ManagementAgent { get; set; }
         /// <summary>Reports device management certificate expiration date. This property is read-only.</summary>
         public DateTimeOffset? ManagementCertificateExpirationDate { get; private set; }
         /// <summary>Device management features.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceManagementFeatures? ManagementFeatures { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceManagementFeatures? ManagementFeatures { get; set; }
         /// <summary>Management state of device in Microsoft Intune.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagementState? ManagementState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagementState? ManagementState { get; set; }
         /// <summary>Manufacturer of the device. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -366,9 +366,9 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         public string OsVersion { get; private set; }
 #endif
         /// <summary>Owner type of device.</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.OwnerType? OwnerType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.OwnerType? OwnerType { get; set; }
         /// <summary>Available health states for the Device Health API</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDevicePartnerReportedHealthState? PartnerReportedThreatState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDevicePartnerReportedHealthState? PartnerReportedThreatState { get; set; }
         /// <summary>Phone number of the device. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -382,7 +382,7 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>Reports the DateTime the preferMdmOverGroupPolicy setting was set.  When set, the Intune MDM settings will override Group Policy settings if there is a conflict. Read Only. This property is read-only.</summary>
         public DateTimeOffset? PreferMdmOverGroupPolicyAppliedDateTime { get; private set; }
         /// <summary>Processor architecture</summary>
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceArchitecture? ProcessorArchitecture { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceArchitecture? ProcessorArchitecture { get; set; }
         /// <summary>An error string that identifies issues when creating Remote Assistance session objects. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -414,10 +414,10 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>Security baseline states for this device.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SecurityBaselineState>? SecurityBaselineStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SecurityBaselineState>? SecurityBaselineStates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SecurityBaselineState> SecurityBaselineStates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SecurityBaselineState> SecurityBaselineStates { get; set; }
 #endif
         /// <summary>This indicates the security patch level of the operating system. These special updates contain important security fixes. For iOS/MacOS they are in (a) format. For android its in 2017-08-07 format. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -498,18 +498,18 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>The primary users associated with the managed device.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.User>? Users { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.User>? Users { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.User> Users { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.User> Users { get; set; }
 #endif
         /// <summary>Indicates the last logged on users of a device. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.LoggedOnUser>? UsersLoggedOn { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.LoggedOnUser>? UsersLoggedOn { get; private set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.LoggedOnUser> UsersLoggedOn { get; private set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.LoggedOnUser> UsersLoggedOn { get; private set; }
 #endif
         /// <summary>Wi-Fi MAC. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -524,22 +524,22 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         /// <summary>The device protection status. This property is read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.WindowsProtectionState? WindowsProtectionState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.WindowsProtectionState? WindowsProtectionState { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.WindowsProtectionState WindowsProtectionState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.WindowsProtectionState WindowsProtectionState { get; set; }
 #endif
         /// <summary>Count of remediated malware for this windows device. Default is 0. To retrieve actual values GET call needs to be made, with device id and included in select parameter. This property is read-only.</summary>
         public int? WindowsRemediatedMalwareCount { get; private set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDevice"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDevice"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDevice CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDevice CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDevice();
+            return new global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDevice();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -552,33 +552,33 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
                 { "aadRegistered", n => { AadRegistered = n.GetBoolValue(); } },
                 { "activationLockBypassCode", n => { ActivationLockBypassCode = n.GetStringValue(); } },
                 { "androidSecurityPatchLevel", n => { AndroidSecurityPatchLevel = n.GetStringValue(); } },
-                { "assignmentFilterEvaluationStatusDetails", n => { AssignmentFilterEvaluationStatusDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.AssignmentFilterEvaluationStatusDetails>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.AssignmentFilterEvaluationStatusDetails.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignmentFilterEvaluationStatusDetails", n => { AssignmentFilterEvaluationStatusDetails = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.AssignmentFilterEvaluationStatusDetails>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.AssignmentFilterEvaluationStatusDetails.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "autopilotEnrolled", n => { AutopilotEnrolled = n.GetBoolValue(); } },
                 { "azureADDeviceId", n => { AzureADDeviceId = n.GetStringValue(); } },
                 { "azureADRegistered", n => { AzureADRegistered = n.GetBoolValue(); } },
                 { "azureActiveDirectoryDeviceId", n => { AzureActiveDirectoryDeviceId = n.GetStringValue(); } },
                 { "bootstrapTokenEscrowed", n => { BootstrapTokenEscrowed = n.GetBoolValue(); } },
-                { "chassisType", n => { ChassisType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ChassisType>(); } },
-                { "chromeOSDeviceInfo", n => { ChromeOSDeviceInfo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ChromeOSDeviceProperty>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ChromeOSDeviceProperty.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "cloudPcRemoteActionResults", n => { CloudPcRemoteActionResults = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "chassisType", n => { ChassisType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ChassisType>(); } },
+                { "chromeOSDeviceInfo", n => { ChromeOSDeviceInfo = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ChromeOSDeviceProperty>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ChromeOSDeviceProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "cloudPcRemoteActionResults", n => { CloudPcRemoteActionResults = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "complianceGracePeriodExpirationDateTime", n => { ComplianceGracePeriodExpirationDateTime = n.GetDateTimeOffsetValue(); } },
-                { "complianceState", n => { ComplianceState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ComplianceState>(); } },
-                { "configurationManagerClientEnabledFeatures", n => { ConfigurationManagerClientEnabledFeatures = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientEnabledFeatures>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientEnabledFeatures.CreateFromDiscriminatorValue); } },
-                { "configurationManagerClientHealthState", n => { ConfigurationManagerClientHealthState = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientHealthState>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientHealthState.CreateFromDiscriminatorValue); } },
-                { "configurationManagerClientInformation", n => { ConfigurationManagerClientInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientInformation>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientInformation.CreateFromDiscriminatorValue); } },
-                { "detectedApps", n => { DetectedApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DetectedApp>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DetectedApp.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "deviceActionResults", n => { DeviceActionResults = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceActionResult>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceActionResult.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "deviceCategory", n => { DeviceCategory = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceCategory>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceCategory.CreateFromDiscriminatorValue); } },
+                { "complianceState", n => { ComplianceState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ComplianceState>(); } },
+                { "configurationManagerClientEnabledFeatures", n => { ConfigurationManagerClientEnabledFeatures = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientEnabledFeatures>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientEnabledFeatures.CreateFromDiscriminatorValue); } },
+                { "configurationManagerClientHealthState", n => { ConfigurationManagerClientHealthState = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientHealthState>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientHealthState.CreateFromDiscriminatorValue); } },
+                { "configurationManagerClientInformation", n => { ConfigurationManagerClientInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientInformation>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientInformation.CreateFromDiscriminatorValue); } },
+                { "detectedApps", n => { DetectedApps = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DetectedApp>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DetectedApp.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceActionResults", n => { DeviceActionResults = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceActionResult>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceActionResult.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceCategory", n => { DeviceCategory = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceCategory>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceCategory.CreateFromDiscriminatorValue); } },
                 { "deviceCategoryDisplayName", n => { DeviceCategoryDisplayName = n.GetStringValue(); } },
-                { "deviceCompliancePolicyStates", n => { DeviceCompliancePolicyStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceCompliancePolicyState>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceCompliancePolicyState.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "deviceConfigurationStates", n => { DeviceConfigurationStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceConfigurationState>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceConfigurationState.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "deviceEnrollmentType", n => { DeviceEnrollmentType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceEnrollmentType>(); } },
+                { "deviceCompliancePolicyStates", n => { DeviceCompliancePolicyStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceCompliancePolicyState>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceCompliancePolicyState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceConfigurationStates", n => { DeviceConfigurationStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceConfigurationState>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceConfigurationState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceEnrollmentType", n => { DeviceEnrollmentType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceEnrollmentType>(); } },
                 { "deviceFirmwareConfigurationInterfaceManaged", n => { DeviceFirmwareConfigurationInterfaceManaged = n.GetBoolValue(); } },
-                { "deviceHealthAttestationState", n => { DeviceHealthAttestationState = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceHealthAttestationState>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceHealthAttestationState.CreateFromDiscriminatorValue); } },
-                { "deviceHealthScriptStates", n => { DeviceHealthScriptStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceHealthScriptPolicyState>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceHealthScriptPolicyState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "deviceHealthAttestationState", n => { DeviceHealthAttestationState = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceHealthAttestationState>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceHealthAttestationState.CreateFromDiscriminatorValue); } },
+                { "deviceHealthScriptStates", n => { DeviceHealthScriptStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceHealthScriptPolicyState>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceHealthScriptPolicyState.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "deviceName", n => { DeviceName = n.GetStringValue(); } },
-                { "deviceRegistrationState", n => { DeviceRegistrationState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceRegistrationState>(); } },
-                { "deviceType", n => { DeviceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceType>(); } },
+                { "deviceRegistrationState", n => { DeviceRegistrationState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceRegistrationState>(); } },
+                { "deviceType", n => { DeviceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceType>(); } },
                 { "easActivated", n => { EasActivated = n.GetBoolValue(); } },
                 { "easActivationDateTime", n => { EasActivationDateTime = n.GetDateTimeOffsetValue(); } },
                 { "easDeviceId", n => { EasDeviceId = n.GetStringValue(); } },
@@ -587,45 +587,45 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
                 { "enrolledDateTime", n => { EnrolledDateTime = n.GetDateTimeOffsetValue(); } },
                 { "enrollmentProfileName", n => { EnrollmentProfileName = n.GetStringValue(); } },
                 { "ethernetMacAddress", n => { EthernetMacAddress = n.GetStringValue(); } },
-                { "exchangeAccessState", n => { ExchangeAccessState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceManagementExchangeAccessState>(); } },
-                { "exchangeAccessStateReason", n => { ExchangeAccessStateReason = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceManagementExchangeAccessStateReason>(); } },
+                { "exchangeAccessState", n => { ExchangeAccessState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceManagementExchangeAccessState>(); } },
+                { "exchangeAccessStateReason", n => { ExchangeAccessStateReason = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceManagementExchangeAccessStateReason>(); } },
                 { "exchangeLastSuccessfulSyncDateTime", n => { ExchangeLastSuccessfulSyncDateTime = n.GetDateTimeOffsetValue(); } },
                 { "freeStorageSpaceInBytes", n => { FreeStorageSpaceInBytes = n.GetLongValue(); } },
-                { "hardwareInformation", n => { HardwareInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.HardwareInformation>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.HardwareInformation.CreateFromDiscriminatorValue); } },
+                { "hardwareInformation", n => { HardwareInformation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.HardwareInformation>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.HardwareInformation.CreateFromDiscriminatorValue); } },
                 { "iccid", n => { Iccid = n.GetStringValue(); } },
                 { "imei", n => { Imei = n.GetStringValue(); } },
                 { "isEncrypted", n => { IsEncrypted = n.GetBoolValue(); } },
                 { "isSupervised", n => { IsSupervised = n.GetBoolValue(); } },
                 { "jailBroken", n => { JailBroken = n.GetStringValue(); } },
-                { "joinType", n => { JoinType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.JoinType>(); } },
+                { "joinType", n => { JoinType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.JoinType>(); } },
                 { "lastSyncDateTime", n => { LastSyncDateTime = n.GetDateTimeOffsetValue(); } },
-                { "logCollectionRequests", n => { LogCollectionRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceLogCollectionResponse>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceLogCollectionResponse.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "lostModeState", n => { LostModeState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.LostModeState>(); } },
-                { "managedDeviceMobileAppConfigurationStates", n => { ManagedDeviceMobileAppConfigurationStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceMobileAppConfigurationState>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceMobileAppConfigurationState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "logCollectionRequests", n => { LogCollectionRequests = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceLogCollectionResponse>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceLogCollectionResponse.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "lostModeState", n => { LostModeState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.LostModeState>(); } },
+                { "managedDeviceMobileAppConfigurationStates", n => { ManagedDeviceMobileAppConfigurationStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceMobileAppConfigurationState>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceMobileAppConfigurationState.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "managedDeviceName", n => { ManagedDeviceName = n.GetStringValue(); } },
-                { "managedDeviceOwnerType", n => { ManagedDeviceOwnerType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceOwnerType>(); } },
-                { "managementAgent", n => { ManagementAgent = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagementAgentType>(); } },
+                { "managedDeviceOwnerType", n => { ManagedDeviceOwnerType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceOwnerType>(); } },
+                { "managementAgent", n => { ManagementAgent = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagementAgentType>(); } },
                 { "managementCertificateExpirationDate", n => { ManagementCertificateExpirationDate = n.GetDateTimeOffsetValue(); } },
-                { "managementFeatures", n => { ManagementFeatures = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceManagementFeatures>(); } },
-                { "managementState", n => { ManagementState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagementState>(); } },
+                { "managementFeatures", n => { ManagementFeatures = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceManagementFeatures>(); } },
+                { "managementState", n => { ManagementState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagementState>(); } },
                 { "manufacturer", n => { Manufacturer = n.GetStringValue(); } },
                 { "meid", n => { Meid = n.GetStringValue(); } },
                 { "model", n => { Model = n.GetStringValue(); } },
                 { "notes", n => { Notes = n.GetStringValue(); } },
                 { "operatingSystem", n => { OperatingSystem = n.GetStringValue(); } },
                 { "osVersion", n => { OsVersion = n.GetStringValue(); } },
-                { "ownerType", n => { OwnerType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.OwnerType>(); } },
-                { "partnerReportedThreatState", n => { PartnerReportedThreatState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDevicePartnerReportedHealthState>(); } },
+                { "ownerType", n => { OwnerType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.OwnerType>(); } },
+                { "partnerReportedThreatState", n => { PartnerReportedThreatState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDevicePartnerReportedHealthState>(); } },
                 { "phoneNumber", n => { PhoneNumber = n.GetStringValue(); } },
                 { "physicalMemoryInBytes", n => { PhysicalMemoryInBytes = n.GetLongValue(); } },
                 { "preferMdmOverGroupPolicyAppliedDateTime", n => { PreferMdmOverGroupPolicyAppliedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "processorArchitecture", n => { ProcessorArchitecture = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceArchitecture>(); } },
+                { "processorArchitecture", n => { ProcessorArchitecture = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceArchitecture>(); } },
                 { "remoteAssistanceSessionErrorDetails", n => { RemoteAssistanceSessionErrorDetails = n.GetStringValue(); } },
                 { "remoteAssistanceSessionUrl", n => { RemoteAssistanceSessionUrl = n.GetStringValue(); } },
                 { "requireUserEnrollmentApproval", n => { RequireUserEnrollmentApproval = n.GetBoolValue(); } },
                 { "retireAfterDateTime", n => { RetireAfterDateTime = n.GetDateTimeOffsetValue(); } },
                 { "roleScopeTagIds", n => { RoleScopeTagIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "securityBaselineStates", n => { SecurityBaselineStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SecurityBaselineState>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SecurityBaselineState.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "securityBaselineStates", n => { SecurityBaselineStates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SecurityBaselineState>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SecurityBaselineState.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "securityPatchLevel", n => { SecurityPatchLevel = n.GetStringValue(); } },
                 { "serialNumber", n => { SerialNumber = n.GetStringValue(); } },
                 { "skuFamily", n => { SkuFamily = n.GetStringValue(); } },
@@ -637,11 +637,11 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
                 { "userDisplayName", n => { UserDisplayName = n.GetStringValue(); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
-                { "users", n => { Users = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.User>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.User.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "usersLoggedOn", n => { UsersLoggedOn = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.LoggedOnUser>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.LoggedOnUser.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "users", n => { Users = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.User>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.User.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "usersLoggedOn", n => { UsersLoggedOn = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.LoggedOnUser>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.LoggedOnUser.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "wiFiMacAddress", n => { WiFiMacAddress = n.GetStringValue(); } },
                 { "windowsActiveMalwareCount", n => { WindowsActiveMalwareCount = n.GetIntValue(); } },
-                { "windowsProtectionState", n => { WindowsProtectionState = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.WindowsProtectionState>(global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.WindowsProtectionState.CreateFromDiscriminatorValue); } },
+                { "windowsProtectionState", n => { WindowsProtectionState = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.WindowsProtectionState>(global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.WindowsProtectionState.CreateFromDiscriminatorValue); } },
                 { "windowsRemediatedMalwareCount", n => { WindowsRemediatedMalwareCount = n.GetIntValue(); } },
             };
         }
@@ -653,42 +653,42 @@ namespace Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.AssignmentFilterEvaluationStatusDetails>("assignmentFilterEvaluationStatusDetails", AssignmentFilterEvaluationStatusDetails);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ChassisType>("chassisType", ChassisType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ChromeOSDeviceProperty>("chromeOSDeviceInfo", ChromeOSDeviceInfo);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult>("cloudPcRemoteActionResults", CloudPcRemoteActionResults);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ComplianceState>("complianceState", ComplianceState);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientHealthState>("configurationManagerClientHealthState", ConfigurationManagerClientHealthState);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ConfigurationManagerClientInformation>("configurationManagerClientInformation", ConfigurationManagerClientInformation);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DetectedApp>("detectedApps", DetectedApps);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceCategory>("deviceCategory", DeviceCategory);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceCompliancePolicyState>("deviceCompliancePolicyStates", DeviceCompliancePolicyStates);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceConfigurationState>("deviceConfigurationStates", DeviceConfigurationStates);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceEnrollmentType>("deviceEnrollmentType", DeviceEnrollmentType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.AssignmentFilterEvaluationStatusDetails>("assignmentFilterEvaluationStatusDetails", AssignmentFilterEvaluationStatusDetails);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ChassisType>("chassisType", ChassisType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ChromeOSDeviceProperty>("chromeOSDeviceInfo", ChromeOSDeviceInfo);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.CloudPcRemoteActionResult>("cloudPcRemoteActionResults", CloudPcRemoteActionResults);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ComplianceState>("complianceState", ComplianceState);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientHealthState>("configurationManagerClientHealthState", ConfigurationManagerClientHealthState);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ConfigurationManagerClientInformation>("configurationManagerClientInformation", ConfigurationManagerClientInformation);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DetectedApp>("detectedApps", DetectedApps);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceCategory>("deviceCategory", DeviceCategory);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceCompliancePolicyState>("deviceCompliancePolicyStates", DeviceCompliancePolicyStates);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceConfigurationState>("deviceConfigurationStates", DeviceConfigurationStates);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceEnrollmentType>("deviceEnrollmentType", DeviceEnrollmentType);
             writer.WriteBoolValue("deviceFirmwareConfigurationInterfaceManaged", DeviceFirmwareConfigurationInterfaceManaged);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceHealthScriptPolicyState>("deviceHealthScriptStates", DeviceHealthScriptStates);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceRegistrationState>("deviceRegistrationState", DeviceRegistrationState);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceType>("deviceType", DeviceType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceManagementExchangeAccessState>("exchangeAccessState", ExchangeAccessState);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceManagementExchangeAccessStateReason>("exchangeAccessStateReason", ExchangeAccessStateReason);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.JoinType>("joinType", JoinType);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.DeviceLogCollectionResponse>("logCollectionRequests", LogCollectionRequests);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.LostModeState>("lostModeState", LostModeState);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceMobileAppConfigurationState>("managedDeviceMobileAppConfigurationStates", ManagedDeviceMobileAppConfigurationStates);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceHealthScriptPolicyState>("deviceHealthScriptStates", DeviceHealthScriptStates);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceRegistrationState>("deviceRegistrationState", DeviceRegistrationState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceType>("deviceType", DeviceType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceManagementExchangeAccessState>("exchangeAccessState", ExchangeAccessState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceManagementExchangeAccessStateReason>("exchangeAccessStateReason", ExchangeAccessStateReason);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.JoinType>("joinType", JoinType);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.DeviceLogCollectionResponse>("logCollectionRequests", LogCollectionRequests);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.LostModeState>("lostModeState", LostModeState);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceMobileAppConfigurationState>("managedDeviceMobileAppConfigurationStates", ManagedDeviceMobileAppConfigurationStates);
             writer.WriteStringValue("managedDeviceName", ManagedDeviceName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceOwnerType>("managedDeviceOwnerType", ManagedDeviceOwnerType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagementAgentType>("managementAgent", ManagementAgent);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceManagementFeatures>("managementFeatures", ManagementFeatures);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagementState>("managementState", ManagementState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceOwnerType>("managedDeviceOwnerType", ManagedDeviceOwnerType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagementAgentType>("managementAgent", ManagementAgent);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceManagementFeatures>("managementFeatures", ManagementFeatures);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagementState>("managementState", ManagementState);
             writer.WriteStringValue("notes", Notes);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.OwnerType>("ownerType", OwnerType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDevicePartnerReportedHealthState>("partnerReportedThreatState", PartnerReportedThreatState);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.ManagedDeviceArchitecture>("processorArchitecture", ProcessorArchitecture);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.OwnerType>("ownerType", OwnerType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDevicePartnerReportedHealthState>("partnerReportedThreatState", PartnerReportedThreatState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.ManagedDeviceArchitecture>("processorArchitecture", ProcessorArchitecture);
             writer.WriteCollectionOfPrimitiveValues<string>("roleScopeTagIds", RoleScopeTagIds);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.SecurityBaselineState>("securityBaselineStates", SecurityBaselineStates);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.SecurityBaselineState>("securityBaselineStates", SecurityBaselineStates);
             writer.WriteStringValue("skuFamily", SkuFamily);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.User>("users", Users);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Devices.CloudPrint.Client.Models.WindowsProtectionState>("windowsProtectionState", WindowsProtectionState);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.User>("users", Users);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Devices.CloudPrint.Client.Models.WindowsProtectionState>("windowsProtectionState", WindowsProtectionState);
         }
     }
 }

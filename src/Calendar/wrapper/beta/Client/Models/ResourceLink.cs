@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,7 +15,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The linkType property</summary>
-        public global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ResourceLinkType? LinkType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ResourceLinkType? LinkType { get; set; }
         /// <summary>The link text that is visible in the Places app. The maximum length is 200 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -41,7 +41,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         public string Value { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ResourceLink"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ResourceLink"/> and sets the default values.
         /// </summary>
         public ResourceLink()
         {
@@ -50,12 +50,12 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ResourceLink"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ResourceLink"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ResourceLink CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ResourceLink CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ResourceLink();
+            return new global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ResourceLink();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -65,7 +65,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "linkType", n => { LinkType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ResourceLinkType>(); } },
+                { "linkType", n => { LinkType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ResourceLinkType>(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "value", n => { Value = n.GetStringValue(); } },
@@ -78,7 +78,7 @@ namespace Microsoft.Graph.PowerShell.Calendar.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Calendar.Client.Models.ResourceLinkType>("linkType", LinkType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Calendar.Client.Models.ResourceLinkType>("linkType", LinkType);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("value", Value);

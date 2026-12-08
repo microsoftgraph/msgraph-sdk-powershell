@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>The language that the automatic reply message is in.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.LocaleInfo? MessageLanguage { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.LocaleInfo? MessageLanguage { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.LocaleInfo MessageLanguage { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.LocaleInfo MessageLanguage { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,21 +41,21 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>The date and time that automatic replies are set to end.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DateTimeTimeZone? ScheduledEndTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DateTimeTimeZone? ScheduledEndTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DateTimeTimeZone ScheduledEndTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DateTimeTimeZone ScheduledEndTime { get; set; }
 #endif
         /// <summary>The date and time that automatic replies are set to begin.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DateTimeTimeZone? ScheduledStartTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DateTimeTimeZone? ScheduledStartTime { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DateTimeTimeZone ScheduledStartTime { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DateTimeTimeZone ScheduledStartTime { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.AutomaticRepliesMailTips"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.AutomaticRepliesMailTips"/> and sets the default values.
         /// </summary>
         public AutomaticRepliesMailTips()
         {
@@ -64,12 +64,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.AutomaticRepliesMailTips"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.AutomaticRepliesMailTips"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.AutomaticRepliesMailTips CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.AutomaticRepliesMailTips CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.AutomaticRepliesMailTips();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.AutomaticRepliesMailTips();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -80,10 +80,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "message", n => { Message = n.GetStringValue(); } },
-                { "messageLanguage", n => { MessageLanguage = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.LocaleInfo>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.LocaleInfo.CreateFromDiscriminatorValue); } },
+                { "messageLanguage", n => { MessageLanguage = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.LocaleInfo>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.LocaleInfo.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "scheduledEndTime", n => { ScheduledEndTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
-                { "scheduledStartTime", n => { ScheduledStartTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "scheduledEndTime", n => { ScheduledEndTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
+                { "scheduledStartTime", n => { ScheduledStartTime = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DateTimeTimeZone>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DateTimeTimeZone.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -94,10 +94,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("message", Message);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.LocaleInfo>("messageLanguage", MessageLanguage);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.LocaleInfo>("messageLanguage", MessageLanguage);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DateTimeTimeZone>("scheduledEndTime", ScheduledEndTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.DateTimeTimeZone>("scheduledStartTime", ScheduledStartTime);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DateTimeTimeZone>("scheduledEndTime", ScheduledEndTime);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.DateTimeTimeZone>("scheduledStartTime", ScheduledStartTime);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

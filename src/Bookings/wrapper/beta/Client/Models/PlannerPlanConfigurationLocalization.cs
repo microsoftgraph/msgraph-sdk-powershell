@@ -5,20 +5,20 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PlannerPlanConfigurationLocalization : global::Microsoft.Graph.PowerShell.Bookings.Client.Models.Entity, IParsable
+    public partial class PlannerPlanConfigurationLocalization : global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Localized names for configured buckets in the plan configuration.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationBucketLocalization>? Buckets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationBucketLocalization>? Buckets { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationBucketLocalization> Buckets { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationBucketLocalization> Buckets { get; set; }
 #endif
         /// <summary>The language code associated with the localized names in this object.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,12 +39,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationLocalization"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationLocalization"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationLocalization CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationLocalization CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationLocalization();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationLocalization();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -54,7 +54,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "buckets", n => { Buckets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationBucketLocalization>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationBucketLocalization.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "buckets", n => { Buckets = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationBucketLocalization>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationBucketLocalization.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "languageTag", n => { LanguageTag = n.GetStringValue(); } },
                 { "planTitle", n => { PlanTitle = n.GetStringValue(); } },
             };
@@ -67,7 +67,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.PlannerPlanConfigurationBucketLocalization>("buckets", Buckets);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.PlannerPlanConfigurationBucketLocalization>("buckets", Buckets);
             writer.WriteStringValue("languageTag", LanguageTag);
             writer.WriteStringValue("planTitle", PlanTitle);
         }

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SharepointSettings : global::Microsoft.Graph.PowerShell.Sites.Client.Models.Entity, IParsable
+    public partial class SharepointSettings : global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Collection of trusted domain GUIDs for the OneDrive sync app.</summary>
@@ -41,13 +41,13 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>Specifies the idle session sign-out policies for the tenant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdleSessionSignOut? IdleSessionSignOut { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdleSessionSignOut? IdleSessionSignOut { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdleSessionSignOut IdleSessionSignOut { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdleSessionSignOut IdleSessionSignOut { get; set; }
 #endif
         /// <summary>Specifies the image tagging option for the tenant. The possible values are: disabled, basic, enhanced.</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.ImageTaggingChoice? ImageTaggingOption { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ImageTaggingChoice? ImageTaggingOption { get; set; }
         /// <summary>Indicates whether comments are allowed on modern site pages in SharePoint.</summary>
         public bool? IsCommentingOnSitePagesEnabled { get; set; }
         /// <summary>Indicates whether push notifications are enabled for OneDrive events.</summary>
@@ -97,9 +97,9 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public List<string> SharingBlockedDomainList { get; set; }
 #endif
         /// <summary>Sharing capability for the tenant. The possible values are: disabled, externalUserSharingOnly, externalUserAndGuestSharing, existingExternalUserSharingOnly.</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharingCapabilities? SharingCapability { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharingCapabilities? SharingCapability { get; set; }
         /// <summary>Specifies the external sharing mode for domains. The possible values are: none, allowList, blockList.</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharingDomainRestrictionMode? SharingDomainRestrictionMode { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharingDomainRestrictionMode? SharingDomainRestrictionMode { get; set; }
         /// <summary>The value of the team site managed path. This is the path under which new team sites will be created.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -121,12 +121,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharepointSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharepointSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharepointSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharepointSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharepointSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharepointSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -140,8 +140,8 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
                 { "availableManagedPathsForSiteCreation", n => { AvailableManagedPathsForSiteCreation = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "deletedUserPersonalSiteRetentionPeriodInDays", n => { DeletedUserPersonalSiteRetentionPeriodInDays = n.GetIntValue(); } },
                 { "excludedFileExtensionsForSyncApp", n => { ExcludedFileExtensionsForSyncApp = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "idleSessionSignOut", n => { IdleSessionSignOut = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdleSessionSignOut>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdleSessionSignOut.CreateFromDiscriminatorValue); } },
-                { "imageTaggingOption", n => { ImageTaggingOption = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.ImageTaggingChoice>(); } },
+                { "idleSessionSignOut", n => { IdleSessionSignOut = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdleSessionSignOut>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdleSessionSignOut.CreateFromDiscriminatorValue); } },
+                { "imageTaggingOption", n => { ImageTaggingOption = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ImageTaggingChoice>(); } },
                 { "isCommentingOnSitePagesEnabled", n => { IsCommentingOnSitePagesEnabled = n.GetBoolValue(); } },
                 { "isFileActivityNotificationEnabled", n => { IsFileActivityNotificationEnabled = n.GetBoolValue(); } },
                 { "isLegacyAuthProtocolsEnabled", n => { IsLegacyAuthProtocolsEnabled = n.GetBoolValue(); } },
@@ -160,8 +160,8 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
                 { "personalSiteDefaultStorageLimitInMB", n => { PersonalSiteDefaultStorageLimitInMB = n.GetLongValue(); } },
                 { "sharingAllowedDomainList", n => { SharingAllowedDomainList = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "sharingBlockedDomainList", n => { SharingBlockedDomainList = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "sharingCapability", n => { SharingCapability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharingCapabilities>(); } },
-                { "sharingDomainRestrictionMode", n => { SharingDomainRestrictionMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharingDomainRestrictionMode>(); } },
+                { "sharingCapability", n => { SharingCapability = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharingCapabilities>(); } },
+                { "sharingDomainRestrictionMode", n => { SharingDomainRestrictionMode = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharingDomainRestrictionMode>(); } },
                 { "siteCreationDefaultManagedPath", n => { SiteCreationDefaultManagedPath = n.GetStringValue(); } },
                 { "siteCreationDefaultStorageLimitInMB", n => { SiteCreationDefaultStorageLimitInMB = n.GetIntValue(); } },
                 { "tenantDefaultTimezone", n => { TenantDefaultTimezone = n.GetStringValue(); } },
@@ -179,8 +179,8 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             writer.WriteCollectionOfPrimitiveValues<string>("availableManagedPathsForSiteCreation", AvailableManagedPathsForSiteCreation);
             writer.WriteIntValue("deletedUserPersonalSiteRetentionPeriodInDays", DeletedUserPersonalSiteRetentionPeriodInDays);
             writer.WriteCollectionOfPrimitiveValues<string>("excludedFileExtensionsForSyncApp", ExcludedFileExtensionsForSyncApp);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdleSessionSignOut>("idleSessionSignOut", IdleSessionSignOut);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.ImageTaggingChoice>("imageTaggingOption", ImageTaggingOption);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdleSessionSignOut>("idleSessionSignOut", IdleSessionSignOut);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ImageTaggingChoice>("imageTaggingOption", ImageTaggingOption);
             writer.WriteBoolValue("isCommentingOnSitePagesEnabled", IsCommentingOnSitePagesEnabled);
             writer.WriteBoolValue("isFileActivityNotificationEnabled", IsFileActivityNotificationEnabled);
             writer.WriteBoolValue("isLegacyAuthProtocolsEnabled", IsLegacyAuthProtocolsEnabled);
@@ -199,8 +199,8 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             writer.WriteLongValue("personalSiteDefaultStorageLimitInMB", PersonalSiteDefaultStorageLimitInMB);
             writer.WriteCollectionOfPrimitiveValues<string>("sharingAllowedDomainList", SharingAllowedDomainList);
             writer.WriteCollectionOfPrimitiveValues<string>("sharingBlockedDomainList", SharingBlockedDomainList);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharingCapabilities>("sharingCapability", SharingCapability);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.SharingDomainRestrictionMode>("sharingDomainRestrictionMode", SharingDomainRestrictionMode);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharingCapabilities>("sharingCapability", SharingCapability);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SharingDomainRestrictionMode>("sharingDomainRestrictionMode", SharingDomainRestrictionMode);
             writer.WriteStringValue("siteCreationDefaultManagedPath", SiteCreationDefaultManagedPath);
             writer.WriteIntValue("siteCreationDefaultStorageLimitInMB", SiteCreationDefaultStorageLimitInMB);
             writer.WriteStringValue("tenantDefaultTimezone", TenantDefaultTimezone);

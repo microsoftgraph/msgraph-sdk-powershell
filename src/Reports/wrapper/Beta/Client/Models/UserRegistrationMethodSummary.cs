@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Reports.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Reports.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -27,17 +27,17 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>Number of users registered for each authentication method.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationMethodCount>? UserRegistrationMethodCounts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationMethodCount>? UserRegistrationMethodCounts { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationMethodCount> UserRegistrationMethodCounts { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationMethodCount> UserRegistrationMethodCounts { get; set; }
 #endif
         /// <summary>The role type of the user. The possible values are: all, privilegedAdmin, admin, user, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.IncludedUserRoles? UserRoles { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.IncludedUserRoles? UserRoles { get; set; }
         /// <summary>User type. The possible values are: all, member, guest, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Reports.Client.Models.IncludedUserTypes? UserTypes { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.IncludedUserTypes? UserTypes { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationMethodSummary"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationMethodSummary"/> and sets the default values.
         /// </summary>
         public UserRegistrationMethodSummary()
         {
@@ -46,12 +46,12 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationMethodSummary"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationMethodSummary"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationMethodSummary CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationMethodSummary CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationMethodSummary();
+            return new global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationMethodSummary();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -63,9 +63,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             {
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "totalUserCount", n => { TotalUserCount = n.GetLongValue(); } },
-                { "userRegistrationMethodCounts", n => { UserRegistrationMethodCounts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationMethodCount>(global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationMethodCount.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "userRoles", n => { UserRoles = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.IncludedUserRoles>(); } },
-                { "userTypes", n => { UserTypes = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.IncludedUserTypes>(); } },
+                { "userRegistrationMethodCounts", n => { UserRegistrationMethodCounts = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationMethodCount>(global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationMethodCount.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "userRoles", n => { UserRoles = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.IncludedUserRoles>(); } },
+                { "userTypes", n => { UserTypes = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.IncludedUserTypes>(); } },
             };
         }
         /// <summary>
@@ -77,9 +77,9 @@ namespace Microsoft.Graph.PowerShell.Reports.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteLongValue("totalUserCount", TotalUserCount);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Reports.Client.Models.UserRegistrationMethodCount>("userRegistrationMethodCounts", UserRegistrationMethodCounts);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.IncludedUserRoles>("userRoles", UserRoles);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Reports.Client.Models.IncludedUserTypes>("userTypes", UserTypes);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.UserRegistrationMethodCount>("userRegistrationMethodCounts", UserRegistrationMethodCounts);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.IncludedUserRoles>("userRoles", UserRoles);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Reports.Client.Models.IncludedUserTypes>("userTypes", UserTypes);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

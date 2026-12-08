@@ -5,74 +5,74 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore
+namespace Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class Term : global::Microsoft.Graph.PowerShell.Groups.Client.Models.Entity, IParsable
+    public partial class Term : global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Children of current term.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Term>? Children { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Term>? Children { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Term> Children { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Term> Children { get; set; }
 #endif
         /// <summary>Date and time of term creation. Read-only.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>Description about term that is dependent on the languageTag.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.LocalizedDescription>? Descriptions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.LocalizedDescription>? Descriptions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.LocalizedDescription> Descriptions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.LocalizedDescription> Descriptions { get; set; }
 #endif
         /// <summary>Label metadata for a term.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.LocalizedLabel>? Labels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.LocalizedLabel>? Labels { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.LocalizedLabel> Labels { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.LocalizedLabel> Labels { get; set; }
 #endif
         /// <summary>Last date and time of term modification. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>Collection of properties on the term.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.KeyValue>? Properties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.KeyValue>? Properties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.KeyValue> Properties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.KeyValue> Properties { get; set; }
 #endif
         /// <summary>To indicate which terms are related to the current term as either pinned or reused.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Relation>? Relations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Relation>? Relations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Relation> Relations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Relation> Relations { get; set; }
 #endif
         /// <summary>The [set] in which the term is created.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Set? Set { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Set? Set { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Set Set { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Set Set { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Term"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Term"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Term CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Term CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Term();
+            return new global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Term();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -82,14 +82,14 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "children", n => { Children = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Term>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Term.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "children", n => { Children = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Term>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Term.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "descriptions", n => { Descriptions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.LocalizedDescription>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.LocalizedDescription.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "labels", n => { Labels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.LocalizedLabel>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.LocalizedLabel.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "descriptions", n => { Descriptions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.LocalizedDescription>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.LocalizedDescription.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "labels", n => { Labels = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.LocalizedLabel>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.LocalizedLabel.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "properties", n => { Properties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.KeyValue>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.KeyValue.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "relations", n => { Relations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Relation>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Relation.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "set", n => { Set = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Set>(global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Set.CreateFromDiscriminatorValue); } },
+                { "properties", n => { Properties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.KeyValue>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.KeyValue.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "relations", n => { Relations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Relation>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Relation.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "set", n => { Set = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Set>(global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Set.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -100,14 +100,14 @@ namespace Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Term>("children", Children);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Term>("children", Children);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.LocalizedDescription>("descriptions", Descriptions);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.LocalizedLabel>("labels", Labels);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.LocalizedDescription>("descriptions", Descriptions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.LocalizedLabel>("labels", Labels);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.KeyValue>("properties", Properties);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Relation>("relations", Relations);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Groups.Client.Models.TermStore.Set>("set", Set);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.KeyValue>("properties", Properties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Relation>("relations", Relations);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Groups.Client.Models.TermStore.Set>("set", Set);
         }
     }
 }

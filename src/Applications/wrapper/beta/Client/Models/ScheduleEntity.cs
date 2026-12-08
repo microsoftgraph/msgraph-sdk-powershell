@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Applications.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Applications.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -27,9 +27,9 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>The startDateTime property</summary>
         public DateTimeOffset? StartDateTime { get; set; }
         /// <summary>The theme property</summary>
-        public global::Microsoft.Graph.PowerShell.Applications.Client.Models.ScheduleEntityTheme? Theme { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ScheduleEntityTheme? Theme { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ScheduleEntity"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ScheduleEntity"/> and sets the default values.
         /// </summary>
         public ScheduleEntity()
         {
@@ -38,18 +38,18 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Applications.Client.Models.ScheduleEntity"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ScheduleEntity"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Applications.Client.Models.ScheduleEntity CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ScheduleEntity CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.openShiftItem" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.OpenShiftItem(),
-                "#microsoft.graph.shiftItem" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.ShiftItem(),
-                "#microsoft.graph.timeOffItem" => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.TimeOffItem(),
-                _ => new global::Microsoft.Graph.PowerShell.Applications.Client.Models.ScheduleEntity(),
+                "#microsoft.graph.openShiftItem" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.OpenShiftItem(),
+                "#microsoft.graph.shiftItem" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ShiftItem(),
+                "#microsoft.graph.timeOffItem" => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.TimeOffItem(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ScheduleEntity(),
             };
         }
         /// <summary>
@@ -63,7 +63,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
                 { "endDateTime", n => { EndDateTime = n.GetDateTimeOffsetValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "startDateTime", n => { StartDateTime = n.GetDateTimeOffsetValue(); } },
-                { "theme", n => { Theme = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ScheduleEntityTheme>(); } },
+                { "theme", n => { Theme = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ScheduleEntityTheme>(); } },
             };
         }
         /// <summary>
@@ -76,7 +76,7 @@ namespace Microsoft.Graph.PowerShell.Applications.Client.Models
             writer.WriteDateTimeOffsetValue("endDateTime", EndDateTime);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteDateTimeOffsetValue("startDateTime", StartDateTime);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Applications.Client.Models.ScheduleEntityTheme>("theme", Theme);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Applications.Client.Models.ScheduleEntityTheme>("theme", Theme);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

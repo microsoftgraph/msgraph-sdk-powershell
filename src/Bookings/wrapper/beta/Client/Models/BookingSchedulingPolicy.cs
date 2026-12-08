@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models
 {
     /// <summary>
     /// This type represents the set of policies that dictate how bookings can be created in a Booking Calendar.
@@ -20,18 +20,18 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>Custom availability of the service in a given time frame of the service.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingsAvailabilityWindow>? CustomAvailabilities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingsAvailabilityWindow>? CustomAvailabilities { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingsAvailabilityWindow> CustomAvailabilities { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingsAvailabilityWindow> CustomAvailabilities { get; set; }
 #endif
         /// <summary>General availability of the service defined by the scheduling policy.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingsAvailability? GeneralAvailability { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingsAvailability? GeneralAvailability { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingsAvailability GeneralAvailability { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingsAvailability GeneralAvailability { get; set; }
 #endif
         /// <summary>Indicates if the meeting invite is sent to the customers. The default value is false</summary>
         public bool? IsMeetingInviteToCustomersEnabled { get; set; }
@@ -52,7 +52,7 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>Duration of each time slot, denoted in ISO 8601 format.</summary>
         public TimeSpan? TimeSlotInterval { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingSchedulingPolicy"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingSchedulingPolicy"/> and sets the default values.
         /// </summary>
         public BookingSchedulingPolicy()
         {
@@ -61,12 +61,12 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingSchedulingPolicy"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingSchedulingPolicy"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingSchedulingPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingSchedulingPolicy CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingSchedulingPolicy();
+            return new global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingSchedulingPolicy();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -77,8 +77,8 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "allowStaffSelection", n => { AllowStaffSelection = n.GetBoolValue(); } },
-                { "customAvailabilities", n => { CustomAvailabilities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingsAvailabilityWindow>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingsAvailabilityWindow.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "generalAvailability", n => { GeneralAvailability = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingsAvailability>(global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingsAvailability.CreateFromDiscriminatorValue); } },
+                { "customAvailabilities", n => { CustomAvailabilities = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingsAvailabilityWindow>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingsAvailabilityWindow.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "generalAvailability", n => { GeneralAvailability = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingsAvailability>(global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingsAvailability.CreateFromDiscriminatorValue); } },
                 { "isMeetingInviteToCustomersEnabled", n => { IsMeetingInviteToCustomersEnabled = n.GetBoolValue(); } },
                 { "maximumAdvance", n => { MaximumAdvance = n.GetTimeSpanValue(); } },
                 { "minimumLeadTime", n => { MinimumLeadTime = n.GetTimeSpanValue(); } },
@@ -95,8 +95,8 @@ namespace Microsoft.Graph.PowerShell.Bookings.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("allowStaffSelection", AllowStaffSelection);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingsAvailabilityWindow>("customAvailabilities", CustomAvailabilities);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Bookings.Client.Models.BookingsAvailability>("generalAvailability", GeneralAvailability);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingsAvailabilityWindow>("customAvailabilities", CustomAvailabilities);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Bookings.Client.Models.BookingsAvailability>("generalAvailability", GeneralAvailability);
             writer.WriteBoolValue("isMeetingInviteToCustomersEnabled", IsMeetingInviteToCustomersEnabled);
             writer.WriteTimeSpanValue("maximumAdvance", MaximumAdvance);
             writer.WriteTimeSpanValue("minimumLeadTime", MinimumLeadTime);

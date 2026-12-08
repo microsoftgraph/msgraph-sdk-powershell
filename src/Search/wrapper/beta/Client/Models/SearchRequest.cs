@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,18 +25,18 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>Specifies aggregations (also known as refiners) to be returned alongside search results. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.AggregationOption>? Aggregations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.AggregationOption>? Aggregations { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.AggregationOption> Aggregations { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.AggregationOption> Aggregations { get; set; }
 #endif
         /// <summary>Contains the ordered collection of fields and limit to collapse results. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.CollapseProperty>? CollapseProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.CollapseProperty>? CollapseProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.CollapseProperty> CollapseProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.CollapseProperty> CollapseProperties { get; set; }
 #endif
         /// <summary>Contains the connection to be targeted. Respects the following format: /external/connections/connectionid where connectionid is the ConnectionId defined in the connectors administration.  Note: contentSource is only applicable when entityType=externalItem. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -51,10 +51,10 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>One or more types of resources expected in the response. The possible values are: list, site, listItem, message, event, drive, driveItem, person, externalItem, acronym, bookmark, chatMessage. For details about combinations of two or more entity types that are supported in the same search request, see known limitations. Required.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.EntityType?>? EntityTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.EntityType?>? EntityTypes { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.EntityType?> EntityTypes { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.EntityType?> EntityTypes { get; set; }
 #endif
         /// <summary>Contains the fields to be returned for each resource object specified in entityTypes, allowing customization of the fields returned by default otherwise, including additional fields such as custom managed properties from SharePoint and OneDrive, or custom fields in externalItem from content that Microsoft 365 Copilot connectors bring in. The fields property can be using the semantic labels applied to properties. For example, if a property is labeled as title, you can retrieve it using the following syntax : label_title.Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -77,18 +77,18 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>The query property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchQuery? Query { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchQuery? Query { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchQuery Query { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchQuery Query { get; set; }
 #endif
         /// <summary>Provides query alteration options formatted as a JSON blob that contains two optional flags related to spelling correction. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAlterationOptions? QueryAlterationOptions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAlterationOptions? QueryAlterationOptions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAlterationOptions QueryAlterationOptions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAlterationOptions QueryAlterationOptions { get; set; }
 #endif
         /// <summary>Required for searches that use application permissions. Represents the geographic location for the search. For details, see Get the region value.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -101,28 +101,28 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>Provides the search result templates options for rendering connectors search results.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ResultTemplateOption? ResultTemplateOptions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ResultTemplateOption? ResultTemplateOptions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.ResultTemplateOption ResultTemplateOptions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ResultTemplateOption ResultTemplateOptions { get; set; }
 #endif
         /// <summary>Indicates the kind of content to be searched when a search is performed using application permissions. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.SharePointOneDriveOptions? SharePointOneDriveOptions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SharePointOneDriveOptions? SharePointOneDriveOptions { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.SharePointOneDriveOptions SharePointOneDriveOptions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SharePointOneDriveOptions SharePointOneDriveOptions { get; set; }
 #endif
         /// <summary>The size of the page to be retrieved. The maximum value is 500. Optional.</summary>
         public int? Size { get; set; }
         /// <summary>Contains the ordered collection of fields and direction to sort results. There can be at most 5 sort properties in the collection. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.SortProperty>? SortProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SortProperty>? SortProperties { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.SortProperty> SortProperties { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SortProperty> SortProperties { get; set; }
 #endif
         /// <summary>This is now replaced by the fields property.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -135,7 +135,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>Indicates whether to trim away the duplicate SharePoint files from search results. The default value is false. Optional.</summary>
         public bool? TrimDuplicates { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchRequest"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchRequest"/> and sets the default values.
         /// </summary>
         public SearchRequest()
         {
@@ -144,12 +144,12 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchRequest"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchRequest"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchRequest CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchRequest CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchRequest();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchRequest();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -160,21 +160,21 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "aggregationFilters", n => { AggregationFilters = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "aggregations", n => { Aggregations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.AggregationOption>(global::Microsoft.Graph.PowerShell.Search.Client.Models.AggregationOption.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "collapseProperties", n => { CollapseProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.CollapseProperty>(global::Microsoft.Graph.PowerShell.Search.Client.Models.CollapseProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "aggregations", n => { Aggregations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.AggregationOption>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.AggregationOption.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "collapseProperties", n => { CollapseProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.CollapseProperty>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.CollapseProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "contentSources", n => { ContentSources = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "enableTopResults", n => { EnableTopResults = n.GetBoolValue(); } },
-                { "entityTypes", n => { EntityTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.EntityType>()?.AsList(); } },
+                { "entityTypes", n => { EntityTypes = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.EntityType>()?.AsList(); } },
                 { "fields", n => { Fields = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "from", n => { From = n.GetIntValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "query", n => { Query = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchQuery>(global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchQuery.CreateFromDiscriminatorValue); } },
-                { "queryAlterationOptions", n => { QueryAlterationOptions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAlterationOptions>(global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAlterationOptions.CreateFromDiscriminatorValue); } },
+                { "query", n => { Query = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchQuery>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchQuery.CreateFromDiscriminatorValue); } },
+                { "queryAlterationOptions", n => { QueryAlterationOptions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAlterationOptions>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAlterationOptions.CreateFromDiscriminatorValue); } },
                 { "region", n => { Region = n.GetStringValue(); } },
-                { "resultTemplateOptions", n => { ResultTemplateOptions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ResultTemplateOption>(global::Microsoft.Graph.PowerShell.Search.Client.Models.ResultTemplateOption.CreateFromDiscriminatorValue); } },
-                { "sharePointOneDriveOptions", n => { SharePointOneDriveOptions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.SharePointOneDriveOptions>(global::Microsoft.Graph.PowerShell.Search.Client.Models.SharePointOneDriveOptions.CreateFromDiscriminatorValue); } },
+                { "resultTemplateOptions", n => { ResultTemplateOptions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ResultTemplateOption>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ResultTemplateOption.CreateFromDiscriminatorValue); } },
+                { "sharePointOneDriveOptions", n => { SharePointOneDriveOptions = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SharePointOneDriveOptions>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SharePointOneDriveOptions.CreateFromDiscriminatorValue); } },
                 { "size", n => { Size = n.GetIntValue(); } },
-                { "sortProperties", n => { SortProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.SortProperty>(global::Microsoft.Graph.PowerShell.Search.Client.Models.SortProperty.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sortProperties", n => { SortProperties = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SortProperty>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SortProperty.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "stored_fields", n => { StoredFields = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "trimDuplicates", n => { TrimDuplicates = n.GetBoolValue(); } },
             };
@@ -187,21 +187,21 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("aggregationFilters", AggregationFilters);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.AggregationOption>("aggregations", Aggregations);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.CollapseProperty>("collapseProperties", CollapseProperties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.AggregationOption>("aggregations", Aggregations);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.CollapseProperty>("collapseProperties", CollapseProperties);
             writer.WriteCollectionOfPrimitiveValues<string>("contentSources", ContentSources);
             writer.WriteBoolValue("enableTopResults", EnableTopResults);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.EntityType>("entityTypes", EntityTypes);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.EntityType>("entityTypes", EntityTypes);
             writer.WriteCollectionOfPrimitiveValues<string>("fields", Fields);
             writer.WriteIntValue("from", From);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchQuery>("query", Query);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.SearchAlterationOptions>("queryAlterationOptions", QueryAlterationOptions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchQuery>("query", Query);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SearchAlterationOptions>("queryAlterationOptions", QueryAlterationOptions);
             writer.WriteStringValue("region", Region);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.ResultTemplateOption>("resultTemplateOptions", ResultTemplateOptions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.SharePointOneDriveOptions>("sharePointOneDriveOptions", SharePointOneDriveOptions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.ResultTemplateOption>("resultTemplateOptions", ResultTemplateOptions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SharePointOneDriveOptions>("sharePointOneDriveOptions", SharePointOneDriveOptions);
             writer.WriteIntValue("size", Size);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.SortProperty>("sortProperties", SortProperties);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.SortProperty>("sortProperties", SortProperties);
             writer.WriteCollectionOfPrimitiveValues<string>("stored_fields", StoredFields);
             writer.WriteBoolValue("trimDuplicates", TrimDuplicates);
             writer.WriteAdditionalData(AdditionalData);

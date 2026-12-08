@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -33,7 +33,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>The provenanceType property</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.ProvenanceAssertionType? ProvenanceType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProvenanceAssertionType? ProvenanceType { get; set; }
         /// <summary>The identifier of the credential from which this credential was derived.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         public string VerificationEventId { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.ProvenanceAssertion"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProvenanceAssertion"/> and sets the default values.
         /// </summary>
         public ProvenanceAssertion()
         {
@@ -68,12 +68,12 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.ProvenanceAssertion"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProvenanceAssertion"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Security.Client.Models.ProvenanceAssertion CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProvenanceAssertion CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.ProvenanceAssertion();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProvenanceAssertion();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -86,7 +86,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
                 { "attestationReason", n => { AttestationReason = n.GetStringValue(); } },
                 { "eventDateTime", n => { EventDateTime = n.GetDateTimeOffsetValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "provenanceType", n => { ProvenanceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ProvenanceAssertionType>(); } },
+                { "provenanceType", n => { ProvenanceType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProvenanceAssertionType>(); } },
                 { "sourceCredentialId", n => { SourceCredentialId = n.GetStringValue(); } },
                 { "sourceCredentialType", n => { SourceCredentialType = n.GetStringValue(); } },
                 { "verificationEventId", n => { VerificationEventId = n.GetStringValue(); } },
@@ -102,7 +102,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models
             writer.WriteStringValue("attestationReason", AttestationReason);
             writer.WriteDateTimeOffsetValue("eventDateTime", EventDateTime);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.ProvenanceAssertionType>("provenanceType", ProvenanceType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.ProvenanceAssertionType>("provenanceType", ProvenanceType);
             writer.WriteStringValue("sourceCredentialId", SourceCredentialId);
             writer.WriteStringValue("sourceCredentialType", SourceCredentialType);
             writer.WriteStringValue("verificationEventId", VerificationEventId);

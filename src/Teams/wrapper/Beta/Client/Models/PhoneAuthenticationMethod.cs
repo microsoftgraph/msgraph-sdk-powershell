@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PhoneAuthenticationMethod : global::Microsoft.Graph.PowerShell.Teams.Client.Models.AuthenticationMethod, IParsable
+    public partial class PhoneAuthenticationMethod : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AuthenticationMethod, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The phone number to text or call for authentication. Phone numbers use the format &apos;+&lt;country code&gt; &lt;number&gt;x&lt;extension&gt;&apos;, with extension optional. For example, +1 5555551234 or +1 5555551234x123 are valid. Numbers are rejected when creating/updating if they don&apos;t match the required format.</summary>
@@ -21,11 +21,11 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public string PhoneNumber { get; set; }
 #endif
         /// <summary>The type of this phone. The possible values are: mobile, alternateMobile, or office.</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.AuthenticationPhoneType? PhoneType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AuthenticationPhoneType? PhoneType { get; set; }
         /// <summary>Whether a phone is ready to be used for SMS sign-in or not. The possible values are: notSupported, notAllowedByPolicy, notEnabled, phoneNumberNotUnique, ready, or notConfigured, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.AuthenticationMethodSignInState? SmsSignInState { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AuthenticationMethodSignInState? SmsSignInState { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.PhoneAuthenticationMethod"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PhoneAuthenticationMethod"/> and sets the default values.
         /// </summary>
         public PhoneAuthenticationMethod() : base()
         {
@@ -34,12 +34,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.PhoneAuthenticationMethod"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PhoneAuthenticationMethod"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.PhoneAuthenticationMethod CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PhoneAuthenticationMethod CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.PhoneAuthenticationMethod();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.PhoneAuthenticationMethod();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -50,8 +50,8 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "phoneNumber", n => { PhoneNumber = n.GetStringValue(); } },
-                { "phoneType", n => { PhoneType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AuthenticationPhoneType>(); } },
-                { "smsSignInState", n => { SmsSignInState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AuthenticationMethodSignInState>(); } },
+                { "phoneType", n => { PhoneType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AuthenticationPhoneType>(); } },
+                { "smsSignInState", n => { SmsSignInState = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AuthenticationMethodSignInState>(); } },
             };
         }
         /// <summary>
@@ -63,8 +63,8 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("phoneNumber", PhoneNumber);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AuthenticationPhoneType>("phoneType", PhoneType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.AuthenticationMethodSignInState>("smsSignInState", SmsSignInState);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AuthenticationPhoneType>("phoneType", PhoneType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.AuthenticationMethodSignInState>("smsSignInState", SmsSignInState);
         }
     }
 }

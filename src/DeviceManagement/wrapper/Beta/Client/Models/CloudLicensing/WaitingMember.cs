@@ -5,40 +5,40 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudLicensing
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudLicensing
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class WaitingMember : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class WaitingMember : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The allotment property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudLicensing.Allotment? Allotment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudLicensing.Allotment? Allotment { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudLicensing.Allotment Allotment { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudLicensing.Allotment Allotment { get; set; }
 #endif
         /// <summary>The assignedTo property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DirectoryObject? AssignedTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DirectoryObject? AssignedTo { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DirectoryObject AssignedTo { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DirectoryObject AssignedTo { get; set; }
 #endif
         /// <summary>Indicates the moment when the user or device first waited for this license. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
         public DateTimeOffset? WaitingSinceDateTime { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudLicensing.WaitingMember"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudLicensing.WaitingMember"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudLicensing.WaitingMember CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudLicensing.WaitingMember CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudLicensing.WaitingMember();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudLicensing.WaitingMember();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -48,8 +48,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudLicensi
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "allotment", n => { Allotment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudLicensing.Allotment>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudLicensing.Allotment.CreateFromDiscriminatorValue); } },
-                { "assignedTo", n => { AssignedTo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DirectoryObject.CreateFromDiscriminatorValue); } },
+                { "allotment", n => { Allotment = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudLicensing.Allotment>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudLicensing.Allotment.CreateFromDiscriminatorValue); } },
+                { "assignedTo", n => { AssignedTo = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DirectoryObject>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DirectoryObject.CreateFromDiscriminatorValue); } },
                 { "waitingSinceDateTime", n => { WaitingSinceDateTime = n.GetDateTimeOffsetValue(); } },
             };
         }
@@ -61,8 +61,8 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudLicensi
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.CloudLicensing.Allotment>("allotment", Allotment);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.DirectoryObject>("assignedTo", AssignedTo);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.CloudLicensing.Allotment>("allotment", Allotment);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.DirectoryObject>("assignedTo", AssignedTo);
             writer.WriteDateTimeOffsetValue("waitingSinceDateTime", WaitingSinceDateTime);
         }
     }

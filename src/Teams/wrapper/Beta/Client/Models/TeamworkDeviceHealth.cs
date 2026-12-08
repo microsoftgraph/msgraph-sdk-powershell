@@ -5,82 +5,82 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class TeamworkDeviceHealth : global::Microsoft.Graph.PowerShell.Teams.Client.Models.Entity, IParsable
+    public partial class TeamworkDeviceHealth : global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The connection property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkConnection? Connection { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkConnection? Connection { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkConnection Connection { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkConnection Connection { get; set; }
 #endif
         /// <summary>Identity of the user who created the device health document.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet? CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet? CreatedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet CreatedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet CreatedBy { get; set; }
 #endif
         /// <summary>The UTC date and time when the device health document was created.</summary>
         public DateTimeOffset? CreatedDateTime { get; set; }
         /// <summary>Health details about the device hardware.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkHardwareHealth? HardwareHealth { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkHardwareHealth? HardwareHealth { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkHardwareHealth HardwareHealth { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkHardwareHealth HardwareHealth { get; set; }
 #endif
         /// <summary>Identity of the user who last modified the device health details.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>The UTC date and time when the device health detail was last modified.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
         /// <summary>The login status of Microsoft Teams, Skype for Business, and Exchange.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkLoginStatus? LoginStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkLoginStatus? LoginStatus { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkLoginStatus LoginStatus { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkLoginStatus LoginStatus { get; set; }
 #endif
         /// <summary>Health details about all peripherals (for example, speaker and microphone) attached to a device.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheralsHealth? PeripheralsHealth { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheralsHealth? PeripheralsHealth { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheralsHealth PeripheralsHealth { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheralsHealth PeripheralsHealth { get; set; }
 #endif
         /// <summary>Software updates available for the device.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateHealth? SoftwareUpdateHealth { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateHealth? SoftwareUpdateHealth { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateHealth SoftwareUpdateHealth { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateHealth SoftwareUpdateHealth { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDeviceHealth"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDeviceHealth"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDeviceHealth CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDeviceHealth CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkDeviceHealth();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkDeviceHealth();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -90,15 +90,15 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "connection", n => { Connection = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkConnection>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkConnection.CreateFromDiscriminatorValue); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "connection", n => { Connection = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkConnection>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkConnection.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "hardwareHealth", n => { HardwareHealth = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkHardwareHealth>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkHardwareHealth.CreateFromDiscriminatorValue); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "hardwareHealth", n => { HardwareHealth = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkHardwareHealth>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkHardwareHealth.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "loginStatus", n => { LoginStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkLoginStatus>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkLoginStatus.CreateFromDiscriminatorValue); } },
-                { "peripheralsHealth", n => { PeripheralsHealth = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheralsHealth>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheralsHealth.CreateFromDiscriminatorValue); } },
-                { "softwareUpdateHealth", n => { SoftwareUpdateHealth = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateHealth>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateHealth.CreateFromDiscriminatorValue); } },
+                { "loginStatus", n => { LoginStatus = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkLoginStatus>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkLoginStatus.CreateFromDiscriminatorValue); } },
+                { "peripheralsHealth", n => { PeripheralsHealth = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheralsHealth>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheralsHealth.CreateFromDiscriminatorValue); } },
+                { "softwareUpdateHealth", n => { SoftwareUpdateHealth = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateHealth>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateHealth.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -109,15 +109,15 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkConnection>("connection", Connection);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet>("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkConnection>("connection", Connection);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet>("createdBy", CreatedBy);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkHardwareHealth>("hardwareHealth", HardwareHealth);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkHardwareHealth>("hardwareHealth", HardwareHealth);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkLoginStatus>("loginStatus", LoginStatus);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkPeripheralsHealth>("peripheralsHealth", PeripheralsHealth);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.TeamworkSoftwareUpdateHealth>("softwareUpdateHealth", SoftwareUpdateHealth);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkLoginStatus>("loginStatus", LoginStatus);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkPeripheralsHealth>("peripheralsHealth", PeripheralsHealth);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkSoftwareUpdateHealth>("softwareUpdateHealth", SoftwareUpdateHealth);
         }
     }
 }

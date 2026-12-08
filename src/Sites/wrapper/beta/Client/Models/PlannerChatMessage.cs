@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PlannerChatMessage : global::Microsoft.Graph.PowerShell.Sites.Client.Models.PlannerDelta, IParsable
+    public partial class PlannerChatMessage : global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PlannerDelta, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Body content of the chat message.</summary>
@@ -23,10 +23,10 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>Identity of the user (or application) who created the entity. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdentitySet? CreatedBy { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdentitySet? CreatedBy { get; private set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdentitySet CreatedBy { get; private set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdentitySet CreatedBy { get; private set; }
 #endif
         /// <summary>Date and time the entity was created. The value is represented in ISO 8601 format and is always in UTC time. Read-only.</summary>
         public DateTimeOffset? CreatedDateTime { get; private set; }
@@ -39,7 +39,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>Indicates whether the message was edited after it was sent.</summary>
         public bool? IsEdited { get; set; }
         /// <summary>Format of the message content. The possible values are: richTextHtml, plainText, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.PlannerChatMessageType? MessageType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PlannerChatMessageType? MessageType { get; set; }
         /// <summary>ID of the task or plan the message belongs to.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -51,22 +51,22 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>@mentions and reactions associated with the message.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.ChatMessageProperties? Properties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ChatMessageProperties? Properties { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.ChatMessageProperties Properties { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ChatMessageProperties Properties { get; set; }
 #endif
         /// <summary>Indicates whether the message belongs to a task-level or plan-level conversation. The possible values are: task, plan, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.PlannerChatThreadType? ThreadType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PlannerChatThreadType? ThreadType { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.PlannerChatMessage"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PlannerChatMessage"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Sites.Client.Models.PlannerChatMessage CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PlannerChatMessage CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.PlannerChatMessage();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PlannerChatMessage();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -77,16 +77,16 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "content", n => { Content = n.GetStringValue(); } },
-                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "deletedTime", n => { DeletedTime = n.GetDateTimeOffsetValue(); } },
                 { "editedTime", n => { EditedTime = n.GetDateTimeOffsetValue(); } },
                 { "isDeleted", n => { IsDeleted = n.GetBoolValue(); } },
                 { "isEdited", n => { IsEdited = n.GetBoolValue(); } },
-                { "messageType", n => { MessageType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.PlannerChatMessageType>(); } },
+                { "messageType", n => { MessageType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PlannerChatMessageType>(); } },
                 { "parentEntityId", n => { ParentEntityId = n.GetStringValue(); } },
-                { "properties", n => { Properties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.ChatMessageProperties>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.ChatMessageProperties.CreateFromDiscriminatorValue); } },
-                { "threadType", n => { ThreadType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.PlannerChatThreadType>(); } },
+                { "properties", n => { Properties = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ChatMessageProperties>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ChatMessageProperties.CreateFromDiscriminatorValue); } },
+                { "threadType", n => { ThreadType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PlannerChatThreadType>(); } },
             };
         }
         /// <summary>
@@ -102,10 +102,10 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             writer.WriteDateTimeOffsetValue("editedTime", EditedTime);
             writer.WriteBoolValue("isDeleted", IsDeleted);
             writer.WriteBoolValue("isEdited", IsEdited);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.PlannerChatMessageType>("messageType", MessageType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PlannerChatMessageType>("messageType", MessageType);
             writer.WriteStringValue("parentEntityId", ParentEntityId);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.ChatMessageProperties>("properties", Properties);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.PlannerChatThreadType>("threadType", ThreadType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ChatMessageProperties>("properties", Properties);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PlannerChatThreadType>("threadType", ThreadType);
         }
     }
 }

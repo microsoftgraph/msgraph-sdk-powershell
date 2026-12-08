@@ -31,12 +31,12 @@ public sealed class SchemaExtensionsDirectiveMigrationTests
 
         var expectedOperations = new[]
         {
-            (HttpMethod.Get, "/schemaExtensions", "schemaExtension_ListSchemaExtension", "Get", "MgSchemaExtension", "GetMgSchemaExtension_List.g.cs"),
-            (HttpMethod.Post, "/schemaExtensions", "schemaExtension_CreateSchemaExtension", "New", "MgSchemaExtension", "NewMgSchemaExtension.g.cs"),
-            (HttpMethod.Get, "/schemaExtensions/{schemaExtension-id}", "schemaExtension_GetSchemaExtension", "Get", "MgSchemaExtension", "GetMgSchemaExtension_Get.g.cs"),
-            (HttpMethod.Patch, "/schemaExtensions/{schemaExtension-id}", "schemaExtension_UpdateSchemaExtension", "Update", "MgSchemaExtension", "UpdateMgSchemaExtension.g.cs"),
-            (HttpMethod.Delete, "/schemaExtensions/{schemaExtension-id}", "schemaExtension_DeleteSchemaExtension", "Remove", "MgSchemaExtension", "RemoveMgSchemaExtension.g.cs"),
-            (HttpMethod.Get, "/schemaExtensions/$count", "schemaExtension_GetCount", "Get", "MgSchemaExtensionCount", "GetMgSchemaExtensionCount.g.cs"),
+            (HttpMethod.Get, "/schemaExtensions", "schemaExtension_ListSchemaExtension", "Get", ProfileNames.For("MgSchemaExtension", profile), ProfileNames.For("GetMgSchemaExtension_List.g.cs", profile)),
+            (HttpMethod.Post, "/schemaExtensions", "schemaExtension_CreateSchemaExtension", "New", ProfileNames.For("MgSchemaExtension", profile), ProfileNames.For("NewMgSchemaExtension.g.cs", profile)),
+            (HttpMethod.Get, "/schemaExtensions/{schemaExtension-id}", "schemaExtension_GetSchemaExtension", "Get", ProfileNames.For("MgSchemaExtension", profile), ProfileNames.For("GetMgSchemaExtension_Get.g.cs", profile)),
+            (HttpMethod.Patch, "/schemaExtensions/{schemaExtension-id}", "schemaExtension_UpdateSchemaExtension", "Update", ProfileNames.For("MgSchemaExtension", profile), ProfileNames.For("UpdateMgSchemaExtension.g.cs", profile)),
+            (HttpMethod.Delete, "/schemaExtensions/{schemaExtension-id}", "schemaExtension_DeleteSchemaExtension", "Remove", ProfileNames.For("MgSchemaExtension", profile), ProfileNames.For("RemoveMgSchemaExtension.g.cs", profile)),
+            (HttpMethod.Get, "/schemaExtensions/$count", "schemaExtension_GetCount", "Get", ProfileNames.For("MgSchemaExtensionCount", profile), ProfileNames.For("GetMgSchemaExtensionCount.g.cs", profile)),
         };
 
         var output = Path.Combine(Path.GetTempPath(), "wrapper-generator-tests", Guid.NewGuid().ToString("N"));
@@ -60,13 +60,13 @@ public sealed class SchemaExtensionsDirectiveMigrationTests
 
             var expectedFiles = new[]
             {
-                "GetMgSchemaExtension.g.cs",
-                "GetMgSchemaExtensionCount.g.cs",
-                "GetMgSchemaExtension_Get.g.cs",
-                "GetMgSchemaExtension_List.g.cs",
-                "NewMgSchemaExtension.g.cs",
-                "RemoveMgSchemaExtension.g.cs",
-                "UpdateMgSchemaExtension.g.cs",
+                ProfileNames.For("GetMgSchemaExtension.g.cs", profile),
+                ProfileNames.For("GetMgSchemaExtensionCount.g.cs", profile),
+                ProfileNames.For("GetMgSchemaExtension_Get.g.cs", profile),
+                ProfileNames.For("GetMgSchemaExtension_List.g.cs", profile),
+                ProfileNames.For("NewMgSchemaExtension.g.cs", profile),
+                ProfileNames.For("RemoveMgSchemaExtension.g.cs", profile),
+                ProfileNames.For("UpdateMgSchemaExtension.g.cs", profile),
             };
             Assert.Equal(expectedFiles.OrderBy(name => name, StringComparer.Ordinal),
                 Directory.GetFiles(output, "*.g.cs").Select(Path.GetFileName).OrderBy(name => name, StringComparer.Ordinal));

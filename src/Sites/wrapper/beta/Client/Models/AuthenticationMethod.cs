@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class AuthenticationMethod : global::Microsoft.Graph.PowerShell.Sites.Client.Models.Entity, IParsable
+    public partial class AuthenticationMethod : global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The date and time the authentication method was registered to the user. Read-only. Optional. This optional value is null if the authentication method doesn&apos;t populate it. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.</summary>
@@ -19,37 +19,37 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>The provenance and trust classification of the authentication method. Supports administrative attestation. Returned for FIDO2 authentication methods; null for method types that don&apos;t support provenance.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.CredentialProvenance? Provenance { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.CredentialProvenance? Provenance { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.CredentialProvenance Provenance { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.CredentialProvenance Provenance { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.AuthenticationMethod"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AuthenticationMethod"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Sites.Client.Models.AuthenticationMethod CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AuthenticationMethod CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.emailAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.EmailAuthenticationMethod(),
-                "#microsoft.graph.externalAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.ExternalAuthenticationMethod(),
-                "#microsoft.graph.fido2AuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.Fido2AuthenticationMethod(),
-                "#microsoft.graph.hardwareOathAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.HardwareOathAuthenticationMethod(),
-                "#microsoft.graph.microsoftAuthenticatorAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.MicrosoftAuthenticatorAuthenticationMethod(),
-                "#microsoft.graph.passwordAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.PasswordAuthenticationMethod(),
-                "#microsoft.graph.passwordlessMicrosoftAuthenticatorAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.PasswordlessMicrosoftAuthenticatorAuthenticationMethod(),
-                "#microsoft.graph.phoneAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.PhoneAuthenticationMethod(),
-                "#microsoft.graph.platformCredentialAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.PlatformCredentialAuthenticationMethod(),
-                "#microsoft.graph.qrCodePinAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.QrCodePinAuthenticationMethod(),
-                "#microsoft.graph.resourceAccountKeyAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.ResourceAccountKeyAuthenticationMethod(),
-                "#microsoft.graph.softwareOathAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.SoftwareOathAuthenticationMethod(),
-                "#microsoft.graph.temporaryAccessPassAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.TemporaryAccessPassAuthenticationMethod(),
-                "#microsoft.graph.windowsHelloForBusinessAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.WindowsHelloForBusinessAuthenticationMethod(),
-                _ => new global::Microsoft.Graph.PowerShell.Sites.Client.Models.AuthenticationMethod(),
+                "#microsoft.graph.emailAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.EmailAuthenticationMethod(),
+                "#microsoft.graph.externalAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ExternalAuthenticationMethod(),
+                "#microsoft.graph.fido2AuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.Fido2AuthenticationMethod(),
+                "#microsoft.graph.hardwareOathAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.HardwareOathAuthenticationMethod(),
+                "#microsoft.graph.microsoftAuthenticatorAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MicrosoftAuthenticatorAuthenticationMethod(),
+                "#microsoft.graph.passwordAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PasswordAuthenticationMethod(),
+                "#microsoft.graph.passwordlessMicrosoftAuthenticatorAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PasswordlessMicrosoftAuthenticatorAuthenticationMethod(),
+                "#microsoft.graph.phoneAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PhoneAuthenticationMethod(),
+                "#microsoft.graph.platformCredentialAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.PlatformCredentialAuthenticationMethod(),
+                "#microsoft.graph.qrCodePinAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.QrCodePinAuthenticationMethod(),
+                "#microsoft.graph.resourceAccountKeyAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.ResourceAccountKeyAuthenticationMethod(),
+                "#microsoft.graph.softwareOathAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.SoftwareOathAuthenticationMethod(),
+                "#microsoft.graph.temporaryAccessPassAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.TemporaryAccessPassAuthenticationMethod(),
+                "#microsoft.graph.windowsHelloForBusinessAuthenticationMethod" => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.WindowsHelloForBusinessAuthenticationMethod(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AuthenticationMethod(),
             };
         }
         /// <summary>
@@ -62,7 +62,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             {
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "lastUsedDateTime", n => { LastUsedDateTime = n.GetDateTimeOffsetValue(); } },
-                { "provenance", n => { Provenance = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.CredentialProvenance>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.CredentialProvenance.CreateFromDiscriminatorValue); } },
+                { "provenance", n => { Provenance = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.CredentialProvenance>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.CredentialProvenance.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             base.Serialize(writer);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteDateTimeOffsetValue("lastUsedDateTime", LastUsedDateTime);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.CredentialProvenance>("provenance", Provenance);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.CredentialProvenance>("provenance", Provenance);
         }
     }
 }

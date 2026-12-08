@@ -6,20 +6,20 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Financials.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Financials.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PurchaseInvoiceLine : global::Microsoft.Graph.PowerShell.Financials.Client.Models.Entity, IParsable
+    public partial class PurchaseInvoiceLine : global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The account property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.Account? Account { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Account? Account { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.Account Account { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Account Account { get; set; }
 #endif
         /// <summary>The accountId property</summary>
         public Guid? AccountId { get; set; }
@@ -50,10 +50,10 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>The item property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item? Item { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item? Item { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item Item { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item Item { get; set; }
 #endif
         /// <summary>The itemId property</summary>
         public Guid? ItemId { get; set; }
@@ -92,12 +92,12 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Financials.Client.Models.PurchaseInvoiceLine"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PurchaseInvoiceLine"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Financials.Client.Models.PurchaseInvoiceLine CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PurchaseInvoiceLine CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Financials.Client.Models.PurchaseInvoiceLine();
+            return new global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.PurchaseInvoiceLine();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -107,7 +107,7 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "account", n => { Account = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Account>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Account.CreateFromDiscriminatorValue); } },
+                { "account", n => { Account = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Account>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Account.CreateFromDiscriminatorValue); } },
                 { "accountId", n => { AccountId = n.GetGuidValue(); } },
                 { "amountExcludingTax", n => { AmountExcludingTax = n.GetDecimalValue(); } },
                 { "amountIncludingTax", n => { AmountIncludingTax = n.GetDecimalValue(); } },
@@ -118,7 +118,7 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
                 { "documentId", n => { DocumentId = n.GetGuidValue(); } },
                 { "expectedReceiptDate", n => { ExpectedReceiptDate = n.GetDateValue(); } },
                 { "invoiceDiscountAllocation", n => { InvoiceDiscountAllocation = n.GetDecimalValue(); } },
-                { "item", n => { Item = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item>(global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item.CreateFromDiscriminatorValue); } },
+                { "item", n => { Item = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item>(global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item.CreateFromDiscriminatorValue); } },
                 { "itemId", n => { ItemId = n.GetGuidValue(); } },
                 { "lineType", n => { LineType = n.GetStringValue(); } },
                 { "netAmount", n => { NetAmount = n.GetDecimalValue(); } },
@@ -140,7 +140,7 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Account>("account", Account);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Account>("account", Account);
             writer.WriteGuidValue("accountId", AccountId);
             writer.WriteDecimalValue("amountExcludingTax", AmountExcludingTax);
             writer.WriteDecimalValue("amountIncludingTax", AmountIncludingTax);
@@ -151,7 +151,7 @@ namespace Microsoft.Graph.PowerShell.Financials.Client.Models
             writer.WriteGuidValue("documentId", DocumentId);
             writer.WriteDateValue("expectedReceiptDate", ExpectedReceiptDate);
             writer.WriteDecimalValue("invoiceDiscountAllocation", InvoiceDiscountAllocation);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Financials.Client.Models.Item>("item", Item);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Financials.Client.Models.Item>("item", Item);
             writer.WriteGuidValue("itemId", ItemId);
             writer.WriteStringValue("lineType", LineType);
             writer.WriteDecimalValue("netAmount", NetAmount);

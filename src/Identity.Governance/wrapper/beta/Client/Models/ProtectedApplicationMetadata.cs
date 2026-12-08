@@ -5,23 +5,23 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class ProtectedApplicationMetadata : global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.IntegratedApplicationMetadata, IParsable
+    public partial class ProtectedApplicationMetadata : global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.IntegratedApplicationMetadata, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The location that identifies the protected application. For agent evaluation, use policyLocationAgent. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PolicyLocation? ApplicationLocation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PolicyLocation? ApplicationLocation { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PolicyLocation ApplicationLocation { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PolicyLocation ApplicationLocation { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProtectedApplicationMetadata"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProtectedApplicationMetadata"/> and sets the default values.
         /// </summary>
         public ProtectedApplicationMetadata() : base()
         {
@@ -30,12 +30,12 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProtectedApplicationMetadata"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProtectedApplicationMetadata"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProtectedApplicationMetadata CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProtectedApplicationMetadata CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.ProtectedApplicationMetadata();
+            return new global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.ProtectedApplicationMetadata();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -45,7 +45,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "applicationLocation", n => { ApplicationLocation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PolicyLocation>(global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PolicyLocation.CreateFromDiscriminatorValue); } },
+                { "applicationLocation", n => { ApplicationLocation = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PolicyLocation>(global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PolicyLocation.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -56,7 +56,7 @@ namespace Microsoft.Graph.PowerShell.Identity.Governance.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Identity.Governance.Client.Models.PolicyLocation>("applicationLocation", ApplicationLocation);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Identity.Governance.Client.Models.PolicyLocation>("applicationLocation", ApplicationLocation);
         }
     }
 }

@@ -6,7 +6,7 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Different Windows&apos; versions have Edition specific support timelines. This complex type defines the date until which a particular edition is supported in a Windows&apos; version.
@@ -17,7 +17,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Windows Operating System is available in different editions, which have a specific set of features available. This enum type defines the corresponding edition.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEditionType? EditionType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEditionType? EditionType { get; set; }
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -29,7 +29,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>Indicates the Date until which this Operating System edition type is officially supported. The Timestamp type represents date and time information using ISO 8601 format and is always in Pacific Time Zone (PT). For example, 2014-01-01 would mean &apos;2014-01-01T07:00:00Z&apos; in UTC time. Returned by default. Read-only.</summary>
         public Date? SupportEndDate { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition"/> and sets the default values.
         /// </summary>
         public ManagedDeviceWindowsOperatingSystemEdition()
         {
@@ -38,12 +38,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -53,7 +53,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "editionType", n => { EditionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEditionType>(); } },
+                { "editionType", n => { EditionType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEditionType>(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "supportEndDate", n => { SupportEndDate = n.GetDateValue(); } },
             };
@@ -65,7 +65,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEditionType>("editionType", EditionType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEditionType>("editionType", EditionType);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteDateValue("supportEndDate", SupportEndDate);
             writer.WriteAdditionalData(AdditionalData);

@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class SearchAnswer : global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity, IParsable
+    public partial class SearchAnswer : global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The search answer description that is shown on the search results page.</summary>
@@ -31,10 +31,10 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
         /// <summary>Details of the user who created or last modified the search answer. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.IdentitySet? LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.IdentitySet? LastModifiedBy { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.IdentitySet LastModifiedBy { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.IdentitySet LastModifiedBy { get; set; }
 #endif
         /// <summary>Date and time when the search answer was created or last edited. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z. Read-only.</summary>
         public DateTimeOffset? LastModifiedDateTime { get; set; }
@@ -49,18 +49,18 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.SearchAnswer"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.SearchAnswer"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.SearchAnswer CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.SearchAnswer CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.search.acronym" => new global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Acronym(),
-                "#microsoft.graph.search.bookmark" => new global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Bookmark(),
-                "#microsoft.graph.search.qna" => new global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.Qna(),
-                _ => new global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.SearchAnswer(),
+                "#microsoft.graph.search.acronym" => new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Acronym(),
+                "#microsoft.graph.search.bookmark" => new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Bookmark(),
+                "#microsoft.graph.search.qna" => new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.Qna(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.SearchAnswer(),
             };
         }
         /// <summary>
@@ -73,7 +73,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
             {
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.IdentitySet>(global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.IdentitySet.CreateFromDiscriminatorValue); } },
+                { "lastModifiedBy", n => { LastModifiedBy = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.IdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.IdentitySet.CreateFromDiscriminatorValue); } },
                 { "lastModifiedDateTime", n => { LastModifiedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "webUrl", n => { WebUrl = n.GetStringValue(); } },
             };
@@ -88,7 +88,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.Search
             base.Serialize(writer);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Search.Client.Models.Search.IdentitySet>("lastModifiedBy", LastModifiedBy);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Search.IdentitySet>("lastModifiedBy", LastModifiedBy);
             writer.WriteDateTimeOffsetValue("lastModifiedDateTime", LastModifiedDateTime);
             writer.WriteStringValue("webUrl", WebUrl);
         }

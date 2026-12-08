@@ -1,0 +1,93 @@
+#nullable enable
+
+using System;
+using System.Linq;
+using System.Management.Automation;
+using System.Net.Http;
+using Microsoft.Graph.Wrapper.Runtime;
+using Microsoft.Graph.PowerShell.Beta.Teams.Client;
+using Microsoft.Graph.PowerShell.Beta.Teams.Client.Models;
+using Microsoft.Kiota.Abstractions.Authentication;
+using Microsoft.Kiota.Http.HttpClientLibrary;
+
+namespace Microsoft.Graph.PowerShell.Beta.Teams
+{
+    [GraphRoute("POST", "/teams/{team-id}/primaryChannel/tags")]
+    [Cmdlet(VerbsCommon.New, "MgBetaTeamPrimaryChannelTag", SupportsShouldProcess = true, ConfirmImpact = ConfirmImpact.Medium)]
+    [OutputType(typeof(Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkChannelTag))]
+    public class NewMgBetaTeamPrimaryChannelTagCommand : GraphClientCmdlet
+    {
+        [Parameter(Mandatory = true, Position = 0)]
+        public string TeamId { get; set; } = string.Empty;
+
+        [Parameter(Mandatory = false)]
+        public string? Description { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public string? DisplayName { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public int? MemberCount { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public string? TeamId1 { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public string? ChannelId { get; set; }
+
+        [Parameter(Mandatory = false)]
+        public Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkTagType? TagType { get; set; }
+
+
+
+
+
+
+        protected override void ProcessRecord()
+        {
+            if (!ShouldProcess(TeamId, "New"))
+                return;
+
+            var body = new Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkChannelTag();
+
+    if (this.IsParameterBound(nameof(Description)))
+        body.Description = Description;
+
+    if (this.IsParameterBound(nameof(DisplayName)))
+        body.DisplayName = DisplayName;
+
+    if (this.IsParameterBound(nameof(MemberCount)))
+        body.MemberCount = MemberCount;
+
+    if (this.IsParameterBound(nameof(TeamId1)))
+        body.TeamId = TeamId1;
+
+    if (this.IsParameterBound(nameof(ChannelId)))
+        body.ChannelId = ChannelId;
+
+    if (this.IsParameterBound(nameof(TagType)))
+        body.TagType = TagType;
+
+
+        var requestAdapter = GetRequestAdapter("beta");
+        var client = new ApiClient(requestAdapter);
+
+            Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.TeamworkChannelTag? result;
+            try
+            {
+                result = client.Teams[TeamId].PrimaryChannel.Tags.PostAsync(body, requestConfiguration =>
+                {
+
+                        AddRequestHeaders(requestConfiguration.Headers);
+                }).GetAwaiter().GetResult();
+            }
+            catch (Exception ex) when (ex is not PipelineStoppedException && ex is not OperationCanceledException)
+            {
+                ThrowGraphRequestFailed(ex, body);
+                return;
+            }
+
+            WriteObject(result);
+        }
+    }
+}

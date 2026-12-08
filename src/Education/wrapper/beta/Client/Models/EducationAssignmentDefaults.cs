@@ -6,17 +6,17 @@ using Microsoft.Kiota.Abstractions;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Education.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Education.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class EducationAssignmentDefaults : global::Microsoft.Graph.PowerShell.Education.Client.Models.Entity, IParsable
+    public partial class EducationAssignmentDefaults : global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Class-level default behavior for handling students who are added after the assignment is published. The possible values are: none, assignIfOpen.</summary>
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAddedStudentAction? AddedStudentAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAddedStudentAction? AddedStudentAction { get; set; }
         /// <summary>Optional field to control adding assignments to students&apos; and teachers&apos; calendars when the assignment is published. The possible values are: none, studentsAndPublisher, studentsAndTeamOwners, unknownFutureValue, and studentsOnly. Use the Prefer: include-unknown-enum-members request header to get the following members in this evolvable enum: studentsOnly. The default value is none.</summary>
-        public global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAddToCalendarOptions? AddToCalendarAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAddToCalendarOptions? AddToCalendarAction { get; set; }
         /// <summary>Class-level default value for due time field. Default value is 23:59:00.</summary>
         public Time? DueTime { get; set; }
         /// <summary>Default Teams channel to which notifications are sent. Default value is null.</summary>
@@ -30,12 +30,12 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAssignmentDefaults"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAssignmentDefaults"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAssignmentDefaults CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAssignmentDefaults CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAssignmentDefaults();
+            return new global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAssignmentDefaults();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -45,8 +45,8 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "addToCalendarAction", n => { AddToCalendarAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAddToCalendarOptions>(); } },
-                { "addedStudentAction", n => { AddedStudentAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAddedStudentAction>(); } },
+                { "addToCalendarAction", n => { AddToCalendarAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAddToCalendarOptions>(); } },
+                { "addedStudentAction", n => { AddedStudentAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAddedStudentAction>(); } },
                 { "dueTime", n => { DueTime = n.GetTimeValue(); } },
                 { "notificationChannelUrl", n => { NotificationChannelUrl = n.GetStringValue(); } },
             };
@@ -59,8 +59,8 @@ namespace Microsoft.Graph.PowerShell.Education.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAddedStudentAction>("addedStudentAction", AddedStudentAction);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Education.Client.Models.EducationAddToCalendarOptions>("addToCalendarAction", AddToCalendarAction);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAddedStudentAction>("addedStudentAction", AddedStudentAction);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Education.Client.Models.EducationAddToCalendarOptions>("addToCalendarAction", AddToCalendarAction);
             writer.WriteTimeValue("dueTime", DueTime);
             writer.WriteStringValue("notificationChannelUrl", NotificationChannelUrl);
         }

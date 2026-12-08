@@ -5,13 +5,13 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
+namespace Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security
 {
     /// <summary>
     /// Represents an individual audit log record.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class AuditLogRecord : global::Microsoft.Graph.PowerShell.Security.Client.Models.Entity, IParsable
+    public partial class AuditLogRecord : global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Entity, IParsable
     {
         /// <summary>The administrative units tagged to an audit log record.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -24,13 +24,13 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         /// <summary>A JSON object that contains the actual audit log data.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditData? AuditData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditData? AuditData { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditData AuditData { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditData AuditData { get; set; }
 #endif
         /// <summary>The type of operation indicated by the record. For the list of member values, see auditLogRecordType.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecordType? AuditLogRecordType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecordType? AuditLogRecordType { get; set; }
         /// <summary>The IP address of the device used when the activity was logged. The IP address is displayed in either an IPv4 or IPv6 address format.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -90,16 +90,16 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
         public string UserPrincipalName { get; set; }
 #endif
         /// <summary>The type of user that performed the operation. The possible values are: regular, reserved, admin, dcAdmin, system, application, servicePrincipal, customPolicy, systemPolicy, partnerTechnician, guest, unknownFutureValue.</summary>
-        public global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogUserType? UserType { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogUserType? UserType { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecord"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecord"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecord CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecord CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecord();
+            return new global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecord();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -110,8 +110,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "administrativeUnits", n => { AdministrativeUnits = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "auditData", n => { AuditData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditData>(global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditData.CreateFromDiscriminatorValue); } },
-                { "auditLogRecordType", n => { AuditLogRecordType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecordType>(); } },
+                { "auditData", n => { AuditData = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditData>(global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditData.CreateFromDiscriminatorValue); } },
+                { "auditLogRecordType", n => { AuditLogRecordType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecordType>(); } },
                 { "clientIp", n => { ClientIp = n.GetStringValue(); } },
                 { "createdDateTime", n => { CreatedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "objectId", n => { ObjectId = n.GetStringValue(); } },
@@ -120,7 +120,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
                 { "service", n => { Service = n.GetStringValue(); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
                 { "userPrincipalName", n => { UserPrincipalName = n.GetStringValue(); } },
-                { "userType", n => { UserType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogUserType>(); } },
+                { "userType", n => { UserType = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogUserType>(); } },
             };
         }
         /// <summary>
@@ -132,8 +132,8 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteCollectionOfPrimitiveValues<string>("administrativeUnits", AdministrativeUnits);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditData>("auditData", AuditData);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogRecordType>("auditLogRecordType", AuditLogRecordType);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditData>("auditData", AuditData);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogRecordType>("auditLogRecordType", AuditLogRecordType);
             writer.WriteStringValue("clientIp", ClientIp);
             writer.WriteDateTimeOffsetValue("createdDateTime", CreatedDateTime);
             writer.WriteStringValue("objectId", ObjectId);
@@ -142,7 +142,7 @@ namespace Microsoft.Graph.PowerShell.Security.Client.Models.Security
             writer.WriteStringValue("service", Service);
             writer.WriteStringValue("userId", UserId);
             writer.WriteStringValue("userPrincipalName", UserPrincipalName);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Security.Client.Models.Security.AuditLogUserType>("userType", UserType);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Security.Client.Models.Security.AuditLogUserType>("userType", UserType);
         }
     }
 }

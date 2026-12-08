@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class VirtualEventRegistrationConfiguration : global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.Entity, IParsable
+    public partial class VirtualEventRegistrationConfiguration : global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>Total capacity of the virtual event.</summary>
@@ -21,10 +21,10 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>Registration questions.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationQuestionBase>? Questions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationQuestionBase>? Questions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationQuestionBase> Questions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationQuestionBase> Questions { get; set; }
 #endif
         /// <summary>Registration URL of the virtual event.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -37,16 +37,16 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationConfiguration"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationConfiguration"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationConfiguration CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
             var mappingValue = parseNode.GetChildNode("@odata.type")?.GetStringValue();
             return mappingValue switch
             {
-                "#microsoft.graph.virtualEventWebinarRegistrationConfiguration" => new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VirtualEventWebinarRegistrationConfiguration(),
-                _ => new global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationConfiguration(),
+                "#microsoft.graph.virtualEventWebinarRegistrationConfiguration" => new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VirtualEventWebinarRegistrationConfiguration(),
+                _ => new global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationConfiguration(),
             };
         }
         /// <summary>
@@ -60,7 +60,7 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
                 { "capacity", n => { Capacity = n.GetIntValue(); } },
                 { "isManualApprovalEnabled", n => { IsManualApprovalEnabled = n.GetBoolValue(); } },
                 { "isWaitlistEnabled", n => { IsWaitlistEnabled = n.GetBoolValue(); } },
-                { "questions", n => { Questions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationQuestionBase>(global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationQuestionBase.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "questions", n => { Questions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationQuestionBase>(global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationQuestionBase.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "registrationWebUrl", n => { RegistrationWebUrl = n.GetStringValue(); } },
             };
         }
@@ -75,7 +75,7 @@ namespace Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models
             writer.WriteIntValue("capacity", Capacity);
             writer.WriteBoolValue("isManualApprovalEnabled", IsManualApprovalEnabled);
             writer.WriteBoolValue("isWaitlistEnabled", IsWaitlistEnabled);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationQuestionBase>("questions", Questions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.CrossDeviceExperiences.Client.Models.VirtualEventRegistrationQuestionBase>("questions", Questions);
             writer.WriteStringValue("registrationWebUrl", RegistrationWebUrl);
         }
     }

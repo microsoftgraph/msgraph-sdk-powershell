@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -19,10 +19,10 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>The entity (user, application, team, channel, or chat) that was @mentioned.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ChatMessageMentionedIdentitySet? Mentioned { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ChatMessageMentionedIdentitySet? Mentioned { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ChatMessageMentionedIdentitySet Mentioned { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ChatMessageMentionedIdentitySet Mentioned { get; set; }
 #endif
         /// <summary>String used to represent the mention. For example, a user&apos;s display name, a team name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -41,7 +41,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         public string OdataType { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ChatMessageMention"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ChatMessageMention"/> and sets the default values.
         /// </summary>
         public ChatMessageMention()
         {
@@ -50,12 +50,12 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ChatMessageMention"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ChatMessageMention"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ChatMessageMention CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ChatMessageMention CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ChatMessageMention();
+            return new global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ChatMessageMention();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -67,7 +67,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
             {
                 { "id", n => { Id = n.GetIntValue(); } },
                 { "mentionText", n => { MentionText = n.GetStringValue(); } },
-                { "mentioned", n => { Mentioned = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ChatMessageMentionedIdentitySet>(global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ChatMessageMentionedIdentitySet.CreateFromDiscriminatorValue); } },
+                { "mentioned", n => { Mentioned = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ChatMessageMentionedIdentitySet>(global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ChatMessageMentionedIdentitySet.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
             };
         }
@@ -79,7 +79,7 @@ namespace Microsoft.Graph.PowerShell.Users.Actions.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteIntValue("id", Id);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Users.Actions.Client.Models.ChatMessageMentionedIdentitySet>("mentioned", Mentioned);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Users.Actions.Client.Models.ChatMessageMentionedIdentitySet>("mentioned", Mentioned);
             writer.WriteStringValue("mentionText", MentionText);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteAdditionalData(AdditionalData);

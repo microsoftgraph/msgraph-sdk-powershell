@@ -5,11 +5,11 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
+namespace Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class RoleGroup : global::Microsoft.Graph.PowerShell.Search.Client.Models.Entity, IParsable
+    public partial class RoleGroup : global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The name of the role group.</summary>
@@ -23,20 +23,20 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
         /// <summary>The set of roles included in the role group.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.RoleReferenceValue>? Roles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.RoleReferenceValue>? Roles { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.RoleReferenceValue> Roles { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.RoleReferenceValue> Roles { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.RoleGroup"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.RoleGroup"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.RoleGroup CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.RoleGroup CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.RoleGroup();
+            return new global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.RoleGroup();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -47,7 +47,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
-                { "roles", n => { Roles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.RoleReferenceValue>(global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.RoleReferenceValue.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "roles", n => { Roles = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.RoleReferenceValue>(global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.RoleReferenceValue.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
             writer.WriteStringValue("displayName", DisplayName);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Search.Client.Models.IndustryData.RoleReferenceValue>("roles", Roles);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Search.Client.Models.IndustryData.RoleReferenceValue>("roles", Roles);
         }
     }
 }

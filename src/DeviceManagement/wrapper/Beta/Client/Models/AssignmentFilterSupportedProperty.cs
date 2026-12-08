@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// Represents the information about the property which is supported in crafting the rule of AssignmentFilter.
@@ -24,7 +24,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public string DataType { get; set; }
 #endif
         /// <summary>Identifies the data source used to evaluate an assignment filter property.</summary>
-        public global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterPropertyEvaluationSource? EvaluationSource { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterPropertyEvaluationSource? EvaluationSource { get; set; }
         /// <summary>Indicates whether the property is a collection type or not.</summary>
         public bool? IsCollection { get; set; }
         /// <summary>Name of the property.</summary>
@@ -54,10 +54,10 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>List of all supported operators on this property.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterOperator?>? SupportedOperators { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterOperator?>? SupportedOperators { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterOperator?> SupportedOperators { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterOperator?> SupportedOperators { get; set; }
 #endif
         /// <summary>List of all supported values for this property, empty if everything is supported.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -68,7 +68,7 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         public List<string> SupportedValues { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterSupportedProperty"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterSupportedProperty"/> and sets the default values.
         /// </summary>
         public AssignmentFilterSupportedProperty()
         {
@@ -77,12 +77,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterSupportedProperty"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterSupportedProperty"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterSupportedProperty CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterSupportedProperty CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterSupportedProperty();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterSupportedProperty();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -93,12 +93,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "dataType", n => { DataType = n.GetStringValue(); } },
-                { "evaluationSource", n => { EvaluationSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterPropertyEvaluationSource>(); } },
+                { "evaluationSource", n => { EvaluationSource = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterPropertyEvaluationSource>(); } },
                 { "isCollection", n => { IsCollection = n.GetBoolValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "propertyRegexConstraint", n => { PropertyRegexConstraint = n.GetStringValue(); } },
-                { "supportedOperators", n => { SupportedOperators = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterOperator>()?.AsList(); } },
+                { "supportedOperators", n => { SupportedOperators = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterOperator>()?.AsList(); } },
                 { "supportedValues", n => { SupportedValues = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
@@ -110,12 +110,12 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("dataType", DataType);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterPropertyEvaluationSource>("evaluationSource", EvaluationSource);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterPropertyEvaluationSource>("evaluationSource", EvaluationSource);
             writer.WriteBoolValue("isCollection", IsCollection);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("propertyRegexConstraint", PropertyRegexConstraint);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.AssignmentFilterOperator>("supportedOperators", SupportedOperators);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.AssignmentFilterOperator>("supportedOperators", SupportedOperators);
             writer.WriteCollectionOfPrimitiveValues<string>("supportedValues", SupportedValues);
             writer.WriteAdditionalData(AdditionalData);
         }

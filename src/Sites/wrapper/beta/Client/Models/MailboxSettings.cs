@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Sites.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Sites.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -25,10 +25,10 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>Configuration settings to automatically notify the sender of an incoming email with a message from the signed-in user.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.AutomaticRepliesSetting? AutomaticRepliesSetting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AutomaticRepliesSetting? AutomaticRepliesSetting { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.AutomaticRepliesSetting AutomaticRepliesSetting { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AutomaticRepliesSetting AutomaticRepliesSetting { get; set; }
 #endif
         /// <summary>The date format for the user&apos;s mailbox.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -39,14 +39,14 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string DateFormat { get; set; }
 #endif
         /// <summary>If the user has a calendar delegate, this specifies whether the delegate, mailbox owner, or both receive meeting messages and meeting responses. The possible values are: sendToDelegateAndInformationToPrincipal, sendToDelegateAndPrincipal, sendToDelegateOnly. The default is sendToDelegateOnly.</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.DelegateMeetingMessageDeliveryOptions? DelegateMeetingMessageDeliveryOptions { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DelegateMeetingMessageDeliveryOptions? DelegateMeetingMessageDeliveryOptions { get; set; }
         /// <summary>The locale information for the user, including the preferred language and country/region.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.LocaleInfo? Language { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.LocaleInfo? Language { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.LocaleInfo Language { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.LocaleInfo Language { get; set; }
 #endif
         /// <summary>The OdataType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -73,19 +73,19 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         public string TimeZone { get; set; }
 #endif
         /// <summary>The purpose of the mailbox. Differentiates a mailbox for a single user from a shared mailbox and equipment mailbox in Exchange Online. The possible values are: user, linked, shared, room, equipment, others, unknownFutureValue. Read-only.</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.UserPurpose? UserPurpose { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.UserPurpose? UserPurpose { get; set; }
         /// <summary>The userPurposeV2 property</summary>
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.MailboxRecipientType? UserPurposeV2 { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MailboxRecipientType? UserPurposeV2 { get; set; }
         /// <summary>The days of the week and hours in a specific time zone that the user works.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.WorkingHours? WorkingHours { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.WorkingHours? WorkingHours { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Sites.Client.Models.WorkingHours WorkingHours { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.WorkingHours WorkingHours { get; set; }
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.MailboxSettings"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MailboxSettings"/> and sets the default values.
         /// </summary>
         public MailboxSettings()
         {
@@ -94,12 +94,12 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Sites.Client.Models.MailboxSettings"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MailboxSettings"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Sites.Client.Models.MailboxSettings CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MailboxSettings CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Sites.Client.Models.MailboxSettings();
+            return new global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MailboxSettings();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -110,16 +110,16 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "archiveFolder", n => { ArchiveFolder = n.GetStringValue(); } },
-                { "automaticRepliesSetting", n => { AutomaticRepliesSetting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AutomaticRepliesSetting>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.AutomaticRepliesSetting.CreateFromDiscriminatorValue); } },
+                { "automaticRepliesSetting", n => { AutomaticRepliesSetting = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AutomaticRepliesSetting>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AutomaticRepliesSetting.CreateFromDiscriminatorValue); } },
                 { "dateFormat", n => { DateFormat = n.GetStringValue(); } },
-                { "delegateMeetingMessageDeliveryOptions", n => { DelegateMeetingMessageDeliveryOptions = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DelegateMeetingMessageDeliveryOptions>(); } },
-                { "language", n => { Language = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.LocaleInfo>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.LocaleInfo.CreateFromDiscriminatorValue); } },
+                { "delegateMeetingMessageDeliveryOptions", n => { DelegateMeetingMessageDeliveryOptions = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DelegateMeetingMessageDeliveryOptions>(); } },
+                { "language", n => { Language = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.LocaleInfo>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.LocaleInfo.CreateFromDiscriminatorValue); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "timeFormat", n => { TimeFormat = n.GetStringValue(); } },
                 { "timeZone", n => { TimeZone = n.GetStringValue(); } },
-                { "userPurpose", n => { UserPurpose = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.UserPurpose>(); } },
-                { "userPurposeV2", n => { UserPurposeV2 = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.MailboxRecipientType>(); } },
-                { "workingHours", n => { WorkingHours = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.WorkingHours>(global::Microsoft.Graph.PowerShell.Sites.Client.Models.WorkingHours.CreateFromDiscriminatorValue); } },
+                { "userPurpose", n => { UserPurpose = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.UserPurpose>(); } },
+                { "userPurposeV2", n => { UserPurposeV2 = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MailboxRecipientType>(); } },
+                { "workingHours", n => { WorkingHours = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.WorkingHours>(global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.WorkingHours.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -130,16 +130,16 @@ namespace Microsoft.Graph.PowerShell.Sites.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("archiveFolder", ArchiveFolder);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.AutomaticRepliesSetting>("automaticRepliesSetting", AutomaticRepliesSetting);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.AutomaticRepliesSetting>("automaticRepliesSetting", AutomaticRepliesSetting);
             writer.WriteStringValue("dateFormat", DateFormat);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.DelegateMeetingMessageDeliveryOptions>("delegateMeetingMessageDeliveryOptions", DelegateMeetingMessageDeliveryOptions);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.LocaleInfo>("language", Language);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.DelegateMeetingMessageDeliveryOptions>("delegateMeetingMessageDeliveryOptions", DelegateMeetingMessageDeliveryOptions);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.LocaleInfo>("language", Language);
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteStringValue("timeFormat", TimeFormat);
             writer.WriteStringValue("timeZone", TimeZone);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.UserPurpose>("userPurpose", UserPurpose);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.MailboxRecipientType>("userPurposeV2", UserPurposeV2);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Sites.Client.Models.WorkingHours>("workingHours", WorkingHours);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.UserPurpose>("userPurpose", UserPurpose);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.MailboxRecipientType>("userPurposeV2", UserPurposeV2);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Sites.Client.Models.WorkingHours>("workingHours", WorkingHours);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

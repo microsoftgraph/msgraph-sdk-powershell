@@ -5,47 +5,47 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models
 {
     /// <summary>
     /// This entity defines different Windows Operating System products, like &apos;Windows 11 22H1&apos;, &apos;Windows 11 22H2&apos; etc., along with their available configurations.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class ManagedDeviceWindowsOperatingSystemImage : global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.Entity, IParsable
+    public partial class ManagedDeviceWindowsOperatingSystemImage : global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.Entity, IParsable
     {
         /// <summary>Indicates the available Quality/Security updates for a specific Windows product version (example: Windows 11 22H1), for upto last 3 Patch Tuesdays . This value in the API response would be updated 2-3 days after every Patch Tuesday. Supports: $filter, $select, $top, $skip. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate>? AvailableUpdates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate>? AvailableUpdates { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate> AvailableUpdates { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate> AvailableUpdates { get; set; }
 #endif
         /// <summary>Indicates the list of architectures supported by the image. E.g. [&apos;ARM64&apos;,&apos;X86&apos;]. Supports: $filter, $select, $top, $skip. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceArchitecture?>? SupportedArchitectures { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceArchitecture?>? SupportedArchitectures { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceArchitecture?> SupportedArchitectures { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceArchitecture?> SupportedArchitectures { get; set; }
 #endif
         /// <summary>Indicates the list of editions supported by the image along with their support dates. Supports: $filter, $select, $top, $skip. Read-only.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition>? SupportedEditions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition>? SupportedEditions { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition> SupportedEditions { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition> SupportedEditions { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemImage"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemImage"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemImage CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemImage CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemImage();
+            return new global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemImage();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -55,9 +55,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "availableUpdates", n => { AvailableUpdates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "supportedArchitectures", n => { SupportedArchitectures = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceArchitecture>()?.AsList(); } },
-                { "supportedEditions", n => { SupportedEditions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition>(global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "availableUpdates", n => { AvailableUpdates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "supportedArchitectures", n => { SupportedArchitectures = n.GetCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceArchitecture>()?.AsList(); } },
+                { "supportedEditions", n => { SupportedEditions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition>(global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -68,9 +68,9 @@ namespace Microsoft.Graph.PowerShell.DeviceManagement.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate>("availableUpdates", AvailableUpdates);
-            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceArchitecture>("supportedArchitectures", SupportedArchitectures);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition>("supportedEditions", SupportedEditions);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemUpdate>("availableUpdates", AvailableUpdates);
+            writer.WriteCollectionOfEnumValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceArchitecture>("supportedArchitectures", SupportedArchitectures);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.DeviceManagement.Client.Models.ManagedDeviceWindowsOperatingSystemEdition>("supportedEditions", SupportedEditions);
         }
     }
 }

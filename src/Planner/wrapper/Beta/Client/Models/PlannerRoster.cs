@@ -5,46 +5,46 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Planner.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Planner.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class PlannerRoster : global::Microsoft.Graph.PowerShell.Planner.Client.Models.Entity, IParsable
+    public partial class PlannerRoster : global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>The sensitivity label applied to the roster. If mandatory labeling is enabled for the user and no label is specified, the user can&apos;t create the roster. Also, if labels are mandatory for the user, the user can&apos;t change the label of the roster to null. The possible values are: standard, privileged, auto, unknownFutureValue.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Planner.Client.Models.SensitivityLabelAssignment? AssignedSensitivityLabel { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.SensitivityLabelAssignment? AssignedSensitivityLabel { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Planner.Client.Models.SensitivityLabelAssignment AssignedSensitivityLabel { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.SensitivityLabelAssignment AssignedSensitivityLabel { get; set; }
 #endif
         /// <summary>Retrieves the members of the plannerRoster.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerRosterMember>? Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerRosterMember>? Members { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerRosterMember> Members { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerRosterMember> Members { get; set; }
 #endif
         /// <summary>Retrieves the plans contained by the plannerRoster.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerPlan>? Plans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerPlan>? Plans { get; set; }
 #nullable restore
 #else
-        public List<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerPlan> Plans { get; set; }
+        public List<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerPlan> Plans { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerRoster"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerRoster"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerRoster CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerRoster CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerRoster();
+            return new global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerRoster();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -54,9 +54,9 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
-                { "assignedSensitivityLabel", n => { AssignedSensitivityLabel = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Planner.Client.Models.SensitivityLabelAssignment>(global::Microsoft.Graph.PowerShell.Planner.Client.Models.SensitivityLabelAssignment.CreateFromDiscriminatorValue); } },
-                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerRosterMember>(global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerRosterMember.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "plans", n => { Plans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerPlan>(global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerPlan.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "assignedSensitivityLabel", n => { AssignedSensitivityLabel = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.SensitivityLabelAssignment>(global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.SensitivityLabelAssignment.CreateFromDiscriminatorValue); } },
+                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerRosterMember>(global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerRosterMember.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "plans", n => { Plans = n.GetCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerPlan>(global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerPlan.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -67,9 +67,9 @@ namespace Microsoft.Graph.PowerShell.Planner.Client.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Planner.Client.Models.SensitivityLabelAssignment>("assignedSensitivityLabel", AssignedSensitivityLabel);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerRosterMember>("members", Members);
-            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Planner.Client.Models.PlannerPlan>("plans", Plans);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.SensitivityLabelAssignment>("assignedSensitivityLabel", AssignedSensitivityLabel);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerRosterMember>("members", Members);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.PowerShell.Beta.Planner.Client.Models.PlannerPlan>("plans", Plans);
         }
     }
 }

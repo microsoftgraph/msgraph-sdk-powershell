@@ -5,23 +5,23 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.CloudCommunications.Client.Communications.GetAllOnlineMeetingMessages
+namespace Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Communications.GetAllOnlineMeetingMessages
 {
     [Obsolete("This class is obsolete. Use GetAllOnlineMeetingMessagesGetResponse instead.")]
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class GetAllOnlineMeetingMessagesResponse : global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Communications.GetAllOnlineMeetingMessages.GetAllOnlineMeetingMessagesGetResponse, IParsable
+    public partial class GetAllOnlineMeetingMessagesResponse : global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Communications.GetAllOnlineMeetingMessages.GetAllOnlineMeetingMessagesGetResponse, IParsable
     #pragma warning restore CS1591
     {
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Communications.GetAllOnlineMeetingMessages.GetAllOnlineMeetingMessagesResponse"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Communications.GetAllOnlineMeetingMessages.GetAllOnlineMeetingMessagesResponse"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Communications.GetAllOnlineMeetingMessages.GetAllOnlineMeetingMessagesResponse CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Communications.GetAllOnlineMeetingMessages.GetAllOnlineMeetingMessagesResponse CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.CloudCommunications.Client.Communications.GetAllOnlineMeetingMessages.GetAllOnlineMeetingMessagesResponse();
+            return new global::Microsoft.Graph.PowerShell.Beta.CloudCommunications.Client.Communications.GetAllOnlineMeetingMessages.GetAllOnlineMeetingMessagesResponse();
         }
     }
 }

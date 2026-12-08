@@ -5,7 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using System.Collections.Generic;
 using System.IO;
 using System;
-namespace Microsoft.Graph.PowerShell.Teams.Client.Models
+namespace Microsoft.Graph.PowerShell.Beta.Teams.Client.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
@@ -15,7 +15,7 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The action taken by the DLP provider on the message with sensitive content. Supported values are: NoneNotifySender -- Inform the sender of the violation but allow readers to read the message.BlockAccess -- Block readers from reading the message.BlockAccessExternal -- Block users outside the organization from reading the message, while allowing users within the organization to read the message.</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationDlpActionTypes? DlpAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationDlpActionTypes? DlpAction { get; set; }
         /// <summary>Justification text provided by the sender of the message when overriding a policy violation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -35,17 +35,17 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>Information to display to the message sender about why the message was flagged as a violation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationPolicyTip? PolicyTip { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationPolicyTip? PolicyTip { get; set; }
 #nullable restore
 #else
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationPolicyTip PolicyTip { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationPolicyTip PolicyTip { get; set; }
 #endif
         /// <summary>Indicates the action taken by the user on a message blocked by the DLP provider. Supported values are: NoneOverrideReportFalsePositiveWhen the DLP provider is updating the message for blocking sensitive content, userAction isn&apos;t required.</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationUserActionTypes? UserAction { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationUserActionTypes? UserAction { get; set; }
         /// <summary>Indicates what actions the sender may take in response to the policy violation. Supported values are: NoneAllowFalsePositiveOverride -- Allows the sender to declare the policyViolation to be an error in the DLP app and its rules, and allow readers to see the message again if it was hidden by dlpAction.AllowOverrideWithoutJustification -- Allows the sender to override the DLP violation and allow readers to see the message again if the dlpAction hides it, without needing to provide an explanation for doing so. AllowOverrideWithJustification -- Allows the sender to override the DLP violation and allow readers to see the message again if the dlpAction hides it, after providing an explanation for doing so.AllowOverrideWithoutJustification and AllowOverrideWithJustification are mutually exclusive.</summary>
-        public global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationVerdictDetailsTypes? VerdictDetails { get; set; }
+        public global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationVerdictDetailsTypes? VerdictDetails { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolation"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolation"/> and sets the default values.
         /// </summary>
         public ChatMessagePolicyViolation()
         {
@@ -54,12 +54,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolation"/></returns>
+        /// <returns>A <see cref="global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolation"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolation CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolation CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return new global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolation();
+            return new global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolation();
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -69,12 +69,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "dlpAction", n => { DlpAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationDlpActionTypes>(); } },
+                { "dlpAction", n => { DlpAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationDlpActionTypes>(); } },
                 { "justificationText", n => { JustificationText = n.GetStringValue(); } },
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
-                { "policyTip", n => { PolicyTip = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationPolicyTip>(global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationPolicyTip.CreateFromDiscriminatorValue); } },
-                { "userAction", n => { UserAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationUserActionTypes>(); } },
-                { "verdictDetails", n => { VerdictDetails = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationVerdictDetailsTypes>(); } },
+                { "policyTip", n => { PolicyTip = n.GetObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationPolicyTip>(global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationPolicyTip.CreateFromDiscriminatorValue); } },
+                { "userAction", n => { UserAction = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationUserActionTypes>(); } },
+                { "verdictDetails", n => { VerdictDetails = n.GetEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationVerdictDetailsTypes>(); } },
             };
         }
         /// <summary>
@@ -84,12 +84,12 @@ namespace Microsoft.Graph.PowerShell.Teams.Client.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationDlpActionTypes>("dlpAction", DlpAction);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationDlpActionTypes>("dlpAction", DlpAction);
             writer.WriteStringValue("justificationText", JustificationText);
             writer.WriteStringValue("@odata.type", OdataType);
-            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationPolicyTip>("policyTip", PolicyTip);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationUserActionTypes>("userAction", UserAction);
-            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Teams.Client.Models.ChatMessagePolicyViolationVerdictDetailsTypes>("verdictDetails", VerdictDetails);
+            writer.WriteObjectValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationPolicyTip>("policyTip", PolicyTip);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationUserActionTypes>("userAction", UserAction);
+            writer.WriteEnumValue<global::Microsoft.Graph.PowerShell.Beta.Teams.Client.Models.ChatMessagePolicyViolationVerdictDetailsTypes>("verdictDetails", VerdictDetails);
             writer.WriteAdditionalData(AdditionalData);
         }
     }
