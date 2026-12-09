@@ -228,8 +228,53 @@ rather than optional; and the manifest GUID is derived from the module name — 
 4122 UUID, identical on every build — so `Update-Module` keeps its identity across handouts
 instead of seeing a new module each time.
 
-Authentication 2.41.2 owns the complete Kiota dependency closure and bridges its typed contracts
-to the generated modules. Wrapper packages must carry only their own assemblies, not copies or
+### Tag releases to MCR
+
+The v3 pipeline `.azure-pipelines/wrapper-release.yml` runs on new tags matching `v3.*`.
+Release tags use `v3.0.0-beta-<alphanumeric id>`, for example `v3.0.0-beta-a1b2c3`.
+The version script removes the ref prefix and leading `v`, then splits at the first hyphen
+without repeating tag-format validation. The NuGet version is `3.0.0-beta-a1b2c3`: manifest
+`ModuleVersion` is `3.0.0` and `PrivateData.PSData.Prerelease` is `beta-a1b2c3`. Tag versions override the
+manual `PackageVersion` parameter. Branch pushes and pull requests do not trigger releases.
+Manual branch builds retain the `alpha{build id}` label and produce artifacts without publishing.
+
+The release keeps the v3 build: Kiota client generation, WrapperGenerator cmdlet generation,
+compilation, and nupkg packaging through `Build-WrapperModule.ps1` for both `v1.0` and `beta`.
+It does not invoke v2's AutoRest generation or workload build templates.
+The adapted Authentication module receives the same release version, avoiding reuse of the public v2
+Authentication package, which does not contain this branch's loader changes. Wrapper manifests
+require its numeric version; their NuGet dependencies include its full prerelease version.
+An offline packaged-module check imports both profiles in both orders before signing the
+NuGet packages. Tag builds require signing. MCR is the only publishing destination; there is
+no PowerShell Gallery or internal-feed publishing stage.
+
+Like v2, the release uses `ACR Images Push Service Connection` to publish signed nupkgs with
+PSResourceGet 1.1.1 or later into `msgraphprodregistry.azurecr.io/public/psresource/<lowercase package id>`.
+Authentication is published first, existing versions are skipped for deployment retries, and
+the publisher verifies every tag in ACR. MCR ingestion exposes these as
+`mcr.microsoft.com/psresource/<lowercase package id>`; no v3 gallery publish, rollup packages,
+or gallery-backed Docker image is produced. V3 tags are excluded from the legacy GitHub Docker
+workflow so they cannot replace the stable image's `latest` tag with v2 gallery content.
+
+Only v2's release infrastructure is ported from `sdk-release.yml`: the 1ES and signing
+connections, ACR service connection, registry, package prefix, and `Deploy_to_ACR` stage.
+The PSResource publisher is unchanged from v2 and uses the existing MCR ingestion path;
+no new registry, service connection, or MCR setup is introduced. V3's entry point remains
+`wrapper-release.yml`, not `sdk-release.yml`. Pushing a v3 tag starts the wrapper release
+build and ACR deployment; public MCR visibility follows the existing ingestion process.
+To install a released workload (not the v2 gallery package):
+
+```powershell
+Register-PSResourceRepository -Name MCR -Uri https://mcr.microsoft.com -Trusted
+Install-PSResource -Name Microsoft.Graph.Mail -Version '3.0.0-beta-a1b2c3' `
+    -Repository MCR -Prerelease -Scope CurrentUser
+```
+
+PSResourceGet must be version 1.1.1 or later on the installing machine as well.
+
+The adapted Authentication module (2.41.2 in local builds, versioned with v3 for tag releases)
+owns the complete Kiota dependency closure and bridges its typed contracts to the generated
+modules. Wrapper packages must carry only their own assemblies, not copies or
 preloads of Authentication/Kiota dependencies. `tools/Test-WrapperAuthentication.ps1` verifies
 normally unpacked SchemaExtensions packages in both profiles using real offline Connect sessions,
 authenticated HTTP capture, typed JSON, session invalidation, and assembly-identity checks.

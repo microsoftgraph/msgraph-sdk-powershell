@@ -2,7 +2,8 @@ name: Publish Docker image
 on:
   workflow_dispatch:
   push:
-    tags: ["*"]
+    # V3 prereleases publish packages through wrapper-release.yml, not the gallery-backed image.
+    tags: ["*", "!v3.*"]
 env:
   REGISTRY: msgraphprod.azurecr.io
   IMAGE_NAME: public/microsoftgraph/powershell

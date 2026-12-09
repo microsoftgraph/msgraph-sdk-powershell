@@ -14,23 +14,22 @@ parameters:
 - name: Sign
   type: boolean
   default: true
-- name: Publish
-  type: boolean
-  default: false
-- name: InternalFeed
-  type: string
-  # The feed is PROJECT-scoped (dev.azure.com/microsoftgraph/Graph Developer Experiences/
-  # _artifacts/feed/MSGraph_PowerShell_V3_Build), so publishVstsFeed needs the project
-  # qualifier - a bare feed name only resolves for organization-scoped feeds.
-  default: Graph Developer Experiences/MSGraph_PowerShell_V3_Build
-  displayName: Internal NuGet feed
 
 variables:
   BuildAgent: ${{ parameters.BuildAgent }}
   WrapperConfiguration: Release
   WrapperPrerelease: alpha$(Build.BuildId)
+  ACR_SERVICE_CONNECTION: ACR Images Push Service Connection
+  REGISTRY: msgraphprodregistry.azurecr.io
+  REGISTRY_NAME: msgraphprodregistry
 
-trigger: none
+trigger:
+  branches:
+    exclude:
+    - '*'
+  tags:
+    include:
+    - v3.*
 pr: none
 
 resources:
@@ -71,6 +70,22 @@ extends:
             artifactName: drop
             publishLocation: Container
         steps:
+        - task: PowerShell@2
+          displayName: Resolve release version
+          inputs:
+            targetType: inline
+            pwsh: true
+            script: |
+              $version = & '$(Build.SourcesDirectory)/tools/Get-WrapperReleaseVersion.ps1' `
+                -SourceBranch $env:BUILD_SOURCEBRANCH `
+                -ModuleVersion '${{ parameters.PackageVersion }}' -Prerelease '$(WrapperPrerelease)'
+              if ($env:BUILD_SOURCEBRANCH.StartsWith('refs/tags/') -and '${{ parameters.Sign }}' -ne 'True') {
+                throw 'Tag releases must be signed.'
+              }
+              Write-Host "##vso[task.setvariable variable=WrapperModuleVersion]$($version.ModuleVersion)"
+              Write-Host "##vso[task.setvariable variable=WrapperPrerelease]$($version.Prerelease)"
+              Write-Host "##vso[task.setvariable variable=WrapperPackageVersion]$($version.PackageVersion)"
+
         # The v3 toolchain is the .NET SDK, feed auth for restore, and the kiota CLI.
         - task: UseDotNet@2
           displayName: Use .NET SDK 10
@@ -115,20 +130,60 @@ extends:
               Write-Host "##vso[task.prependpath]$env:USERPROFILE\.dotnet\tools"
         - template: .azure-pipelines/common-templates/security-pre-checks.yml@self
 
-        # Version and prerelease go to the script directly (-ModuleVersion/-Prerelease); the
-        # script owns package identity. Nothing here edits ModuleMetadata.json - that file
-        # belongs to the v2 release train.
+        - task: PowerShell@2
+          displayName: Build adapted Authentication
+          inputs:
+            targetType: inline
+            pwsh: true
+            script: |
+              $helpModules = Join-Path '$(Agent.TempDirectory)' 'wrapper-build-modules'
+              Save-Module platyPS -RequiredVersion 0.14.2 -Path $helpModules -Force
+              if (-not (Get-Module -ListAvailable Microsoft.PowerShell.PSResourceGet | Where-Object Version -GE ([version]'1.1.1'))) {
+                Save-Module Microsoft.PowerShell.PSResourceGet -MinimumVersion 1.1.1 -Path $helpModules -Force
+              }
+              $env:PSModulePath = "$helpModules$([IO.Path]::PathSeparator)$env:PSModulePath"
+              & '$(Build.SourcesDirectory)/tools/GenerateAuthenticationModule.ps1' `
+                -Build -EnableSigning:$${{ parameters.Sign }} `
+                -ModuleVersion '$(WrapperModuleVersion)' -Prerelease '$(WrapperPrerelease)' `
+                -ArtifactsLocation '$(Build.ArtifactStagingDirectory)'
+              if ($LASTEXITCODE -ne 0) { throw "Authentication build failed with exit code $LASTEXITCODE." }
+
+        - ${{ if eq(parameters.Sign, true) }}:
+          - template: .azure-pipelines/common-templates/esrp/strongname.yml@self
+            parameters:
+              FolderPath: $(Build.SourcesDirectory)/src/Authentication/Authentication/artifacts
+              Pattern: Microsoft.Graph.Authentication.dll, Microsoft.Graph.Authentication.Core.dll
+          - template: .azure-pipelines/common-templates/esrp/codesign.yml@self
+            parameters:
+              FolderPath: $(Build.SourcesDirectory)/src/Authentication/Authentication/artifacts
+              Pattern: Microsoft.Graph.Authentication*.dll, *.psm1, *.psd1, *.format.ps1xml, *.ps1
+
+        - task: PowerShell@2
+          displayName: Pack adapted Authentication
+          inputs:
+            targetType: inline
+            pwsh: true
+            script: |
+              & '$(Build.SourcesDirectory)/tools/GenerateAuthenticationModule.ps1' `
+                -Pack -ArtifactsLocation '$(Build.ArtifactStagingDirectory)'
+              if ($LASTEXITCODE -ne 0) { throw "Authentication pack failed with exit code $LASTEXITCODE." }
+
+        # Version overrides never edit ModuleMetadata.json, which belongs to the v2 release train.
         - task: PowerShell@2
           displayName: Build and pack wrapper modules
           inputs:
             targetType: inline
             pwsh: true
             script: |
+              $authModules = Join-Path '$(Agent.TempDirectory)' 'wrapper-auth'
+              $authModule = Join-Path $authModules 'Microsoft.Graph.Authentication'
+              New-Item -ItemType Directory -Path $authModule -Force | Out-Null
+              Copy-Item '$(Build.SourcesDirectory)/src/Authentication/Authentication/artifacts/*' $authModule -Recurse -Force
+              $env:PSModulePath = "$authModules$([IO.Path]::PathSeparator)$env:PSModulePath"
               $params = @{
-                ApiVersion        = 'v1.0'
                 Configuration     = '$(WrapperConfiguration)'
                 ArtifactsLocation = '$(Build.ArtifactStagingDirectory)'
-                ModuleVersion     = '${{ parameters.PackageVersion }}'
+                ModuleVersion     = '$(WrapperModuleVersion)'
                 Prerelease        = '$(WrapperPrerelease)'
                 # Deliberately NOT -SkipKiota: the pipeline runs the whole chain - kiota client
                 # generation from the committed OpenAPI docs, wrapper generation on top, then
@@ -137,8 +192,10 @@ extends:
                 # committed to the repo for reviewable diffs and clean local checkouts.
                 Pack              = $true
               }
-              & '$(Build.SourcesDirectory)/tools/Build-WrapperModule.ps1' @params
-              if ($LASTEXITCODE -ne 0) { throw "Wrapper build failed with exit code $LASTEXITCODE." }
+              foreach ($profile in 'v1.0', 'beta') {
+                & '$(Build.SourcesDirectory)/tools/Build-WrapperModule.ps1' @params -ApiVersion $profile
+                if ($LASTEXITCODE -ne 0) { throw "Wrapper build ($profile) failed with exit code $LASTEXITCODE." }
+              }
 
         - task: PowerShell@2
           displayName: Verify wrapper packages were produced
@@ -150,6 +207,46 @@ extends:
               Write-Host "Wrapper packages produced: $($packages.Count)"
               $packages | ForEach-Object { Write-Host "  $($_.FullName)" }
               if ($packages.Count -eq 0) { throw 'No wrapper packages were produced.' }
+              foreach ($package in $packages) {
+                $archive = [IO.Compression.ZipFile]::OpenRead($package.FullName)
+                try {
+                  $entry = @($archive.Entries | Where-Object FullName -Like '*.nuspec')
+                  if ($entry.Count -ne 1) { throw "Expected one nuspec in $($package.Name)." }
+                  $reader = [IO.StreamReader]::new($entry[0].Open())
+                  try { [xml]$nuspec = $reader.ReadToEnd() } finally { $reader.Dispose() }
+                  if ($nuspec.package.metadata.version -cne '$(WrapperPackageVersion)') {
+                    throw "Unexpected package version in $($package.Name)."
+                  }
+                  if ($nuspec.package.metadata.id -like 'Microsoft.Graph.Wrapper.*') {
+                    throw "Legacy wrapper package identity in $($package.Name)."
+                  }
+                }
+                finally { $archive.Dispose() }
+              }
+              foreach ($name in 'Microsoft.Graph.Authentication', 'Microsoft.Graph.SchemaExtensions', 'Microsoft.Graph.Beta.SchemaExtensions') {
+                if (-not ($packages.Name -ccontains "$name.$(WrapperPackageVersion).nupkg")) {
+                  throw "Missing release package: $name"
+                }
+              }
+
+        - task: PowerShell@2
+          displayName: Verify packaged profiles and Authentication coexist
+          inputs:
+            targetType: inline
+            pwsh: true
+            script: |
+              $staging = Join-Path '$(Agent.TempDirectory)' 'wrapper-release-smoke'
+              $auth = Join-Path $staging 'Microsoft.Graph.Authentication'
+              [IO.Compression.ZipFile]::ExtractToDirectory(
+                '$(Build.ArtifactStagingDirectory)/Authentication/Microsoft.Graph.Authentication.$(WrapperPackageVersion).nupkg', $auth)
+              $env:PSModulePath = "$staging$([IO.Path]::PathSeparator)$env:PSModulePath"
+              foreach ($order in 'StableFirst', 'BetaFirst') {
+                & pwsh -NoProfile -File '$(Build.SourcesDirectory)/tools/Test-WrapperProfileCoexistence.ps1' `
+                  -StablePackagePath '$(Build.ArtifactStagingDirectory)/SchemaExtensions/Microsoft.Graph.SchemaExtensions.$(WrapperPackageVersion).nupkg' `
+                  -BetaPackagePath '$(Build.ArtifactStagingDirectory)/SchemaExtensions/Microsoft.Graph.Beta.SchemaExtensions.$(WrapperPackageVersion).nupkg' `
+                  -ImportOrder $order
+                if ($LASTEXITCODE -ne 0) { throw "Packaged profile smoke test ($order) failed." }
+              }
 
         - template: .azure-pipelines/common-templates/guardian-analyzer.yml@self
 
@@ -161,31 +258,22 @@ extends:
 
         - template: .azure-pipelines/common-templates/security-post-checks.yml@self
 
-    - ${{ if eq(parameters.Publish, true) }}:
-      - stage: Deploy_to_Internal_Feed
-        displayName: Deploy wrapper packages to internal feed
+    - ${{ if eq(parameters.Sign, true) }}:
+      - stage: Deploy_to_ACR
+        displayName: Deploy PowerShell packages to ACR
         dependsOn: Build
+        condition: and(succeeded(), startsWith(variables['Build.SourceBranch'], 'refs/tags/'))
         jobs:
-        - deployment: DeployToInternalFeed
-          displayName: Publish to MSGraph PowerShell V3 build feed
-          environment: PowerShellInternalFeed
+        - job: DeployPowerShellPackagesToAcr
+          displayName: Deploy PowerShell packages to ACR
           templateContext:
-            type: releaseJob
-            isProduction: true
             inputs:
             - input: pipelineArtifact
               artifactName: drop
               targetPath: $(System.DefaultWorkingDirectory)/drop
-          strategy:
-            runOnce:
-              deploy:
-                steps:
-                - task: 1ES.PublishNuget@1
-                  displayName: Publish wrapper packages to internal feed
-                  inputs:
-                    useDotNetTask: false
-                    packageParentPath: $(System.DefaultWorkingDirectory)
-                    packagesToPush: $(System.DefaultWorkingDirectory)/**/drop/**/Microsoft.Graph.*.nupkg
-                    publishVstsFeed: ${{ parameters.InternalFeed }}
-                    nuGetFeedType: internal
-                    allowPackageConflicts: false
+          steps:
+          - template: .azure-pipelines/common-templates/publish-psresources-acr.yml@self
+            parameters:
+              AzureSubscription: $(ACR_SERVICE_CONNECTION)
+              Registry: $(REGISTRY)
+              RegistryName: $(REGISTRY_NAME)

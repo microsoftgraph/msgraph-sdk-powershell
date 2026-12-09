@@ -12,7 +12,6 @@ $NuspecHelperPS1 = Join-Path $PSScriptRoot "./NuspecHelper.ps1"
 # Import scripts
 . $NuspecHelperPS1
 
-$LastExitCode = $null
 $ErrorActionPreference = "Stop"
 if ($PSEdition -ne "Core") {
     Write-Error "This script requires PowerShell Core to execute. [Note] Generated cmdlets will work in both PowerShell Core or Windows PowerShell."
