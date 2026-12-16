@@ -27,6 +27,7 @@
     <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.16" />
     <PackageReference Include="Microsoft.Graph.Core" Version="4.0.1" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="System.Net.Http.WinHttpHandler" Version="10.0.16" />
     <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
   <Target Name="CopyFiles" AfterTargets="Build">
