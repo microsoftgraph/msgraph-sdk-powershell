@@ -10,6 +10,7 @@ No live OAuth or Graph requests are made. Run once per import order.
 Supply both Users package paths to also exercise Get-MgUser and Get-MgBetaUser.
 Use -Environment USGov to check sovereign endpoint selection.
 #>
+[Diagnostics.CodeAnalysis.SuppressMessageAttribute('PSAvoidUsingConvertToSecureStringWithPlainText', '', Justification = 'Dummy tokens for offline HTTP transport tests; no real credentials are used.')]
 [CmdletBinding()]
 param(
     [Parameter(Mandatory)][string]$StablePackagePath,

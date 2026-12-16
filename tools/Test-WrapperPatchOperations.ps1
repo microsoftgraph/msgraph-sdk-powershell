@@ -14,6 +14,7 @@ FixtureRoot must be new and is kept for reproducible evidence.
 dotnet build .\tools\WrapperGenerator.Tests --nologo
 pwsh -NoProfile -File .\tools\Test-WrapperPatchOperations.ps1 -FixtureRoot <new-directory> -KiotaPath <kiota.exe> -AuthenticationModulePath <built-Authentication.psd1>
 #>
+[Diagnostics.CodeAnalysis.SuppressMessageAttribute('PSAvoidUsingConvertToSecureStringWithPlainText', '', Justification = 'Dummy tokens for offline HTTP transport tests; no real credentials are used.')]
 [CmdletBinding()]
 param(
     [Parameter(Mandatory)][string]$FixtureRoot,

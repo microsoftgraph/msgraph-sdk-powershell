@@ -12,6 +12,7 @@ Preserves generated sources, binaries and evidence in ArtifactRoot.
 .EXAMPLE
 pwsh -NoProfile -NonInteractive -File .\tools\Test-WrapperRequiredDeleteQuery.ps1 -KiotaPath <kiota-1.36.1> -ArtifactRoot <new-directory>
 #>
+[Diagnostics.CodeAnalysis.SuppressMessageAttribute('PSAvoidUsingConvertToSecureStringWithPlainText', '', Justification = 'Dummy tokens for offline HTTP transport tests; no real credentials are used.')]
 [CmdletBinding()]
 param(
     [Parameter(Mandatory)][string]$KiotaPath,

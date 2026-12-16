@@ -8,6 +8,7 @@ Imports the normal wrapper manifest, exercises real Connect-MgGraph sessions and
 and captures HTTP after Authentication's real token handler using a terminal DelegatingHandler.
 No live OAuth, Graph requests, or dependency assembly injection is used.
 #>
+[Diagnostics.CodeAnalysis.SuppressMessageAttribute('PSAvoidUsingConvertToSecureStringWithPlainText', '', Justification = 'Dummy tokens for offline HTTP transport tests; no real credentials are used.')]
 [CmdletBinding()]
 param(
     [Parameter(Mandatory)][string]$ManifestPath,
