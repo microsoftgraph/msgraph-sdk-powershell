@@ -8,6 +8,7 @@ The normal manifest imports adapted Authentication 2.41.2. Real Connect-MgGraph 
 an in-memory data store and the actual GraphHttpClientFactory pipeline terminate in an
 offline handler. No live Graph, credentials store or dependency injection is used.
 #>
+[Diagnostics.CodeAnalysis.SuppressMessageAttribute('PSAvoidUsingConvertToSecureStringWithPlainText', '', Justification = 'Dummy tokens for offline HTTP transport tests; no real credentials are used.')]
 [CmdletBinding()]
 param(
     [Parameter(Mandatory)]

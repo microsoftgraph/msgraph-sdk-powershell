@@ -8,6 +8,7 @@ Requires a built generator, isolated Kiota 1.36.1 and the normally packaged adap
 queue. Uses the real Connect-MgGraph/GraphHttpClientFactory pipeline and test-only in-memory store.
 No live Graph/OAuth, dependency injection, wrapper dependency preloads or consumer regeneration.
 #>
+[Diagnostics.CodeAnalysis.SuppressMessageAttribute('PSAvoidUsingConvertToSecureStringWithPlainText', '', Justification = 'Dummy tokens for offline HTTP transport tests; no real credentials are used.')]
 [CmdletBinding()]
 param(
     [Parameter(Mandatory)][string]$KiotaPath,
