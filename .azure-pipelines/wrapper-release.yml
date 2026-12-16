@@ -92,6 +92,9 @@ extends:
           retryCountOnTaskFailure: 2
           inputs:
             version: 10.x
+        - task: NuGetToolInstaller@1
+          inputs:
+            versionSpec: 6.x
         - task: NuGetAuthenticate@1
         # Under 1ES network isolation api.nuget.org is not reliably reachable, so every restore
         # on this pipeline - the kiota tool below and the module build after it - resolves
@@ -137,9 +140,13 @@ extends:
             pwsh: true
             script: |
               $helpModules = Join-Path '$(Agent.TempDirectory)' 'wrapper-build-modules'
-              Save-Module platyPS -RequiredVersion 0.14.2 -Path $helpModules -Force
+              # PowerShell modules are NuGet packages; use the authenticated CLI and the feed's PSGallery upstream.
+              $moduleFeed = 'https://pkgs.dev.azure.com/microsoftgraph/Graph%20Developer%20Experiences/_packaging/PowerShell_V2_Build/nuget/v3/index.json'
+              nuget install platyPS -Version 0.14.2 -Source $moduleFeed -ConfigFile '$(Build.SourcesDirectory)\nuget.config' -OutputDirectory $helpModules -ExcludeVersion -NonInteractive -Verbosity quiet
+              if ($LASTEXITCODE -ne 0) { throw "platyPS download failed with exit code $LASTEXITCODE." }
               if (-not (Get-Module -ListAvailable Microsoft.PowerShell.PSResourceGet | Where-Object Version -GE ([version]'1.1.1'))) {
-                Save-Module Microsoft.PowerShell.PSResourceGet -MinimumVersion 1.1.1 -Path $helpModules -Force
+                nuget install Microsoft.PowerShell.PSResourceGet -Version 1.1.1 -Source $moduleFeed -ConfigFile '$(Build.SourcesDirectory)\nuget.config' -OutputDirectory $helpModules -ExcludeVersion -NonInteractive -Verbosity quiet
+                if ($LASTEXITCODE -ne 0) { throw "PSResourceGet download failed with exit code $LASTEXITCODE." }
               }
               $env:PSModulePath = "$helpModules$([IO.Path]::PathSeparator)$env:PSModulePath"
               & '$(Build.SourcesDirectory)/tools/GenerateAuthenticationModule.ps1' `
