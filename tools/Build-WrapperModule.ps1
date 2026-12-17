@@ -40,6 +40,8 @@ To check cmdlet-name parity for a built module, point the parity gate at its cmd
 One or more module names, each matching an OpenAPI doc at <SpecRoot>/<ApiVersion>/<Module>.yml
 (e.g. Mail, Calendar). Omit to build every module configured for the API version, derived from
 config/ModulesMapping.jsonc intersected with the specs under <SpecRoot>/<ApiVersion>.
+Automatic beta builds temporarily skip Files because Kiota generation can hang. Explicit
+-Module Files requests and v1.0 builds are unaffected.
 
 .PARAMETER ApiVersion
 v1.0 (default) or beta.
@@ -179,8 +181,12 @@ if (-not $Module -or $Module.Count -eq 0) {
             ForEach-Object BaseName |
             Where-Object { $moduleMapping.ContainsKey($_) } |
             Sort-Object)
+    if ($ApiVersion -eq 'beta' -and $Module -contains 'Files') {
+        Write-Warning 'Temporarily skipping Files in automatic beta builds because Kiota generation can hang. Use -Module Files -ApiVersion beta to explicitly generate it.'
+        $Module = @($Module | Where-Object { $_ -ne 'Files' })
+    }
     if ($Module.Count -eq 0) { throw "No configured modules found for '$ApiVersion' under $specDir." }
-    Write-Host "No -Module supplied; building all $($Module.Count) configured module(s) for $ApiVersion." -ForegroundColor DarkGray
+    Write-Host "No -Module supplied; building $($Module.Count) selected configured module(s) for $ApiVersion." -ForegroundColor DarkGray
 }
 
 function New-ProjectFromTemplate {
