@@ -65,7 +65,8 @@ namespace Microsoft.Graph.PowerShell.Authentication.Core.Http
             {
                 Delay = requestContext.RetryDelay,
                 MaxRetry = requestContext.MaxRetry,
-                RetriesTimeLimit = requestContext.RetriesTimeLimit
+                RetriesTimeLimit = requestContext.RetriesTimeLimit,
+                RetryUnprocessedMutationsOnly = requestContext.RetryUnprocessedMutationsOnly
             }));
             delegatingHandlers.Add(new RedirectHandler());
 

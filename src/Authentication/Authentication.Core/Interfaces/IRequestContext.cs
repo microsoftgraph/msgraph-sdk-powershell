@@ -12,5 +12,6 @@ namespace Microsoft.Graph.PowerShell.Authentication.Core.Interfaces
         int MaxRetry { get; set; }
         TimeSpan RetriesTimeLimit { get; set; }
         TimeSpan ClientTimeout { get; set; }
+        bool RetryUnprocessedMutationsOnly { get; set; }
     }
 }

@@ -31,6 +31,9 @@ namespace Microsoft.Graph.PowerShell.Authentication.Cmdlets.RequestContext
         [ValidateNotNullOrEmpty]
         public int ClientTimeout { get; set; }
 
+        [Parameter(ValueFromPipelineByPropertyName = true, HelpMessage = "Retries POST and PATCH requests only after a 429 or 503 response, which indicate the request wasn't processed. Other retryable responses, such as a 504, are returned without retrying. Other HTTP methods are retried as usual. This is off by default.")]
+        public SwitchParameter RetryUnprocessedMutationsOnly { get; set; }
+
         protected override void BeginProcessing()
         {
             base.BeginProcessing();
@@ -44,6 +47,7 @@ namespace Microsoft.Graph.PowerShell.Authentication.Cmdlets.RequestContext
             if (MyInvocation.BoundParameters.ContainsKey(nameof(MaxRetry))) { requestContext.MaxRetry = MaxRetry; }
             if (MyInvocation.BoundParameters.ContainsKey(nameof(RetriesTimeLimit))) { requestContext.RetriesTimeLimit = TimeSpan.FromSeconds(RetriesTimeLimit); }
             if (MyInvocation.BoundParameters.ContainsKey(nameof(ClientTimeout))) { requestContext.ClientTimeout = TimeSpan.FromSeconds(ClientTimeout); }
+            if (MyInvocation.BoundParameters.ContainsKey(nameof(RetryUnprocessedMutationsOnly))) { requestContext.RetryUnprocessedMutationsOnly = RetryUnprocessedMutationsOnly.IsPresent; }
             GraphSession.Instance.RequestContext = requestContext;
             // Reset HTTP client to use new request options.
             GraphSession.Instance.GraphHttpClient = null;

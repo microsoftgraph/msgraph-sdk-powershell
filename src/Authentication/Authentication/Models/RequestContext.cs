@@ -25,5 +25,10 @@ namespace Microsoft.Graph.PowerShell.Authentication.Models
         /// The maximum time allowed for request retries.
         /// </summary>
         public TimeSpan RetriesTimeLimit { get; set; } = TimeSpan.Zero;
+        /// <summary>
+        /// When true, POST and PATCH requests are only retried after a 429 or 503 response, which indicate the request wasn't processed.
+        /// Other retryable responses, such as a 504, are returned to the caller. Other HTTP methods are retried as usual. This defaults to false.
+        /// </summary>
+        public bool RetryUnprocessedMutationsOnly { get; set; }
     }
 }

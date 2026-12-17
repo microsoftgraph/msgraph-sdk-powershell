@@ -1722,9 +1722,12 @@ EnableWAMForMSGraph
       <command:example>
         <maml:title>---------------- Example 1: Get request context ----------------</maml:title>
         <dev:code>PS C:\&gt; Get-MgRequestContext
-ClientTimeout     RetryDelay                      MaxRetry                 RetriesTimeLimit
--------------     ----------                      --------                 ----------------
-00:00:05                   3                             2                         00:00:02</dev:code>
+
+ClientTimeout                 : 00:00:05
+RetryDelay                    : 3
+MaxRetry                      : 2
+RetriesTimeLimit              : 00:00:02
+RetryUnprocessedMutationsOnly : False</dev:code>
         <dev:remarks>
           <maml:para>Gets graph request context details</maml:para>
         </dev:remarks>
@@ -2802,6 +2805,17 @@ PS C:\&gt; Connect-MgGraph -ClientId "YOUR_APP_CLIENT_ID" -TenantId "YOUR_TENANT
           </dev:type>
           <dev:defaultValue>None</dev:defaultValue>
         </command:parameter>
+        <command:parameter required="false" variableLength="true" globbing="false" pipelineInput="True (ByPropertyName)" position="named" aliases="none">
+          <maml:name>RetryUnprocessedMutationsOnly</maml:name>
+          <maml:description>
+            <maml:para>Retries POST and PATCH requests only after a 429 or 503 response, which indicate the request wasn't processed. Other retryable responses, such as a 504, are returned without retrying. Other HTTP methods are retried as usual. This is off by default.</maml:para>
+          </maml:description>
+          <dev:type>
+            <maml:name>SwitchParameter</maml:name>
+            <maml:uri />
+          </dev:type>
+          <dev:defaultValue>False</dev:defaultValue>
+        </command:parameter>
         <command:parameter required="false" variableLength="true" globbing="false" pipelineInput="False" position="named" aliases="cf">
           <maml:name>Confirm</maml:name>
           <maml:description>
@@ -2887,6 +2901,18 @@ PS C:\&gt; Connect-MgGraph -ClientId "YOUR_APP_CLIENT_ID" -TenantId "YOUR_TENANT
         </dev:type>
         <dev:defaultValue>None</dev:defaultValue>
       </command:parameter>
+      <command:parameter required="false" variableLength="true" globbing="false" pipelineInput="True (ByPropertyName)" position="named" aliases="none">
+        <maml:name>RetryUnprocessedMutationsOnly</maml:name>
+        <maml:description>
+          <maml:para>Retries POST and PATCH requests only after a 429 or 503 response, which indicate the request wasn't processed. Other retryable responses, such as a 504, are returned without retrying. Other HTTP methods are retried as usual. This is off by default.</maml:para>
+        </maml:description>
+        <command:parameterValue required="false" variableLength="false">SwitchParameter</command:parameterValue>
+        <dev:type>
+          <maml:name>SwitchParameter</maml:name>
+          <maml:uri />
+        </dev:type>
+        <dev:defaultValue>False</dev:defaultValue>
+      </command:parameter>
       <command:parameter required="false" variableLength="true" globbing="false" pipelineInput="False" position="named" aliases="cf">
         <maml:name>Confirm</maml:name>
         <maml:description>
@@ -2941,9 +2967,12 @@ PS C:\&gt; Connect-MgGraph -ClientId "YOUR_APP_CLIENT_ID" -TenantId "YOUR_TENANT
       <command:example>
         <maml:title>-------- Example 1: Set Http client timeout in seconds --------</maml:title>
         <dev:code>PS C:\&gt; Set-MgRequestContext -ClientTimeout 5
-ClientTimeout     RetryDelay                      MaxRetry                 RetriesTimeLimit
--------------     ----------                      --------                 ----------------
-00:00:05                   3                             2                         00:00:00</dev:code>
+
+ClientTimeout                 : 00:00:05
+RetryDelay                    : 3
+MaxRetry                      : 2
+RetriesTimeLimit              : 00:00:00
+RetryUnprocessedMutationsOnly : False</dev:code>
         <dev:remarks>
           <maml:para>Sets Http client timeout in seconds.</maml:para>
         </dev:remarks>
@@ -2951,9 +2980,12 @@ ClientTimeout     RetryDelay                      MaxRetry                 Retri
       <command:example>
         <maml:title>Example 2: Set the maximum time in seconds allowed for request retries</maml:title>
         <dev:code>PS C:\&gt; Set-MgRequestContext -RetriesTimeLimit 2
-ClientTimeout     RetryDelay                      MaxRetry                 RetriesTimeLimit
--------------     ----------                      --------                 ----------------
-00:00:05                   3                             2                         00:00:02</dev:code>
+
+ClientTimeout                 : 00:00:05
+RetryDelay                    : 3
+MaxRetry                      : 2
+RetriesTimeLimit              : 00:00:02
+RetryUnprocessedMutationsOnly : False</dev:code>
         <dev:remarks>
           <maml:para>Sets the maximum time in seconds allowed for request retries.</maml:para>
         </dev:remarks>
@@ -2961,9 +2993,12 @@ ClientTimeout     RetryDelay                      MaxRetry                 Retri
       <command:example>
         <maml:title>-- Example 3: Set the maximum number of retries for a request --</maml:title>
         <dev:code>PS C:\&gt; Set-MgRequestContext -MaxRetry 2
-ClientTimeout     RetryDelay                      MaxRetry                 RetriesTimeLimit
--------------     ----------                      --------                 ----------------
-00:00:05                   3                             2                         00:00:02</dev:code>
+
+ClientTimeout                 : 00:00:05
+RetryDelay                    : 3
+MaxRetry                      : 2
+RetriesTimeLimit              : 00:00:02
+RetryUnprocessedMutationsOnly : False</dev:code>
         <dev:remarks>
           <maml:para>Sets the maximum number of retries for a request.</maml:para>
         </dev:remarks>
@@ -2971,11 +3006,27 @@ ClientTimeout     RetryDelay                      MaxRetry                 Retri
       <command:example>
         <maml:title>Example 4: Set the waiting time in seconds before retrying a request</maml:title>
         <dev:code>PS C:\&gt; Set-MgRequestContext -RetryDelay 3
-ClientTimeout     RetryDelay                      MaxRetry                 RetriesTimeLimit
--------------     ----------                      --------                 ----------------
-00:00:05                   3                             2                         00:00:02</dev:code>
+
+ClientTimeout                 : 00:00:05
+RetryDelay                    : 3
+MaxRetry                      : 2
+RetriesTimeLimit              : 00:00:02
+RetryUnprocessedMutationsOnly : False</dev:code>
         <dev:remarks>
           <maml:para>Sets the waiting time in seconds before retrying a request.</maml:para>
+        </dev:remarks>
+      </command:example>
+      <command:example>
+        <maml:title>Example 5: Stop retrying POST and PATCH requests the server may have processed</maml:title>
+        <dev:code>PS C:\&gt; Set-MgRequestContext -RetryUnprocessedMutationsOnly
+
+ClientTimeout                 : 00:00:05
+RetryDelay                    : 3
+MaxRetry                      : 2
+RetriesTimeLimit              : 00:00:02
+RetryUnprocessedMutationsOnly : True</dev:code>
+        <dev:remarks>
+          <maml:para>Retries POST and PATCH requests only after a 429 or 503 response, which indicate the request wasn't processed. A POST or PATCH that gets a 504 or another retryable response is returned without retrying, because the server may already have processed it. Other HTTP methods are retried as usual. Use `-RetryUnprocessedMutationsOnly:$false` to turn it off again.</maml:para>
         </dev:remarks>
       </command:example>
     </command:examples>
