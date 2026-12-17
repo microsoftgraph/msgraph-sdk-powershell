@@ -248,6 +248,9 @@ An offline packaged-module check imports both profiles in both orders before sig
 NuGet packages. Tag builds require signing. MCR is the only publishing destination; there is
 no PowerShell Gallery or internal-feed publishing stage.
 
+Strong-name, Authenticode, and NuGet signing use `EsrpCodeSigning@6`, which declares
+Node 20 and Node 24 handlers. The agent selects the task runner without a pipeline runtime override.
+
 Like v2, the release uses `ACR Images Push Service Connection` to publish signed nupkgs with
 PSResourceGet 1.1.1 or later into `msgraphprodregistry.azurecr.io/public/psresource/<lowercase package id>`.
 Authentication is published first, existing versions are skipped for deployment retries, and
