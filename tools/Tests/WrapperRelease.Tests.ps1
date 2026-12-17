@@ -39,6 +39,51 @@ Describe 'V3 release versions' {
     }
 }
 
+Describe 'Wrapper automatic module selection' {
+    BeforeAll {
+        $ast = [System.Management.Automation.Language.Parser]::ParseFile(
+            (Join-Path $tools 'Build-WrapperModule.ps1'), [ref]$null, [ref]$null)
+        $selection = $ast.EndBlock.Statements | Where-Object {
+            $_ -is [System.Management.Automation.Language.IfStatementAst] -and
+            $_.Clauses[0].Item1.Extent.Text -eq '-not $Module -or $Module.Count -eq 0'
+        }
+        $selection | Should -Not -BeNullOrEmpty
+        $selectModules = [scriptblock]::Create($selection.Extent.Text)
+        $SpecRoot = Join-Path $TestDrive 'specs'
+        foreach ($profile in 'v1.0', 'beta') {
+            $specDir = New-Item (Join-Path $SpecRoot $profile) -ItemType Directory -Force
+            foreach ($name in 'Files', 'Sites') {
+                Set-Content (Join-Path $specDir "$name.yml") ''
+            }
+        }
+        $ModuleMappingConfigPath = Join-Path $TestDrive 'modules.json'
+        Set-Content $ModuleMappingConfigPath '{"Files":{},"Sites":{}}'
+    }
+
+    It 'selects the intended modules for <Profile> with explicit=<Explicit>' -TestCases @(
+        @{ Profile = 'beta'; Explicit = $false; Expected = @('Sites'); Warns = $true }
+        @{ Profile = 'v1.0'; Explicit = $false; Expected = @('Files', 'Sites'); Warns = $false }
+        @{ Profile = 'beta'; Explicit = $true; Expected = @('Files'); Warns = $false }
+        @{ Profile = 'v1.0'; Explicit = $true; Expected = @('Files'); Warns = $false }
+    ) {
+        param($Profile, $Explicit, $Expected, $Warns)
+        $ApiVersion = $Profile
+        [string[]]$Module = if ($Explicit) { @('Files') } else { @() }
+        $warnings = @(. $selectModules 3>&1)
+        @($Module).Count | Should -Be $Expected.Count
+        for ($i = 0; $i -lt $Expected.Count; $i++) {
+            $Module[$i] | Should -BeExactly $Expected[$i]
+        }
+        if ($Warns) {
+            $warnings.Count | Should -Be 1
+            "$($warnings[0])" | Should -BeLike '*Temporarily skipping Files*'
+        }
+        else {
+            $warnings.Count | Should -Be 0
+        }
+    }
+}
+
 Describe 'Authentication release version overrides' {
     BeforeAll {
         $fixture = Join-Path $TestDrive 'auth-build'

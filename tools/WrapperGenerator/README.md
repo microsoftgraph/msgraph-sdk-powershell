@@ -204,6 +204,10 @@ both profiles share Authentication's session and dependency closure.
 | build what the gates build | `-Configuration Release` |
 | read a different spec root | `-SpecRoot` (default `openApiDocs_KiotaCompat`) |
 
+Automatic beta builds temporarily skip Files because Kiota generation can hang. Files remains
+included in automatic v1.0 builds. Explicit `-Module Files -ApiVersion beta` requests still run
+for targeted investigation; no Files specifications or generated sources are removed.
+
 `Get-Help .\tools\Build-WrapperModule.ps1 -Full` documents each parameter and why its default is
 what it is.
 
