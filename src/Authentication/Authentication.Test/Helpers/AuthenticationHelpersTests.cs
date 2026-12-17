@@ -778,6 +778,47 @@ namespace Microsoft.Graph.Authentication.Test.Helpers
             }
         }
 
+        [Fact]
+        public async Task LogoutAsyncShouldKeepReadableAuthRecordWhenNoSessionExists()
+        {
+            // Connect-MgGraph calls LogoutAsync when a sign-in fails. With no session in this process,
+            // the auth record belongs to an earlier sign-in and must survive the failed attempt.
+            await WriteLegacyAuthRecordAsync("dave@contoso.com");
+            GraphSession.Instance.AuthContext = null;
+
+            var result = await AuthenticationHelpers.LogoutAsync();
+
+            Assert.Null(result);
+            Assert.True(File.Exists(PowerShell.Authentication.Core.Constants.AuthRecordPath));
+        }
+
+        [Fact]
+        public async Task LogoutAsyncShouldDeleteUnreadableAuthRecordWhenNoSessionExists()
+        {
+            // A record that cannot be read is still deleted, so the next sign-in can replace it.
+            File.WriteAllText(PowerShell.Authentication.Core.Constants.AuthRecordPath, "not an auth record");
+            GraphSession.Instance.AuthContext = null;
+
+            await AuthenticationHelpers.LogoutAsync();
+
+            Assert.False(File.Exists(PowerShell.Authentication.Core.Constants.AuthRecordPath));
+        }
+
+        [Fact]
+        public async Task LogoutAsyncShouldDeleteAuthRecordWhenSessionExists()
+        {
+            await WriteLegacyAuthRecordAsync("erin@contoso.com");
+            GraphSession.Instance.AuthContext = new AuthContext
+            {
+                AuthType = AuthenticationType.Delegated,
+                ContextScope = ContextScope.Process
+            };
+
+            await AuthenticationHelpers.LogoutAsync();
+
+            Assert.False(File.Exists(PowerShell.Authentication.Core.Constants.AuthRecordPath));
+        }
+
         private static async Task WriteLegacyAuthRecordAsync(string username)
         {
             var record = await BuildAuthRecordAsync(username);

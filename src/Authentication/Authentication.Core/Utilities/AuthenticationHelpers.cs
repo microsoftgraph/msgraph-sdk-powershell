@@ -581,7 +581,11 @@ namespace Microsoft.Graph.PowerShell.Authentication.Core.Utilities
 
             GraphSession.Instance.AuthContext = null;
             GraphSession.Instance.GraphHttpClient = null;
-            await DeleteAuthRecordAsync(accountKey).ConfigureAwait(false);
+            // Without an auth context nobody signed in in this process: Connect-MgGraph calls this after a
+            // failed sign-in. A readable auth record then belongs to an earlier sign-in and is kept, so the
+            // next Connect-MgGraph can still sign in silently. A record that cannot be read is deleted.
+            if (authContext != null || string.IsNullOrEmpty(homeAccountId))
+                await DeleteAuthRecordAsync(accountKey).ConfigureAwait(false);
             return authContext;
         }
 
