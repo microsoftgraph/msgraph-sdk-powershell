@@ -70,12 +70,38 @@
     },
     {
       "file": [
+        "src\\Applications\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
         "src\\Applications\\wrapper\\v1.0\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\CrossDeviceExperiences\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\DeviceManagement\\wrapper\\Beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Devices.CloudPrint\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Devices.CorporateManagement\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Education\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Files\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Groups\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
         "src\\Groups\\wrapper\\v1.0\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Identity.DirectoryManagement\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
         "src\\Identity.DirectoryManagement\\wrapper\\v1.0\\Client\\Models\\SynchronizationSecret.cs",
-        "src\\Users\\wrapper\\v1.0\\Client\\Models\\SynchronizationSecret.cs"
+        "src\\Identity.Governance\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Identity.SignIns\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\NetworkAccess\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Reports\\wrapper\\Beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Security\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Sites\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Teams\\wrapper\\Beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Users\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Users\\wrapper\\v1.0\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Users.Actions\\wrapper\\Beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\Users.Functions\\wrapper\\Beta\\Client\\Models\\SynchronizationSecret.cs",
+        "src\\WindowsUpdates\\wrapper\\beta\\Client\\Models\\SynchronizationSecret.cs"
       ],
       "_justification": "[Wrapper] Kiota-generated model for Graph's synchronizationSecret entity enumerates the API's secret-key names (Oauth2ClientSecret and similar) as enum member strings; these are schema vocabulary from the OpenAPI document, not secret values"
+    },
+    {
+      "file": [
+        "src\\Security\\wrapper\\beta\\Client\\Models\\Security\\SecurityCopilot\\PluginAuthTypes.cs"
+      ],
+      "_justification": "[Wrapper] Kiota-generated PluginAuthTypes enum enumerates the API's authentication flow names (oAuthClientCredentialsFlow and similar); these are schema vocabulary from the OpenAPI document, not secret values"
     }
   ]
 }
