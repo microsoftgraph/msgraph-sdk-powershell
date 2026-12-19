@@ -55,13 +55,13 @@ This authentication method is ideal for background interactions. It does not req
 ```powershell
 PS C:\> Connect-MgGraph -Identity
 ```
-Uses an automatically managed identity on a service instance. The identity is tied to the lifecycle of a service instance.
+Uses an automatically managed identity on a service instance. The identity is tied to the lifecycle of a service instance. Run the command on the Azure resource that has this identity enabled. Before calling Microsoft Graph, grant that identity only the [Microsoft Graph application permissions](https://learn.microsoft.com/en-us/graph/api/serviceprincipal-post-approleassignments) required by the operation.
 
 ### Example 10: Using managed identity: User-assigned managed identity
 ```powershell
 PS C:\> Connect-MgGraph -Identity -ClientId "User_Assigned_Managed_identity_Client_Id"
 ```
-Uses a user created managed identity as a standalone Azure resource.
+Run this command on an Azure resource that has the user-assigned managed identity attached. Use the managed identity's **Client ID**, not its **Object (principal) ID**, for `-ClientId`. As with a system-assigned identity, grant the identity the Microsoft Graph application permissions needed for your operations.
 
 ### Example 11: Connecting to an environment or cloud
 ```powershell
