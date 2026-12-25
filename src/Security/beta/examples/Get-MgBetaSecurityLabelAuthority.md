@@ -4,7 +4,7 @@
 
 Import-Module Microsoft.Graph.Beta.Security
 
-Get-MgBetaSecurityLabelAuthority
+Get-MgBetaSecurityLabelAuthority -AuthorityTemplateId $authorityTemplateId
 
 ```
 This example shows how to use the Get-MgBetaSecurityLabelAuthority Cmdlet.

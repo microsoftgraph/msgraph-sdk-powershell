@@ -4,7 +4,7 @@
 
 Import-Module Microsoft.Graph.Beta.Identity.Governance
 
-Get-MgBetaEntitlementManagementAccessPackageAssignmentResourceRole
+Get-MgBetaEntitlementManagementAccessPackageAssignmentResourceRole -AccessPackageAssignmentResourceRoleId $accessPackageAssignmentResourceRoleId
 
 ```
 This example shows how to use the Get-MgBetaEntitlementManagementAccessPackageAssignmentResourceRole Cmdlet.

@@ -4,7 +4,7 @@
 
 Import-Module Microsoft.Graph.Beta.Search
 
-Get-MgBetaExternalIndustryDataInboundFlow
+Get-MgBetaExternalIndustryDataInboundFlow -InboundFlowId $inboundFlowId
 
 ```
 This example shows how to use the Get-MgBetaExternalIndustryDataInboundFlow Cmdlet.
