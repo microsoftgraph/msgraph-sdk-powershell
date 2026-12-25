@@ -4,7 +4,7 @@
 
 Import-Module Microsoft.Graph.Beta.Security
 
-Get-MgBetaSecurityCaseEdiscoveryCase
+Get-MgBetaSecurityCaseEdiscoveryCase -EdiscoveryCaseId $ediscoveryCaseId
 
 ```
 This example shows how to use the Get-MgBetaSecurityCaseEdiscoveryCase Cmdlet.

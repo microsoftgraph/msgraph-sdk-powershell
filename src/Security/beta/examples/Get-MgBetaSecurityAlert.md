@@ -4,7 +4,7 @@
 
 Import-Module Microsoft.Graph.Beta.Security
 
-Get-MgBetaSecurityAlert
+Get-MgBetaSecurityAlert -AlertId $alertId
 
 ```
 This example shows how to use the Get-MgBetaSecurityAlert Cmdlet.

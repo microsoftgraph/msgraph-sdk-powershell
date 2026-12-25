@@ -4,7 +4,7 @@
 
 Import-Module Microsoft.Graph.Beta.Security
 
-Get-MgBetaSecurityAttackSimulationPayload -Filter "source eq 'Tenant'" 
+Get-MgBetaSecurityAttackSimulationPayload -PayloadId $payloadId
 
 ```
 This example shows how to use the Get-MgBetaSecurityAttackSimulationPayload Cmdlet.

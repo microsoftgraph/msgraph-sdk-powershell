@@ -4,7 +4,7 @@
 
 Import-Module Microsoft.Graph.Beta.Security
 
-Get-MgBetaSecurityTiIndicator
+Get-MgBetaSecurityTiIndicator -TiIndicatorId $tiIndicatorId
 
 ```
 This example shows how to use the Get-MgBetaSecurityTiIndicator Cmdlet.

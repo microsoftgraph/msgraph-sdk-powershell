@@ -4,7 +4,7 @@
 
 Import-Module Microsoft.Graph.Beta.NetworkAccess
 
-Get-MgBetaNetworkAccessFilteringPolicy
+Get-MgBetaNetworkAccessFilteringPolicy -FilteringPolicyId $filteringPolicyId
 
 ```
 This example shows how to use the Get-MgBetaNetworkAccessFilteringPolicy Cmdlet.

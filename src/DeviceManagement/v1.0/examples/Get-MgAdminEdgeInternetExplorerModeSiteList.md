@@ -4,7 +4,7 @@
 
 Import-Module Microsoft.Graph.DeviceManagement
 
-Get-MgAdminEdgeInternetExplorerModeSiteList
+Get-MgAdminEdgeInternetExplorerModeSiteList -BrowserSiteListId $browserSiteListId
 
 ```
 This example shows how to use the Get-MgAdminEdgeInternetExplorerModeSiteList Cmdlet.

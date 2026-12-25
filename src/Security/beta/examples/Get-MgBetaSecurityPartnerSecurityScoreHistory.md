@@ -4,7 +4,7 @@
 
 Import-Module Microsoft.Graph.Beta.Security
 
-Get-MgBetaSecurityPartnerSecurityScoreHistory
+Get-MgBetaSecurityPartnerSecurityScoreHistory -SecurityScoreHistoryId $securityScoreHistoryId
 
 ```
 This example shows how to use the Get-MgBetaSecurityPartnerSecurityScoreHistory Cmdlet.
