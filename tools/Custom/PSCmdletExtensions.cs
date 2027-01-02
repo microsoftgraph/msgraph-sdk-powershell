@@ -202,10 +202,14 @@ namespace NamespacePrefixPlaceholder.PowerShell
         /// <param name="currentProgressRecord">The <see cref="ProgressRecord"/> to update.</param>
         /// <param name="stream">The stream to calculate its progress.</param>
         /// <returns>An updated <see cref="ProgressRecord"/>.</returns>
-        private static ProgressRecord GetProgress(ProgressRecord currentProgressRecord, Stream stream)
+        internal static ProgressRecord GetProgress(ProgressRecord currentProgressRecord, Stream stream)
         {
-            currentProgressRecord.StatusDescription = $"{stream.Position} of {stream.Length} bytes downloaded.";
-            currentProgressRecord.PercentComplete = (int)Math.Round((double)(100 * stream.Position) / stream.Length);
+            // The stream is still being written to. Its position can be ahead of its length, which stays 0 until the first write completes.
+            long position = stream.Position;
+            long length = stream.Length;
+            currentProgressRecord.StatusDescription = $"{position} of {length} bytes downloaded.";
+            // -1 means that the percentage is not known. ProgressRecord throws for values greater than 100.
+            currentProgressRecord.PercentComplete = length > 0 ? (int)Math.Min(100, Math.Round(100.0 * position / length)) : -1;
             return currentProgressRecord;
         }
     }
