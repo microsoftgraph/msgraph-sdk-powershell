@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="Microsoft.PowerShell.SDK" Version="7.4.17" PrivateAssets="all" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\src\Authentication\Authentication\Microsoft.Graph.Authentication.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="../../Custom/PSCmdletExtensions.cs">
+        <Link>../../Custom/PSCmdletExtensions.cs</Link>
+    </Compile>
+  </ItemGroup>
+
+</Project>
